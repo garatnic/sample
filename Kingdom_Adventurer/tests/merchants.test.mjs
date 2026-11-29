@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=69';
-import { createMobWorld } from '../game/src/mob-world.js?v=69';
+import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=70';
+import { createMobWorld } from '../game/src/mob-world.js?v=70';
 import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=69';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
 import { innDoors, tradeDoors } from '../game/src/world.js?v=55';

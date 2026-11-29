@@ -1,15 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=69';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=70';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
-import { hitMob } from '../game/src/combat.js?v=69';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=69';
+import { hitMob } from '../game/src/combat.js?v=70';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=70';
 import { items } from '../game/src/equipment.js?v=69';
 import { createShopStock } from '../game/src/shop.js?v=69';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=55';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
 import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=69';
-import { acceptQuest, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=69';
+import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=70';
 
 function setup(enemies = []) {
   return { adventurers: createAdventurers(), mobWorld: createMobWorld(0, { individuals: enemies }),
@@ -319,7 +319,7 @@ function questSetup() {
 test('ADV-13: exclusive assignments escrow origin funds and expire exactly after 15 days', () => {
   const { state, actor, guildId, board, nation, otherGuild } = questSetup();
   const [hunt, secondHunt] = board.quests;
-  const delivery = board.quests.at(-1);
+  const delivery = board.quests[deliverySlot];
   const beginning = nation.treasury;
   const acceptedAt = 1.25;
   assert(acceptQuest(state, guildId, hunt, acceptedAt, actor));
@@ -334,7 +334,7 @@ test('ADV-13: exclusive assignments escrow origin funds and expire exactly after
   assert.equal(nation.treasury, beginning - hunt.reward - delivery.reward);
   assert.equal(board.gold, hunt.reward + delivery.reward);
   refreshGuild(state, guildId, gameDay(1440));
-  assert.equal(board.quests.at(-1), delivery);
+  assert.equal(board.quests[deliverySlot], delivery);
   expireQuests(state, acceptedAt + questDuration - 0.001);
   assert.equal(hunt.status, 'active');
   assert.equal(delivery.status, 'active');
@@ -353,7 +353,7 @@ test('ADV-13: exclusive assignments escrow origin funds and expire exactly after
 test('ADV-14: adventure AI selects deliverable work, walks to report and can accept at the destination', () => {
   const { state, actor, guildId, board, nation } = questSetup();
   const start = { x: actor.x, y: actor.y };
-  const delivery = board.quests.at(-1);
+  const delivery = board.quests[deliverySlot];
   const initialGold = actor.gold;
   const initialTreasury = nation.treasury;
   const loot = [];
@@ -372,7 +372,7 @@ test('ADV-14: adventure AI selects deliverable work, walks to report and can acc
   assert.equal(actor.gold, initialGold + 50);
   assert.equal(board.gold, 0);
   advanceAdventurers(state, loot, 100, 0.5, () => 0);
-  assert.equal(state.guilds.get(delivery.deliveryTo).quests.at(-1).assignee, actor.id);
+  assert.equal(state.guilds.get(delivery.deliveryTo).quests[deliverySlot].assignee, actor.id);
 });
 
 test('ADV-15: NPC hunts and delivers materials; death refunds and no lodging fee means natural recovery', () => {
@@ -404,7 +404,7 @@ test('ADV-15: NPC hunts and delivers materials; death refunds and no lodging fee
   assert.equal(collection.status, 'reported');
   assert.equal(actor.inventory.has(collection.material), false);
 
-  const delivery = board.quests.at(-1);
+  const delivery = board.quests[deliverySlot];
   const before = nation.treasury;
   assert(acceptQuest(state, guildId, delivery, 8, actor));
   const inn = innDoors[actor.innId];

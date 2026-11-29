@@ -1,9 +1,9 @@
-import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=69';
+import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=70';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
-import { deliveryReward, deliverySlot, questDuration } from './quests.js?v=69';
+import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=70';
 import { recoveryDelay } from './recovery.js?v=69';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=69';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=70';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
@@ -19,10 +19,10 @@ import { captureNations, restoreNations } from './nation-save.js?v=69';
 
 import { acceptsItem, createShopStock } from './shop.js?v=69';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=69';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=70';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 19;
+export const saveVersion = 20;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -227,7 +227,7 @@ function restoreGuilds(data, clock, adventurers) {
   const guilds = entries(data);
   for (const [id, board] of guilds) {
     check(Object.hasOwn(guildDoors, id) && record(board) && integer(board.gold)
-      && integer(board.day, gameDay(0), day) && Array.isArray(board.quests) && board.quests.length === deliverySlot + 1);
+      && integer(board.day, gameDay(0), day) && Array.isArray(board.quests) && board.quests.length === guildBoardSize);
     const ids = new Set();
     let reserved = 0;
     for (const [index, quest] of board.quests.entries()) {
@@ -265,6 +265,10 @@ function restoreGuilds(data, clock, adventurers) {
         }
       }
     }
+    const active = playerActiveQuests(board.quests);
+    // A pre-limit board may still contain its original six accepted jobs.
+    check(active.length <= playerGuildLimit || (active.length === deliverySlot + 1
+      && active.every(quest => board.quests.indexOf(quest) <= deliverySlot)));
     check(board.gold === reserved);
   }
   return structuredClone(guilds);

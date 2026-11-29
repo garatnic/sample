@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=69';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=70';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=69';
-import { createEncounters } from '../game/src/combat.js?v=69';
+import { createEncounters } from '../game/src/combat.js?v=70';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { createAdventurers } from '../game/src/adventurers.js?v=69';
-import { acceptQuest, deliverySlot, questDuration, refreshGuild, reportQuest } from '../game/src/quests.js?v=69';
+import { createAdventurers } from '../game/src/adventurers.js?v=70';
+import { acceptQuest, deliverySlot, questDuration, refreshGuild, reportQuest } from '../game/src/quests.js?v=70';
 import { settings } from '../game/src/settings.js?v=49';
 import { nationSettings as config } from '../game/src/nation-settings.js?v=53';
 import { nationLayouts } from '../game/src/nation-layout.js?v=53';
@@ -355,9 +355,9 @@ test('NATION-09: cross-border delivery persists, pays from its source and report
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, startingShopGold])),
   };
   const source = refreshGuild(state, origin, day);
-  assert.equal(source.quests.length, 6);
-  assert.equal(source.quests.filter(quest => quest.targets).length, 3);
-  assert.equal(source.quests.filter(quest => quest.material).length, 2);
+  assert.equal(source.quests.length, 20);
+  assert.equal(source.quests.filter(quest => quest.targets).length, 12);
+  assert.equal(source.quests.filter(quest => quest.material).length, 7);
   const delivery = source.quests[deliverySlot];
   assert.equal(delivery.reward, 50);
   assert.ok(others.includes(delivery.deliveryTo));
@@ -411,4 +411,29 @@ test('NATION-09: cross-border delivery persists, pays from its source and report
   assert.equal(reportedDelivery.status, 'reported');
   assert.equal(reportQuest(reported, reportedDelivery.deliveryTo, reportedDelivery), false);
   assert.notEqual(refreshGuild(reported, origin, gameDay(clock + 1440)).quests[deliverySlot].id, delivery.id);
+});
+
+test('NATION-10: each guild permits five simultaneous player jobs, including outbound delivery', () => {
+  const state = { nations: createNationSimulation(), guilds: new Map(), gold: 10, player: { inventory: new Map() } };
+  const day = gameDay(0);
+  const ids = Object.keys(guildDoors);
+  for (const id of ids) {
+    const board = refreshGuild(state, id, day);
+    assert.equal(board.quests.length, 20);
+    assert.equal(new Set(board.quests.map(quest => quest.id)).size, 20);
+    const accepted = [board.quests[deliverySlot], ...board.quests.slice(0, 4)];
+    for (const quest of accepted) assert.ok(acceptQuest(state, id, quest, 0));
+    const reserve = board.gold;
+    assert.equal(acceptQuest(state, id, board.quests[19], 0), false);
+    assert.equal(board.gold, reserve);
+    refreshGuild(state, id, day + 1);
+    assert.ok(accepted.every(quest => board.quests.includes(quest)));
+    assert.equal(acceptQuest(state, id, board.quests[19], 1440), false);
+  }
+  const [source] = ids;
+  const sourceBoard = state.guilds.get(source);
+  const delivery = sourceBoard.quests[deliverySlot];
+  assert.ok(reportQuest(state, delivery.deliveryTo, delivery));
+  assert.equal(acceptQuest(state, delivery.deliveryTo, state.guilds.get(delivery.deliveryTo).quests[19], 1440), false);
+  assert.ok(acceptQuest(state, source, sourceBoard.quests[19], 1440));
 });

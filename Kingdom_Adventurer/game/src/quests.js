@@ -14,9 +14,11 @@ const templates = [
 // Only materials from the current starter enemies are eligible.
 const collectionPool = ['rat', 'wolf', 'crab', 'spider']
   .flatMap(kind => enemyTypes[kind].materials);
-const huntSlots = 3;
-const collectionSlots = 2;
-export const deliverySlot = huntSlots + collectionSlots;
+const firstCollectionSlot = 3;
+export const deliverySlot = 5;
+const extraCollectionSlot = 15;
+export const guildBoardSize = 20;
+export const playerGuildLimit = 5;
 export const deliveryReward = 50;
 export const questDuration = 15 * 1440;
 const guildNations = new Map(nationLayouts.map(layout => [
@@ -32,7 +34,8 @@ export function canFundQuest(state, guildId, quest) {
 }
 
 
-function choose(pool) {
+function choose(pool, fallback) {
+  if (pool.length === 0) return fallback[Math.floor(Math.random() * fallback.length)];
   return pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
 }
 
@@ -52,34 +55,38 @@ export function refreshGuild(state, guildId, day) {
   }
   if (board.day !== null && day <= board.day) return board;
 
-  const held = board.quests.filter(quest => quest.status === 'active');
-  const hunts = templates.filter(template => !held.some(quest => quest.templateId === template.id));
-  const materials = collectionPool.filter(id => !held.some(quest => quest.material === id));
-  board.quests = Array.from({ length: deliverySlot + 1 }, (_, index) => {
-    const earlier = board.quests[index];
-    if (earlier?.status === 'active') return earlier;
+  board.quests = fillGuildBoard(guildId, day, board.quests.map(quest => quest.status === 'active' ? quest : undefined));
+  board.day = day;
+  return board;
+}
+
+export function fillGuildBoard(guildId, day, retained) {
+  const hunts = templates.filter(template => !retained.some(quest => quest?.templateId === template.id));
+  const materials = collectionPool.filter(id => !retained.some(quest => quest?.material === id));
+  return Array.from({ length: guildBoardSize }, (_, index) => {
+    if (retained[index]) return retained[index];
     if (index === deliverySlot) return createDeliveryQuest(guildId, day);
     const base = { id: `${guildId}:${day}:${index}`, status: 'offered', progress: {} };
-    if (index >= huntSlots) {
-      const material = choose(materials);
+    if ((index >= firstCollectionSlot && index < deliverySlot) || index >= extraCollectionSlot) {
+      const material = choose(materials, collectionPool);
       const quantity = 1 + Math.floor(Math.random() * 2);
       return { ...base, material, quantity, title: `${items.get(material).name}の収集`, reward: 8 + quantity * 5 };
     }
-    const template = choose(hunts);
+    const template = choose(hunts, templates);
     const targets = Object.fromEntries(Object.entries(template.targets).map(([kind, count]) =>
       [kind, count === 1 ? 1 : count + Math.floor(Math.random() * 2)]));
     return { ...template, ...base, templateId: template.id, targets };
   });
-  board.day = day;
-  return board;
 }
+
+export const playerActiveQuests = quests => quests.filter(quest => quest.status === 'active' && quest.assignee === null);
 
 export function acceptQuest(state, guildId, quest, minute, actor = null) {
   const board = state.guilds.get(guildId);
   const nation = guildNation(state, guildId);
   if (!Number.isFinite(minute) || minute < 0 || !board?.quests.includes(quest)
     || quest.status !== 'offered' || !nation || nation.treasury < quest.reward) return false;
-  if (actor && activeNpcQuests(state).has(actor.id)) return false;
+  if (actor ? activeNpcQuests(state).has(actor.id) : playerActiveQuests(board.quests).length >= playerGuildLimit) return false;
   nation.treasury -= quest.reward;
   board.gold += quest.reward;
   quest.status = 'active';
@@ -173,9 +180,10 @@ export function setupQuestMenus(state, input, currentMinute) {
       ? [...board.quests, ...[...state.guilds.values()].flatMap(source =>
         source.quests.filter(quest => quest.status === 'active' && quest.assignee === null && quest.deliveryTo === guildId))]
       : [...state.guilds.values()].flatMap(source => source.quests.filter(quest => quest.assignee === null && quest.status !== 'offered'));
-    const active = visible.filter(quest => quest.status === 'active' && quest.assignee === null).length;
+    const active = playerActiveQuests(board?.quests ?? visible).length;
     dialog.querySelector('.quest-count').textContent = board
-      ? `掲示 ${visible.length}件 · 受注中 ${active}件` : `受注中 ${active}件`;
+      ? `掲示 ${board.quests.length}件 · このギルドの受注中 ${active}/${playerGuildLimit}件`
+      : `受注中 ${active}/${guildNations.size * playerGuildLimit}件`;
     for (const quest of visible) {
       const done = quest.status === 'reported';
       const accepted = quest.status === 'active';
@@ -204,7 +212,7 @@ export function setupQuestMenus(state, input, currentMinute) {
         button.type = 'button';
         button.textContent = complete ? (quest.material ? '納品' : quest.deliveryTo ? '届ける' : '報告') : '受注';
         button.disabled = complete ? sourceBoard(state, guildId, quest).gold < quest.reward
-          : !canFundQuest(state, guildId, quest);
+          : active >= playerGuildLimit || !canFundQuest(state, guildId, quest);
         button.addEventListener('click', () => {
           const success = complete ? reportQuest(state, guildId, quest) : acceptQuest(state, guildId, quest, currentMinute());
           if (!success) return;

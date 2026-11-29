@@ -9,10 +9,10 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=69';
 import { field } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=69';
-import { hitMob, physicalDamage } from './combat.js?v=69';
+import { mobsIn, removeMob } from './mob-world.js?v=70';
+import { hitMob, physicalDamage } from './combat.js?v=70';
 import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=69';
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=70';
 import { dropLoot, takeDrop } from './loot.js?v=69';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=69';
 
