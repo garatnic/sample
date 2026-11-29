@@ -13,6 +13,7 @@ import { dropLoot, takeDrop } from './loot.js?v=56';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=62';
 
 const range = 520;
+const retreatHealthRatio = 0.55;
 const travel = new WeakMap();
 export const weaponClasses = ['one-handed', 'two-handed'];
 const starters = ['iron-dagger', 'iron-hammer'];
@@ -154,10 +155,9 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       group.individuals[index] = spawn(group.nextId++, actor.weaponClass, town);
       continue;
     }
-    const injured = actor.hp <= maxHealth(actor.level) * 0.55;
-    if (injured) castRecovery(actor);
+    if (actor.hp <= maxHealth(actor.level) * retreatHealthRatio) castRecovery(actor);
     const nearbyEnemies = hostiles.filter(mob => distance(actor, mob) < 80);
-    const retreat = injured || nearbyEnemies.length >= 3;
+    const retreat = actor.hp <= maxHealth(actor.level) * retreatHealthRatio || nearbyEnemies.length >= 3;
     const town = (retreat && towns.find(site => site.inn.id === actor.innId))
       || towns.find(site => site.inn.door === nearest(actor, towns.map(entry => entry.inn.door)));
     if (retreat && actor.gold >= settings.inn.price) {

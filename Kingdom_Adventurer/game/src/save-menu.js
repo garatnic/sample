@@ -1,4 +1,4 @@
-import { UnsupportedSaveVersion } from './save-data.js?v=63';
+import { UnsupportedSaveVersion } from './save-data.js?v=64';
 import { readSave, writeSave, deleteSave } from './save-store.js?v=31';
 
 export function setupSaveMenu({ input, canSave, capture, decode, restore, notify }) {

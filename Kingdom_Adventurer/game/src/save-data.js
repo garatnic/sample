@@ -15,7 +15,7 @@ import { captureNations, restoreNations } from './nation-save.js?v=62';
 
 import { acceptsItem, createShopStock } from './shop.js?v=62';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=63';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=64';
 
 const format = 'kingdom-adventurer';
 const version = 16;

@@ -1,12 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=62';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=64';
 import { hitMob } from '../game/src/combat.js?v=62';
-import { createMobWorld } from '../game/src/mob-world.js?v=62';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=62';
 import { items } from '../game/src/equipment.js?v=53';
 import { createShopStock } from '../game/src/shop.js?v=62';
 import { innDoors, shopDoors } from '../game/src/world.js?v=55';
 import { nextMorningMinute } from '../game/src/clock.js?v=34';
+import { createNationSimulation } from '../game/src/nation-simulation.js?v=62';
 
 function setup(enemies = []) {
   return { adventurers: createAdventurers(), mobWorld: createMobWorld(0, { individuals: enemies }),
@@ -23,7 +24,7 @@ test('ADV-01: six independent adventurers, shared combat progression and player 
     for (const actor of locals) {
       assert.equal(actor.level, 1);
       assert.equal(actor.hp, 100);
-  assert.equal(actor.mp, 100);
+      assert.equal(actor.mp, 100);
       assert.equal(actor.skills.get(actor.weaponClass).value, 25);
       assert.equal(items.get(actor.weaponId).skill, actor.weaponClass);
       assert.equal(Object.hasOwn(actor, 'nationId'), false);
@@ -158,4 +159,110 @@ test('ADV-05: loot ties follow insertion order and a removed target stops moveme
   advanceAdventurers(state, loot, 3, 0.5);
   moveAdventurers(state, loot, 1 / 60, []);
   assert.equal(actor.x, 3003);
+});
+
+test('ADV-06: retreat reevaluates health after casting and cancels before the inn', () => {
+  const state = setup();
+  const [actor] = state.adventurers.individuals;
+  state.adventurers.individuals = [actor];
+  Object.assign(actor, { x: 3000, y: 3000, hp: 44.75, destination: { x: 3200, y: 3000 } });
+
+  advanceAdventurers(state, [], 0.4, 0.5);
+  assert.equal(actor.hp, 55);
+  assert.equal(actor.mp, 90);
+  moveAdventurers(state, [], 0.05, []);
+  assert.ok(actor.x < 3000);
+
+  const before = { x: actor.x, y: actor.y };
+  advanceAdventurers(state, [], 0.8, 0.5);
+  assert.ok(actor.hp > 55);
+  moveAdventurers(state, [], 0.05, []);
+  assert.ok(actor.x > before.x);
+  assert.equal(actor.sleepUntil, null);
+  assert.equal(actor.gold, 10);
+});
+
+test('ADV-07: three hostiles sustain retreat after healing; a hostile at 80 is outside the threshold', () => {
+  const state = setup();
+  const [actor] = state.adventurers.individuals;
+  state.adventurers.individuals = [actor];
+  Object.assign(actor, { x: 3000, y: 3000, hp: 55 });
+  const hostiles = [30, 45, 79].map((offset, index) => ({
+    id: `field-${index + 1}`, kind: 'wolf', hp: 42, x: actor.x + offset, y: actor.y, cooldown: 1,
+  }));
+  state.mobWorld = createMobWorld(0, { individuals: hostiles });
+  const loot = [{ x: actor.x, y: actor.y, gold: 4, materials: [] }];
+
+  advanceAdventurers(state, loot, 0.4, 0);
+  assert.equal(actor.hp, 65);
+  assert.equal(loot.length, 1);
+  hostiles[2].x = actor.x + 80;
+  advanceAdventurers(state, loot, 0.8, 0.5);
+  assert.equal(actor.gold, 14);
+  assert.equal(loot.length, 0);
+  assert.equal(actor.sleepUntil, null);
+});
+
+test('ADV-08: recovery above the threshold at the inn does not spend the lodging fee', () => {
+  const state = setup();
+  const [actor] = state.adventurers.individuals;
+  state.adventurers.individuals = [actor];
+  Object.assign(actor, innDoors[actor.innId], { hp: 50 });
+  advanceAdventurers(state, [], 0.4, 0.5, () => 0.5);
+  assert.equal(actor.hp, 60.25);
+  assert.equal(actor.mp, 90);
+  assert.equal(actor.sleepUntil, null);
+  assert.equal(actor.gold, 10);
+});
+
+test('ADV-09: the offscreen clock and lodging fast-forward reevaluate at the same cadence', () => {
+  function simulate(fastForward) {
+    const state = setup();
+    const [actor] = state.adventurers.individuals;
+    state.adventurers.individuals = [actor];
+    state.mobWorld.tick = 1;
+    Object.assign(actor, { x: 3000, y: 3000, hp: 44.75, destination: { x: 3200, y: 3000 } });
+    const nations = createNationSimulation();
+    const player = fastForward ? null : { x: 1100, y: 2200 };
+    const loot = [];
+    const healthByTick = [];
+    const onTick = (minute, seconds) => {
+      if (fastForward) moveAdventurers(state, loot, seconds, []);
+      advanceAdventurers(state, loot, minute, seconds, () => 0.5);
+      healthByTick.push(actor.hp);
+    };
+    const advance = minute => advanceMobWorld(
+      state.mobWorld, nations, minute, player, () => 0.5, undefined, onTick, state.adventurers.individuals,
+    );
+    if (fastForward) {
+      advance(0.8);
+    } else {
+      advance(0.4);
+      moveAdventurers(state, loot, 0.5, []);
+      advance(0.8);
+    }
+    const retreatX = actor.x;
+    assert.ok(retreatX < 3000);
+    moveAdventurers(state, loot, 0.05, []);
+    assert.ok(actor.x > retreatX);
+    assert.equal(actor.sleepUntil, null);
+    return healthByTick;
+  }
+
+  const normal = simulate(false);
+  assert.deepEqual(simulate(true), normal);
+  assert.deepEqual(normal, [55, 55.25]);
+});
+
+test('ADV-10: retreat uses the new maximum HP when casting raises the actor level', () => {
+  const state = setup();
+  const [actor] = state.adventurers.individuals;
+  state.adventurers.individuals = [actor];
+  Object.assign(actor, innDoors[actor.innId], { hp: 38, experience: 99 });
+  actor.skills.get('restoration').experience = 145;
+  advanceAdventurers(state, [], 0.4, 0.5);
+  assert.equal(actor.level, 2);
+  assert.equal(actor.hp, 58.25);
+  assert.equal(actor.sleepUntil, nextMorningMinute(0.4));
+  assert.equal(actor.gold, 0);
 });
