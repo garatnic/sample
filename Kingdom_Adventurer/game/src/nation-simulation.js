@@ -1,11 +1,11 @@
 import { harvestSeconds, harvestSource, sourceQuantity } from './trees.js?v=53';
 import { exactGameMinutes, firstMinuteOfDay, gameDay } from './clock.js?v=34';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { capacity, reserves, settleNationDay, storageRoom, updateNationDemand } from './nation-economy.js?v=62';
+import { capacity, reserves, settleNationDay, storageRoom, updateNationDemand } from './nation-economy.js?v=69';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
-import { tradeGoods, tradeSettings } from './trade-settings.js?v=53';
-import { reservedProduction, tradeRoom } from './trade-stock.js?v=62';
+import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
+import { processingResidents } from './trade-stock.js?v=69';
 
 export const actionNames = {
   idle: '待機', wander: '自由徘徊', gatherWood: '木材収集', gatherFood: '食料収集',
@@ -264,10 +264,8 @@ export function refreshNationDemand(nation, minute, targets) {
 
 export function craftChance(nation, demand) {
   if (!nation.trade.specialty) return 0;
-  const reserved = reservedProduction(nation);
-  return tradeRoom(nation, reserved) > 0
-    && (nation.trade.stock.get(nation.trade.specialty) ?? 0) + reserved < tradeSettings.domesticProductionLimit
-    && demand.surplus.food > reserved && demand.surplus.wood > reserved
+  const reserved = processingResidents(nation);
+  return demand.surplus.food > reserved && demand.surplus.wood > reserved
     ? demand.leisure * tradeSettings.leisureShare : 0;
 }
 
@@ -276,7 +274,7 @@ function assignWork(nation, city, minute, demand) {
   const plan = demand.plans.get(city.id);
   const hasGeneral = city.residents.some(person => person.role === 'general');
   const worker = plan && idle.find(person => person.role === 'general' || !hasGeneral);
-  if (worker && nation.stock.wood - reservedProduction(nation) >= config[plan.kind].cost) {
+  if (worker && nation.stock.wood - processingResidents(nation) >= config[plan.kind].cost) {
     city.project = { site: plan, workerId: worker.id };
     nation.stock.wood -= config[plan.kind].cost;
     startTask(worker, city, plan.kind === 'house' ? 'buildHouse' : 'buildWarehouse',

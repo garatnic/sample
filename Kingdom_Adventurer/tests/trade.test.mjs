@@ -1,12 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay } from '../game/src/clock.js?v=34';
-import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=62';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=62';
-import { settleNationDay } from '../game/src/nation-economy.js?v=62';
-import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=62';
-import { tradeSettings } from '../game/src/trade-settings.js?v=53';
-import { reservedProduction, stockQuantity, tradeRoom } from '../game/src/trade-stock.js?v=62';
+import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=69';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=69';
+import { settleNationDay } from '../game/src/nation-economy.js?v=69';
+import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=69';
+import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';
 import { shopDoors } from '../game/src/world.js?v=55';
 
 const door = nation => nation.cities[0].tradePost.id;
@@ -34,12 +33,9 @@ test('TRADE-01: price matrix, native stock, cash constraints and three profitabl
     dest.treasury = 20;
     assert.equal(sellItem(state, door(dest), id), false);
     dest.treasury = balance;
-    const existing = new Map(dest.trade.stock);
-    dest.trade.stock.set(id, tradeSettings.capacity - stockQuantity(existing));
-    assert.equal(sellItem(state, door(dest), id), false, 'capacity protects real stock');
-    dest.trade.stock = existing;
+    dest.trade.stock.set(id, 50);
     assert.ok(sellItem(state, door(dest), id));
-    assert.equal(dest.trade.stock.get(id), 1);
+    assert.equal(dest.trade.stock.get(id), 51);
   }
   assert.equal(state.gold, 43);
 });
@@ -53,15 +49,17 @@ test('TRADE-02: processing claims, completion, death, protected reserves and rel
   const workers = city.residents.filter(p => p.action === 'craftTrade').sort((a, b) => a.task.end - b.task.end);
   assert.equal(workers.length, 2);
   assert.ok(workers.every(p => p.role === 'general'));
-  assert.equal(tradeRoom(nation), tradeSettings.capacity - 2);
+  assert.equal(processingResidents(nation), 2);
   const time = workers[0].task.end;
   advanceNations(simulation, time - 0.01);
   const saved = snapshot(simulation);
   const restored = restoreNations(saved, saved.minute);
-  const corrupted = structuredClone(saved);
-  corrupted.nations[0].trade.stock.push([nation.trade.specialty, tradeSettings.capacity]);
-  corrupted.nations[0].trade.produced = tradeSettings.capacity;
-  assert.throws(() => restoreNations(corrupted, saved.minute));
+  const stocked = structuredClone(saved);
+  stocked.nations[0].trade.stock.push([nation.trade.specialty, 50]);
+  stocked.nations[0].trade.produced = 50;
+  const stockedSimulation = restoreNations(stocked, saved.minute);
+  advanceNations(stockedSimulation, time);
+  assert.equal(stockedSimulation.nations[0].trade.stock.get(nation.trade.specialty), 51);
   const stock = { ...nation.stock };
   advanceNations(simulation, time);
   advanceNations(restored, time);
@@ -74,7 +72,7 @@ test('TRADE-02: processing claims, completion, death, protected reserves and rel
   const otherCity = other.cities[0];
   const doomed = otherCity.residents.find(p => p.id === workers[0].id);
   removeResident(other, otherCity, doomed, resumed.minute);
-  assert.equal(reservedProduction(other), 1);
+  assert.equal(processingResidents(other), 1);
   advanceNations(resumed, time);
   assert.equal(other.trade.produced, 0);
   assert.deepEqual(other.stock, stock);
@@ -128,7 +126,6 @@ test('TRADE-04: 100 days with recurring three-country sales and fully settled tr
       assert.equal(owner.finance.imports, shopPrice(door(owner),
         nations.nations.find(n => shopPrice(door(owner), n.trade.specialty, true) === 30).trade.specialty, false));
       assert.equal(owner.finance.tradeSales, 10);
-      assert.ok(tradeRoom(owner) >= 0);
       assert.ok(owner.stock.food >= 0 && owner.stock.wood >= 0);
     }
     if ([1, 10, 100].includes(day)) results.push([day, nations.nations.map(owner => ({

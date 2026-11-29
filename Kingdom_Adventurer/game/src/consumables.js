@@ -1,4 +1,4 @@
-import { items } from './equipment.js?v=53';
+import { items } from './equipment.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 
 export const maxMp = 100;

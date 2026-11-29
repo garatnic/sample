@@ -1,8 +1,8 @@
-import { actionNames, craftChance, modeFor, refreshNationDemand } from './nation-simulation.js?v=62';
+import { actionNames, craftChance, modeFor, refreshNationDemand } from './nation-simulation.js?v=69';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
-import { tradeGoods, tradeSettings } from './trade-settings.js?v=53';
-import { reservedProduction, stockQuantity } from './trade-stock.js?v=62';
+import { tradeGoods } from './trade-settings.js?v=69';
+import { processingResidents, stockQuantity } from './trade-stock.js?v=69';
 
 export function setupNationMenu(state, input, field) {
   const dialog = document.querySelector('#nation-menu');
@@ -24,7 +24,7 @@ export function setupNationMenu(state, input, field) {
       const woodWorkers = city.residents.filter(p => p.action === 'gatherWood' || p.carrying?.kind === 'wood').length;
       const builders = Number(Boolean(city.project));
       const wanderers = city.residents.filter(p => p.action === 'wander').length;
-      const processing = reservedProduction(nation);
+      const processing = processingResidents(nation);
       const other = population - foodWorkers - woodWorkers - builders - wanderers - processing;
       const crafting = craftChance(nation, demand);
       const percent = value => `${(value * 100).toFixed(1)}%`;
@@ -61,7 +61,7 @@ export function setupNationMenu(state, input, field) {
         ['住民の役割', `専属採集 ${roles[0]} ／ 専属木こり ${roles[1]} ／ 一般 ${roles[2]}人`],
         ['住民の行動', `採集・運搬 ${foodWorkers} ／ 伐採・運搬 ${woodWorkers} ／ 建築 ${builders} ／ 加工 ${processing} ／ 徘徊 ${wanderers} ／ その他 ${other}人`],
         ['一般住民の抽選', `自由徘徊 ${percent(demand.leisure - crafting)} ／ 加工 ${percent(crafting)} ／ 食料 ${percent((1 - demand.leisure) * demand.labor.food)} ／ 伐採 ${percent((1 - demand.leisure) * demand.labor.wood)}`],
-        ['交易所', `${tradeGoods.get(nation.trade.specialty)?.name ?? '特産品なし'} ／ 在庫 ${stockQuantity(nation.trade.stock)} / ${tradeSettings.capacity} ／ 累計生産 ${nation.trade.produced}`],
+        ['交易所', `${tradeGoods.get(nation.trade.specialty)?.name ?? '特産品なし'} ／ 在庫 ${stockQuantity(nation.trade.stock)} ／ 累計生産 ${nation.trade.produced}`],
         ['国庫', `${nation.treasury.toLocaleString()}G`],
         ['前日の収支', finance ? `収入 ${income}G ／ 支出 ${finance.bought + finance.tradePurchases}G ／ 純収支 ${income - finance.bought - finance.tradePurchases}G` : '精算前'],
         ...(finance ? [

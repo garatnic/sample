@@ -1,8 +1,9 @@
-import { createDeliveryQuest, deliverySlot, questDuration } from './quests.js?v=68';
-import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=68';
+import { createMerchants } from './merchants.js?v=69';
+import { createDeliveryQuest, deliverySlot, questDuration } from './quests.js?v=69';
+import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=69';
 import { guildDoors } from './world.js?v=55';
 
-const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership]]);
+const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants]]);
 
 function addDeliverySlots(data) {
   if (!Array.isArray(data.guilds)) throw new SyntaxError('Invalid guilds');
@@ -51,6 +52,12 @@ function addQuestOwnership(data) {
     if (!Number.isSafeInteger(board.gold) || board.gold !== legacyReserve) throw new SyntaxError('Invalid legacy reserve');
     board.gold = reserved;
   }
+}
+
+function addMerchants(data) {
+  if (Object.hasOwn(data, 'merchants')) throw new SyntaxError('Invalid legacy merchants');
+  const { nextId, individuals } = createMerchants();
+  data.merchants = { nextId, individuals: individuals.map(actor => ({ ...actor, inventory: [] })) };
 }
 
 export function completeDevSave(data) {

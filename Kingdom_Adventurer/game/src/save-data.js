@@ -1,25 +1,28 @@
-import { deliveryReward, deliverySlot, questDuration } from './quests.js?v=68';
-import { recoveryDelay } from './recovery.js?v=63';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=68';
+import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=69';
+import { tradeGoods } from './trade-settings.js?v=69';
+import { stockQuantity } from './trade-stock.js?v=69';
+import { deliveryReward, deliverySlot, questDuration } from './quests.js?v=69';
+import { recoveryDelay } from './recovery.js?v=69';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=69';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
 import { enemyTypes, mobTypes, settings } from './settings.js?v=49';
-import { canEquipItem, items } from './equipment.js?v=53';
+import { canEquipItem, items } from './equipment.js?v=69';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
-import { maxMp } from './consumables.js?v=53';
+import { maxMp } from './consumables.js?v=69';
 import { gameDay } from './clock.js?v=34';
 import { findSource, harvestSeconds } from './trees.js?v=53';
 
-import { createNationSimulation } from './nation-simulation.js?v=62';
-import { captureNations, restoreNations } from './nation-save.js?v=62';
+import { createNationSimulation } from './nation-simulation.js?v=69';
+import { captureNations, restoreNations } from './nation-save.js?v=69';
 
-import { acceptsItem, createShopStock } from './shop.js?v=62';
+import { acceptsItem, createShopStock } from './shop.js?v=69';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=68';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=69';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 18;
+export const saveVersion = 19;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -33,6 +36,7 @@ export function makeSave(state, areaStates, clock) {
       inventory: [...player.inventory], armor: [...player.armor], skills: [...player.skills],
       pendingPoison: player.pendingPoison, cooldown: player.cooldown, recoveryCooldown: player.recoveryCooldown },
     adventurers: captureAdventurers(state.adventurers ?? createAdventurers()),
+    merchants: captureMerchants(state.merchants ?? createMerchants()),
     exploredChunks: [...(state.exploredChunks ?? [])],
     mobs: { minute: world.minute, tick: world.tick, nextId: world.nextId,
       individuals: [...world.mobs.values()].map(({ id, kind, x, y, hp, cooldown, flash, flee, hunted, angle, turnIn, playerClaim = false }) =>
@@ -129,6 +133,33 @@ function restoreAdventurers(data, clock) {
     const actor = restorePlayer(saved, field);
     check(actor.skills.get(weaponClass).value >= 25);
     return { ...actor, id, weaponClass, gold, sleepUntil, innId, destination };
+  }) };
+}
+
+function captureMerchants({ nextId, individuals }) {
+  return { nextId, individuals: individuals.map(({ inventory, ...actor }) => ({
+    ...actor, inventory: [...inventory],
+  })) };
+}
+
+function restoreMerchants(data, clock) {
+  check(integer(data?.nextId, merchantCount + 1) && Array.isArray(data.individuals)
+    && data.individuals.length === merchantCount);
+  const ids = new Set();
+  return { nextId: data.nextId, individuals: data.individuals.map(saved => {
+    check(position(saved, field));
+    const { id, x, y, gold, hp, mp, postId, waitDay, innId, sleepUntil } = saved;
+    check(integer(id, 1, data.nextId - 1) && !ids.has(id) && integer(gold)
+      && number(hp, Number.MIN_VALUE, maxHealth(1)) && number(mp, 0, maxMp)
+      && merchantPosts.has(postId) && (waitDay === null || integer(waitDay, gameDay(0), gameDay(clock))));
+    check(sleepUntil === null ? innId === null
+      : Object.hasOwn(innDoors, innId) && number(sleepUntil, clock - 1, clock + 1800)
+        && x === innDoors[innId].x && y === innDoors[innId].y);
+    const inventory = entries(saved.inventory);
+    for (const [itemId, count] of inventory) check(tradeGoods.has(itemId) && integer(count, 1, cargoLimit));
+    check(stockQuantity(inventory) <= cargoLimit);
+    ids.add(id);
+    return { id, x, y, gold, hp, mp, level: 1, recoveryCooldown: 0, postId, waitDay, innId, sleepUntil, inventory };
   }) };
 }
 
@@ -249,6 +280,7 @@ export function restoreSave(data) {
   const player = restorePlayer(data.player, area);
   const areaStates = new Map(areas.map((entry, index) => [entry, restoreArea(data.areas[index], entry)]));
   const adventurers = restoreAdventurers(data.adventurers, data.clock);
+  const merchants = restoreMerchants(data.merchants, data.clock);
   const guilds = restoreGuilds(data.guilds, data.clock, adventurers);
   const shopGold = Object.fromEntries(Object.keys(shopDoors).map(id => {
     check(integer(data.shopGold[id]));
@@ -282,5 +314,5 @@ export function restoreSave(data) {
   check(Array.isArray(explored) && explored.length <= mobWorld.chunks.length
     && explored.every(id => integer(id, 0, mobWorld.chunks.length - 1)));
   const exploredChunks = new Set(explored);
-  return { player, area, areaStates, nations, mobWorld, adventurers, exploredChunks, gold: data.gold, guilds, shopGold, shopStock, harvest, clock: data.clock };
+  return { player, area, areaStates, nations, mobWorld, adventurers, merchants, exploredChunks, gold: data.gold, guilds, shopGold, shopStock, harvest, clock: data.clock };
 }

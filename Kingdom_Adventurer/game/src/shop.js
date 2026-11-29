@@ -1,9 +1,8 @@
 import { nationLayouts } from './nation-layout.js?v=53';
 import { buildings, shopDoors } from './world.js?v=55';
-import { equippedId, items, ringSlots, slots } from './equipment.js?v=53';
+import { equippedId, items, ringSlots, slots } from './equipment.js?v=69';
 
-import { tradePrice } from './trade-settings.js?v=53';
-import { tradeRoom } from './trade-stock.js?v=62';
+import { tradePrice } from './trade-settings.js?v=69';
 
 const equipmentTabs = [...slots];
 const goodsTabs = [['medicine', '薬'], ['food', '食べ物'], ['materials', '素材'], ['misc', 'その他']];
@@ -31,11 +30,6 @@ export function shopBalance(state, shopId) {
 export function shopPrice(shopId, id, buying) {
   const owner = tradeOwners.get(shopId);
   return owner ? tradePrice(owner, id, buying) : buying ? items.get(id).price : salePrice(items.get(id));
-}
-
-export function shopCanAcceptStock(state, shopId) {
-  const nation = tradeNation(state, shopId);
-  return !nation || tradeRoom(nation) > 0;
 }
 
 const shopTypes = {
@@ -151,7 +145,7 @@ export function sellItem(state, shopId, id) {
   const item = items.get(id);
   if (!acceptsItem(shopId, item) || sellableQuantity(state.player, id) <= 0) return false;
   const price = shopPrice(shopId, id, false);
-  if (shopBalance(state, shopId) < price || !shopCanAcceptStock(state, shopId)) return false;
+  if (shopBalance(state, shopId) < price) return false;
   const inventory = state.player.inventory;
   const count = inventory.get(id);
   if (count === 1) inventory.delete(id);

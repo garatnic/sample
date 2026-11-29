@@ -1,8 +1,8 @@
 import { playerAttack } from './weapon-skill.js?v=63';
 import { maxHealth } from './growth.js?v=49';
-import { attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=53';
-import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopCanAcceptStock, shopInventory, shopPrice, tradeNation } from './shop.js?v=62';
-import { canUseItem, maxMp, useItem } from './consumables.js?v=53';
+import { attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=69';
+import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=69';
+import { canUseItem, maxMp, useItem } from './consumables.js?v=69';
 
 export function setupGearMenus(state, input) {
   const shop = document.querySelector('#equipment-shop');
@@ -119,12 +119,11 @@ export function setupGearMenus(state, input) {
       button.textContent = `${price}G`;
       button.setAttribute('aria-label', `${item.name}を${price}Gで${buying ? '買う' : '売る'}`);
       const insufficient = (buying ? state.gold : balance) < price;
-      const full = !buying && !shopCanAcceptStock(state, shopId);
-      button.disabled = equipped || insufficient || full;
+      button.disabled = equipped || insufficient;
       disclosure.append(summary, facts);
       if (button.disabled) {
         const reason = document.createElement('small');
-        reason.textContent = equipped ? '装備中のため売却できません' : insufficient ? '所持金が足りません' : '交易所在庫が満杯です';
+        reason.textContent = equipped ? '装備中のため売却できません' : buying ? '所持金が足りません' : '店舗の買取資金が足りません';
         disclosure.append(reason);
       }
       button.addEventListener('click', () => {

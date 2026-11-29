@@ -2,8 +2,6 @@ export const tradeSettings = {
   basePrice: 20,
   purchaseRate: 0.7,
   multipliers: { specialty: 0.5, standard: 1, demand: 1.5 },
-  capacity: 40,
-  domesticProductionLimit: 30,
   workMinutes: 16,
   leisureShare: 0.5,
   dailyGoldPerResident: 2,

@@ -1,14 +1,14 @@
-import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=63';
-import { createMobWorld } from '../game/src/mob-world.js?v=62';
+import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=69';
+import { createMobWorld } from '../game/src/mob-world.js?v=69';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=49';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
-import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=62';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=68';
+import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=69';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=69';
 import { cave, field, shopDoors, start } from '../game/src/world.js?v=55';
-import { items } from '../game/src/equipment.js?v=53';
+import { items } from '../game/src/equipment.js?v=69';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -87,7 +87,14 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 18);
+  assert.equal(data.version, 19);
+  const shipment = structuredClone(data);
+  const merchant = shipment.merchants.individuals[0];
+  merchant.gold = 0;
+  merchant.inventory = [['elm-apple-box', 50]];
+  assert.equal(restoreSave(shipment).merchants.individuals[0].inventory.get('elm-apple-box'), 50);
+  merchant.inventory.push(['cedar-apple-case', 1]);
+  assert.throws(() => restoreSave(shipment), /Invalid save data/);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
   const invalidCooldown = structuredClone(data);
@@ -96,10 +103,10 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 17 }, (_, index) => index + 1), 19]) {
+  for (const version of [...Array.from({ length: 18 }, (_, index) => index + 1), 20]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
-  for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest']) {
+  for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest', 'merchants']) {
     const damaged = structuredClone(data);
     delete damaged[key];
     assert.throws(() => restoreSave(damaged), /Invalid (save|nation simulation) data/);

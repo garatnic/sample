@@ -1,20 +1,20 @@
-import { nearestInnRoute } from './inn-route.js?v=65';
-import { settlementBuildings } from './nation-simulation.js?v=62';
-import { advanceRecovery, castRecovery } from './recovery.js?v=63';
+import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=69';
+import { settlementBuildings } from './nation-simulation.js?v=69';
+import { advanceRecovery, castRecovery } from './recovery.js?v=69';
 import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
-import { maxMp } from './consumables.js?v=53';
+import { maxMp } from './consumables.js?v=69';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { settings, animalTypes, mobTypes } from './settings.js?v=49';
-import { equipItem, items, defenseRating } from './equipment.js?v=53';
-import { field, movePlayer } from './world.js?v=55';
+import { equipItem, items, defenseRating } from './equipment.js?v=69';
+import { field } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=68';
-import { hitMob, physicalDamage } from './combat.js?v=68';
+import { mobsIn, removeMob } from './mob-world.js?v=69';
+import { hitMob, physicalDamage } from './combat.js?v=69';
 import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=68';
-import { dropLoot, takeDrop } from './loot.js?v=56';
-import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=62';
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=69';
+import { dropLoot, takeDrop } from './loot.js?v=69';
+import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=69';
 
 const range = 520;
 const retreatHealthRatio = 0.55;
@@ -50,8 +50,6 @@ export function createAdventurers() {
   return { individuals, nextId: individuals.length + 1 };
 }
 
-const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
-
 function nearest(actor, candidates, limit = Infinity) {
   let chosen;
   for (const target of candidates) {
@@ -64,30 +62,13 @@ function nearest(actor, candidates, limit = Infinity) {
   return chosen;
 }
 
-function walkStep(actor, goal, dt, blockers) {
-  const length = distance(actor, goal);
-  if (length === 0) return;
-  const angle = Math.atan2(goal.y - actor.y, goal.x - actor.x);
-  const step = Math.min(dt, length / settings.player.speed);
-  const { x, y } = actor;
-  for (const offset of [0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2]) {
-    movePlayer(actor, Math.cos(angle + offset), Math.sin(angle + offset), step, field, blockers);
-    if (actor.x !== x || actor.y !== y) return;
-  }
-}
-
 export function moveAdventurers(state, loot, dt, blockers) {
   for (const actor of state.adventurers.individuals) {
     const intent = travel.get(actor);
     if (!intent || actor.sleepUntil !== null) continue;
-    const steps = Math.ceil(dt * settings.player.speed / settings.player.radius);
+    const steps = movementSteps(dt);
     if (intent.route) {
-      const { route } = intent;
-      for (let step = 0; step < steps && route.next < route.points.length; step++) {
-        const point = route.points[route.next];
-        walkStep(actor, point, dt / steps, blockers);
-        if (distance(actor, point) < 1e-7) route.next++;
-      }
+      walkRoute(actor, intent.route, dt, blockers);
       continue;
     }
     const { target, mob, drop, spine } = intent;
@@ -155,15 +136,6 @@ function wander(actor, town, random) {
     actor.innId = town.inn.id;
   }
   travel.set(actor, { target: actor.destination });
-}
-
-function visitRoute(actor, destinations, blockers, previousRoute) {
-  if (previousRoute && destinations.includes(previousRoute.inn)
-    && blockers.length === previousRoute.blockers.length
-    && blockers.every((building, i) => building === previousRoute.blockers[i])) return previousRoute;
-  const route = nearestInnRoute(actor, destinations, blockers);
-  if (route) route.blockers = blockers;
-  return route;
 }
 
 function pursueQuest(state, actor, assignment, town, nearby, loot, blockers, previousRoute, random) {

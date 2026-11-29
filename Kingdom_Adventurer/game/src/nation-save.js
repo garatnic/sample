@@ -1,11 +1,10 @@
 import { mobSettings } from './mob-settings.js?v=51';
 import { firstMinuteOfDay, gameDay } from './clock.js?v=34';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { actionNames, assignRoles, capacity, createNationSimulation, gatherAction, nextPick, refreshNationDemand, taskSchedule, wanderPoints } from './nation-simulation.js?v=62';
+import { actionNames, assignRoles, capacity, createNationSimulation, gatherAction, nextPick, refreshNationDemand, taskSchedule, wanderPoints } from './nation-simulation.js?v=69';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
-import { tradeGoods, tradeSettings } from './trade-settings.js?v=53';
-import { tradeRoom } from './trade-stock.js?v=62';
+import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
 
 function requireValid(condition) {
   if (!condition) throw new Error('Invalid nation simulation data');
@@ -82,7 +81,7 @@ export function restoreNations(data, minute) {
       && ['produced', 'sales', 'purchases'].every(key => integer(saved.trade[key], 0, Number.MAX_SAFE_INTEGER)));
     for (const entry of saved.trade.stock) {
       requireValid(Array.isArray(entry) && entry.length === 2 && tradeGoods.has(entry[0])
-        && !nation.trade.stock.has(entry[0]) && integer(entry[1], 1, tradeSettings.capacity));
+        && !nation.trade.stock.has(entry[0]) && integer(entry[1], 1, Number.MAX_SAFE_INTEGER));
       nation.trade.stock.set(entry[0], entry[1]);
     }
     Object.assign(nation.trade, { produced: saved.trade.produced, sales: saved.trade.sales, purchases: saved.trade.purchases });
@@ -174,7 +173,6 @@ export function restoreNations(data, minute) {
       }
       return { id, homeId, x, y, action, targetId, carrying: carrying && { ...carrying }, task: task && { ...task }, role, wanderUntil, gatherLimit, gatherGeneration, ...combatState };
     });
-    requireValid(tradeRoom(nation) >= 0);
     requireValid(!city.project || city.residents.some(p => p.id === city.project.workerId && p.targetId === city.project.site.id));
     const nextEvent = Math.min(firstMinuteOfDay(gameDay(minute) + 1),
       ...city.residents.filter(p => p.task).map(p => p.task.end),

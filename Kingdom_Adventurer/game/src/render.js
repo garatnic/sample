@@ -1,8 +1,8 @@
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=68';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=69';
 import { animalTypes, settings } from './settings.js?v=49';
 import { buildings, cave, field } from './world.js?v=55';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=62';
+import { modeFor, residentPosition } from './nation-simulation.js?v=69';
 
 import { harvestSeconds, sourceQuantity } from './trees.js?v=53';
 
@@ -227,6 +227,14 @@ export function createRenderer(canvas) {
         ctx.textAlign = 'center';
         ctx.font = '11px system-ui';
         ctx.fillText(`冒険者 Lv.${adventurer.level}`, adventurer.x, adventurer.y - 24);
+      }
+      for (const merchant of state.merchants?.individuals ?? []) {
+        if (merchant.sleepUntil !== null || !visible(merchant)) continue;
+        drawResident(merchant, false, '#86722f');
+        ctx.fillStyle = '#fff3d6';
+        ctx.textAlign = 'center';
+        ctx.font = '11px system-ui';
+        ctx.fillText('行商人', merchant.x, merchant.y - 24);
       }
     }
     drawPortal(outdoors ? cave.entrance : cave.exit, outdoors);

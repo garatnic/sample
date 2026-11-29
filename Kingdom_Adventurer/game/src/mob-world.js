@@ -1,7 +1,7 @@
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=68';
+import { physicalDamage } from './combat.js?v=69';
 import { mobSettings as config } from './mob-settings.js?v=51';
-import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=62';
+import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=69';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { buildings, cave, field, terrainAt } from './world.js?v=55';
 
@@ -382,13 +382,14 @@ function residentCombat(world) {
   }
 }
 
-export function advanceMobWorld(world, nations, toMinute, player = null, random = Math.random, settleShops, onTick, adventurers = []) {
+export function advanceMobWorld(world, nations, toMinute, player = null, random = Math.random, settleShops, onTick, adventurers = [], merchants = []) {
   indexSettlement(world, nations);
   if (!world.tick) {
     indexResidents(world, nations);
     populate(world, player, random, true);
     world.tick = 1;
   }
+  const groups = [adventurers, merchants];
   while (world.minute + config.tickMinutes <= toMinute) {
     world.minute += config.tickMinutes;
     advanceNations(nations, world.minute, false, settleShops);
@@ -398,12 +399,14 @@ export function advanceMobWorld(world, nations, toMinute, player = null, random 
       if (player && distanceSquared(mob, player) <= config.nearDistance ** 2) continue;
       let focus = null;
       let closest = settings.enemy.aggro ** 2;
-      for (const actor of adventurers) {
-        if (actor.sleepUntil !== null) continue;
-        const gap = distanceSquared(mob, actor);
-        if (gap >= closest) continue;
-        focus = actor;
-        closest = gap;
+      for (const group of groups) {
+        for (const actor of group) {
+          if (actor.sleepUntil !== null) continue;
+          const gap = distanceSquared(mob, actor);
+          if (gap >= closest) continue;
+          focus = actor;
+          closest = gap;
+        }
       }
       moveMob(world, mob, focus, tickSeconds, random);
     }

@@ -1,4 +1,4 @@
-import { tradeGoods, tradeSettings } from './trade-settings.js?v=53';
+import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
 
 export const slots = new Map([
   ['weapon', '武器'], ['head', '頭'], ['body', '胴'], ['arm-r', '右腕'],

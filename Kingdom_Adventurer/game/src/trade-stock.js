@@ -1,6 +1,6 @@
-import { tradeGoods, tradePrice, tradeSettings } from './trade-settings.js?v=53';
+import { tradeGoods, tradePrice } from './trade-settings.js?v=69';
 
-export function reservedProduction(nation) {
+export function processingResidents(nation) {
   let reserved = 0;
   for (const city of nation.cities) {
     for (const person of city.residents) {
@@ -12,10 +12,6 @@ export function reservedProduction(nation) {
 
 export function stockQuantity(stock) {
   return [...stock.values()].reduce((sum, count) => sum + count, 0);
-}
-
-export function tradeRoom(nation, reserved = reservedProduction(nation)) {
-  return tradeSettings.capacity - stockQuantity(nation.trade.stock) - reserved;
 }
 
 export function settleTrade(nation, finance) {

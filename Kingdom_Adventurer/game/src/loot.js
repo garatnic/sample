@@ -1,4 +1,4 @@
-import { items } from './equipment.js?v=53';
+import { items } from './equipment.js?v=69';
 import { settings } from './settings.js?v=49';
 
 const materialDropLimit = 5;

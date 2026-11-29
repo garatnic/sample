@@ -1,34 +1,35 @@
-import { advanceRecovery, castRecovery } from './recovery.js?v=63';
-import { discoverLocation, setupWorldMap } from './world-map.js?v=68';
+import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=69';
+import { advanceRecovery, castRecovery } from './recovery.js?v=69';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=69';
 import { createSkills } from './skills.js?v=63';
 import { setupSkillMenu } from './skill-menu.js?v=63';
 import { settings } from './settings.js?v=49';
 import { cave, field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, portalRadius, start } from './world.js?v=55';
-import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=68';
+import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=69';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=68';
-import { setupGearMenus } from './gear-ui.js?v=63';
+import { createRenderer } from './render.js?v=69';
+import { setupGearMenus } from './gear-ui.js?v=69';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
-import { maxMp } from './consumables.js?v=53';
+import { maxMp } from './consumables.js?v=69';
 
-import { expireQuests, setupQuestMenus } from './quests.js?v=68';
+import { expireQuests, setupQuestMenus } from './quests.js?v=69';
 
-import { collectLoot } from './loot.js?v=56';
+import { collectLoot } from './loot.js?v=69';
 
 import { updateTrees } from './trees.js?v=53';
-import { items } from './equipment.js?v=53';
-import { areas, makeSave, restoreSave } from './save-data.js?v=68';
-import { setupSaveMenu } from './save-menu.js?v=68';
+import { items } from './equipment.js?v=69';
+import { areas, makeSave, restoreSave } from './save-data.js?v=69';
+import { setupSaveMenu } from './save-menu.js?v=69';
 
-import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=62';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=68';
+import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=69';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=69';
 import { inSettlement } from './nation-layout.js?v=53';
-import { setupNationMenu } from './nation-menu.js?v=62';
+import { setupNationMenu } from './nation-menu.js?v=69';
 
-import { createShopStock, settleShops, startingShopGold } from './shop.js?v=62';
+import { createShopStock, settleShops, startingShopGold } from './shop.js?v=69';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=68';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=69';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [
@@ -107,6 +108,7 @@ const state = {
   nations: createNationSimulation(),
   mobWorld: createMobWorld(0),
   adventurers: createAdventurers(),
+  merchants: createMerchants(),
   centerContact: null,
   get encounters() { return areaStates.get(this.area).encounters; },
   get lootDrops() { return areaStates.get(this.area).lootDrops; },
@@ -133,10 +135,18 @@ function saveNotice(text) {
 
 const retailDoors = { ...shopDoors, ...tradeDoors };
 const fieldLoot = () => areaStates.get(field).lootDrops;
-const updateAdventurers = (minute, dt) => advanceAdventurers(state, fieldLoot(), minute, dt);
-function skipAdventurers(minute, dt) {
-  moveAdventurers(state, fieldLoot(), dt, settlementBuildings(state.nations));
-  updateAdventurers(minute, dt);
+function updateFreeNpcs(minute, dt) {
+  const loot = fieldLoot();
+  advanceAdventurers(state, loot, minute, dt);
+  advanceMerchants(state, loot, minute, dt);
+}
+function moveFreeNpcs(dt, blockers) {
+  moveAdventurers(state, fieldLoot(), dt, blockers);
+  moveMerchants(state.merchants, dt, blockers);
+}
+function skipFreeNpcs(minute, dt) {
+  moveFreeNpcs(dt, settlementBuildings(state.nations));
+  updateFreeNpcs(minute, dt);
 }
 const settleNationShops = (nation, day, finance) => settleShops(state, nation, day, finance);
 
@@ -158,7 +168,7 @@ inn.querySelector('form').addEventListener('submit', async event => {
     await new Promise(resolve => setTimeout(resolve, 0));
     const budgetEnd = performance.now() + 10;
     do {
-      advanceMobWorld(state.mobWorld, state.nations, Math.min(morning, state.nations.minute + 4), null, Math.random, settleNationShops, skipAdventurers, state.adventurers.individuals);
+      advanceMobWorld(state.mobWorld, state.nations, Math.min(morning, state.nations.minute + 4), null, Math.random, settleNationShops, skipFreeNpcs, state.adventurers.individuals, state.merchants.individuals);
     } while (state.nations.minute < morning && performance.now() < budgetEnd);
     clockBaseMinute = state.nations.minute;
     elapsedPlaySeconds = 0;
@@ -314,10 +324,10 @@ function frame(time) {
   const minute = Math.floor(exactMinute);
   if (playing) {
     advanceMobWorld(state.mobWorld, state.nations, exactMinute,
-      state.area === field ? state.player : null, Math.random, settleNationShops, updateAdventurers, state.adventurers.individuals);
+      state.area === field ? state.player : null, Math.random, settleNationShops, updateFreeNpcs, state.adventurers.individuals, state.merchants.individuals);
     expireQuests(state, exactMinute);
     const blockers = settlementBuildings(state.nations);
-    moveAdventurers(state, fieldLoot(), dt, blockers);
+    moveFreeNpcs(dt, blockers);
     update(dt, minute, blockers);
   }
   if (minute !== previousClockMinute) {

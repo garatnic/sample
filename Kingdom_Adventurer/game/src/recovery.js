@@ -1,4 +1,4 @@
-import { maxMp } from './consumables.js?v=53';
+import { maxMp } from './consumables.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 import { gainSkillExperience } from './skills.js?v=63';
 

@@ -1,8 +1,8 @@
 import { nationLayouts } from './nation-layout.js?v=53';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
-import { tradeSettings } from './trade-settings.js?v=53';
-import { settleTrade } from './trade-stock.js?v=62';
+import { tradeSettings } from './trade-settings.js?v=69';
+import { settleTrade } from './trade-stock.js?v=69';
 
 const resources = ['food', 'wood'];
 
