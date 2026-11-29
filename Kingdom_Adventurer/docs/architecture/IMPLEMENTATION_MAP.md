@@ -1,11 +1,11 @@
 # 仕様・実装対応表 — Kingdom Adventurer
 
-基準: 2026-11-29 / ver.65 / DEV-108追補 / 実装コミット `8155edfd5d670d61125bec05cb4246199bbb05f7`。
-正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全55仕様・実装ファイル38件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
+基準: 2026-11-29 / ver.66 / DEV-109 / 実装コミット `4df41d678b2b6301b285d3edd1b0f2afb301d152`。
+正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全56仕様・実装ファイル38件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
 
 ## 検証の記録
 
-保存済みテスト45件（SKILL-01〜08、NATION-01〜08、MOB-01〜06、ECON-01〜07、TRADE-01〜04、ADV-01〜12）。[テスト索引](../../tests/README.md)、[技能](../../tests/skills.test.mjs)、[国家](../../tests/nations.test.mjs)、[MOB](../../tests/mobs.test.mjs)、[国家経済](../../tests/economy.test.mjs)、[交易](../../tests/trade.test.mjs)、[冒険者](../../tests/adventurers.test.mjs) を参照。
+保存済みテスト46件（SKILL-01〜08、NATION-01〜09、MOB-01〜06、ECON-01〜07、TRADE-01〜04、ADV-01〜12）。[テスト索引](../../tests/README.md)、[技能](../../tests/skills.test.mjs)、[国家](../../tests/nations.test.mjs)、[MOB](../../tests/mobs.test.mjs)、[国家経済](../../tests/economy.test.mjs)、[交易](../../tests/trade.test.mjs)、[冒険者](../../tests/adventurers.test.mjs) を参照。
 
 - 保存済み自動テスト — 再実行できるテストのIDとファイルを登録する。
 - 単発実行 — Nodeの確認コードやブラウザ自動操作など、実行した方法と結果を記録する。保存済みテストIDは付けない。
@@ -50,6 +50,7 @@
 | `CUR-LIFE-001` | 死亡・再開 | src/combat.js: updateCombat() のHP0; src/main.js: update(), createPlayer(), death cancel/closeイベント（所持金・戦利品・成長維持）, frame(); src/input.js: clear(); src/world.js: start; src/settings.js: player.maxHp; index.html: #death; style.css: dialog/button; src/growth.js: maxHealth(); src/consumables.js: maxMp; src/trees.js: harvest | CUR-SYS-002, CUR-COMBAT-004, CUR-INN-001, CUR-UI-005 | — | 未登録 |
 | `CUR-QUEST-001` | ギルドの討伐・素材収集依頼 | src/quests.js: templates, collectionPool, refreshGuild(), acceptQuest(), recordDefeat(), reportQuest(), setupQuestMenus(); src/main.js: state, update(); src/world.js: guildDoors, buildings; src/combat.js: updateCombat(); src/render.js: building(); index.html: #guild; src/settings.js: enemyTypes.materials; src/equipment.js: items; src/clock.js: gameDay(); src/input.js: clear() | CUR-WORLD-004, CUR-COMBAT-006, CUR-QUEST-002 | QUEST-002, QUEST-005 | NATION-05 |
 | `CUR-QUEST-002` | クエスト一覧 | src/quests.js: setupQuestMenus(); index.html: #open-quests/#quest-journal; style.css: #open-quests, .gear-menu; src/input.js: clear(); src/equipment.js: items; src/settings.js: enemyTypes | CUR-QUEST-001, CUR-SYS-003 | — | 未登録 |
+| `CUR-QUEST-003` | 国家間配達 | src/quests.js: deliverySlot, refreshGuild(), sourceBoard(), reportQuest(), setupQuestMenus(); src/save-data.js: restoreGuilds(); src/nation-layout.js: nationLayouts; src/world.js: guildDoors; index.html: #guild/#quest-journal | CUR-QUEST-001, CUR-QUEST-002, CUR-SYS-004 | QUEST-002, QUEST-011 | NATION-09 |
 | `CUR-SHOP-001` | 装備品屋 | src/world.js: buildings, shopDoors; src/main.js: update() の入口判定・失敗通知, state; src/render.js: building(); src/equipment.js: items, slots, attackInterval(); src/shop.js: shops, buyItem(); src/gear-ui.js: setupGearMenus(); index.html: #equipment-shop/#shop-tabs; style.css: .gear-menu | CUR-ITEM-001, CUR-WORLD-004, CUR-SYS-003 | — | NATION-05 |
 | `CUR-SHOP-002` | 道具屋 | src/world.js: buildings, shopDoors; src/equipment.js: items; src/shop.js: shops, goodsTabs; src/gear-ui.js: renderShop(), renderInventory(); src/render.js: building(); src/main.js: update(), state.shopGold; index.html: #equipment-shop; style.css: .gear-menu | CUR-SHOP-001, CUR-SHOP-003, CUR-ITEM-001 | ECONOMY-007 | NATION-05 |
 | `CUR-ITEM-003` | 道具の使用 | src/consumables.js: canUseItem(), useItem(), maxMp; src/equipment.js: items.effect; src/gear-ui.js: itemFeedback, renderInventory(); src/combat.js: updateCombat() の pendingPoison; src/main.js: createPlayer(), frame(); index.html: #item-feedback/#hud-mp/#gear-mp/#open-items; style.css: .gear-menu; src/growth.js: maxHealth() | CUR-ITEM-001, CUR-ITEM-002, CUR-SHOP-002, CUR-COMBAT-005 | COMBAT-001 | 未登録 |
@@ -78,7 +79,7 @@
 
 | 実装ファイル | 現行仕様ID |
 |---|---|
-| `index.html` | CUR-SYS-001, CUR-SYS-005, CUR-SYS-004, CUR-WORLD-004, CUR-INPUT-001, CUR-INPUT-002, CUR-GROWTH-002, CUR-INN-001, CUR-INN-002, CUR-LIFE-001, CUR-QUEST-001, CUR-QUEST-002, CUR-SHOP-001, CUR-SHOP-002, CUR-ITEM-003, CUR-SHOP-003, CUR-ITEM-001, CUR-ITEM-002, CUR-UI-001, CUR-UI-002, CUR-UI-005, CUR-UI-006, CUR-NATION-004, CUR-UI-007 |
+| `index.html` | CUR-SYS-001, CUR-SYS-005, CUR-SYS-004, CUR-WORLD-004, CUR-INPUT-001, CUR-INPUT-002, CUR-GROWTH-002, CUR-INN-001, CUR-INN-002, CUR-LIFE-001, CUR-QUEST-001, CUR-QUEST-002, CUR-SHOP-001, CUR-SHOP-002, CUR-ITEM-003, CUR-SHOP-003, CUR-ITEM-001, CUR-ITEM-002, CUR-UI-001, CUR-UI-002, CUR-UI-005, CUR-UI-006, CUR-NATION-004, CUR-UI-007, CUR-QUEST-003 |
 | `package.json` | CUR-SYS-001 |
 | `src/adventurers.js` | CUR-ADV-001, CUR-COMBAT-008 |
 | `src/clock.js` | CUR-SYS-003, CUR-SYS-005, CUR-SYS-004, CUR-INN-002, CUR-QUEST-001, CUR-SHOP-004, CUR-NATION-003 |
@@ -94,15 +95,15 @@
 | `src/mob-settings.js` | CUR-SYS-004, CUR-WORLD-007, CUR-COMBAT-001, CUR-COMBAT-002, CUR-COMBAT-003 |
 | `src/mob-world.js` | CUR-WORLD-003, CUR-SYS-002, CUR-SYS-003, CUR-SYS-005, CUR-SYS-004, CUR-WORLD-002, CUR-WORLD-006, CUR-WORLD-007, CUR-COMBAT-001, CUR-COMBAT-002, CUR-COMBAT-003, CUR-COMBAT-004, CUR-COMBAT-006, CUR-INN-002, CUR-UI-004, CUR-UI-006, CUR-NATION-002, CUR-ADV-001 |
 | `src/nation-economy.js` | CUR-SHOP-004, CUR-NATION-002, CUR-NATION-003, CUR-NATION-005, CUR-NATION-006 |
-| `src/nation-layout.js` | CUR-WORLD-001, CUR-WORLD-002, CUR-WORLD-003, CUR-WORLD-004, CUR-SHOP-004, CUR-UI-001, CUR-NATION-001, CUR-NATION-002, CUR-SHOP-005 |
+| `src/nation-layout.js` | CUR-WORLD-001, CUR-WORLD-002, CUR-WORLD-003, CUR-WORLD-004, CUR-SHOP-004, CUR-UI-001, CUR-NATION-001, CUR-NATION-002, CUR-SHOP-005, CUR-QUEST-003 |
 | `src/nation-menu.js` | CUR-NATION-004, CUR-NATION-005, CUR-NATION-006 |
 | `src/nation-save.js` | CUR-SYS-004, CUR-COMBAT-002, CUR-NATION-005, CUR-NATION-006, CUR-SHOP-005 |
 | `src/nation-settings.js` | CUR-WORLD-005, CUR-NATION-001, CUR-NATION-002, CUR-NATION-003, CUR-NATION-004, CUR-NATION-005 |
 | `src/nation-simulation.js` | CUR-SYS-002, CUR-SYS-003, CUR-SYS-005, CUR-SYS-004, CUR-WORLD-004, CUR-WORLD-005, CUR-MOVE-002, CUR-COMBAT-002, CUR-SHOP-004, CUR-NATION-001, CUR-NATION-002, CUR-NATION-003, CUR-NATION-004, CUR-NATION-005, CUR-NATION-006, CUR-ADV-001 |
-| `src/quests.js` | CUR-COMBAT-006, CUR-QUEST-001, CUR-QUEST-002 |
+| `src/quests.js` | CUR-COMBAT-006, CUR-QUEST-001, CUR-QUEST-002, CUR-QUEST-003 |
 | `src/recovery.js` | CUR-COMBAT-008 |
 | `src/render.js` | CUR-SYS-003, CUR-WORLD-001, CUR-WORLD-003, CUR-WORLD-004, CUR-WORLD-005, CUR-WORLD-006, CUR-MOVE-001, CUR-COMBAT-001, CUR-COMBAT-004, CUR-COMBAT-005, CUR-COMBAT-006, CUR-COMBAT-007, CUR-INN-001, CUR-INN-002, CUR-QUEST-001, CUR-SHOP-001, CUR-SHOP-002, CUR-UI-002, CUR-UI-003, CUR-UI-004, CUR-NATION-002, CUR-NATION-004, CUR-ADV-001 |
-| `src/save-data.js` | CUR-SYS-004, CUR-WORLD-005, CUR-SHOP-004, CUR-UI-006, CUR-ADV-001, CUR-COMBAT-008 |
+| `src/save-data.js` | CUR-SYS-004, CUR-WORLD-005, CUR-SHOP-004, CUR-UI-006, CUR-ADV-001, CUR-COMBAT-008, CUR-QUEST-003 |
 | `src/save-menu.js` | CUR-SYS-004 |
 | `src/save-store.js` | CUR-SYS-004 |
 | `src/settings.js` | CUR-SYS-002, CUR-SYS-004, CUR-WORLD-001, CUR-WORLD-005, CUR-WORLD-006, CUR-MOVE-001, CUR-MOVE-002, CUR-COMBAT-001, CUR-COMBAT-003, CUR-COMBAT-004, CUR-COMBAT-005, CUR-COMBAT-006, CUR-COMBAT-007, CUR-INN-002, CUR-LIFE-001, CUR-QUEST-001, CUR-QUEST-002, CUR-UI-001, CUR-UI-002, CUR-UI-003, CUR-UI-004, CUR-NATION-001, CUR-ADV-001 |
@@ -114,5 +115,5 @@
 | `src/trees.js` | CUR-SYS-003, CUR-SYS-004, CUR-WORLD-005, CUR-LIFE-001, CUR-NATION-002 |
 | `src/weapon-skill.js` | CUR-COMBAT-005, CUR-GROWTH-003 |
 | `src/world-map.js` | CUR-UI-006 |
-| `src/world.js` | CUR-SYS-002, CUR-SYS-003, CUR-SYS-004, CUR-WORLD-001, CUR-WORLD-002, CUR-WORLD-003, CUR-WORLD-004, CUR-WORLD-006, CUR-WORLD-007, CUR-MOVE-001, CUR-MOVE-002, CUR-COMBAT-001, CUR-COMBAT-003, CUR-INN-001, CUR-LIFE-001, CUR-QUEST-001, CUR-SHOP-001, CUR-SHOP-002, CUR-UI-003, CUR-UI-006, CUR-NATION-001, CUR-SHOP-005, CUR-ADV-001 |
+| `src/world.js` | CUR-SYS-002, CUR-SYS-003, CUR-SYS-004, CUR-WORLD-001, CUR-WORLD-002, CUR-WORLD-003, CUR-WORLD-004, CUR-WORLD-006, CUR-WORLD-007, CUR-MOVE-001, CUR-MOVE-002, CUR-COMBAT-001, CUR-COMBAT-003, CUR-INN-001, CUR-LIFE-001, CUR-QUEST-001, CUR-SHOP-001, CUR-SHOP-002, CUR-UI-003, CUR-UI-006, CUR-NATION-001, CUR-SHOP-005, CUR-ADV-001, CUR-QUEST-003 |
 | `style.css` | CUR-SYS-001, CUR-SYS-005, CUR-SYS-004, CUR-INPUT-001, CUR-INPUT-002, CUR-GROWTH-002, CUR-INN-002, CUR-LIFE-001, CUR-QUEST-002, CUR-SHOP-001, CUR-SHOP-002, CUR-ITEM-003, CUR-SHOP-003, CUR-ITEM-001, CUR-ITEM-002, CUR-UI-001, CUR-UI-002, CUR-UI-005, CUR-UI-006, CUR-NATION-004, CUR-UI-007 |
