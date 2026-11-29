@@ -35,4 +35,4 @@ DEV-090 三国交易・生産・国庫（完了。検証状況はTODOを参照�
 DEV-107 → 108 → 109 → 110は完了。[横断仕様](../specifications/ADVENTURER_DELIVERY_SPECIFICATION.md)を参照。既存工程は維持。
 
 ## 開発期間限定のセーブ補完
-DEV-111は完了。DEV-091のver.69では形式16〜18から19へ補完。DEV-112は完成宣言・正式リリース前に補完機能を撤去する。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。
+DEV-111は完了。DEV-113のver.70では形式16〜19から20へ補完。DEV-112は完成宣言・正式リリース前に補完機能を撤去する。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。
