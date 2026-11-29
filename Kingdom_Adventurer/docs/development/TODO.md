@@ -275,6 +275,6 @@
 ## Phase 2 — 冒険者の生存と国家間依頼
 [横断仕様](../specifications/ADVENTURER_DELIVERY_SPECIFICATION.md)。全件未着手。
 - [x] DEV-107 工程1：回復魔法・回復技能・HP/MP自然回復・ホットキー。ADVPLAN-001、COMBAT-004/005、GROWTH-009、CUR-COMBAT-008、CUR-UI-007、CUR-ADV-001、CUR-SYS-004。2026-11-29、ver.63・形式16。完了検証は変更履歴を参照。
-- [ ] DEV-108 工程2：撤退開始・継続・解除。ADVPLAN-002、CUR-ADV-001。依存107。境界・回復・復帰を検証。
+- [x] DEV-108 工程2：回復後の撤退開始・継続・解除。ADVPLAN-002、CUR-ADV-001。ver.64・形式16。HPと敵数の境界、宿到着前の復帰、宿泊、画面外・早送りを検証（ADV-02/04/06〜10）。予防撤退と宿の選び方は未決事項を参照。
 - [ ] DEV-109 工程3：国家間配達依頼。ADVPLAN-003、QUEST-002/011。依存108。受注・到着報告・報酬・保存を検証。
 - [ ] DEV-110 工程4：NPC依頼受注・遂行。ADVPLAN-004、TRADE-005、EXPLORE-014、CUR-ADV-001。依存109。排他受注・再挑戦・長期往来を検証。
