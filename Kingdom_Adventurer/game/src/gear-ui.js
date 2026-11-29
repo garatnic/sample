@@ -1,4 +1,4 @@
-import { playerAttack } from './weapon-skill.js?v=49';
+import { playerAttack } from './weapon-skill.js?v=63';
 import { maxHealth } from './growth.js?v=49';
 import { attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=53';
 import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopCanAcceptStock, shopInventory, shopPrice, tradeNation } from './shop.js?v=62';
@@ -146,7 +146,7 @@ export function setupGearMenus(state, input) {
     const player = state.player;
     const weapon = items.get(player.weaponId);
     hp.textContent = `${Math.ceil(player.hp * 10) / 10} / ${maxHealth(player.level)}`;
-    mp.textContent = `${player.mp} / ${maxMp}`;
+    mp.textContent = `${Math.ceil(player.mp * 10) / 10} / ${maxMp}`;
     attack.textContent = Number(playerAttack(player, weapon).toFixed(2));
     defense.textContent = defenseRating(player);
     for (const button of slotButtons) {

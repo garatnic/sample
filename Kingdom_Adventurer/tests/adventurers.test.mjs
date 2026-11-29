@@ -23,6 +23,7 @@ test('ADV-01: six independent adventurers, shared combat progression and player 
     for (const actor of locals) {
       assert.equal(actor.level, 1);
       assert.equal(actor.hp, 100);
+  assert.equal(actor.mp, 100);
       assert.equal(actor.skills.get(actor.weaponClass).value, 25);
       assert.equal(items.get(actor.weaponId).skill, actor.weaponClass);
       assert.equal(Object.hasOwn(actor, 'nationId'), false);
@@ -62,9 +63,11 @@ test('ADV-02: real shop balance, weapon upgrades, overnight rest and complete de
   advanceAdventurers(state, loot, 3, 0.5);
   assert.equal(actor.sleepUntil, nextMorningMinute(3));
   advanceAdventurers(state, loot, actor.sleepUntil - 0.4, 0.5);
-  assert.equal(actor.hp, 20);
+  assert.equal(actor.hp, 30.25);
+  assert.equal(actor.mp, 90);
   advanceAdventurers(state, loot, actor.sleepUntil, 0.5);
   assert.equal(actor.hp, 100);
+  assert.equal(actor.mp, 100);
   actor.hp = 1;
   state.adventurers.individuals[1].sleepUntil = 1500;
   actor.inventory.set('rabbit-fur', 4);

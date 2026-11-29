@@ -1,3 +1,4 @@
+import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=63';
 import { createMobWorld } from '../game/src/mob-world.js?v=62';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -13,7 +14,7 @@ const id = 'one-handed';
 const twoHanded = 'two-handed';
 const required = skillDefinitions.get(id).requiredXp;
 const character = () => ({ ...start, level: 1, hp: 100, mp: 100, experience: 0, cooldown: 0,
-  pendingPoison: 0, weaponId: null, inventory: new Map(), armor: new Map(), skills: createSkills() });
+  pendingPoison: 0, recoveryCooldown: 0, weaponId: null, inventory: new Map(), armor: new Map(), skills: createSkills() });
 
 test('SKILL-01: roster, independent progress, thresholds, cap and inert skills', () => {
   const p = character();
@@ -79,17 +80,23 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   player.inventory.set('iron-sword', 1);
   player.skills.set(id, { value: 22, experience: 18 });
   player.skills.set(twoHanded, { value: 16, experience: 84 });
+  player.skills.set('restoration', { value: 16, experience: 4.25 });
+  player.recoveryCooldown = 1.25;
   const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
   const state = { player, area: field, gold: 42, guilds: new Map(), harvest: null,
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 15);
+  assert.equal(data.version, 16);
   assert.deepEqual(restored.player.skills, player.skills);
+  assert.equal(restored.player.recoveryCooldown, 1.25);
+  const invalidCooldown = structuredClone(data);
+  invalidCooldown.adventurers.individuals[0].recoveryCooldown = 3;
+  assert.throws(() => restoreSave(invalidCooldown), /Invalid save data/);
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 14 }, (_, index) => index + 1), 16]) {
+  for (const version of [...Array.from({ length: 15 }, (_, index) => index + 1), 17]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest']) {
@@ -170,4 +177,35 @@ test('SKILL-07: the iron hammer grants two-handed XP and raises character XP on 
   assert.deepEqual(skill, { value: 16, experience: 4 });
   assert.equal(player.experience, 16);
   assert.equal(player.skills.get(id).experience, 0);
+});
+
+test('SKILL-08: recovery caps, actual healing XP, recast wait, regeneration and death', () => {
+  const actor = character();
+  actor.hp = 95.75;
+  actor.skills.get('restoration').experience = 147;
+  assert.equal(castRecovery(actor), 4.25);
+  assert.equal(actor.hp, 100);
+  assert.equal(actor.mp, 90);
+  assert.deepEqual(actor.skills.get('restoration'), { value: 16, experience: 1.25 });
+  assert.equal(actor.experience, 16);
+  actor.hp = 80;
+  advanceRecovery(actor, 1.5);
+  assert.equal(castRecovery(actor), 0);
+  assert.equal(actor.hp, 80.75);
+  assert.equal(actor.mp, 91.5);
+  advanceRecovery(actor, 0.5);
+  assert.equal(castRecovery(actor), 10);
+  actor.mp = 9;
+  advanceRecovery(actor, 2);
+  actor.mp = 9;
+  assert.equal(castRecovery(actor), 0);
+  advanceRecovery(actor, 200);
+  assert.equal(actor.hp, 100);
+  assert.equal(actor.mp, 100);
+  assert.equal(castRecovery(actor), 0);
+  Object.assign(actor, { hp: 0, mp: 20 });
+  advanceRecovery(actor, 200);
+  assert.equal(castRecovery(actor), 0);
+  assert.equal(actor.hp, 0);
+  assert.equal(actor.mp, 20);
 });

@@ -1,4 +1,5 @@
-import { createSkills } from './skills.js?v=49';
+import { advanceRecovery, castRecovery } from './recovery.js?v=63';
+import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=53';
 import { nextMorningMinute } from './clock.js?v=34';
@@ -6,8 +7,8 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=53';
 import { field, movePlayer } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=62';
-import { hitMob, physicalDamage } from './combat.js?v=62';
+import { mobsIn, removeMob } from './mob-world.js?v=63';
+import { hitMob, physicalDamage } from './combat.js?v=63';
 import { dropLoot, takeDrop } from './loot.js?v=56';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=62';
 
@@ -28,7 +29,7 @@ function spawn(id, weaponClass, town) {
   skills.get(weaponClass).value = 25;
   return { id, weaponClass, ...town.inn.door, innId: town.inn.id, sleepUntil: null,
     x: town.inn.door.x + (weaponClass === 'one-handed' ? -12 : 12),
-    hp: maxHealth(1), mp: maxMp, level: 1, experience: 0, pendingPoison: 0, cooldown: 0,
+    hp: maxHealth(1), mp: maxMp, level: 1, experience: 0, pendingPoison: 0, cooldown: 0, recoveryCooldown: 0,
     weaponId, inventory: new Map([[weaponId, 1]]), armor: new Map(), skills,
     gold: settings.currency.startingGold, destination: null };
 }
@@ -132,7 +133,10 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       if (minute < actor.sleepUntil) continue;
       actor.sleepUntil = null;
       actor.hp = maxHealth(actor.level);
+      actor.mp = maxMp;
+      actor.recoveryCooldown = 0;
     }
+    advanceRecovery(actor, dt);
     actor.cooldown = Math.max(0, actor.cooldown - dt);
     const nearby = nearbyThreats(world, actor);
     const hostiles = nearby.filter(mob => !animalTypes[mob.kind]);
@@ -151,6 +155,7 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       continue;
     }
     const injured = actor.hp <= maxHealth(actor.level) * 0.55;
+    if (injured) castRecovery(actor);
     const nearbyEnemies = hostiles.filter(mob => distance(actor, mob) < 80);
     const retreat = injured || nearbyEnemies.length >= 3;
     const town = (retreat && towns.find(site => site.inn.id === actor.innId))

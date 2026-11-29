@@ -1,4 +1,4 @@
-import { maxSkill, skillDefinitions, skillGroups } from './skills.js?v=49';
+import { maxSkill, skillDefinitions, skillGroups } from './skills.js?v=63';
 
 export function setupSkillMenu(state, input) {
   const dialog = document.querySelector('#skill-menu');
@@ -18,7 +18,7 @@ export function setupSkillMenu(state, input) {
         if (requiredXp) {
           const { value, experience } = state.player.skills.get(id);
           item.textContent += value === maxSkill ? ` ${value}（上限）`
-            : ` ${value} · XP ${experience} / ${requiredXp(value)}`;
+            : ` ${value} · XP ${Number(experience.toFixed(2))} / ${requiredXp(value)}`;
         }
         list.append(item);
       }

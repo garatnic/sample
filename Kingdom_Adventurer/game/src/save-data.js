@@ -1,6 +1,7 @@
-import { createMobWorld, indexSettlement } from './mob-world.js?v=62';
+import { recoveryDelay } from './recovery.js?v=63';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=63';
 import { mobSettings } from './mob-settings.js?v=51';
-import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=49';
+import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
 import { enemyTypes, mobTypes, settings } from './settings.js?v=49';
 import { canEquipItem, items } from './equipment.js?v=53';
@@ -14,10 +15,10 @@ import { captureNations, restoreNations } from './nation-save.js?v=62';
 
 import { acceptsItem, createShopStock } from './shop.js?v=62';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=62';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=63';
 
 const format = 'kingdom-adventurer';
-const version = 15;
+const version = 16;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -29,7 +30,7 @@ export function makeSave(state, areaStates, clock) {
     player: { x: player.x, y: player.y, hp: player.hp, mp: player.mp,
       level: player.level, experience: player.experience, weaponId: player.weaponId,
       inventory: [...player.inventory], armor: [...player.armor], skills: [...player.skills],
-      pendingPoison: player.pendingPoison, cooldown: player.cooldown },
+      pendingPoison: player.pendingPoison, cooldown: player.cooldown, recoveryCooldown: player.recoveryCooldown },
     adventurers: captureAdventurers(state.adventurers ?? createAdventurers()),
     exploredChunks: [...(state.exploredChunks ?? [])],
     mobs: { minute: world.minute, tick: world.tick, nextId: world.nextId,
@@ -73,6 +74,7 @@ function restoreSkills(data) {
     check(record(skill) && integer(skill.value, initialSkill, maxSkill));
     if (!requiredXp) check(skill.value === initialSkill && skill.experience === 0);
     else if (skill.value === maxSkill) check(skill.experience === 0);
+    else if (id === 'restoration') check(number(skill.experience) && skill.experience < requiredXp(skill.value));
     else check(integer(skill.experience, 0, requiredXp(skill.value) - 1));
   }
   return structuredClone(skills);
@@ -82,8 +84,8 @@ function restorePlayer(data, area) {
   const requiredXp = experienceToNextLevel(data?.level);
   check(position(data, area) && integer(data.level, 1) && integer(data.experience, 0, requiredXp - 1)
     && number(data.hp, Number.MIN_VALUE, maxHealth(data.level)) && number(data.mp, 0, maxMp)
-    && number(data.pendingPoison) && number(data.cooldown));
-  const { hp, mp, level, experience, weaponId, pendingPoison, cooldown } = data;
+    && number(data.pendingPoison) && number(data.cooldown) && number(data.recoveryCooldown, 0, recoveryDelay));
+  const { hp, mp, level, experience, weaponId, pendingPoison, cooldown, recoveryCooldown } = data;
   const { x, y } = data;
   const bounded = { x, y };
   movePlayer(bounded, 0, 0, 0, area);
@@ -97,7 +99,7 @@ function restorePlayer(data, area) {
   const inventory = entries(data.inventory);
   for (const [id, count] of inventory) check(items.has(id) && integer(count, 1));
   const armor = entries(data.armor);
-  const player = { id: 'player', x, y, hp, mp, level, experience, weaponId, pendingPoison, cooldown,
+  const player = { id: 'player', x, y, hp, mp, level, experience, weaponId, pendingPoison, cooldown, recoveryCooldown,
     inventory, armor, skills: restoreSkills(data.skills), flash: 0, moving: false };
   check(weaponId === null || canEquipItem(player, weaponId, 'weapon'));
   for (const [slot, id] of armor) check(slot !== 'weapon' && canEquipItem(player, id, slot));

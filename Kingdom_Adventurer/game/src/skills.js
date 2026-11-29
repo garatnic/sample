@@ -10,7 +10,7 @@ export const skillGroups = [
     ['two-handed', '両手武器', meleeWeaponRequiredXp], ['archery', '弓術'], ['block', '防御'], ['heavy-armor', '重装'], ['smithing', '鍛冶'],
   ] },
   { name: '魔法系', skills: [
-    ['destruction', '破壊'], ['restoration', '回復'], ['conjuration', '召喚'], ['illusion', '幻惑'],
+    ['destruction', '破壊'], ['restoration', '回復', value => value * 10], ['conjuration', '召喚'], ['illusion', '幻惑'],
     ['alteration', '変性'], ['enchanting', '付呪'],
   ] },
   { name: '隠密系', skills: [

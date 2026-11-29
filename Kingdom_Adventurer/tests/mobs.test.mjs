@@ -25,7 +25,7 @@ function animalAt(id, kind, x, y) {
 function gameState(nations, mobWorld) {
   return { nations, mobWorld, area: cave, gold: 30, harvest: null, guilds: new Map(),
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 100])),
-    player: { ...cave.caveArrival, level: 1, hp: 100, mp: 100, experience: 0, cooldown: 0, pendingPoison: 0,
+    player: { ...cave.caveArrival, level: 1, hp: 100, mp: 100, experience: 0, cooldown: 0, pendingPoison: 0, recoveryCooldown: 0,
       skills: createSkills(), inventory: new Map(), armor: new Map(), weaponId: null } };
 }
 

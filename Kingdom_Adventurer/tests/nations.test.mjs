@@ -188,7 +188,7 @@ test('NATION-05: all city facilities work independently and persisted city state
   const state = {
     area: field, nations: createNationSimulation(), gold: 50, guilds: new Map(),
     player: { ...start, level: 1, experience: 0, hp: 100, mp: 100, weaponId: null, cooldown: 0,
-      pendingPoison: 0, inventory: new Map(), armor: new Map(), skills: createSkills() },
+      pendingPoison: 0, recoveryCooldown: 0, inventory: new Map(), armor: new Map(), skills: createSkills() },
     harvest: null,
     shopStock: createShopStock(),
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, startingShopGold])),
@@ -282,7 +282,7 @@ test('NATION-06: player and residents compete for the same fruit and timber', ()
 
 test('NATION-07: shop stock, overnight settlements, and saved inventories', () => {
   const player = { ...start, level: 1, experience: 0, hp: 100, mp: 100, weaponId: null, cooldown: 0,
-    pendingPoison: 0, inventory: new Map([['apple', 3]]), armor: new Map(), skills: createSkills() };
+    pendingPoison: 0, recoveryCooldown: 0, inventory: new Map([['apple', 3]]), armor: new Map(), skills: createSkills() };
   const state = { player, area: field, gold: 100, guilds: new Map(), harvest: null, shopStock: createShopStock(),
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, startingShopGold])) };
   assert.equal(buyItem(state, 'weapon-shop', 'iron-dagger'), true);

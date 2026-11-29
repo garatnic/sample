@@ -1,5 +1,5 @@
 import { attackDamage } from './growth.js?v=49';
-import { gainSkillExperience, initialSkill } from './skills.js?v=49';
+import { gainSkillExperience, initialSkill } from './skills.js?v=63';
 
 const oneHanded = 'one-handed';
 

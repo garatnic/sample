@@ -1,13 +1,14 @@
-import { discoverLocation, setupWorldMap } from './world-map.js?v=62';
-import { createSkills } from './skills.js?v=49';
-import { setupSkillMenu } from './skill-menu.js?v=49';
+import { advanceRecovery, castRecovery } from './recovery.js?v=63';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=63';
+import { createSkills } from './skills.js?v=63';
+import { setupSkillMenu } from './skill-menu.js?v=63';
 import { settings } from './settings.js?v=49';
 import { cave, field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, portalRadius, start } from './world.js?v=55';
-import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=62';
+import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=63';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=62';
-import { setupGearMenus } from './gear-ui.js?v=62';
+import { createRenderer } from './render.js?v=63';
+import { setupGearMenus } from './gear-ui.js?v=63';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
 import { maxMp } from './consumables.js?v=53';
 
@@ -17,21 +18,48 @@ import { collectLoot } from './loot.js?v=56';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=53';
-import { areas, makeSave, restoreSave } from './save-data.js?v=62';
-import { setupSaveMenu } from './save-menu.js?v=62';
+import { areas, makeSave, restoreSave } from './save-data.js?v=63';
+import { setupSaveMenu } from './save-menu.js?v=63';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=62';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=62';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=63';
 import { inSettlement } from './nation-layout.js?v=53';
 import { setupNationMenu } from './nation-menu.js?v=62';
 
 import { createShopStock, settleShops, startingShopGold } from './shop.js?v=62';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=62';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=63';
+
+// Slot order is shared by keyboard and touch. Unassigned slots have no button.
+const hotkeys = [
+  { key: 'KeyR', label: '回復', action: castRecovery },
+  null,
+  null,
+  null,
+  null,
+];
+const hotkeyBar = document.querySelector('#hotkeys');
+function activateHotkey({ action }) {
+  if (document.querySelector('dialog[open]') || state.player.hp <= 0) return;
+  const restored = action(state.player);
+  if (restored > 0) saveNotice(`微回復：HP +${Number(restored.toFixed(2))}`);
+}
+for (const hotkey of hotkeys) {
+  if (!hotkey) continue;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = hotkey.label;
+  button.setAttribute('aria-keyshortcuts', hotkey.key.slice(3));
+  button.addEventListener('click', () => activateHotkey(hotkey));
+  hotkeyBar.append(button);
+}
 
 let huntRequested = false;
 window.addEventListener('keydown', event => {
-  if (event.code === 'KeyF' && !event.repeat && !document.querySelector('dialog[open]')) huntRequested = true;
+  if (event.repeat || event.ctrlKey || event.altKey || event.metaKey || document.querySelector('dialog[open]')) return;
+  if (event.code === 'KeyF') huntRequested = true;
+  const hotkey = hotkeys.find(slot => slot?.key === event.code);
+  if (hotkey) activateHotkey(hotkey);
 });
 
 const inn = document.querySelector('#inn');
@@ -65,7 +93,7 @@ const input = createInput(canvas, event => {
 const render = createRenderer(canvas);
 
 function createPlayer({ level = 1, experience = 0, inventory = new Map(), weaponId = null, armor = new Map(), skills = createSkills() } = {}) {
-  return { id: 'player', ...start, level, experience, inventory, weaponId, armor, skills, hp: maxHealth(level), mp: maxMp, pendingPoison: 0, cooldown: 0, flash: 0, moving: false };
+  return { id: 'player', ...start, level, experience, inventory, weaponId, armor, skills, hp: maxHealth(level), mp: maxMp, pendingPoison: 0, cooldown: 0, recoveryCooldown: 0, flash: 0, moving: false };
 }
 
 const areaStates = new Map(areas.map(area => [
@@ -136,8 +164,10 @@ inn.querySelector('form').addEventListener('submit', async event => {
     elapsedPlaySeconds = 0;
   }
   state.player.hp = maxHealth(state.player.level);
+  state.player.mp = maxMp;
+  state.player.recoveryCooldown = 0;
   state.player.flash = 0;
-  state.notice = { text: `翌朝6時になり、HPが全回復しました（−${settings.inn.price}G）`, remaining: 2 };
+  state.notice = { text: `翌朝6時になり、HP・MPが全回復しました（−${settings.inn.price}G）`, remaining: 2 };
   resting = false;
   for (const button of buttons) button.disabled = false;
   inn.close('yes');
@@ -176,6 +206,7 @@ function update(dt, minute, blockers) {
   const hunt = huntRequested;
   huntRequested = false;
   const { player } = state;
+  advanceRecovery(player, dt);
   const direction = input.read();
   const { x, y } = player;
   movePlayer(player, direction.x, direction.y, dt, state.area, blockers);
@@ -218,7 +249,7 @@ function update(dt, minute, blockers) {
     innConfirm.disabled = state.gold < price;
     setText(innOffer, innConfirm.disabled
       ? `宿泊料は${price}Gです。所持金が足りません（所持金 ${state.gold}G）。`
-      : `${price}Gを払って翌朝6時まで休み、HPを全回復しますか？（所持金 ${state.gold}G）`);
+      : `${price}Gを払って翌朝6時まで休み、HP・MPを全回復しますか？（所持金 ${state.gold}G）`);
     inn.returnValue = 'no';
     inn.showModal();
     return;
@@ -299,7 +330,7 @@ function frame(time) {
   if (health.value !== currentHp) health.value = currentHp;
   setText(progress, `Lv.${level} · XP ${experience} / ${experienceToNextLevel(level)}`);
   setText(gold, `${state.gold}G`);
-  setText(mp, `MP ${state.player.mp} / ${maxMp}`);
+  setText(mp, `MP ${Math.ceil(state.player.mp * 10) / 10} / ${maxMp}`);
   setText(hp, `${Math.ceil(currentHp * 10) / 10} / ${maxHp}`);
   if (state.area === cave) {
     setText(locationLabel, cave.name);
