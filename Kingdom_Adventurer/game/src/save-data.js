@@ -1,6 +1,6 @@
-import { deliveryReward, deliverySlot } from './quests.js?v=67';
+import { deliveryReward, deliverySlot, questDuration } from './quests.js?v=68';
 import { recoveryDelay } from './recovery.js?v=63';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=67';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=68';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
@@ -16,10 +16,10 @@ import { captureNations, restoreNations } from './nation-save.js?v=62';
 
 import { acceptsItem, createShopStock } from './shop.js?v=62';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=67';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=68';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 17;
+export const saveVersion = 18;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -189,17 +189,34 @@ function restoreMobs(data, clock) {
   return createMobWorld(clock, { minute: data.minute, tick: data.tick, nextId: data.nextId, individuals });
 }
 
-function restoreGuilds(data, day) {
+function restoreGuilds(data, clock, adventurers) {
+  const day = gameDay(clock);
+  const assigned = new Set();
+  const living = new Set(adventurers.individuals.map(actor => actor.id));
   const guilds = entries(data);
   for (const [id, board] of guilds) {
     check(Object.hasOwn(guildDoors, id) && record(board) && integer(board.gold)
       && integer(board.day, gameDay(0), day) && Array.isArray(board.quests) && board.quests.length === deliverySlot + 1);
     const ids = new Set();
+    let reserved = 0;
     for (const [index, quest] of board.quests.entries()) {
       check(record(quest) && typeof quest.id === 'string' && !ids.has(quest.id)
         && typeof quest.title === 'string' && integer(quest.reward)
-        && ['active', 'offered', 'reported'].includes(quest.status) && record(quest.progress));
+        && ['active', 'offered', 'reported', 'failed'].includes(quest.status) && record(quest.progress));
       ids.add(quest.id);
+      if (quest.status === 'offered') {
+        check(!Object.hasOwn(quest, 'assignee'));
+      } else {
+        check(quest.assignee === null || integer(quest.assignee, 1, adventurers.nextId - 1));
+      }
+      if (quest.status === 'active') {
+        check(number(quest.deadline, clock, clock + questDuration) && quest.deadline > clock);
+        if (quest.assignee !== null) {
+          check(living.has(quest.assignee) && !assigned.has(quest.assignee));
+          assigned.add(quest.assignee);
+        }
+        reserved += quest.reward;
+      } else check(!Object.hasOwn(quest, 'deadline'));
       if (index === deliverySlot) {
         check(Object.hasOwn(guildDoors, quest.deliveryTo) && quest.deliveryTo !== id
           && quest.reward === deliveryReward && Object.keys(quest.progress).length === 0
@@ -217,6 +234,7 @@ function restoreGuilds(data, day) {
         }
       }
     }
+    check(board.gold === reserved);
   }
   return structuredClone(guilds);
 }
@@ -230,8 +248,8 @@ export function restoreSave(data) {
   check(area && Array.isArray(data.areas) && data.areas.length === areas.length);
   const player = restorePlayer(data.player, area);
   const areaStates = new Map(areas.map((entry, index) => [entry, restoreArea(data.areas[index], entry)]));
-  const day = gameDay(data.clock);
-  const guilds = restoreGuilds(data.guilds, day);
+  const adventurers = restoreAdventurers(data.adventurers, data.clock);
+  const guilds = restoreGuilds(data.guilds, data.clock, adventurers);
   const shopGold = Object.fromEntries(Object.keys(shopDoors).map(id => {
     check(integer(data.shopGold[id]));
     return [id, data.shopGold[id]];
@@ -250,7 +268,6 @@ export function restoreSave(data) {
     }
     shopStock[shopId] = stock;
   }
-  const adventurers = restoreAdventurers(data.adventurers, data.clock);
   const nations = restoreNations(data.nations, data.clock);
   let harvest = null;
   if (data.harvest !== null) {

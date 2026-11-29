@@ -4,29 +4,34 @@ import { advanceRecovery, castRecovery } from './recovery.js?v=63';
 import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=53';
-import { nextMorningMinute } from './clock.js?v=34';
+import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=53';
 import { field, movePlayer } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=67';
-import { hitMob, physicalDamage } from './combat.js?v=67';
+import { mobsIn, removeMob } from './mob-world.js?v=68';
+import { hitMob, physicalDamage } from './combat.js?v=68';
+import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=68';
 import { dropLoot, takeDrop } from './loot.js?v=56';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=62';
 
 const range = 520;
 const retreatHealthRatio = 0.55;
 const travel = new WeakMap();
+const unsuccessfulGuildVisits = new WeakMap();
 export const weaponClasses = ['one-handed', 'two-handed'];
 const starters = ['iron-dagger', 'iron-hammer'];
 const towns = nationLayouts.map(layout => ({
   spine: layout.x,
+  guild: layout.facilities.find(b => b.kind === 'guild'),
   inn: layout.facilities.find(b => b.kind === 'inn'),
   goods: layout.facilities.find(b => b.kind === 'goods-shop'),
   gear: layout.facilities.find(b => b.kind === 'weapon-shop'),
 }));
 const inns = towns.map(town => town.inn);
 const innEntrances = inns.map(inn => inn.door);
+const guilds = new Map(towns.map(town => [town.guild.id, town.guild]));
 
 function spawn(id, weaponClass, town) {
   const weaponId = starters[weaponClasses.indexOf(weaponClass)];
@@ -125,11 +130,12 @@ function nearbyThreats(world, actor) {
   return [...mobsIn(world, actor.x - range, actor.y - range, actor.x + range, actor.y + range)];
 }
 
-function fight(actor, enemy, world, loot) {
+function fight(actor, enemy, world, loot, quest) {
   const gap = distance(actor, enemy);
   if (gap <= items.get(actor.weaponId).range && actor.cooldown === 0) {
     hitMob(actor, enemy);
     if (enemy.hp <= 0) {
+      if (quest) recordQuestDefeat(quest, enemy.kind);
       removeMob(world, enemy);
       dropLoot({ lootDrops: loot }, enemy, mobTypes[enemy.kind]);
     }
@@ -138,11 +144,93 @@ function fight(actor, enemy, world, loot) {
   }
 }
 
+function wander(actor, town, random) {
+  if (!actor.destination || distance(actor, actor.destination) < 32) {
+    const angle = random() * 2 * Math.PI;
+    const length = 280 + random() * 650;
+    actor.destination = {
+      x: Math.max(16, Math.min(field.width - 16, actor.x + Math.cos(angle) * length)),
+      y: Math.max(16, Math.min(field.height - 16, actor.y + Math.sin(angle) * length)),
+    };
+    actor.innId = town.inn.id;
+  }
+  travel.set(actor, { target: actor.destination });
+}
+
+function visitRoute(actor, destinations, blockers, previousRoute) {
+  if (previousRoute && destinations.includes(previousRoute.inn)
+    && blockers.length === previousRoute.blockers.length
+    && blockers.every((building, i) => building === previousRoute.blockers[i])) return previousRoute;
+  const route = nearestInnRoute(actor, destinations, blockers);
+  if (route) route.blockers = blockers;
+  return route;
+}
+
+function pursueQuest(state, actor, assignment, town, nearby, loot, blockers, previousRoute, random) {
+  const { guildId, quest } = assignment;
+  if (questReady(quest, actor.inventory)) {
+    const destination = guilds.get(quest.deliveryTo ?? guildId);
+    if (distance(actor, destination.door) <= 12) reportQuest(state, destination.id, quest, actor);
+    else {
+      const route = visitRoute(actor, [destination], blockers, previousRoute);
+      if (route) travel.set(actor, { route });
+    }
+    return;
+  }
+
+  if (quest.material) {
+    const drop = nearest(actor, loot.filter(entry => !entry.playerClaim && entry.materials.includes(quest.material)), range);
+    if (drop) {
+      if (distance(actor, drop) <= settings.currency.pickupRadius) {
+        actor.gold += takeDrop(actor.inventory, drop);
+        loot.splice(loot.indexOf(drop), 1);
+      } else travel.set(actor, { target: drop, drop: true });
+      return;
+    }
+  }
+  const target = nearest(actor, nearby.filter(mob => quest.material
+    ? !mob.playerClaim && mobTypes[mob.kind].materials?.includes(quest.material)
+    : quest.targets[mob.kind] > (quest.progress[mob.kind] ?? 0)), range);
+  if (target) fight(actor, target, state.mobWorld, loot, quest);
+  else wander(actor, town, random);
+}
+
+function seekQuest(state, actor, guild, nearby, loot, minute, blockers, previousRoute, random) {
+  if (!state.guilds || !state.nations || distance(actor, guild.door) >= range) return false;
+  const day = gameDay(minute);
+  const previous = unsuccessfulGuildVisits.get(actor);
+  if (previous?.id === guild.id && previous.day === day) return false;
+  if (distance(actor, guild.door) > 12) {
+    const route = visitRoute(actor, [guild], blockers, previousRoute);
+    if (route) {
+      travel.set(actor, { route });
+      return true;
+    }
+  } else {
+    const board = refreshGuild(state, guild.id, day);
+    const candidates = board.quests.filter(quest => {
+      if (quest.status !== 'offered' || !canFundQuest(state, guild.id, quest)) return false;
+      if (quest.deliveryTo) return visitRoute(actor, [guilds.get(quest.deliveryTo)], blockers, null) !== null;
+      if (quest.material) return questReady(quest, actor.inventory)
+        || loot.some(drop => !drop.playerClaim && drop.materials.includes(quest.material) && distance(actor, drop) < range)
+        || nearby.some(mob => !mob.playerClaim && mobTypes[mob.kind].materials?.includes(quest.material));
+      return Object.keys(quest.targets).every(kind => nearby.some(mob => mob.kind === kind));
+    });
+    const quest = candidates[Math.floor(random() * candidates.length)];
+    if (quest && acceptQuest(state, guild.id, quest, minute, actor)) return true;
+  }
+  unsuccessfulGuildVisits.set(actor, { id: guild.id, day });
+  return false;
+}
+
 export function advanceAdventurers(state, loot, minute, dt, random = Math.random) {
   const group = state.adventurers;
   const world = state.mobWorld;
+  expireQuests(state, minute);
+  const assignments = activeNpcQuests(state);
   let blockers;
   for (const [index, actor] of group.individuals.entries()) {
+    const assignment = assignments.get(actor.id);
     const previousRoute = travel.get(actor)?.route;
     travel.delete(actor);
     if (actor.sleepUntil !== null) {
@@ -164,22 +252,21 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       if (!actor.hp) break;
     }
     if (!actor.hp) {
+      if (assignment) failQuest(state, assignment.guildId, assignment.board, assignment.quest);
       loot.push({ x: actor.x, y: actor.y, materials: [], gold: actor.gold,
         contents: [...actor.inventory] });
       const town = towns[Math.floor(random() * towns.length)];
       group.individuals[index] = spawn(group.nextId++, actor.weaponClass, town);
       continue;
     }
-    if (actor.hp <= maxHealth(actor.level) * retreatHealthRatio) castRecovery(actor);
+    if (actor.gold >= settings.inn.price && actor.hp <= maxHealth(actor.level) * retreatHealthRatio) castRecovery(actor);
     const nearbyEnemies = hostiles.filter(mob => distance(actor, mob) < 80);
     const healthRatio = actor.hp / maxHealth(actor.level);
     const retreat = healthRatio <= retreatHealthRatio || nearbyEnemies.length >= 3
       || (healthRatio <= 0.8 && actor.mp <= maxMp * 0.2);
     if (retreat) {
       blockers ??= state.nations ? settlementBuildings(state.nations) : [];
-      const route = previousRoute && previousRoute.blockers.length === blockers.length
-        && blockers.every((building, i) => building === previousRoute.blockers[i])
-        ? previousRoute : nearestInnRoute(actor, inns, blockers);
+      const route = visitRoute(actor, inns, blockers, previousRoute);
       if (route) {
         const { inn } = route;
         if (distance(actor, inn.door) <= 12 && route.next >= route.points.length - 1) {
@@ -189,14 +276,19 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
             actor.sleepUntil = nextMorningMinute(minute);
             Object.assign(actor, inn.door);
           }
-        } else {
-          route.blockers = blockers;
-          travel.set(actor, { route });
-        }
+        } else travel.set(actor, { route });
       }
       continue;
     }
     const town = towns.find(site => site.inn.door === nearest(actor, innEntrances));
+    if (assignment || (state.guilds && state.nations && !nearbyEnemies.length && distance(actor, town.guild.door) < range)) {
+      blockers ??= settlementBuildings(state.nations);
+      if (assignment) {
+        pursueQuest(state, actor, assignment, town, nearby, loot, blockers, previousRoute, random);
+        continue;
+      }
+      if (seekQuest(state, actor, town.guild, nearby, loot, minute, blockers, previousRoute, random)) continue;
+    }
     let drop;
     let closestDrop = range;
     for (let i = 0; i < loot.length; i++) {
@@ -235,15 +327,6 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       fight(actor, target, world, loot);
       continue;
     }
-    if (!actor.destination || distance(actor, actor.destination) < 32) {
-      const angle = random() * 2 * Math.PI;
-      const length = 280 + random() * 650;
-      actor.destination = {
-        x: Math.max(16, Math.min(field.width - 16, actor.x + Math.cos(angle) * length)),
-        y: Math.max(16, Math.min(field.height - 16, actor.y + Math.sin(angle) * length)),
-      };
-      actor.innId = town.inn.id;
-    }
-    travel.set(actor, { target: actor.destination });
+    wander(actor, town, random);
   }
 }

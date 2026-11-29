@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=66';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=68';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=62';
 import { createEncounters } from '../game/src/combat.js?v=62';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { acceptQuest, deliverySlot, refreshGuild, reportQuest } from '../game/src/quests.js?v=66';
+import { createAdventurers } from '../game/src/adventurers.js?v=68';
+import { acceptQuest, deliverySlot, questDuration, refreshGuild, reportQuest } from '../game/src/quests.js?v=68';
 import { settings } from '../game/src/settings.js?v=49';
 import { nationSettings as config } from '../game/src/nation-settings.js?v=53';
 import { nationLayouts } from '../game/src/nation-layout.js?v=53';
@@ -347,7 +348,7 @@ test('NATION-09: cross-border delivery persists, pays from its source and report
   const day = gameDay(0);
   const [origin, ...others] = Object.keys(guildDoors);
   const state = {
-    area: field, nations: createNationSimulation(), gold: 10, guilds: new Map(),
+    adventurers: createAdventurers(), area: field, nations: createNationSimulation(), gold: 10, guilds: new Map(),
     player: { ...start, level: 1, experience: 0, hp: 100, mp: 100, weaponId: null, cooldown: 0,
       pendingPoison: 0, recoveryCooldown: 0, inventory: new Map(), armor: new Map(), skills: createSkills() },
     harvest: null, shopStock: createShopStock(),
@@ -361,7 +362,7 @@ test('NATION-09: cross-border delivery persists, pays from its source and report
   assert.equal(delivery.reward, 50);
   assert.ok(others.includes(delivery.deliveryTo));
   assert.equal(reportQuest(state, delivery.deliveryTo, delivery), false);
-  assert.ok(acceptQuest(source, delivery));
+  assert.ok(acceptQuest(state, origin, delivery, 0));
   assert.equal(reportQuest(state, origin, delivery), false);
   assert.equal(reportQuest(state, others.find(id => id !== delivery.deliveryTo), delivery), false);
 
@@ -370,13 +371,31 @@ test('NATION-09: cross-border delivery persists, pays from its source and report
   refreshGuild(state, origin, gameDay(clock));
   assert.equal(source.quests[deliverySlot], delivery);
   const destination = refreshGuild(state, delivery.deliveryTo, gameDay(clock));
+  const [npc] = state.adventurers.individuals;
+  const npcDelivery = destination.quests[deliverySlot];
+  assert.ok(acceptQuest(state, delivery.deliveryTo, npcDelivery, clock, npc));
   const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
   const saved = makeSave(state, areaStates, clock);
   const bad = structuredClone(saved);
   bad.guilds.find(([id]) => id === origin)[1].quests[deliverySlot].deliveryTo = origin;
   assert.throws(() => restoreSave(bad), /Invalid save data/);
 
+  const incorrectFunding = structuredClone(saved);
+  incorrectFunding.guilds[0][1].gold--;
+  assert.throws(() => restoreSave(incorrectFunding), /Invalid save data/);
+  const expired = structuredClone(saved);
+  expired.guilds[0][1].quests[deliverySlot].deadline = clock;
+  assert.throws(() => restoreSave(expired), /Invalid save data/);
+  const missingActor = structuredClone(saved);
+  missingActor.guilds[1][1].quests[deliverySlot].assignee = state.adventurers.nextId;
+  assert.throws(() => restoreSave(missingActor), /Invalid save data/);
+  const duplicateAssignment = structuredClone(saved);
+  duplicateAssignment.guilds[0][1].quests[deliverySlot].assignee = npc.id;
+  assert.throws(() => restoreSave(duplicateAssignment), /Invalid save data/);
+
   const restored = restoreSave(saved);
+  assert.equal(restored.guilds.get(delivery.deliveryTo).quests[deliverySlot].assignee, npc.id);
+  assert.equal(restored.guilds.get(delivery.deliveryTo).quests[deliverySlot].deadline, clock + questDuration);
   const restoredSource = restored.guilds.get(origin);
   const active = restoredSource.quests[deliverySlot];
   assert.equal(active.status, 'active');

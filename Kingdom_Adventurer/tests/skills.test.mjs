@@ -6,7 +6,7 @@ import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
 import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=62';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=62';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=68';
 import { cave, field, shopDoors, start } from '../game/src/world.js?v=55';
 import { items } from '../game/src/equipment.js?v=53';
 
@@ -54,7 +54,7 @@ test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewar
   const p = character();
   Object.assign(p, { x: 350, y: 450, weaponId: 'iron-dagger' });
   const encounters = createEncounters(cave.spawns);
-  const quest = { status: 'active', targets: { rat: 2 }, progress: {} };
+  const quest = { status: 'active', assignee: null, targets: { rat: 2 }, progress: {} };
   const state = { area: cave, player: p, encounters, lootDrops: [], guilds: new Map([['guild', { quests: [quest] }]]) };
   updateCombat(state, 0);
   assert.equal(p.skills.get(id).experience, 0);
@@ -87,7 +87,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 17);
+  assert.equal(data.version, 18);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
   const invalidCooldown = structuredClone(data);
@@ -96,7 +96,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 16 }, (_, index) => index + 1), 18]) {
+  for (const version of [...Array.from({ length: 17 }, (_, index) => index + 1), 19]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest']) {

@@ -1,8 +1,8 @@
-import { createDeliveryQuest, deliverySlot } from './quests.js?v=67';
-import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=67';
+import { createDeliveryQuest, deliverySlot, questDuration } from './quests.js?v=68';
+import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=68';
 import { guildDoors } from './world.js?v=55';
 
-const steps = new Map([[16, addDeliverySlots]]);
+const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership]]);
 
 function addDeliverySlots(data) {
   if (!Array.isArray(data.guilds)) throw new SyntaxError('Invalid guilds');
@@ -27,6 +27,29 @@ function addDeliverySlots(data) {
     }
     board.quests.push(delivery);
     board.gold += delivery.reward;
+  }
+}
+
+function addQuestOwnership(data) {
+  for (const [, board] of data.guilds) {
+    let reserved = 0;
+    let legacyReserve = 0;
+    for (const quest of board.quests) {
+      if (!['active', 'offered', 'reported'].includes(quest.status)
+        || !Number.isSafeInteger(quest.reward) || quest.reward < 0
+        || Object.hasOwn(quest, 'assignee') || Object.hasOwn(quest, 'deadline')) {
+        throw new SyntaxError('Invalid legacy quest');
+      }
+      if (quest.status !== 'reported') legacyReserve += quest.reward;
+      if (quest.status !== 'offered') quest.assignee = null;
+      if (quest.status === 'active') {
+        reserved += quest.reward;
+        // The old format did not record when the player accepted the quest.
+        quest.deadline = data.clock + questDuration;
+      }
+    }
+    if (!Number.isSafeInteger(board.gold) || board.gold !== legacyReserve) throw new SyntaxError('Invalid legacy reserve');
+    board.gold = reserved;
   }
 }
 

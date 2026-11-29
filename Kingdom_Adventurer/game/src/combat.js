@@ -1,9 +1,9 @@
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=63';
 import { field } from './world.js?v=55';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=67';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=68';
 import { attackInterval, defenseRating, items } from './equipment.js?v=53';
-import { recordDefeat } from './quests.js?v=67';
+import { recordDefeat } from './quests.js?v=68';
 import { dropLoot } from './loot.js?v=56';
 
 export function physicalDamage(attack, defense, damageMultiplier) {

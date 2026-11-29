@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=65';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=68';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
 import { hitMob } from '../game/src/combat.js?v=62';
 import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=62';
 import { items } from '../game/src/equipment.js?v=53';
 import { createShopStock } from '../game/src/shop.js?v=62';
-import { innDoors, shopDoors } from '../game/src/world.js?v=55';
-import { nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createNationSimulation } from '../game/src/nation-simulation.js?v=62';
+import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=55';
+import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=62';
+import { acceptQuest, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=68';
 
 function setup(enemies = []) {
   return { adventurers: createAdventurers(), mobWorld: createMobWorld(0, { individuals: enemies }),
@@ -299,4 +300,127 @@ test('ADV-12: nearest accessible inn is used instead of the familiar inn', () =>
   assert.equal(detour.inn, inns[0]);
   assert.ok(detour.points.length > 1);
   assert.equal(nearestInnRoute(origin, inns.slice(0, 1), [{ x: 4090, y: 3990, w: 20, h: 20 }]), null);
+});
+
+function questSetup() {
+  const state = setup();
+  state.guilds = new Map();
+  state.nations = createNationSimulation(0);
+  state.player = { inventory: new Map() };
+  state.gold = 10;
+  const [guildId, otherGuild] = Object.keys(guildDoors);
+  const [actor] = state.adventurers.individuals;
+  state.adventurers.individuals = [actor];
+  Object.assign(actor, guildDoors[guildId]);
+  const board = refreshGuild(state, guildId, gameDay(0));
+  return { state, actor, guildId, otherGuild, board, nation: state.nations.nations[0] };
+}
+
+test('ADV-13: exclusive assignments escrow origin funds and expire exactly after 15 days', () => {
+  const { state, actor, guildId, board, nation, otherGuild } = questSetup();
+  const [hunt, secondHunt] = board.quests;
+  const delivery = board.quests.at(-1);
+  const beginning = nation.treasury;
+  const acceptedAt = 1.25;
+  assert(acceptQuest(state, guildId, hunt, acceptedAt, actor));
+  assert(!acceptQuest(state, guildId, hunt, acceptedAt));
+  assert(!acceptQuest(state, guildId, secondHunt, acceptedAt, actor));
+  const foreignBoard = refreshGuild(state, otherGuild, gameDay(0));
+  assert(!acceptQuest(state, otherGuild, foreignBoard.quests[0], acceptedAt, actor));
+  assert(acceptQuest(state, guildId, delivery, acceptedAt));
+  recordDefeat(state, Object.keys(hunt.targets)[0]);
+  assert.deepEqual(hunt.progress, {});
+  assert(!reportQuest(state, delivery.deliveryTo, delivery, actor));
+  assert.equal(nation.treasury, beginning - hunt.reward - delivery.reward);
+  assert.equal(board.gold, hunt.reward + delivery.reward);
+  refreshGuild(state, guildId, gameDay(1440));
+  assert.equal(board.quests.at(-1), delivery);
+  expireQuests(state, acceptedAt + questDuration - 0.001);
+  assert.equal(hunt.status, 'active');
+  assert.equal(delivery.status, 'active');
+  expireQuests(state, acceptedAt + questDuration);
+  expireQuests(state, acceptedAt + questDuration + 1);
+  assert.equal(hunt.status, 'failed');
+  assert.equal(delivery.status, 'failed');
+  assert.equal(board.gold, 0);
+  assert.equal(nation.treasury, beginning);
+  assert(!reportQuest(state, delivery.deliveryTo, delivery));
+  assert.equal(state.gold, 10);
+  nation.treasury = 0;
+  assert(!acceptQuest(state, guildId, secondHunt, acceptedAt + questDuration));
+});
+
+test('ADV-14: adventure AI selects deliverable work, walks to report and can accept at the destination', () => {
+  const { state, actor, guildId, board, nation } = questSetup();
+  const start = { x: actor.x, y: actor.y };
+  const delivery = board.quests.at(-1);
+  const initialGold = actor.gold;
+  const initialTreasury = nation.treasury;
+  const loot = [];
+  const blockers = settlementBuildings(state.nations);
+  advanceAdventurers(state, loot, 0, 0.5, () => 0);
+  assert.equal(delivery.assignee, actor.id);
+  assert.equal(board.quests.filter(quest => quest.status === 'active').length, 1);
+  assert.equal(nation.treasury, initialTreasury - 50);
+  for (let tick = 1; tick < 250 && delivery.status === 'active'; tick++) {
+    advanceAdventurers(state, loot, tick * 0.4, 0.5, () => 0);
+    moveAdventurers(state, loot, 0.5, blockers);
+  }
+  assert.equal(delivery.status, 'reported');
+  assert.notDeepEqual(start, { x: actor.x, y: actor.y });
+  assert.notEqual(guildId, delivery.deliveryTo);
+  assert.equal(actor.gold, initialGold + 50);
+  assert.equal(board.gold, 0);
+  advanceAdventurers(state, loot, 100, 0.5, () => 0);
+  assert.equal(state.guilds.get(delivery.deliveryTo).quests.at(-1).assignee, actor.id);
+});
+
+test('ADV-15: NPC hunts and delivers materials; death refunds and no lodging fee means natural recovery', () => {
+  const { state, actor, guildId, board, nation } = questSetup();
+  const [hunt] = board.quests;
+  const kind = Object.keys(hunt.targets)[0];
+  const loot = [];
+  assert(acceptQuest(state, guildId, hunt, 0, actor));
+  for (const [targetKind, count] of Object.entries(hunt.targets)) {
+    for (let i = 0; i < count; i++) {
+      actor.cooldown = 0;
+      state.mobWorld = createMobWorld(0, { individuals: [{ id: 'field-1',
+        kind: targetKind, x: actor.x, y: actor.y, hp: 1, cooldown: 1 }] });
+      advanceAdventurers(state, loot, 1, 0.5);
+    }
+  }
+  assert.equal(hunt.progress[kind], hunt.targets[kind]);
+  advanceAdventurers(state, loot, 2, 0.5);
+  assert.equal(hunt.status, 'reported');
+
+  const collection = board.quests.find(quest => quest.material);
+  assert(acceptQuest(state, guildId, collection, 3, actor));
+  loot.length = 0;
+  for (let i = 0; i < collection.quantity; i++) {
+    loot.push({ x: actor.x, y: actor.y, materials: [collection.material], gold: 0 });
+    advanceAdventurers(state, loot, 4 + i, 0.5);
+  }
+  advanceAdventurers(state, loot, 7, 0.5);
+  assert.equal(collection.status, 'reported');
+  assert.equal(actor.inventory.has(collection.material), false);
+
+  const delivery = board.quests.at(-1);
+  const before = nation.treasury;
+  assert(acceptQuest(state, guildId, delivery, 8, actor));
+  const inn = innDoors[actor.innId];
+  Object.assign(actor, inn, { gold: 0, hp: 40, mp: 20 });
+  advanceAdventurers(state, loot, 9, 0.5);
+  assert.equal(actor.sleepUntil, null);
+  assert.equal(actor.gold, 0);
+  assert.equal(actor.hp, 40.25);
+  assert.ok(actor.mp > 20);
+  assert.equal(delivery.status, 'active');
+  actor.hp = 1;
+  state.mobWorld = createMobWorld(0, { individuals: [{ id: 'field-1', kind: 'wolf',
+    x: actor.x, y: actor.y, hp: 42, cooldown: 0 }] });
+  advanceAdventurers(state, loot, 10, 0.5);
+  assert.equal(delivery.status, 'failed');
+  assert.equal(board.gold, 0);
+  assert.equal(nation.treasury, before);
+  assert.notEqual(state.adventurers.individuals[0].id, actor.id);
 });
