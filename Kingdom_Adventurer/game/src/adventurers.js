@@ -1,3 +1,5 @@
+import { nearestInnRoute } from './inn-route.js?v=65';
+import { settlementBuildings } from './nation-simulation.js?v=62';
 import { advanceRecovery, castRecovery } from './recovery.js?v=63';
 import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
@@ -23,6 +25,8 @@ const towns = nationLayouts.map(layout => ({
   goods: layout.facilities.find(b => b.kind === 'goods-shop'),
   gear: layout.facilities.find(b => b.kind === 'weapon-shop'),
 }));
+const inns = towns.map(town => town.inn);
+const innEntrances = inns.map(inn => inn.door);
 
 function spawn(id, weaponClass, town) {
   const weaponId = starters[weaponClasses.indexOf(weaponClass)];
@@ -57,7 +61,7 @@ function nearest(actor, candidates, limit = Infinity) {
 
 function walkStep(actor, goal, dt, blockers) {
   const length = distance(actor, goal);
-  if (length <= 1) return;
+  if (length === 0) return;
   const angle = Math.atan2(goal.y - actor.y, goal.x - actor.x);
   const step = Math.min(dt, length / settings.player.speed);
   const { x, y } = actor;
@@ -71,12 +75,21 @@ export function moveAdventurers(state, loot, dt, blockers) {
   for (const actor of state.adventurers.individuals) {
     const intent = travel.get(actor);
     if (!intent || actor.sleepUntil !== null) continue;
+    const steps = Math.ceil(dt * settings.player.speed / settings.player.radius);
+    if (intent.route) {
+      const { route } = intent;
+      for (let step = 0; step < steps && route.next < route.points.length; step++) {
+        const point = route.points[route.next];
+        walkStep(actor, point, dt / steps, blockers);
+        if (distance(actor, point) < 1e-7) route.next++;
+      }
+      continue;
+    }
     const { target, mob, drop, spine } = intent;
     if ((mob && state.mobWorld.mobs.get(target.id) !== target) || (drop && !loot.includes(target))) continue;
     const waypoint = spine !== undefined && actor.y < target.y - 10
       ? { x: spine, y: Math.abs(actor.x - spine) > 6 ? actor.y : target.y }
       : target;
-    const steps = Math.ceil(dt * settings.player.speed / settings.player.radius);
     for (let step = 0; step < steps; step++) walkStep(actor, waypoint, dt / steps, blockers);
   }
 }
@@ -128,7 +141,9 @@ function fight(actor, enemy, world, loot) {
 export function advanceAdventurers(state, loot, minute, dt, random = Math.random) {
   const group = state.adventurers;
   const world = state.mobWorld;
+  let blockers;
   for (const [index, actor] of group.individuals.entries()) {
+    const previousRoute = travel.get(actor)?.route;
     travel.delete(actor);
     if (actor.sleepUntil !== null) {
       if (minute < actor.sleepUntil) continue;
@@ -157,24 +172,31 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
     }
     if (actor.hp <= maxHealth(actor.level) * retreatHealthRatio) castRecovery(actor);
     const nearbyEnemies = hostiles.filter(mob => distance(actor, mob) < 80);
-    const retreat = actor.hp <= maxHealth(actor.level) * retreatHealthRatio || nearbyEnemies.length >= 3;
-    const town = (retreat && towns.find(site => site.inn.id === actor.innId))
-      || towns.find(site => site.inn.door === nearest(actor, towns.map(entry => entry.inn.door)));
-    if (retreat && actor.gold >= settings.inn.price) {
-      if (distance(actor, town.inn.door) <= 12) {
-        actor.gold -= settings.inn.price;
-        actor.innId = town.inn.id;
-        actor.sleepUntil = nextMorningMinute(minute);
-        Object.assign(actor, town.inn.door);
-      } else {
-        travel.set(actor, { target: town.inn.door, spine: town.spine });
+    const healthRatio = actor.hp / maxHealth(actor.level);
+    const retreat = healthRatio <= retreatHealthRatio || nearbyEnemies.length >= 3
+      || (healthRatio <= 0.8 && actor.mp <= maxMp * 0.2);
+    if (retreat) {
+      blockers ??= state.nations ? settlementBuildings(state.nations) : [];
+      const route = previousRoute && previousRoute.blockers.length === blockers.length
+        && blockers.every((building, i) => building === previousRoute.blockers[i])
+        ? previousRoute : nearestInnRoute(actor, inns, blockers);
+      if (route) {
+        const { inn } = route;
+        if (distance(actor, inn.door) <= 12 && route.next >= route.points.length - 1) {
+          if (actor.gold >= settings.inn.price) {
+            actor.gold -= settings.inn.price;
+            actor.innId = inn.id;
+            actor.sleepUntil = nextMorningMinute(minute);
+            Object.assign(actor, inn.door);
+          }
+        } else {
+          route.blockers = blockers;
+          travel.set(actor, { route });
+        }
       }
       continue;
     }
-    if (nearbyEnemies.length >= 3) {
-      travel.set(actor, { target: town.inn.door, spine: town.spine });
-      continue;
-    }
+    const town = towns.find(site => site.inn.door === nearest(actor, innEntrances));
     let drop;
     let closestDrop = range;
     for (let i = 0; i < loot.length; i++) {

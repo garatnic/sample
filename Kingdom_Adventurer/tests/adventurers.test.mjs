@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=64';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=65';
+import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
 import { hitMob } from '../game/src/combat.js?v=62';
 import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=62';
 import { items } from '../game/src/equipment.js?v=53';
@@ -265,4 +266,37 @@ test('ADV-10: retreat uses the new maximum HP when casting raises the actor leve
   assert.equal(actor.hp, 58.25);
   assert.equal(actor.sleepUntil, nextMorningMinute(0.4));
   assert.equal(actor.gold, 0);
+});
+
+test('ADV-11: low-MP retreat requires both inclusive thresholds after recovery', () => {
+  for (const [hp, mp, sleeps] of [[80, 20, true], [80.01, 20, false], [80, 20.01, false]]) {
+    const state = setup();
+    const [actor] = state.adventurers.individuals;
+    state.adventurers.individuals = [actor];
+    Object.assign(actor, innDoors[actor.innId], { hp, mp });
+    advanceAdventurers(state, [], 0.4, 0);
+    assert.equal(actor.sleepUntil !== null, sleeps);
+  }
+});
+
+test('ADV-12: nearest accessible inn is used instead of the familiar inn', () => {
+  const state = setup();
+  const [actor] = state.adventurers.individuals;
+  const [familiar, nearest] = Object.keys(innDoors);
+  assert.equal(actor.innId, familiar);
+  Object.assign(actor, innDoors[nearest], { hp: 70, mp: 10 });
+  state.adventurers.individuals = [actor];
+  advanceAdventurers(state, [], 0.4, 0.5);
+  assert.equal(actor.innId, nearest);
+  assert.equal(actor.sleepUntil, nextMorningMinute(0.4));
+
+  const origin = { x: 4000, y: 4000 };
+  const inns = [{ door: { x: 4100, y: 4000 } }, { door: { x: 4000, y: 4180 } }];
+  const wall = { x: 4040, y: 3870, w: 25, h: 260 };
+  assert.equal(nearestInnRoute(origin, inns, [wall]).inn, inns[1]);
+  assert.equal(nearestInnRoute(origin, inns, [{ x: 4090, y: 3990, w: 20, h: 20 }]).inn, inns[1]);
+  const detour = nearestInnRoute(origin, inns.slice(0, 1), [wall]);
+  assert.equal(detour.inn, inns[0]);
+  assert.ok(detour.points.length > 1);
+  assert.equal(nearestInnRoute(origin, inns.slice(0, 1), [{ x: 4090, y: 3990, w: 20, h: 20 }]), null);
 });

@@ -18,8 +18,8 @@ import { collectLoot } from './loot.js?v=56';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=53';
-import { areas, makeSave, restoreSave } from './save-data.js?v=64';
-import { setupSaveMenu } from './save-menu.js?v=64';
+import { areas, makeSave, restoreSave } from './save-data.js?v=65';
+import { setupSaveMenu } from './save-menu.js?v=65';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=62';
 import { advanceMobWorld, createMobWorld } from './mob-world.js?v=63';
@@ -28,7 +28,7 @@ import { setupNationMenu } from './nation-menu.js?v=62';
 
 import { createShopStock, settleShops, startingShopGold } from './shop.js?v=62';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=64';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=65';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [
