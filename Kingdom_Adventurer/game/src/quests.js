@@ -1,3 +1,5 @@
+import { guildDoors } from './world.js?v=55';
+import { nationLayouts } from './nation-layout.js?v=53';
 import { enemyTypes } from './settings.js?v=49';
 import { items } from './equipment.js?v=53';
 
@@ -14,6 +16,12 @@ const collectionPool = ['rat', 'wolf', 'crab', 'spider']
   .flatMap(kind => enemyTypes[kind].materials);
 const huntSlots = 3;
 const collectionSlots = 2;
+export const deliverySlot = huntSlots + collectionSlots;
+export const deliveryReward = 50;
+const guildNames = new Map(nationLayouts.map(layout => [
+  layout.facilities.find(facility => facility.kind === 'guild').id, layout.name,
+]));
+
 
 function choose(pool) {
   return pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
@@ -30,10 +38,15 @@ export function refreshGuild(state, guildId, day) {
   const held = board.quests.filter(quest => quest.status === 'active');
   const hunts = templates.filter(template => !held.some(quest => quest.templateId === template.id));
   const materials = collectionPool.filter(id => !held.some(quest => quest.material === id));
-  board.quests = Array.from({ length: huntSlots + collectionSlots }, (_, index) => {
+  board.quests = Array.from({ length: deliverySlot + 1 }, (_, index) => {
     const earlier = board.quests[index];
     if (earlier?.status === 'active') return earlier;
     const base = { id: `${guildId}:${day}:${index}`, status: 'offered', progress: {} };
+    if (index === deliverySlot) {
+      const destinations = Object.keys(guildDoors).filter(id => id !== guildId);
+      const deliveryTo = destinations[day % destinations.length];
+      return { ...base, deliveryTo, title: '書簡の配達', reward: deliveryReward };
+    }
     if (index >= huntSlots) {
       const material = choose(materials);
       const quantity = 1 + Math.floor(Math.random() * 2);
@@ -50,7 +63,7 @@ export function refreshGuild(state, guildId, day) {
   return board;
 }
 
-function acceptQuest(board, quest) {
+export function acceptQuest(board, quest) {
   if (!board.quests.includes(quest) || quest.status !== 'offered') return false;
   quest.status = 'active';
   return true;
@@ -67,15 +80,24 @@ export function recordDefeat(state, kind) {
   }
 }
 
-function ready(quest, inventory) {
+function ready(quest, inventory, guildId) {
   if (quest.status !== 'active') return false;
+  if (quest.deliveryTo) return quest.deliveryTo === guildId;
   if (quest.material) return (inventory.get(quest.material) ?? 0) >= quest.quantity;
   return Object.entries(quest.targets).every(([kind, count]) => (quest.progress[kind] ?? 0) >= count);
 }
 
-function reportQuest(state, board, quest) {
+function sourceBoard(state, guildId, quest) {
+  return quest.deliveryTo
+    ? [...state.guilds.values()].find(board => board.quests.includes(quest))
+    : state.guilds.get(guildId);
+}
+
+export function reportQuest(state, guildId, quest) {
+  if (!Object.hasOwn(guildDoors, guildId)) return false;
+  const board = sourceBoard(state, guildId, quest);
   const inventory = state.player.inventory;
-  if (!board.quests.includes(quest) || !ready(quest, inventory) || board.gold < quest.reward) return false;
+  if (!board?.quests.includes(quest) || !ready(quest, inventory, guildId) || board.gold < quest.reward) return false;
   if (quest.material) {
     const remaining = inventory.get(quest.material) - quest.quantity;
     if (remaining > 0) inventory.set(quest.material, remaining);
@@ -91,11 +113,14 @@ export function setupQuestMenus(state, input) {
   const feedback = document.querySelector('#guild-feedback');
   const journal = document.querySelector('#quest-journal');
 
-  function render(dialog, board) {
+  function render(dialog, guildId) {
+    const board = state.guilds.get(guildId);
     const list = dialog.querySelector('ul');
     list.replaceChildren();
-    const visible = board ? board.quests : [...state.guilds.values()].flatMap(guild =>
-      guild.quests.filter(quest => quest.status !== 'offered'));
+    const visible = board
+      ? [...board.quests, ...[...state.guilds.values()].flatMap(source =>
+        source.quests.filter(quest => quest.status === 'active' && quest.deliveryTo === guildId))]
+      : [...state.guilds.values()].flatMap(source => source.quests.filter(quest => quest.status !== 'offered'));
     const active = visible.filter(quest => quest.status === 'active').length;
     dialog.querySelector('.quest-count').textContent = board
       ? `掲示 ${visible.length}件 · 受注中 ${active}件` : `受注中 ${active}件`;
@@ -108,25 +133,27 @@ export function setupQuestMenus(state, input) {
       title.textContent = quest.title;
       const goals = document.createElement('div');
       const inventory = state.player.inventory;
-      goals.textContent = quest.material
+      goals.textContent = quest.deliveryTo
+        ? `届け先：${guildNames.get(quest.deliveryTo)}のギルド · 書簡1通`
+        : quest.material
         ? `${items.get(quest.material).name} ${done ? quest.quantity : inventory.get(quest.material) ?? 0}/${quest.quantity}個`
         : Object.entries(quest.targets).map(([kind, count]) =>
           `${enemyTypes[kind].name} ${done ? count : quest.progress[kind] ?? 0}/${count}`).join('、');
-      const complete = ready(quest, inventory);
+      const complete = ready(quest, inventory, guildId);
       const details = document.createElement('div');
-      details.textContent = `報酬 ${quest.reward}G · ${done ? '報告済み' : complete ? '報告可能' : accepted ? (quest.material ? '収集中' : '討伐中') : '未受注'}`;
+      details.textContent = `報酬 ${quest.reward}G · ${done ? '報告済み' : complete ? '報告可能' : accepted ? (quest.deliveryTo ? '配達中' : quest.material ? '収集中' : '討伐中') : '未受注'}`;
       description.append(title, goals, details);
       entry.append(description);
       if (board && (quest.status === 'offered' || complete)) {
         const button = document.createElement('button');
         button.type = 'button';
-        button.textContent = complete ? (quest.material ? '納品' : '報告') : '受注';
-        button.disabled = complete && board.gold < quest.reward;
+        button.textContent = complete ? (quest.material ? '納品' : quest.deliveryTo ? '届ける' : '報告') : '受注';
+        button.disabled = complete && sourceBoard(state, guildId, quest).gold < quest.reward;
         button.addEventListener('click', () => {
-          const success = complete ? reportQuest(state, board, quest) : acceptQuest(board, quest);
+          const success = complete ? reportQuest(state, guildId, quest) : acceptQuest(board, quest);
           if (!success) return;
           feedback.textContent = complete ? `報酬 ${quest.reward}Gを受け取りました。` : `${quest.title}を受注しました。`;
-          render(dialog, board);
+          render(dialog, guildId);
           feedback.focus();
         });
         entry.append(button);
@@ -147,7 +174,8 @@ export function setupQuestMenus(state, input) {
   return (guildId, day) => {
     input.clear();
     feedback.textContent = '';
-    render(guild, refreshGuild(state, guildId, day));
+    refreshGuild(state, guildId, day);
+    render(guild, guildId);
     guild.showModal();
   };
 }

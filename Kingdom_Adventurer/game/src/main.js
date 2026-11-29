@@ -1,34 +1,34 @@
 import { advanceRecovery, castRecovery } from './recovery.js?v=63';
-import { discoverLocation, setupWorldMap } from './world-map.js?v=63';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=66';
 import { createSkills } from './skills.js?v=63';
 import { setupSkillMenu } from './skill-menu.js?v=63';
 import { settings } from './settings.js?v=49';
 import { cave, field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, portalRadius, start } from './world.js?v=55';
-import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=63';
+import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=66';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=63';
+import { createRenderer } from './render.js?v=66';
 import { setupGearMenus } from './gear-ui.js?v=63';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
 import { maxMp } from './consumables.js?v=53';
 
-import { setupQuestMenus } from './quests.js?v=53';
+import { setupQuestMenus } from './quests.js?v=66';
 
 import { collectLoot } from './loot.js?v=56';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=53';
-import { areas, makeSave, restoreSave } from './save-data.js?v=65';
-import { setupSaveMenu } from './save-menu.js?v=65';
+import { areas, makeSave, restoreSave } from './save-data.js?v=66';
+import { setupSaveMenu } from './save-menu.js?v=66';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=62';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=63';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=66';
 import { inSettlement } from './nation-layout.js?v=53';
 import { setupNationMenu } from './nation-menu.js?v=62';
 
 import { createShopStock, settleShops, startingShopGold } from './shop.js?v=62';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=65';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=66';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [

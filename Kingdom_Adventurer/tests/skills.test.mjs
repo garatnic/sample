@@ -87,7 +87,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 16);
+  assert.equal(data.version, 17);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
   const invalidCooldown = structuredClone(data);
@@ -96,7 +96,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 15 }, (_, index) => index + 1), 17]) {
+  for (const version of [...Array.from({ length: 16 }, (_, index) => index + 1), 18]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest']) {

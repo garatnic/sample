@@ -9,8 +9,8 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=53';
 import { field, movePlayer } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=63';
-import { hitMob, physicalDamage } from './combat.js?v=63';
+import { mobsIn, removeMob } from './mob-world.js?v=66';
+import { hitMob, physicalDamage } from './combat.js?v=66';
 import { dropLoot, takeDrop } from './loot.js?v=56';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=62';
 

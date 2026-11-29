@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=62';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=66';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=62';
 import { createEncounters } from '../game/src/combat.js?v=62';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { refreshGuild } from '../game/src/quests.js?v=53';
+import { acceptQuest, deliverySlot, refreshGuild, reportQuest } from '../game/src/quests.js?v=66';
 import { settings } from '../game/src/settings.js?v=49';
 import { nationSettings as config } from '../game/src/nation-settings.js?v=53';
 import { nationLayouts } from '../game/src/nation-layout.js?v=53';
@@ -341,4 +341,55 @@ test('NATION-08: current active building restores and invalid resident saves are
   worker.id = worker.id.replace(/-1$/, '-2');
   damaged.nations[0].project.workerId = worker.id;
   assert.throws(() => restoreNations(damaged, damaged.minute), /Invalid nation simulation/);
+});
+
+test('NATION-09: cross-border delivery persists, pays from its source and reports only once', () => {
+  const day = gameDay(0);
+  const [origin, ...others] = Object.keys(guildDoors);
+  const state = {
+    area: field, nations: createNationSimulation(), gold: 10, guilds: new Map(),
+    player: { ...start, level: 1, experience: 0, hp: 100, mp: 100, weaponId: null, cooldown: 0,
+      pendingPoison: 0, recoveryCooldown: 0, inventory: new Map(), armor: new Map(), skills: createSkills() },
+    harvest: null, shopStock: createShopStock(),
+    shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, startingShopGold])),
+  };
+  const source = refreshGuild(state, origin, day);
+  assert.equal(source.quests.length, 6);
+  assert.equal(source.quests.filter(quest => quest.targets).length, 3);
+  assert.equal(source.quests.filter(quest => quest.material).length, 2);
+  const delivery = source.quests[deliverySlot];
+  assert.equal(delivery.reward, 50);
+  assert.ok(others.includes(delivery.deliveryTo));
+  assert.equal(reportQuest(state, delivery.deliveryTo, delivery), false);
+  assert.ok(acceptQuest(source, delivery));
+  assert.equal(reportQuest(state, origin, delivery), false);
+  assert.equal(reportQuest(state, others.find(id => id !== delivery.deliveryTo), delivery), false);
+
+  const clock = 1440;
+  advanceNations(state.nations, clock, true);
+  refreshGuild(state, origin, gameDay(clock));
+  assert.equal(source.quests[deliverySlot], delivery);
+  const destination = refreshGuild(state, delivery.deliveryTo, gameDay(clock));
+  const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
+  const saved = makeSave(state, areaStates, clock);
+  const bad = structuredClone(saved);
+  bad.guilds.find(([id]) => id === origin)[1].quests[deliverySlot].deliveryTo = origin;
+  assert.throws(() => restoreSave(bad), /Invalid save data/);
+
+  const restored = restoreSave(saved);
+  const restoredSource = restored.guilds.get(origin);
+  const active = restoredSource.quests[deliverySlot];
+  assert.equal(active.status, 'active');
+  assert.ok(reportQuest(restored, active.deliveryTo, active));
+  assert.equal(restored.gold, 60);
+  assert.equal(restored.player.inventory.size, 0);
+  assert.equal(restoredSource.gold, source.gold - 50);
+  assert.equal(restored.guilds.get(active.deliveryTo).gold, destination.gold);
+  assert.equal(reportQuest(restored, active.deliveryTo, active), false);
+
+  const reported = restoreSave(makeSave(restored, areaStates, clock));
+  const reportedDelivery = reported.guilds.get(origin).quests[deliverySlot];
+  assert.equal(reportedDelivery.status, 'reported');
+  assert.equal(reportQuest(reported, reportedDelivery.deliveryTo, reportedDelivery), false);
+  assert.notEqual(refreshGuild(reported, origin, gameDay(clock + 1440)).quests[deliverySlot].id, delivery.id);
 });

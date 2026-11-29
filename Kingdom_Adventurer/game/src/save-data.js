@@ -1,5 +1,6 @@
+import { deliveryReward, deliverySlot } from './quests.js?v=66';
 import { recoveryDelay } from './recovery.js?v=63';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=63';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=66';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
@@ -15,10 +16,10 @@ import { captureNations, restoreNations } from './nation-save.js?v=62';
 
 import { acceptsItem, createShopStock } from './shop.js?v=62';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=65';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=66';
 
 const format = 'kingdom-adventurer';
-const version = 16;
+const version = 17;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -192,13 +193,20 @@ function restoreGuilds(data, day) {
   const guilds = entries(data);
   for (const [id, board] of guilds) {
     check(Object.hasOwn(guildDoors, id) && record(board) && integer(board.gold)
-      && integer(board.day, gameDay(0), day) && Array.isArray(board.quests) && board.quests.length === 5);
+      && integer(board.day, gameDay(0), day) && Array.isArray(board.quests) && board.quests.length === deliverySlot + 1);
     const ids = new Set();
-    for (const quest of board.quests) {
+    for (const [index, quest] of board.quests.entries()) {
       check(record(quest) && typeof quest.id === 'string' && !ids.has(quest.id)
         && typeof quest.title === 'string' && integer(quest.reward)
         && ['active', 'offered', 'reported'].includes(quest.status) && record(quest.progress));
       ids.add(quest.id);
+      if (index === deliverySlot) {
+        check(Object.hasOwn(guildDoors, quest.deliveryTo) && quest.deliveryTo !== id
+          && quest.reward === deliveryReward && Object.keys(quest.progress).length === 0
+          && !Object.hasOwn(quest, 'material') && !Object.hasOwn(quest, 'targets'));
+        continue;
+      }
+      check(!Object.hasOwn(quest, 'deliveryTo'));
       if (quest.material) {
         check(items.get(quest.material)?.category === 'materials' && integer(quest.quantity, 1));
       } else {
