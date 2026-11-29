@@ -280,5 +280,5 @@
 - [ ] DEV-110 工程4：NPC依頼受注・遂行。ADVPLAN-004、TRADE-005、EXPLORE-014、CUR-ADV-001。依存109。排他受注・再挑戦・長期往来を検証。
 
 ## 開発専用セーブ補完
-- [ ] DEV-111 独立した開発専用補完基盤を実装する。SYSTEM-011、CUR-SYS-004。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。現行検証、読込経路、失敗時の枠保護、既存全テストを確認。DEV-110より先に着手する。
+- [x] DEV-111 独立した開発専用補完基盤。SYSTEM-011、CUR-SYS-004。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。ver.67・形式17。形式16→17、現行検証、3読込経路、失敗時の枠保護、既存46テストを確認。
 - [ ] DEV-112 完成宣言・正式リリース前に開発専用補完と呼び出しを撤去し、現行保存・復元を回帰確認する。依存111、実施時期は完成時。
