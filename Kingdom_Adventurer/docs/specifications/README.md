@@ -51,4 +51,4 @@
 
 - [回復魔法・冒険者の生存判断・国家間ギルド依頼](ADVENTURER_DELIVERY_SPECIFICATION.md)：2026-11-29追加検討、ADVPLAN-001〜004（工程1〜3実装済み）。
 
-- [開発専用セーブ補完](DEV_SAVE_COMPLETION_SPECIFICATION.md)：DEV-111、実装済み（形式16→17）。
+- [開発専用セーブ補完](DEV_SAVE_COMPLETION_SPECIFICATION.md)：DEV-111実装済み。DEV-110時点で形式16・17から18に補完。

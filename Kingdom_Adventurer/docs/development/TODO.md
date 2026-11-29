@@ -277,7 +277,7 @@
 - [x] DEV-107 工程1：回復魔法・回復技能・HP/MP自然回復・ホットキー。ADVPLAN-001、COMBAT-004/005、GROWTH-009、CUR-COMBAT-008、CUR-UI-007、CUR-ADV-001、CUR-SYS-004。2026-11-29、ver.63・形式16。完了検証は変更履歴を参照。
 - [x] DEV-108 工程2：回復後の撤退開始・継続・解除。ADVPLAN-002、CUR-ADV-001。ver.64・形式16。HPと敵数の境界、宿到着前の復帰、宿泊、画面外・早送りを検証（ADV-02/04/06〜10）。ver.65追補でHP80%以下かつMP20%以下の予防撤退、経路距離最短の到達可能な宿を実装（ADV-11/12）。
 - [x] DEV-109 工程3：国家間配達依頼。ADVPLAN-003、QUEST-002/011、CUR-QUEST-003。ver.66・形式17。受注、指定先での報告、出発元の資金による一度限りの報酬、日次更新と保存を検証（NATION-09）。
-- [ ] DEV-110 工程4：NPC依頼受注・遂行。ADVPLAN-004、TRADE-005、EXPLORE-014、CUR-ADV-001。依存109。排他受注・再挑戦・長期往来を検証。
+- [x] DEV-110 工程4：NPC依頼受注・遂行。ADVPLAN-004、TRADE-005、EXPLORE-014、CUR-ADV-001、CUR-QUEST-001〜003、CUR-SYS-004。ver.68・形式18。排他受注、15日（通知なし）、死亡、国庫返還、宿代不足時の自然回復、一律50G、往来と保存を検証（ADV-13〜15、NATION-09）。
 
 ## 開発専用セーブ補完
 - [x] DEV-111 独立した開発専用補完基盤。SYSTEM-011、CUR-SYS-004。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。ver.67・形式17。形式16→17、現行検証、3読込経路、失敗時の枠保護、既存46テストを確認。
