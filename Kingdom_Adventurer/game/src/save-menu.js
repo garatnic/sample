@@ -1,4 +1,5 @@
-import { UnsupportedSaveVersion } from './save-data.js?v=66';
+import { completeDevSave } from './dev-save-migration.js?v=67';
+import { UnsupportedSaveVersion } from './save-data.js?v=67';
 import { readSave, writeSave, deleteSave } from './save-store.js?v=31';
 
 export function setupSaveMenu({ input, canSave, capture, decode, restore, notify }) {
@@ -37,7 +38,8 @@ export function setupSaveMenu({ input, canSave, capture, decode, restore, notify
 
   function decodeData(data) {
     try {
-      return decode(data);
+      const completed = completeDevSave(data);
+      return { data: completed, restored: decode(completed) };
     } catch (error) {
       if (error instanceof UnsupportedSaveVersion) throw error;
       throw new SyntaxError('Invalid save data', { cause: error });
@@ -68,7 +70,7 @@ export function setupSaveMenu({ input, canSave, capture, decode, restore, notify
   document.querySelector('#load-save').addEventListener('click', () => run(async () => {
     const data = await readSave();
     if (data === undefined) return message('セーブデータがありません。');
-    const restored = decodeData(data);
+    const { restored } = decodeData(data);
     if (!window.confirm('最後のセーブを読み込みますか？ 保存していない進行は失われます。')) return;
     restore(restored);
     menu.close();
@@ -95,9 +97,9 @@ export function setupSaveMenu({ input, canSave, capture, decode, restore, notify
     if (!selected) return;
     void run(async () => {
       const data = JSON.parse(await selected.text());
-      const restored = decodeData(data);
+      const { data: validated, restored } = decodeData(data);
       if (!window.confirm('このファイルを読み込みますか？ 現在の進行と既存のセーブ枠が置き換わります。')) return;
-      await writeSave(data);
+      await writeSave(validated);
       restore(restored);
       menu.close();
       notify('セーブデータを取り込みました。');
@@ -119,7 +121,7 @@ export function setupSaveMenu({ input, canSave, capture, decode, restore, notify
     autoSave: () => saveGame({ automatic: true }),
     loadOnStart: () => run(async () => {
       const data = await readSave();
-      if (data !== undefined) restore(decodeData(data));
+      if (data !== undefined) restore(decodeData(data).restored);
     }, '保存枠にアクセスできませんでした。', reason => {
       const text = `${reason} 新規ゲームを開始しました。`;
       message(text);

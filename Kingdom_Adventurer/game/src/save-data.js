@@ -1,6 +1,6 @@
-import { deliveryReward, deliverySlot } from './quests.js?v=66';
+import { deliveryReward, deliverySlot } from './quests.js?v=67';
 import { recoveryDelay } from './recovery.js?v=63';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=66';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=67';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
@@ -16,10 +16,10 @@ import { captureNations, restoreNations } from './nation-save.js?v=62';
 
 import { acceptsItem, createShopStock } from './shop.js?v=62';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=66';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=67';
 
-const format = 'kingdom-adventurer';
-const version = 17;
+export const saveFormat = 'kingdom-adventurer';
+export const saveVersion = 17;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -27,7 +27,7 @@ export function makeSave(state, areaStates, clock) {
   const { player, harvest } = state;
   const world = state.mobWorld ?? createMobWorld(clock);
   return structuredClone({
-    format, version, clock, nations: captureNations(state.nations ?? createNationSimulation(clock)), area: state.area.id, gold: state.gold,
+    format: saveFormat, version: saveVersion, clock, nations: captureNations(state.nations ?? createNationSimulation(clock)), area: state.area.id, gold: state.gold,
     player: { x: player.x, y: player.y, hp: player.hp, mp: player.mp,
       level: player.level, experience: player.experience, weaponId: player.weaponId,
       inventory: [...player.inventory], armor: [...player.armor], skills: [...player.skills],
@@ -222,8 +222,8 @@ function restoreGuilds(data, day) {
 }
 
 export function restoreSave(data) {
-  check(data?.format === format && integer(data.version, 1));
-  if (data.version !== version) throw new UnsupportedSaveVersion();
+  check(data?.format === saveFormat && integer(data.version, 1));
+  if (data.version !== saveVersion) throw new UnsupportedSaveVersion();
   check(number(data.clock, 0, 1_000_000_000_000)
     && integer(data.gold) && record(data.shopGold));
   const area = areas.find(entry => entry.id === data.area);

@@ -1,4 +1,4 @@
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=66';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=67';
 import { animalTypes, settings } from './settings.js?v=49';
 import { buildings, cave, field } from './world.js?v=55';
 

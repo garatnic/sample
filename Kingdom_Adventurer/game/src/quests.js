@@ -27,6 +27,14 @@ function choose(pool) {
   return pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
 }
 
+export function createDeliveryQuest(guildId, day) {
+  const destinations = Object.keys(guildDoors).filter(id => id !== guildId);
+  return {
+    id: `${guildId}:${day}:${deliverySlot}`, status: 'offered', progress: {},
+    deliveryTo: destinations[day % destinations.length], title: '書簡の配達', reward: deliveryReward,
+  };
+}
+
 export function refreshGuild(state, guildId, day) {
   let board = state.guilds.get(guildId);
   if (!board) {
@@ -41,12 +49,8 @@ export function refreshGuild(state, guildId, day) {
   board.quests = Array.from({ length: deliverySlot + 1 }, (_, index) => {
     const earlier = board.quests[index];
     if (earlier?.status === 'active') return earlier;
+    if (index === deliverySlot) return createDeliveryQuest(guildId, day);
     const base = { id: `${guildId}:${day}:${index}`, status: 'offered', progress: {} };
-    if (index === deliverySlot) {
-      const destinations = Object.keys(guildDoors).filter(id => id !== guildId);
-      const deliveryTo = destinations[day % destinations.length];
-      return { ...base, deliveryTo, title: '書簡の配達', reward: deliveryReward };
-    }
     if (index >= huntSlots) {
       const material = choose(materials);
       const quantity = 1 + Math.floor(Math.random() * 2);
