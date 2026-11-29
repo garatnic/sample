@@ -49,4 +49,4 @@
 ## 追加横断仕様
 - [国家経済・国際交易・自由民（TRADE-001〜006）](TRADE_FREE_PEOPLE_SPECIFICATION.md)：2026-11-28追加決定。TRADE-001〜003は実装済み。既存15分野の横断的な段階実装仕様。
 
-- [回復魔法・冒険者の生存判断・国家間ギルド依頼](ADVENTURER_DELIVERY_SPECIFICATION.md)：2026-11-29追加検討、ADVPLAN-001〜004（未実装）。
+- [回復魔法・冒険者の生存判断・国家間ギルド依頼](ADVENTURER_DELIVERY_SPECIFICATION.md)：2026-11-29追加検討、ADVPLAN-001〜004（工程1実装済み）。
