@@ -1,5 +1,9 @@
 # 現在の開発状況
 
+## DEV-118 NPC経路探索・遠景MOB索敵の効率化
+
+ver.76・セーブ形式22。[実装コミット](https://github.com/garatnic/sample/commit/6e91f2865df10120e97fd83bf0ff33af05b91e86)。固定配置中の障害物と角候補を共有し、交差候補を絞る。遠景MOBは近隣チャンクの起きている自由民だけを索敵する。Node自動テスト60件、比較した180件の経路とMOB状態の一致、Chromiumの通常進行と宿泊早送りを確認。現行・拡大規模の計測値と見送り事項は[変更履歴](CHANGELOG.md)を参照。
+
 ## DEV-117 開発専用セーブ補完の復旧
 
 ver.75・セーブ形式22。[実装コミット](https://github.com/garatnic/sample/commit/0ad9009f56f79b4197d346dd6a4e67ca4cb0bbf9)。フィールド上で旧洞窟が初期状態かつ戦利品がない形式16〜21を形式22へ補完する。全6形式の旧実装で生成したセーブの復元と、Chromiumの起動・手動ロード・JSON取り込み・保存枠保護を確認。形式番号を上げる変更では低コストかつ安全な場合に限り原則として直前形式の補完を同時に追加する。深追いせず、見送り時は理由を簡潔に記録し、到達不能処理を整理する。詳細は[対応仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)と[変更履歴](CHANGELOG.md)を参照。

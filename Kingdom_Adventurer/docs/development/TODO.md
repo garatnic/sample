@@ -298,3 +298,5 @@
   - ver.74・形式22。[実装コミット](https://github.com/garatnic/sample/commit/ea69afe6b2b90e7c729c53a83e12dc5e234632ab)。[変更履歴](CHANGELOG.md#2026-11-30--ギルド依頼の期限確認ver74--dev-116)に検証結果を記録。
 - [x] DEV-117 開発専用セーブ補完の経路復旧（CUR-SYS-004、CUR-QUEST-001、SYSTEM-011）。ver.73差分監査の指摘を調査し、安全な旧形式の復元、非対応・不正データの拒否、保存枠保護、形式更新時の再発防止を確認する。
   - ver.75・形式22。[実装コミット](https://github.com/garatnic/sample/commit/0ad9009f56f79b4197d346dd6a4e67ca4cb0bbf9)。対象条件を満たす形式16〜21を補完。原因・検証・手順改訂は[変更履歴](CHANGELOG.md)を参照。
+- [x] DEV-118 NPC経路探索・遠景MOB索敵の効率化。関連 CUR-WORLD-007、CUR-COMBAT-003、CUR-ADV-001、CUR-MER-001、CUR-GUARD-001。現行・拡大規模で負荷を比較し、経路・索敵・早送りの挙動を照合する。
+  - ver.76・形式22。[実装コミット](https://github.com/garatnic/sample/commit/6e91f2865df10120e97fd83bf0ff33af05b91e86)。現行規模と拡大時の計測・一致検証は[変更履歴](CHANGELOG.md)を参照。
