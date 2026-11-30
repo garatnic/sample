@@ -1,13 +1,13 @@
 import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=69';
-import { createMobWorld } from '../game/src/mob-world.js?v=70';
+import { createMobWorld } from '../game/src/mob-world.js?v=72';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=49';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
-import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=70';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=71';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=71';
+import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=72';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=72';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=72';
 import { cave, field, shopDoors, start } from '../game/src/world.js?v=55';
 import { items } from '../game/src/equipment.js?v=69';
 
@@ -120,6 +120,16 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   second.guard = null;
   first.guard.id = 999;
   assert.throws(() => restoreSave(contract), /Invalid save data/);
+  const changingPopulation = structuredClone(data);
+  const sample = changingPopulation.adventurers.individuals[0];
+  changingPopulation.adventurers.individuals = Array.from({ length: 9 }, (_, i) => ({ ...sample, id: 1 + i }));
+  changingPopulation.adventurers.nextId = 10;
+  changingPopulation.merchants.individuals = [];
+  const population = restoreSave(changingPopulation);
+  assert.equal(population.adventurers.individuals.length, 9);
+  assert.equal(population.merchants.individuals.length, 0);
+  changingPopulation.adventurers.individuals[8].id = 1;
+  assert.throws(() => restoreSave(changingPopulation), /Invalid save data/);
   const invalidCooldown = structuredClone(data);
   invalidCooldown.adventurers.individuals[0].recoveryCooldown = 3;
   assert.throws(() => restoreSave(invalidCooldown), /Invalid save data/);

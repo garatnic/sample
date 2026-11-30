@@ -1,10 +1,10 @@
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { field } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { settlementBuildings } from './nation-simulation.js?v=69';
+import { settlementBuildings } from './nation-simulation.js?v=72';
 import { shopPrice, buyItem, sellItem } from './shop.js?v=69';
-import { mobsIn } from './mob-world.js?v=70';
-import { physicalDamage } from './combat.js?v=70';
+import { mobsIn } from './mob-world.js?v=72';
+import { physicalDamage } from './combat.js?v=72';
 import { advanceRecovery } from './recovery.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=69';
@@ -28,7 +28,6 @@ const towns = nationLayouts.map(({ id, facilities }) => ({
 }));
 const inns = towns.map(town => town.inn);
 export const merchantPosts = new Set(towns.map(town => town.post.id));
-export const merchantCount = towns.length * perTown;
 
 function spawn(id, town) {
   return {
@@ -42,6 +41,11 @@ export function createMerchants() {
   const individuals = towns.flatMap((town, index) =>
     Array.from({ length: perTown }, (_, slot) => spawn(index * perTown + slot + 1, town)));
   return { nextId: individuals.length + 1, individuals };
+}
+
+export function addMerchant(group, { x, y }, nationId) {
+  const town = towns.find(candidate => candidate.id === nationId);
+  group.individuals.push(Object.assign(spawn(group.nextId++, town), { x, y }));
 }
 
 export function moveMerchants(group, dt, blockers) {
@@ -190,7 +194,8 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
   const day = gameDay(minute);
   const blockers = settlementBuildings(state.nations);
   const markets = marketsFor(state.nations.nations);
-  for (const [index, actor] of group.individuals.entries()) {
+  for (let index = 0; index < group.individuals.length; index++) {
+    const actor = group.individuals[index];
     const previousRoute = routes.get(actor);
     routes.delete(actor);
     merchantThreats.delete(actor);
@@ -232,7 +237,7 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
     if (!actor.hp) {
       settleGuard(actor);
       loot.push({ x, y, gold: actor.gold, materials: [], contents: [...actor.inventory] });
-      group.individuals[index] = spawn(group.nextId++, towns[Math.floor(random() * towns.length)]);
+      group.individuals.splice(index--, 1);
       continue;
     }
     if (guard && !contract.joined) {

@@ -1,7 +1,7 @@
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=70';
+import { physicalDamage } from './combat.js?v=72';
 import { mobSettings as config } from './mob-settings.js?v=51';
-import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=69';
+import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=72';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { buildings, cave, field, terrainAt } from './world.js?v=55';
 
@@ -382,7 +382,7 @@ function residentCombat(world) {
   }
 }
 
-export function advanceMobWorld(world, nations, toMinute, player = null, random = Math.random, settleShops, onTick, adventurers = [], merchants = []) {
+export function advanceMobWorld(world, nations, toMinute, player = null, random = Math.random, settleShops, onTick, adventurers = [], merchants = [], onPopulation) {
   indexSettlement(world, nations);
   if (!world.tick) {
     indexResidents(world, nations);
@@ -392,7 +392,7 @@ export function advanceMobWorld(world, nations, toMinute, player = null, random 
   const groups = [adventurers, merchants];
   while (world.minute + config.tickMinutes <= toMinute) {
     world.minute += config.tickMinutes;
-    advanceNations(nations, world.minute, false, settleShops);
+    advanceNations(nations, world.minute, false, settleShops, onPopulation);
     indexSettlement(world, nations);
     indexResidents(world, nations);
     for (const mob of world.mobs.values()) {
@@ -419,5 +419,5 @@ export function advanceMobWorld(world, nations, toMinute, player = null, random 
       populate(world, player, random, false);
     }
   }
-  advanceNations(nations, toMinute, false, settleShops);
+  advanceNations(nations, toMinute, false, settleShops, onPopulation);
 }

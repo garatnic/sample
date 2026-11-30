@@ -1,19 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=71';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=72';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=69';
-import { createEncounters } from '../game/src/combat.js?v=70';
+import { createEncounters } from '../game/src/combat.js?v=72';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { createAdventurers } from '../game/src/adventurers.js?v=71';
+import { createAdventurers } from '../game/src/adventurers.js?v=72';
+import { createMerchants } from '../game/src/merchants.js?v=72';
+import { conversionChance, convertResidents } from '../game/src/free-population.js?v=72';
+import { createMobWorld } from '../game/src/mob-world.js?v=72';
 import { acceptQuest, deliverySlot, questDuration, refreshGuild, reportQuest } from '../game/src/quests.js?v=70';
 import { settings } from '../game/src/settings.js?v=49';
 import { nationSettings as config } from '../game/src/nation-settings.js?v=53';
 import { nationLayouts } from '../game/src/nation-layout.js?v=53';
 import { buildings, field, guildDoors, inTown, innDoors, movePlayer, shopDoors, start, terrainAt } from '../game/src/world.js?v=55';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { advanceNations, capacity, createNationSimulation, modeFor, residentPosition, settlementBuildings } from '../game/src/nation-simulation.js?v=69';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=69';
+import { advanceNations, capacity, createNationSimulation, modeFor, residentPosition, settlementBuildings } from '../game/src/nation-simulation.js?v=72';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=72';
 
 const count = (city, kind) => city.buildings.filter(b => b.kind === kind).length;
 const copy = state => JSON.parse(JSON.stringify(captureNations(state)));
@@ -166,7 +169,8 @@ test('NATION-04: reserved cargo, capacity recovery and distant city arrival surv
   advanceNations(full, 10_000);
   const [nation] = full.nations;
   assert.ok(count(nation.cities[0], 'warehouse') > 1);
-  assert.equal(nation.cities[0].residents.length, 20);
+  assert.equal(count(nation.cities[0], 'house'), 20);
+  assert.ok(nation.cities[0].residents.length < 20);
   assert.ok(nation.stock.wood + nation.stock.food <= capacity(nation));
   snapshot.nations[1].stock.wood = 1000;
   assert.throws(() => restoreNations(snapshot, snapshot.minute), /Invalid nation simulation/);
@@ -436,4 +440,63 @@ test('NATION-10: each guild permits five simultaneous player jobs, including out
   assert.ok(reportQuest(state, delivery.deliveryTo, delivery));
   assert.equal(acceptQuest(state, delivery.deliveryTo, state.guilds.get(delivery.deliveryTo).quests[19], 1440), false);
   assert.ok(acceptQuest(state, source, sourceBoard.quests[19], 1440));
+});
+
+test('NATION-11: a home completed before midnight stays empty; births follow all settlements once', () => {
+  const simulation = createNationSimulation();
+  const midnight = firstMinuteOfDay(gameDay(0) + 1);
+  advanceNations(simulation, midnight - 1);
+  const before = simulation.nations.map(nation => nation.cities[0].residents.length);
+  for (const nation of simulation.nations) {
+    assert.equal(nation.cities[0].residents.length, 5);
+    assert.ok(count(nation.cities[0], 'house') > 5);
+  }
+  let calls = 0;
+  advanceNations(simulation, midnight, false, undefined, (nations, time) => {
+    calls++;
+    assert.equal(time, midnight);
+    nations.forEach((nation, i) => assert.equal(nation.finance.base, before[i] * 2));
+    assert.deepEqual(nations.map(nation => nation.cities[0].residents.length), before);
+  });
+  advanceNations(simulation, midnight, true, undefined, () => calls++);
+  assert.equal(calls, 1);
+  advanceNations(simulation, midnight + 6 * 1440);
+  assert.ok(simulation.nations.some(nation => nation.cities[0].residents.length > 5));
+});
+
+test('NATION-12: conversion uses population tiers and releases the selected home at the current position', () => {
+  for (const [size, normal, shortage] of [[9, 0, 0], [10, 0.002, 0.01], [14, 0.002, 0.01],
+    [15, 0.005, 0.03], [19, 0.005, 0.03], [20, 0.01, 0.05]]) {
+    assert.equal(conversionChance(size, false), normal);
+    assert.equal(conversionChance(size, true), shortage);
+  }
+  for (const [available, roll, profession] of [[0, 0.69, 'adventurers'], [0, 0.7, 'merchants'],
+    [6, 0.49, 'adventurers'], [6, 0.5, 'merchants'], [7, 0.29, 'adventurers'], [7, 0.3, 'merchants']]) {
+    const state = { nations: createNationSimulation(), mobWorld: createMobWorld(0),
+      adventurers: createAdventurers(), merchants: createMerchants() };
+    const [nation] = state.nations.nations;
+    const city = nation.cities[0];
+    advanceNations(state.nations, 30 * 1440);
+    assert.ok(city.residents.length >= 10);
+    const general = city.residents.filter(actor => actor.role === 'general');
+    general.forEach(actor => Object.assign(actor, { action: 'gatherWood' }));
+    const eligible = general.at(-1);
+    Object.assign(eligible, { action: 'idle', task: null, carrying: null });
+    const before = city.residents.length;
+    const treasury = nation.treasury;
+    const group = state[profession];
+    const nextId = group.nextId;
+    if (available === 7) state.adventurers.individuals.push({ ...state.adventurers.individuals[0] });
+    else state.adventurers.individuals.length = available;
+    const draw = (_, minute, purpose) => purpose === 'convert-profession' ? roll : 0;
+    convertResidents(state, [nation], 30 * 1440, draw);
+    const converted = group.individuals.at(-1);
+    assert.equal(converted.id, nextId);
+    assert.deepEqual([converted.x, converted.y], [eligible.x, eligible.y]);
+    assert.equal(converted.level, 1);
+    assert.equal(converted.gold, profession === 'adventurers' ? settings.currency.startingGold : 500);
+    assert.equal(city.residents.length, before - 1);
+    assert.ok(city.residents.every(actor => actor.homeId !== eligible.homeId));
+    assert.equal(nation.treasury, treasury);
+  }
 });

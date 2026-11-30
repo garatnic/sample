@@ -1,5 +1,5 @@
 import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=69';
-import { settlementBuildings } from './nation-simulation.js?v=69';
+import { settlementBuildings } from './nation-simulation.js?v=72';
 import { advanceRecovery, castRecovery } from './recovery.js?v=69';
 import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
@@ -9,8 +9,8 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=69';
 import { field } from './world.js?v=55';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=70';
-import { hitMob, physicalDamage } from './combat.js?v=70';
+import { mobsIn, removeMob } from './mob-world.js?v=72';
+import { hitMob, physicalDamage } from './combat.js?v=72';
 import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
   recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=70';
 import { dropLoot, takeDrop } from './loot.js?v=69';
@@ -51,6 +51,12 @@ export function createAdventurers() {
   const individuals = towns.flatMap((town, i) => weaponClasses.map((kind, j) =>
     spawn(i * weaponClasses.length + j + 1, kind, town)));
   return { individuals, nextId: individuals.length + 1 };
+}
+
+export function addAdventurer(group, { x, y }, nationId, weaponRoll) {
+  const town = towns[nationLayouts.findIndex(layout => layout.id === nationId)];
+  const weaponClass = weaponClasses[Math.floor(weaponRoll * weaponClasses.length)];
+  group.individuals.push(Object.assign(spawn(group.nextId++, weaponClass, town), { x, y }));
 }
 
 function nearest(actor, candidates, limit = Infinity) {
@@ -213,7 +219,8 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
   expireQuests(state, minute);
   const assignments = activeNpcQuests(state);
   let blockers;
-  for (const [index, actor] of group.individuals.entries()) {
+  for (let index = 0; index < group.individuals.length; index++) {
+    const actor = group.individuals[index];
     const assignment = assignments.get(actor.id);
     const merchant = state.merchants?.individuals.find(({ guard }) => guard?.id === actor.id
       && minute < guard.hiredAt + (guard.joined ? guardDuration : rendezvousDuration));
@@ -244,8 +251,7 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       if (assignment) failQuest(state, assignment.guildId, assignment.board, assignment.quest);
       loot.push({ x: actor.x, y: actor.y, materials: [], gold: actor.gold,
         contents: [...actor.inventory] });
-      const town = towns[Math.floor(random() * towns.length)];
-      group.individuals[index] = spawn(group.nextId++, actor.weaponClass, town);
+      group.individuals.splice(index--, 1);
       continue;
     }
     if (actor.gold >= settings.inn.price && actor.hp <= maxHealth(actor.level) * retreatHealthRatio) castRecovery(actor);

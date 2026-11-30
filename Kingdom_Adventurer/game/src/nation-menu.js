@@ -1,4 +1,4 @@
-import { actionNames, craftChance, modeFor, refreshNationDemand } from './nation-simulation.js?v=69';
+import { actionNames, craftChance, modeFor, refreshNationDemand } from './nation-simulation.js?v=72';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 import { tradeGoods } from './trade-settings.js?v=69';

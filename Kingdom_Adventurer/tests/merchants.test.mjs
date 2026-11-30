@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=71';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=71';
+import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=72';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=72';
 import { createShopStock } from '../game/src/shop.js?v=69';
 import { acceptQuest, refreshGuild, deliverySlot } from '../game/src/quests.js?v=70';
-import { createMobWorld } from '../game/src/mob-world.js?v=70';
-import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=69';
+import { createMobWorld } from '../game/src/mob-world.js?v=72';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=72';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
 import { guildDoors, innDoors, shopDoors, tradeDoors } from '../game/src/world.js?v=55';
 
@@ -52,7 +52,7 @@ test('MER-01: a waiting merchant buys next day, walks to maximum profit, and rer
   assert.equal(actor.gold, 21 + 49 * 14);
 });
 
-test('MER-02: fleeing preserves the enemy, death drops all assets and a new merchant takes the slot', () => {
+test('MER-02: fleeing preserves the enemy, death drops all assets and the population decreases', () => {
   const state = createState();
   const [actor] = state.merchants.individuals;
   const enemy = { id: 'field-1', kind: 'wolf', x: actor.x + 14, y: actor.y, hp: 42, cooldown: 0 };
@@ -71,10 +71,9 @@ test('MER-02: fleeing preserves the enemy, death drops all assets and a new merc
   state.mobWorld.mobs.get(enemy.id).cooldown = 0;
   advanceMerchants(state, loot, 2, 0.5, () => 0);
   assert.deepEqual(loot[0], { x: enemy.x, y: enemy.y, materials: [], gold: 500, contents: [[id, 3]] });
-  const replacement = state.merchants.individuals[0];
-  assert.equal(replacement.id, 7);
-  assert.equal(replacement.gold, 500);
-  assert.deepEqual({ x: replacement.x, y: replacement.y }, tradeDoors[replacement.postId]);
+  assert.equal(state.merchants.individuals.length, 5);
+  assert.equal(state.merchants.nextId, 7);
+  assert.ok(!state.merchants.individuals.includes(actor));
 });
 
 test('MER-03: a wounded merchant pays for an inn and resumes at next morning, or heals naturally', () => {
@@ -137,7 +136,7 @@ test('MER-04: escrow and rendezvous coexist with a guild job, then actual travel
 
 test('MER-05: waiting timeout, expiry and the two deaths settle the same escrow exactly once', () => {
   for (const reason of ['timeout', 'expiry', 'guard death', 'merchant death']) {
-    const { state, merchant, guard } = escortState();
+    const { state, merchant } = escortState();
     const loot = [];
     advanceMerchants(state, loot, 0, 0.5);
     assert.ok(merchant.guard);

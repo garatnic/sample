@@ -14,14 +14,22 @@ export const actionNames = {
 
 export { capacity };
 
-function finishBuilding(city, site) {
-  city.buildings.push(site);
-  if (site.kind !== 'house') return;
-  for (let i = 0; i < config.house.residents; i++) {
-    city.residents.push({
-      id: `${site.id}-resident-${i + 1}`,
-      homeId: site.id, ...site.door, action: 'idle', targetId: null, carrying: null, task: null,
-    });
+function addResident(city, home) {
+  city.residents.push({
+    id: `${home.id}-resident-1`, homeId: home.id, ...home.door,
+    action: 'idle', targetId: null, carrying: null, task: null,
+  });
+}
+
+function fillVacancies(nation, minute) {
+  for (const city of nation.cities) {
+    const occupied = new Set(city.residents.map(resident => resident.homeId));
+    for (const home of city.buildings) {
+      if (home.kind === 'house' && !occupied.has(home.id) && draw(home, minute, 'occupancy') < 0.1) {
+        addResident(city, home);
+      }
+    }
+    assignRoles(city);
   }
 }
 
@@ -41,7 +49,11 @@ export function createNationSimulation(minute = 0) {
       const specialty = [...tradeGoods].find(([, good]) => good.origin === layout.id)?.[0];
       nation.trade = { specialty, stock: new Map(), produced: 0, sales: 0, purchases: 0 };
       const kinds = Array(config.warehouse.initial).fill('warehouse').concat(Array(config.house.initial).fill('house'));
-      kinds.forEach((kind, index) => finishBuilding(city, { ...layout.plots[index], kind }));
+      kinds.forEach((kind, index) => {
+        const site = { ...layout.plots[index], kind };
+        city.buildings.push(site);
+        if (kind === 'house') addResident(city, site);
+      });
       assignRoles(city);
       refreshNationDemand(nation, minute);
       return nation;
@@ -170,9 +182,8 @@ function completeTask(nation, city, resident, minute) {
     }
     case 'buildHouse':
     case 'buildWarehouse':
-      finishBuilding(city, city.project.site);
+      city.buildings.push(city.project.site);
       city.project = null;
-      assignRoles(city);
       break;
   }
   resetJob(resident);
@@ -313,32 +324,43 @@ function assignWork(nation, city, minute, demand) {
   return demand;
 }
 
-export function advanceNations(simulation, toMinute, refresh = false, settleShops) {
-  if (toMinute < simulation.minute || (!refresh && toMinute === simulation.minute)) return;
-  for (const nation of simulation.nations) {
-    for (let minute = nation.nextMinute; minute <= toMinute;) {
-      const day = gameDay(minute);
-      settleNationDay(nation, day, settleShops);
-      let next = firstMinuteOfDay(day + 1);
-      for (const city of nation.cities) {
-        for (const resident of city.residents) {
-          if (resident.task?.end === minute) completeTask(nation, city, resident, minute);
-        }
+function advanceNationWork(nation, limit, includeBoundary = true) {
+  for (let minute = nation.nextMinute; minute < limit || (includeBoundary && minute === limit);) {
+    let next = firstMinuteOfDay(gameDay(minute) + 1);
+    for (const city of nation.cities) {
+      for (const resident of city.residents) {
+        if (resident.task?.end === minute) completeTask(nation, city, resident, minute);
       }
-      let demand = refreshNationDemand(nation, minute);
-      for (const city of nation.cities) {
-        demand = assignWork(nation, city, minute, demand);
-        for (const resident of city.residents) {
-          if (resident.task) next = Math.min(next, resident.task.end);
-        }
-        for (const source of city.sources) {
-          if (source.readyAt > minute) next = Math.min(next, source.readyAt);
-        }
-      }
-      nation.nextMinute = next;
-      minute = next;
     }
+    let demand = refreshNationDemand(nation, minute);
+    for (const city of nation.cities) {
+      demand = assignWork(nation, city, minute, demand);
+      for (const resident of city.residents) {
+        if (resident.task) next = Math.min(next, resident.task.end);
+      }
+      for (const source of city.sources) {
+        if (source.readyAt > minute) next = Math.min(next, source.readyAt);
+      }
+    }
+    nation.nextMinute = next;
+    minute = next;
   }
+}
+
+export function advanceNations(simulation, toMinute, refresh = false, settleShops, onPopulation) {
+  if (toMinute < simulation.minute || (!refresh && toMinute === simulation.minute)) return;
+  const { nations } = simulation;
+  const firstDay = gameDay(simulation.minute);
+  const lastDay = gameDay(toMinute);
+  for (let day = firstDay + 1; day <= lastDay; day++) {
+    const midnight = firstMinuteOfDay(day);
+    for (const nation of nations) advanceNationWork(nation, midnight, false);
+    for (const nation of nations) settleNationDay(nation, day, settleShops);
+    for (const nation of nations) fillVacancies(nation, midnight);
+    onPopulation?.(nations, midnight, draw);
+    for (const nation of nations) advanceNationWork(nation, midnight);
+  }
+  for (const nation of nations) advanceNationWork(nation, toMinute);
   simulation.minute = toMinute;
 }
 

@@ -1,9 +1,9 @@
-import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=71';
+import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=72';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
 import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=70';
 import { recoveryDelay } from './recovery.js?v=69';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=70';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=72';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
 import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
@@ -14,13 +14,13 @@ import { maxMp } from './consumables.js?v=69';
 import { gameDay } from './clock.js?v=34';
 import { findSource, harvestSeconds } from './trees.js?v=53';
 
-import { createNationSimulation } from './nation-simulation.js?v=69';
-import { captureNations, restoreNations } from './nation-save.js?v=69';
+import { createNationSimulation } from './nation-simulation.js?v=72';
+import { captureNations, restoreNations } from './nation-save.js?v=72';
 
 import { acceptsItem, createShopStock } from './shop.js?v=69';
 
 import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
-import { createAdventurers, weaponClasses } from './adventurers.js?v=71';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=72';
 
 export const saveFormat = 'kingdom-adventurer';
 export const saveVersion = 21;
@@ -119,8 +119,7 @@ function captureAdventurers({ nextId, individuals }) {
 }
 
 function restoreAdventurers(data, clock) {
-  const count = Object.keys(innDoors).length * weaponClasses.length;
-  check(integer(data?.nextId, count + 1) && Array.isArray(data.individuals) && data.individuals.length === count);
+  check(integer(data?.nextId, 1) && Array.isArray(data.individuals));
   const ids = new Set();
   return { nextId: data.nextId, individuals: data.individuals.map(saved => {
     const { id, weaponClass, gold, sleepUntil, innId, destination } = saved;
@@ -144,8 +143,7 @@ function captureMerchants({ nextId, individuals }) {
 }
 
 function restoreMerchants(data, clock, adventurers) {
-  check(integer(data?.nextId, merchantCount + 1) && Array.isArray(data.individuals)
-    && data.individuals.length === merchantCount);
+  check(integer(data?.nextId, 1) && Array.isArray(data.individuals));
   const ids = new Set();
   const living = new Set(adventurers.individuals.map(actor => actor.id));
   const guards = new Set();

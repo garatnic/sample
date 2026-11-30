@@ -1,8 +1,8 @@
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=70';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=72';
 import { animalTypes, settings } from './settings.js?v=49';
 import { buildings, cave, field } from './world.js?v=55';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=69';
+import { modeFor, residentPosition } from './nation-simulation.js?v=72';
 
 import { harvestSeconds, sourceQuantity } from './trees.js?v=53';
 

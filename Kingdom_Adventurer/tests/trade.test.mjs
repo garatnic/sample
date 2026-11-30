@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay } from '../game/src/clock.js?v=34';
-import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=69';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=69';
+import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=72';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=72';
 import { settleNationDay } from '../game/src/nation-economy.js?v=69';
 import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=69';
 import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';
@@ -112,8 +112,10 @@ test('TRADE-04: 100 days with recurring three-country sales and fully settled tr
   const { nations } = state;
   const results = [];
   const settle = (owner, day, ledger) => settleShops(state, owner, day, ledger);
+  // The first houses fill probabilistically. Start the recurring trade test after the settlement grows.
+  const warmupDays = 30;
   for (let day = 1; day <= 100; day++) {
-    const boundary = firstMinuteOfDay(gameDay(0) + day + 1);
+    const boundary = firstMinuteOfDay(gameDay(0) + warmupDays + day);
     advanceNations(nations, boundary - 1, false, settle);
     const cash = state.gold;
     for (const [i, source] of nations.nations.entries()) {

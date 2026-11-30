@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=71';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=72';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
-import { hitMob } from '../game/src/combat.js?v=70';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=70';
+import { hitMob } from '../game/src/combat.js?v=72';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=72';
 import { items } from '../game/src/equipment.js?v=69';
 import { createShopStock } from '../game/src/shop.js?v=69';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=55';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=69';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=72';
 import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=70';
 
 function setup(enemies = []) {
@@ -77,10 +77,9 @@ test('ADV-02: real shop balance, weapon upgrades, overnight rest and complete de
   state.mobWorld = createMobWorld(0, { individuals: [{ id: 'field-1',
     kind: 'wolf', x: actor.x, y: actor.y, hp: 42, cooldown: 0 }] });
   advanceAdventurers(state, loot, 1400, 0.5, () => 0.99);
-  const replacement = state.adventurers.individuals[0];
-  assert.notEqual(replacement.id, actor.id);
-  assert.equal(replacement.level, 1);
-  assert.equal(replacement.innId, Object.keys(innDoors).at(-1));
+  assert.equal(state.adventurers.individuals.length, 5);
+  assert.equal(state.adventurers.nextId, 7);
+  assert.ok(!state.adventurers.individuals.includes(actor));
   assert.deepEqual(new Map(loot[0].contents), actor.inventory);
   assert.equal(loot[0].gold, actor.gold);
 });
@@ -422,5 +421,5 @@ test('ADV-15: NPC hunts and delivers materials; death refunds and no lodging fee
   assert.equal(delivery.status, 'failed');
   assert.equal(board.gold, 0);
   assert.equal(nation.treasury, before);
-  assert.notEqual(state.adventurers.individuals[0].id, actor.id);
+  assert.ok(!state.adventurers.individuals.includes(actor));
 });
