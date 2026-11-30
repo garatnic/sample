@@ -51,6 +51,6 @@
 
 - [回復魔法・冒険者の生存判断・国家間ギルド依頼](ADVENTURER_DELIVERY_SPECIFICATION.md)：2026-11-29追加検討、ADVPLAN-001〜004（工程1〜3実装済み）。
 
-- [開発専用セーブ補完](DEV_SAVE_COMPLETION_SPECIFICATION.md)：DEV-111実装済み。DEV-094時点で形式16〜20から21に補完。
+- [開発専用セーブ補完](DEV_SAVE_COMPLETION_SPECIFICATION.md)：DEV-111実装済み。現行の対応範囲は同仕様を参照。
 
 - [固定ダンジョン仕様](DUNGEON_SPECIFICATION.md)・[作成ルール](DUNGEON_CREATION_RULES.md)・[制作一覧](DUNGEON_CATALOG.md)：2026-11-30追加決定。DEV-060で20個を実装。

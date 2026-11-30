@@ -296,3 +296,5 @@
 
 - [x] DEV-116 ギルド依頼の期限確認を一元化。関連 CUR-QUEST-001〜003、CUR-ADV-001、CUR-INN-002、CUR-SYS-004。期限直前・到達時、NPC報告との順序、宿泊の時間送り、復元後の期限と報酬の一度限りの返還を確認し、通常時の掲示走査を削減する。
   - ver.74・形式22。[実装コミット](https://github.com/garatnic/sample/commit/ea69afe6b2b90e7c729c53a83e12dc5e234632ab)。[変更履歴](CHANGELOG.md#2026-11-30--ギルド依頼の期限確認ver74--dev-116)に検証結果を記録。
+- [x] DEV-117 開発専用セーブ補完の経路復旧（CUR-SYS-004、CUR-QUEST-001、SYSTEM-011）。ver.73差分監査の指摘を調査し、安全な旧形式の復元、非対応・不正データの拒否、保存枠保護、形式更新時の再発防止を確認する。
+  - ver.75・形式22。[実装コミット](https://github.com/garatnic/sample/commit/0ad9009f56f79b4197d346dd6a4e67ca4cb0bbf9)。対象条件を満たす形式16〜21を補完。原因・検証・手順改訂は[変更履歴](CHANGELOG.md)を参照。
