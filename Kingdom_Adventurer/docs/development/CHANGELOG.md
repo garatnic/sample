@@ -1,5 +1,16 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-11-30 — コード監査の依頼文を整備
+
+- 資料コミット [`812398e6725830288612afc87ffcdf28bf501a32`](https://github.com/garatnic/sample/commit/812398e6725830288612afc87ffcdf28bf501a32)。監査推奨時に提示する依頼文へ、完了後の監査報告書・台帳・変更履歴のコミットと main への反映を明記。
+- 開発手順のみの変更。現行仕様・実装対応表、TODO・開発状況・ロードマップ・未決事項は更新不要。ゲームの自動テストは省略。
+
+## 2026-11-30 — ver.73 差分コード監査
+
+- 監査資料コミット [`f3f1105dda8dd6b6228afd3fd971db582b03ad85`](https://github.com/garatnic/sample/commit/f3f1105dda8dd6b6228afd3fd971db582b03ad85)。ver.62からver.73までの実行コードとテストの差分を確認。対象実装は `aff546d1bf4b58fbdf587e74fba84559739bb9ce`。関連 CUR-SYS-004、CUR-WORLD-006、CUR-QUEST-001/003、CUR-ADV-001、CUR-MER-001、CUR-GUARD-001、CUR-NATION-007。
+- 全自動テスト60件合格。構文検査合格、指定したESLintルールの指摘0件。旧セーブ補完の到達不能処理、依頼期限確認の重複、経路探索と遠景MOBの計測候補を[監査報告](SOURCE_CODE_DELTA_AUDIT_VER73.md)に記録。ブラウザ回帰、端末実機、負荷比較は未確認。
+- ゲーム実装・表示版・セーブ形式の変更なし。差分監査基準をver.73とし、次回推奨は差分ver.83・全体ver.112。
+
 ## 2026-11-30 — 固定ダンジョンの集団戦とランドマーク（DEV-115・設計）
 
 - 設計コミット [`c3ac1521f5f57314198211acd5209a65ae58b6a4`](https://github.com/garatnic/sample/commit/c3ac1521f5f57314198211acd5209a65ae58b6a4)。関連 CUR-WORLD-006、CUR-COMBAT-001/003/006、EXPLORE-002/003/011。前回案の雑魚107体を552体へ増やし、ボスは20体。全40階層に集団戦1区画（所属雑魚3〜8体）を定義。壁面・壁内の景観16個（占有87マス）を既存地形に重ねた。比較、座標、例外、未実装能力は[設計一覧](../specifications/dungeon-encounters/README.md)と個別資料に記録。
