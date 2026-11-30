@@ -1,9 +1,13 @@
+import { createEncounters } from './combat.js?v=74';
 import { createMerchants } from './merchants.js?v=74';
 import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=74';
-import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=74';
-import { guildDoors } from './world.js?v=73';
+import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=75';
+import { field, guildDoors } from './world.js?v=73';
 
-const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants], [19, expandGuildBoards], [20, addGuardSlots]]);
+const steps = new Map([
+  [16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants],
+  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons],
+]);
 
 function addDeliverySlots(data) {
   if (!Array.isArray(data.guilds)) throw new SyntaxError('Invalid guilds');
@@ -90,6 +94,27 @@ function expandGuildBoards(data) {
     }
     board.quests = fillGuildBoard(id, board.day, board.quests);
   }
+}
+
+function addFixedDungeons(data) {
+  const caveId = 'cave-spider';
+  const caveSpawns = ['cave-west', 'cave-east', 'cave-north'];
+  // The removed cave has no replacement for a saved position, loot, or encounter state.
+  if (data.area === caveId) throw new UnsupportedSaveVersion();
+  if (!Array.isArray(data.areas) || data.areas.length !== 2) throw new SyntaxError('Invalid legacy areas');
+  const [savedField, cave] = data.areas;
+  if (data.area !== field.id || savedField?.id !== field.id || cave?.id !== caveId
+    || !Array.isArray(cave.lootDrops) || !Array.isArray(cave.encounters)
+    || cave.encounters.length !== caveSpawns.length
+    || caveSpawns.some((id, index) => cave.encounters[index]?.id !== id)) {
+    throw new SyntaxError('Invalid legacy areas');
+  }
+  if (cave.lootDrops.length || cave.encounters.some(({ enemy, generation, remaining }) =>
+    enemy !== null || generation !== 0 || remaining !== 0)) {
+    throw new UnsupportedSaveVersion();
+  }
+  data.areas = [savedField, ...areas.slice(1).map(area =>
+    captureArea(area, { encounters: createEncounters(area.spawns), lootDrops: [] }))];
 }
 
 export function completeDevSave(data) {

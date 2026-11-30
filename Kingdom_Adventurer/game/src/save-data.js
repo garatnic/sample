@@ -43,21 +43,24 @@ export function makeSave(state, areaStates, clock) {
     mobs: { minute: world.minute, tick: world.tick, nextId: world.nextId,
       individuals: [...world.mobs.values()].map(({ id, kind, x, y, hp, cooldown, flash, flee, hunted, angle, turnIn, playerClaim = false }) =>
         ({ id, kind, x, y, hp, cooldown, flash, flee, hunted, angle, turnIn, playerClaim })) },
-    areas: areas.map(area => {
-      const { encounters, lootDrops, unlockedDay, chestOpened } = areaStates.get(area);
-      return { id: area.id, lootDrops,
-        ...(area.returnDoor ? { unlockedDay: unlockedDay ?? null } : {}),
-        ...(area.chest ? { chestOpened: chestOpened ?? false } : {}),
-        encounters: encounters.map(({ home, enemy, generation, defeatedDay }) => ({
-        id: home.id, generation, defeatedDay,
-        enemy: enemy && { x: enemy.x, y: enemy.y, hp: enemy.hp, cooldown: enemy.cooldown, flee: enemy.flee ?? 0, hunted: enemy.hunted ?? false },
-      })) };
-    }),
+    areas: areas.map(area => captureArea(area, areaStates.get(area))),
     guilds: [...state.guilds], shopGold: state.shopGold,
     shopStock: Object.fromEntries(Object.entries(state.shopStock ?? createShopStock())
       .map(([id, stock]) => [id, [...stock]])),
     harvest: harvest ? { id: harvest.source.id, elapsed: harvest.elapsed } : null,
   });
+}
+
+export function captureArea(area, { encounters, lootDrops, unlockedDay, chestOpened }) {
+  return {
+    id: area.id, lootDrops,
+    ...(area.returnDoor ? { unlockedDay: unlockedDay ?? null } : {}),
+    ...(area.chest ? { chestOpened: chestOpened ?? false } : {}),
+    encounters: encounters.map(({ home, enemy, generation, defeatedDay }) => ({
+      id: home.id, generation, defeatedDay,
+      enemy: enemy && { x: enemy.x, y: enemy.y, hp: enemy.hp, cooldown: enemy.cooldown, flee: enemy.flee ?? 0, hunted: enemy.hunted ?? false },
+    })),
+  };
 }
 
 function check(condition) {

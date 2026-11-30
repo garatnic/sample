@@ -21,8 +21,8 @@ import { collectLoot } from './loot.js?v=69';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=69';
-import { areas, makeSave, restoreSave } from './save-data.js?v=74';
-import { setupSaveMenu } from './save-menu.js?v=74';
+import { areas, makeSave, restoreSave } from './save-data.js?v=75';
+import { setupSaveMenu } from './save-menu.js?v=75';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=72';
 import { advanceMobWorld, createMobWorld } from './mob-world.js?v=74';

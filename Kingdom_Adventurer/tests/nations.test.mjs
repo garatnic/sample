@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=74';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=75';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=69';
 import { createEncounters } from '../game/src/combat.js?v=74';
 import { createSkills } from '../game/src/skills.js?v=49';

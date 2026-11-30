@@ -7,8 +7,8 @@ import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
 import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=74';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=74';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=74';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=75';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=75';
 import { field, shopDoors, start } from '../game/src/world.js?v=73';
 import { items } from '../game/src/equipment.js?v=69';
 
@@ -100,7 +100,25 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.throws(() => restoreSave(shipment), /Invalid save data/);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
-  assert.throws(() => completeDevSave({ ...data, version: 21 }), UnsupportedSaveVersion);
+  const legacy = {
+    ...structuredClone(data), version: 21,
+    areas: [structuredClone(data.areas[0]), {
+      id: 'cave-spider', lootDrops: [],
+      encounters: ['cave-west', 'cave-east', 'cave-north'].map(id =>
+        ({ id, generation: 0, remaining: 0, enemy: null })),
+    }],
+  };
+  const original = structuredClone(legacy);
+  assert.deepEqual(completeDevSave(legacy), data);
+  assert.deepEqual(restoreSave(completeDevSave(legacy)).player.skills, player.skills);
+  assert.deepEqual(legacy, original);
+  assert.throws(() => completeDevSave({ ...legacy, area: 'cave-spider' }), UnsupportedSaveVersion);
+  legacy.areas[1].encounters[0].generation = 1;
+  assert.throws(() => completeDevSave(legacy), UnsupportedSaveVersion);
+  assert.throws(() => completeDevSave({ ...original, areas: [] }), SyntaxError);
+  for (const version of [15, 23]) {
+    assert.throws(() => completeDevSave({ ...original, version }), UnsupportedSaveVersion);
+  }
   const contract = structuredClone(data);
   const [first, second] = contract.merchants.individuals;
   first.guard = { id: contract.adventurers.individuals[0].id, hiredAt: 0, joined: true };
