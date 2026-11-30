@@ -6,7 +6,8 @@ import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
 import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=70';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=70';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=71';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=71';
 import { cave, field, shopDoors, start } from '../game/src/world.js?v=55';
 import { items } from '../game/src/equipment.js?v=69';
 
@@ -87,7 +88,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 20);
+  assert.equal(data.version, 21);
   const shipment = structuredClone(data);
   const merchant = shipment.merchants.individuals[0];
   merchant.gold = 0;
@@ -97,13 +98,35 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.throws(() => restoreSave(shipment), /Invalid save data/);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
+  const legacy = structuredClone(data);
+  legacy.version = 20;
+  for (const actor of legacy.merchants.individuals) {
+    delete actor.guard;
+    delete actor.refugeId;
+    delete actor.cargoPrice;
+  }
+  assert.deepEqual(completeDevSave(legacy), data);
+  const contract = structuredClone(data);
+  const [first, second] = contract.merchants.individuals;
+  first.guard = { id: contract.adventurers.individuals[0].id, hiredAt: 0, joined: true };
+  assert.throws(() => restoreSave(contract), /Invalid save data/);
+  for (const merchant of [first, second]) {
+    merchant.inventory = [['elm-apple-box', 10]];
+    merchant.cargoPrice = 10;
+  }
+  assert.deepEqual(restoreSave(contract).merchants.individuals[0].guard, first.guard);
+  second.guard = { ...first.guard, joined: false };
+  assert.throws(() => restoreSave(contract), /Invalid save data/);
+  second.guard = null;
+  first.guard.id = 999;
+  assert.throws(() => restoreSave(contract), /Invalid save data/);
   const invalidCooldown = structuredClone(data);
   invalidCooldown.adventurers.individuals[0].recoveryCooldown = 3;
   assert.throws(() => restoreSave(invalidCooldown), /Invalid save data/);
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 19 }, (_, index) => index + 1), 21]) {
+  for (const version of [...Array.from({ length: 20 }, (_, index) => index + 1), 22]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest', 'merchants']) {

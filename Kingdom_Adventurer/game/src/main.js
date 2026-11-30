@@ -1,4 +1,4 @@
-import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=70';
+import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=71';
 import { advanceRecovery, castRecovery } from './recovery.js?v=69';
 import { discoverLocation, setupWorldMap } from './world-map.js?v=70';
 import { createSkills } from './skills.js?v=63';
@@ -19,8 +19,8 @@ import { collectLoot } from './loot.js?v=69';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=69';
-import { areas, makeSave, restoreSave } from './save-data.js?v=70';
-import { setupSaveMenu } from './save-menu.js?v=70';
+import { areas, makeSave, restoreSave } from './save-data.js?v=71';
+import { setupSaveMenu } from './save-menu.js?v=71';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=69';
 import { advanceMobWorld, createMobWorld } from './mob-world.js?v=70';
@@ -29,7 +29,7 @@ import { setupNationMenu } from './nation-menu.js?v=69';
 
 import { createShopStock, settleShops, startingShopGold } from './shop.js?v=69';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=70';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=71';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [

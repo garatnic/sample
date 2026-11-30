@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=70';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=71';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
 import { hitMob } from '../game/src/combat.js?v=70';
 import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=70';

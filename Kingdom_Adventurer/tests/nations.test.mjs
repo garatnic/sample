@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { updateTrees } from '../game/src/trees.js?v=53';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=70';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=71';
 import { buyItem, createShopStock, sellItem, settleShops, startingShopGold } from '../game/src/shop.js?v=69';
 import { createEncounters } from '../game/src/combat.js?v=70';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { createAdventurers } from '../game/src/adventurers.js?v=70';
+import { createAdventurers } from '../game/src/adventurers.js?v=71';
 import { acceptQuest, deliverySlot, questDuration, refreshGuild, reportQuest } from '../game/src/quests.js?v=70';
 import { settings } from '../game/src/settings.js?v=49';
 import { nationSettings as config } from '../game/src/nation-settings.js?v=53';

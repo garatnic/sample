@@ -9,7 +9,12 @@ import { advanceRecovery } from './recovery.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=69';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
+import { getAdventurerActivity, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
 import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=69';
+
+export const guardReward = 50;
+const recruitmentRange = 520;
+const guardSpacing = 48;
 
 const perTown = 2;
 export const cargoLimit = 50;
@@ -29,7 +34,7 @@ function spawn(id, town) {
   return {
     id, ...town.post.door, gold: startingGold, inventory: new Map(),
     hp: maxHealth(1), level: 1, mp: maxMp, recoveryCooldown: 0,
-    postId: town.post.id, waitDay: null, innId: null, sleepUntil: null,
+    postId: town.post.id, waitDay: null, innId: null, sleepUntil: null, guard: null, refugeId: null, cargoPrice: null,
   };
 }
 
@@ -63,7 +68,7 @@ function buyPlan(actor, source, markets, blockers) {
       const profit = quantity * (resale - price);
       if (profit <= (best?.profit ?? 0)) continue;
       if (!visitRoute(source.post.door, [market.post], blockers, null)) continue;
-      best = { id, quantity, profit, post: market.post };
+      best = { id, quantity, profit, price, resale, post: market.post };
     }
   }
   return best;
@@ -91,7 +96,31 @@ function transact(state, actor, post, plan) {
   actor.gold = customer.gold;
 }
 
-function trade(state, actor, markets, day, blockers, previousRoute) {
+function hireGuard(state, actor, minute, blockers) {
+  const reserved = new Set(state.merchants.individuals.map(merchant => merchant.guard?.id));
+  let nearest = recruitmentRange;
+  let guard;
+  for (const candidate of state.adventurers?.individuals ?? []) {
+    const gap = distance(actor, candidate);
+    if (gap > nearest || (guard && gap === nearest) || reserved.has(candidate.id)
+      || candidate.sleepUntil !== null || getAdventurerActivity(candidate)
+      || !visitRoute(candidate, [{ door: actor }], blockers, null)) continue;
+    nearest = gap;
+    guard = candidate;
+  }
+  if (!guard) return false;
+  actor.gold -= guardReward;
+  actor.guard = { id: guard.id, hiredAt: minute, joined: false };
+  return true;
+}
+
+function settleGuard(actor, guard = null) {
+  if (!actor.guard) return;
+  (guard ?? actor).gold += guardReward;
+  actor.guard = null;
+}
+
+function trade(state, actor, markets, day, minute, blockers, previousRoute) {
   const market = markets.find(({ post }) => post.id === actor.postId);
   const atPost = distance(actor, market.post.door) <= arrival;
   if (!atPost) {
@@ -103,23 +132,35 @@ function trade(state, actor, markets, day, blockers, previousRoute) {
   if (actor.inventory.size) {
     transact(state, actor, market.post);
     if (actor.inventory.size) {
+      const cost = actor.cargoPrice === null ? Infinity
+        : [...actor.inventory.values()].reduce((sum, count) => sum + count * actor.cargoPrice, 0);
       const choices = markets.filter(candidate => candidate !== market)
         .map(candidate => ({ post: candidate.post, value: saleValue(actor, candidate) }))
         .filter(candidate => candidate.value > 0).sort((a, b) => b.value - a.value);
-      for (const { post } of choices) {
+      for (const { post, value } of choices) {
         const route = visitRoute(actor, [post], blockers, null);
         if (!route) continue;
         actor.postId = post.id;
-        routes.set(actor, route);
+        if (value - cost <= guardReward || actor.gold < guardReward || !hireGuard(state, actor, minute, blockers)) {
+          routes.set(actor, route);
+        }
         return;
       }
     } else {
+      actor.cargoPrice = null;
       return;
     }
   } else {
     const plan = buyPlan(actor, market, markets, blockers);
     if (plan) {
+      const { price, resale } = plan;
+      const guardedQuantity = Math.min(plan.quantity, Math.floor((actor.gold - guardReward) / price));
+      const guardedProfit = guardedQuantity * (resale - price);
+      if (guardedProfit > guardReward && hireGuard(state, actor, minute, blockers)) {
+        plan.quantity = guardedQuantity;
+      }
       transact(state, actor, market.post, plan);
+      actor.cargoPrice = price;
       actor.postId = plan.post.id;
       return;
     }
@@ -152,6 +193,16 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
   for (const [index, actor] of group.individuals.entries()) {
     const previousRoute = routes.get(actor);
     routes.delete(actor);
+    merchantThreats.delete(actor);
+    const contract = actor.guard;
+    let guard = contract && state.adventurers.individuals.find(candidate => candidate.id === contract.id);
+    if (contract && !guard) {
+      settleGuard(actor);
+      actor.refugeId = visitRoute(actor, inns, blockers, null)?.inn.id ?? null;
+    } else if (contract && minute >= contract.hiredAt + guardDuration) {
+      settleGuard(actor);
+      guard = null;
+    }
     if (actor.sleepUntil !== null) {
       if (minute < actor.sleepUntil) continue;
       actor.sleepUntil = null;
@@ -177,23 +228,52 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
         if (!actor.hp) break;
       }
     }
+    if (threat) merchantThreats.set(actor, threat);
     if (!actor.hp) {
+      settleGuard(actor);
       loot.push({ x, y, gold: actor.gold, materials: [], contents: [...actor.inventory] });
       group.individuals[index] = spawn(group.nextId++, towns[Math.floor(random() * towns.length)]);
-    } else if (threat) {
+      continue;
+    }
+    if (guard && !contract.joined) {
+      if (minute >= contract.hiredAt + rendezvousDuration) {
+        settleGuard(actor);
+        guard = null;
+      } else if (!threat && !getAdventurerActivity(guard) && distance(actor, guard) <= arrival) {
+        contract.joined = true;
+      }
+    }
+    const destination = guard && markets.find(({ post }) => post.id === actor.postId).post;
+    if (guard && contract.joined && distance(actor, destination.door) <= arrival) {
+      settleGuard(actor, guard);
+      guard = null;
+    }
+    const guardActivity = guard && getAdventurerActivity(guard);
+    if (threat) {
       flee(actor, threat, blockers, random);
-    } else if (actor.hp <= maxHealth(actor.level) * 0.55) {
-      const route = visitRoute(actor, inns, blockers, previousRoute);
+    } else if (guard && guard.sleepUntil !== null) {
+      // Wait here after fleeing. Returning to the inn can lead the same enemies back to the guard.
+      continue;
+    } else if (guardActivity === 'retreat') {
+      if (distance(actor, guard) > arrival) {
+        const route = visitRoute(actor, [{ door: guard }], blockers, null);
+        if (route) routes.set(actor, route);
+      }
+    } else if (actor.refugeId || actor.hp <= maxHealth(actor.level) * 0.55) {
+      const destinations = actor.refugeId ? inns.filter(inn => inn.id === actor.refugeId) : inns;
+      const route = visitRoute(actor, destinations, blockers, previousRoute);
       if (!route) continue;
       if (distance(actor, route.inn.door) > arrival) routes.set(actor, route);
-      else if (actor.gold >= settings.inn.price) {
+      else {
+        actor.refugeId = null;
+        if (actor.hp > maxHealth(actor.level) * 0.55 || actor.gold < settings.inn.price) continue;
         actor.gold -= settings.inn.price;
         actor.innId = route.inn.id;
         actor.sleepUntil = nextMorningMinute(minute);
         Object.assign(actor, route.inn.door);
       }
-    } else {
-      trade(state, actor, markets, day, blockers, previousRoute);
+    } else if (!guard || (contract.joined && !guardActivity && distance(actor, guard) <= guardSpacing)) {
+      trade(state, actor, markets, day, minute, blockers, previousRoute);
     }
   }
 }

@@ -1,4 +1,4 @@
-import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=70';
+import { cargoLimit, createMerchants, merchantCount, merchantPosts } from './merchants.js?v=71';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
 import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=70';
@@ -19,10 +19,11 @@ import { captureNations, restoreNations } from './nation-save.js?v=69';
 
 import { acceptsItem, createShopStock } from './shop.js?v=69';
 
-import { createAdventurers, weaponClasses } from './adventurers.js?v=70';
+import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=71';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 20;
+export const saveVersion = 21;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, cave];
 
@@ -137,18 +138,20 @@ function restoreAdventurers(data, clock) {
 }
 
 function captureMerchants({ nextId, individuals }) {
-  return { nextId, individuals: individuals.map(({ inventory, ...actor }) => ({
-    ...actor, inventory: [...inventory],
+  return { nextId, individuals: individuals.map(({ inventory, guard, ...actor }) => ({
+    ...actor, guard: guard && { ...guard }, inventory: [...inventory],
   })) };
 }
 
-function restoreMerchants(data, clock) {
+function restoreMerchants(data, clock, adventurers) {
   check(integer(data?.nextId, merchantCount + 1) && Array.isArray(data.individuals)
     && data.individuals.length === merchantCount);
   const ids = new Set();
+  const living = new Set(adventurers.individuals.map(actor => actor.id));
+  const guards = new Set();
   return { nextId: data.nextId, individuals: data.individuals.map(saved => {
     check(position(saved, field));
-    const { id, x, y, gold, hp, mp, postId, waitDay, innId, sleepUntil } = saved;
+    const { id, x, y, gold, hp, mp, postId, waitDay, innId, sleepUntil, guard, refugeId, cargoPrice } = saved;
     check(integer(id, 1, data.nextId - 1) && !ids.has(id) && integer(gold)
       && number(hp, Number.MIN_VALUE, maxHealth(1)) && number(mp, 0, maxMp)
       && merchantPosts.has(postId) && (waitDay === null || integer(waitDay, gameDay(0), gameDay(clock))));
@@ -158,8 +161,17 @@ function restoreMerchants(data, clock) {
     const inventory = entries(saved.inventory);
     for (const [itemId, count] of inventory) check(tradeGoods.has(itemId) && integer(count, 1, cargoLimit));
     check(stockQuantity(inventory) <= cargoLimit);
+    check(refugeId === null || (Object.hasOwn(innDoors, refugeId) && guard === null));
+    check(cargoPrice === null || (integer(cargoPrice, 1) && inventory.size === 1));
+    if (guard !== null) {
+      check(inventory.size === 1 && cargoPrice !== null
+        && record(guard) && living.has(guard.id) && !guards.has(guard.id)
+        && typeof guard.joined === 'boolean' && number(guard.hiredAt, 0, clock)
+        && clock - guard.hiredAt < (guard.joined ? guardDuration : rendezvousDuration) + 1);
+      guards.add(guard.id);
+    }
     ids.add(id);
-    return { id, x, y, gold, hp, mp, level: 1, recoveryCooldown: 0, postId, waitDay, innId, sleepUntil, inventory };
+    return { id, x, y, gold, hp, mp, level: 1, recoveryCooldown: 0, postId, waitDay, innId, sleepUntil, inventory, guard: guard && { id: guard.id, hiredAt: guard.hiredAt, joined: guard.joined }, refugeId, cargoPrice };
   }) };
 }
 
@@ -284,7 +296,7 @@ export function restoreSave(data) {
   const player = restorePlayer(data.player, area);
   const areaStates = new Map(areas.map((entry, index) => [entry, restoreArea(data.areas[index], entry)]));
   const adventurers = restoreAdventurers(data.adventurers, data.clock);
-  const merchants = restoreMerchants(data.merchants, data.clock);
+  const merchants = restoreMerchants(data.merchants, data.clock, adventurers);
   const guilds = restoreGuilds(data.guilds, data.clock, adventurers);
   const shopGold = Object.fromEntries(Object.keys(shopDoors).map(id => {
     check(integer(data.shopGold[id]));

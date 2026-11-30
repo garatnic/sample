@@ -1,9 +1,9 @@
-import { createMerchants } from './merchants.js?v=70';
+import { createMerchants } from './merchants.js?v=71';
 import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=70';
-import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=70';
+import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=71';
 import { guildDoors } from './world.js?v=55';
 
-const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants], [19, expandGuildBoards]]);
+const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants], [19, expandGuildBoards], [20, addGuardSlots]]);
 
 function addDeliverySlots(data) {
   if (!Array.isArray(data.guilds)) throw new SyntaxError('Invalid guilds');
@@ -54,10 +54,28 @@ function addQuestOwnership(data) {
   }
 }
 
+function addGuardSlots(data) {
+  if (!Array.isArray(data.merchants?.individuals)) throw new SyntaxError('Invalid merchants');
+  for (const actor of data.merchants.individuals) {
+    if (!actor || Object.hasOwn(actor, 'guard') || Object.hasOwn(actor, 'refugeId') || Object.hasOwn(actor, 'cargoPrice')) {
+      throw new SyntaxError('Invalid legacy merchant');
+    }
+    actor.guard = null;
+    actor.refugeId = null;
+    actor.cargoPrice = null;
+  }
+}
+
 function addMerchants(data) {
   if (Object.hasOwn(data, 'merchants')) throw new SyntaxError('Invalid legacy merchants');
   const { nextId, individuals } = createMerchants();
-  data.merchants = { nextId, individuals: individuals.map(actor => ({ ...actor, inventory: [] })) };
+  data.merchants = { nextId, individuals: individuals.map(actor => {
+    const legacy = { ...actor, inventory: [] };
+    delete legacy.guard;
+    delete legacy.refugeId;
+    delete legacy.cargoPrice;
+    return legacy;
+  }) };
 }
 
 function expandGuildBoards(data) {

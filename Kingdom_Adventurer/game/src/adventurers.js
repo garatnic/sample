@@ -16,9 +16,12 @@ import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, qu
 import { dropLoot, takeDrop } from './loot.js?v=69';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=69';
 
+import { adventurerActivities, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
+
 const range = 520;
 const retreatHealthRatio = 0.55;
 const travel = new WeakMap();
+const escortTargets = new WeakMap();
 const unsuccessfulGuildVisits = new WeakMap();
 export const weaponClasses = ['one-handed', 'two-handed'];
 const starters = ['iron-dagger', 'iron-hammer'];
@@ -111,14 +114,23 @@ function nearbyThreats(world, actor) {
   return [...mobsIn(world, actor.x - range, actor.y - range, actor.x + range, actor.y + range)];
 }
 
-function fight(actor, enemy, world, loot, quest) {
+function fight(actor, enemy, world, loot, quest, escort = false) {
+  adventurerActivities.set(actor, 'combat');
   const gap = distance(actor, enemy);
   if (gap <= items.get(actor.weaponId).range && actor.cooldown === 0) {
     hitMob(actor, enemy);
     if (enemy.hp <= 0) {
       if (quest) recordQuestDefeat(quest, enemy.kind);
       removeMob(world, enemy);
+      const previousCount = loot.length;
       dropLoot({ lootDrops: loot }, enemy, mobTypes[enemy.kind]);
+      if (escort && loot.length > previousCount) {
+        const drop = loot.at(-1);
+        if (!drop.playerClaim) {
+          actor.gold += takeDrop(actor.inventory, loot.pop());
+          for (const id of actor.inventory.keys()) if (upgrade(actor, id)) equipItem(actor, id);
+        }
+      }
     }
   } else {
     travel.set(actor, { target: enemy, mob: true });
@@ -203,6 +215,10 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
   let blockers;
   for (const [index, actor] of group.individuals.entries()) {
     const assignment = assignments.get(actor.id);
+    const merchant = state.merchants?.individuals.find(({ guard }) => guard?.id === actor.id
+      && minute < guard.hiredAt + (guard.joined ? guardDuration : rendezvousDuration));
+    const previousTarget = escortTargets.get(actor);
+    adventurerActivities.delete(actor);
     const previousRoute = travel.get(actor)?.route;
     travel.delete(actor);
     if (actor.sleepUntil !== null) {
@@ -221,6 +237,7 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       const type = mobTypes[enemy.kind];
       actor.hp = Math.max(0, actor.hp - physicalDamage(type.damage, defenseRating(actor), settings.difficulty.enemyDamageMultiplier));
       enemy.cooldown = type.attackDelay;
+      adventurerActivities.set(actor, 'combat');
       if (!actor.hp) break;
     }
     if (!actor.hp) {
@@ -237,6 +254,8 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
     const retreat = healthRatio <= retreatHealthRatio || nearbyEnemies.length >= 3
       || (healthRatio <= 0.8 && actor.mp <= maxMp * 0.2);
     if (retreat) {
+      adventurerActivities.set(actor, 'retreat');
+      escortTargets.delete(actor);
       blockers ??= state.nations ? settlementBuildings(state.nations) : [];
       const route = visitRoute(actor, inns, blockers, previousRoute);
       if (route) {
@@ -252,6 +271,27 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
       }
       continue;
     }
+    if (merchant) {
+      const threat = merchantThreats.get(merchant);
+      const alive = enemy => enemy && world.mobs.get(enemy.id) === enemy;
+      const target = merchant.guard.joined
+        ? (alive(threat) ? threat : alive(previousTarget) && distance(actor, previousTarget) < range
+          ? previousTarget : nearest(actor, nearbyEnemies, 80))
+        : nearest(actor, nearbyEnemies, 80);
+      if (target) {
+        escortTargets.set(actor, target);
+        fight(actor, target, world, loot, assignment?.quest, true);
+      } else {
+        escortTargets.delete(actor);
+        if (distance(actor, merchant) > (merchant.guard.joined ? 20 : 8)) {
+          blockers ??= settlementBuildings(state.nations);
+          const route = visitRoute(actor, [{ door: merchant }], blockers, null);
+          if (route) travel.set(actor, { route });
+        }
+      }
+      continue;
+    }
+    escortTargets.delete(actor);
     const town = towns.find(site => site.inn.door === nearest(actor, innEntrances));
     if (assignment || (state.guilds && state.nations && !nearbyEnemies.length && distance(actor, town.guild.door) < range)) {
       blockers ??= settlementBuildings(state.nations);
