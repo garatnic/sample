@@ -1,10 +1,10 @@
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
-import { field } from './world.js?v=55';
+import { field } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
 import { settlementBuildings } from './nation-simulation.js?v=72';
 import { shopPrice, buyItem, sellItem } from './shop.js?v=69';
-import { mobsIn } from './mob-world.js?v=72';
-import { physicalDamage } from './combat.js?v=72';
+import { mobsIn } from './mob-world.js?v=73';
+import { physicalDamage } from './combat.js?v=73';
 import { advanceRecovery } from './recovery.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=69';

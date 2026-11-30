@@ -1,14 +1,15 @@
+import { dungeons } from '../game/src/dungeons.js?v=73';
 import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=69';
-import { createMobWorld } from '../game/src/mob-world.js?v=72';
+import { createMobWorld } from '../game/src/mob-world.js?v=73';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=49';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
-import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=72';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=72';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=72';
-import { cave, field, shopDoors, start } from '../game/src/world.js?v=55';
+import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=73';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=73';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=73';
+import { field, shopDoors, start } from '../game/src/world.js?v=73';
 import { items } from '../game/src/equipment.js?v=69';
 
 const id = 'one-handed';
@@ -54,9 +55,10 @@ test('SKILL-02: base weapon XP, matching damage calculation and level carryover'
 test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewards', () => {
   const p = character();
   Object.assign(p, { x: 350, y: 450, weaponId: 'iron-dagger' });
-  const encounters = createEncounters(cave.spawns);
+  const floor = dungeons[1].floors[0];
+  const encounters = createEncounters(floor.spawns.slice(0, 1));
   const quest = { status: 'active', assignee: null, targets: { rat: 2 }, progress: {} };
-  const state = { area: cave, player: p, encounters, lootDrops: [], guilds: new Map([['guild', { quests: [quest] }]]) };
+  const state = { area: floor, player: p, encounters, lootDrops: [], guilds: new Map([['guild', { quests: [quest] }]]) };
   updateCombat(state, 0);
   assert.equal(p.skills.get(id).experience, 0);
   const enemy = encounters[0].enemy;
@@ -88,7 +90,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 21);
+  assert.equal(data.version, 22);
   const shipment = structuredClone(data);
   const merchant = shipment.merchants.individuals[0];
   merchant.gold = 0;
@@ -98,14 +100,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.throws(() => restoreSave(shipment), /Invalid save data/);
   assert.deepEqual(restored.player.skills, player.skills);
   assert.equal(restored.player.recoveryCooldown, 1.25);
-  const legacy = structuredClone(data);
-  legacy.version = 20;
-  for (const actor of legacy.merchants.individuals) {
-    delete actor.guard;
-    delete actor.refugeId;
-    delete actor.cargoPrice;
-  }
-  assert.deepEqual(completeDevSave(legacy), data);
+  assert.throws(() => completeDevSave({ ...data, version: 21 }), UnsupportedSaveVersion);
   const contract = structuredClone(data);
   const [first, second] = contract.merchants.individuals;
   first.guard = { id: contract.adventurers.individuals[0].id, hiredAt: 0, joined: true };
@@ -136,7 +131,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 20 }, (_, index) => index + 1), 22]) {
+  for (const version of [...Array.from({ length: 21 }, (_, index) => index + 1), 23]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest', 'merchants']) {
@@ -205,9 +200,10 @@ test('SKILL-07: the iron hammer grants two-handed XP and raises character XP on 
   player.weaponId = 'iron-hammer';
   const skill = player.skills.get(twoHanded);
   skill.experience = skillDefinitions.get(twoHanded).requiredXp(skill.value) - 80;
-  const encounters = createEncounters(cave.spawns);
+  const floor = dungeons[1].floors[0];
+  const encounters = createEncounters(floor.spawns.slice(0, 1));
   Object.assign(player, { x: 350, y: 450 });
-  const state = { area: cave, player, encounters, lootDrops: [], guilds: new Map() };
+  const state = { area: floor, player, encounters, lootDrops: [], guilds: new Map() };
   updateCombat(state, 0);
   assert.equal(skill.value, 15);
   const enemy = encounters[0].enemy;

@@ -7,10 +7,10 @@ import { maxMp } from './consumables.js?v=69';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=69';
-import { field } from './world.js?v=55';
+import { field } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=72';
-import { hitMob, physicalDamage } from './combat.js?v=72';
+import { mobsIn, removeMob } from './mob-world.js?v=73';
+import { hitMob, physicalDamage } from './combat.js?v=73';
 import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
   recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=70';
 import { dropLoot, takeDrop } from './loot.js?v=69';

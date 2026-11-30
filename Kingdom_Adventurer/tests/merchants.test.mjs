@@ -4,10 +4,10 @@ import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/me
 import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=72';
 import { createShopStock } from '../game/src/shop.js?v=69';
 import { acceptQuest, refreshGuild, deliverySlot } from '../game/src/quests.js?v=70';
-import { createMobWorld } from '../game/src/mob-world.js?v=72';
+import { createMobWorld } from '../game/src/mob-world.js?v=73';
 import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=72';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { guildDoors, innDoors, shopDoors, tradeDoors } from '../game/src/world.js?v=55';
+import { guildDoors, innDoors, shopDoors, tradeDoors } from '../game/src/world.js?v=73';
 
 const createState = () => ({
   nations: createNationSimulation(), merchants: createMerchants(), mobWorld: createMobWorld(0),

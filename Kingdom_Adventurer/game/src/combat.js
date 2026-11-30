@@ -1,7 +1,8 @@
+import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=73';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=63';
-import { field } from './world.js?v=55';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=72';
+import { field } from './world.js?v=73';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=73';
 import { attackInterval, defenseRating, items } from './equipment.js?v=69';
 import { recordDefeat } from './quests.js?v=70';
 import { dropLoot } from './loot.js?v=69';
@@ -13,7 +14,7 @@ export function physicalDamage(attack, defense, damageMultiplier) {
 }
 
 export function createEncounters(spawns = field.spawns) {
-  return spawns.map(home => ({ home, enemy: null, remaining: 0, generation: 0 }));
+  return spawns.map(home => ({ home, enemy: null, defeatedDay: null, generation: 0 }));
 }
 
 function canChase(player, enemy, home, config) {
@@ -37,6 +38,7 @@ export function inCombat(state) {
   if (state.strike) return true;
   for (const { home, enemy } of localEncounters(state)) {
     if (!enemy || animalTypes[enemy.kind]) continue;
+    if (home && state.dungeonBlocks && !clearDungeonLine(state.player, enemy, state.dungeonBlocks)) continue;
     if (home ? canChase(state.player, enemy, home, settings.enemy)
       : Math.hypot(state.player.x - enemy.x, state.player.y - enemy.y) < settings.enemy.aggro) return true;
   }
@@ -64,17 +66,15 @@ export function updateCombat(state, dt, hunt = false) {
   const outdoors = (state.area ?? field) === field;
   if (outdoors && state.mobWorld) moveNearbyMobs(state.mobWorld, player, dt);
   const encounters = [...localEncounters(state)];
+  const day = state.dungeonDay ?? 0;
   player.cooldown = Math.max(0, player.cooldown - dt);
 
   for (const encounter of encounters) {
     const { home } = encounter;
-    if (home && !encounter.enemy) {
-      encounter.remaining = Math.max(0, encounter.remaining - dt);
-      if (encounter.remaining <= 0) {
-        const type = mobTypes[home.kind];
-        encounter.enemy = { id: `enemy-${home.id}-${++encounter.generation}`,
-          kind: home.kind, x: home.x, y: home.y, hp: type.maxHp, maxHp: type.maxHp, cooldown: 0, flash: 0, flee: 0, hunted: false };
-      }
+    if (home && !encounter.enemy && encounter.defeatedDay !== day) {
+      const type = mobTypes[home.kind];
+      encounter.enemy = { id: `enemy-${home.id}-${++encounter.generation}`,
+        kind: home.kind, x: home.x, y: home.y, hp: type.maxHp, maxHp: type.maxHp, cooldown: 0, flash: 0, flee: 0, hunted: false };
     }
     const enemy = encounter.enemy;
     if (!enemy || animalTypes[enemy.kind]) continue;
@@ -84,7 +84,10 @@ export function updateCombat(state, dt, hunt = false) {
       enemy.cooldown = Math.max(0, enemy.cooldown - dt);
     }
     const distance = Math.hypot(player.x - enemy.x, player.y - enemy.y);
-    const chasing = home ? canChase(player, enemy, home, config) : distance < config.aggro;
+    const chasing = home
+      ? canChase(player, enemy, home, config)
+        && (!state.dungeonBlocks || clearDungeonLine(player, enemy, state.dungeonBlocks))
+      : distance < config.aggro;
     if (chasing && distance <= config.reach + 1e-6) {
       if (enemy.cooldown === 0) {
         player.hp = Math.max(0, player.hp - physicalDamage(type.damage, defenseRating(player), enemyDamageMultiplier));
@@ -100,7 +103,13 @@ export function updateCombat(state, dt, hunt = false) {
       if (length > 0) {
         const step = Math.min(type.speed * dt, length) / length;
         const next = { x: enemy.x + dx * step, y: enemy.y + dy * step };
-        Object.assign(enemy, next);
+        if (!state.dungeonBlocks) {
+          Object.assign(enemy, next);
+        } else {
+          const canMove = (x, y) => dungeonWalkable(state.area, x, y, 6, state.dungeonBlocks, enemy);
+          if (canMove(next.x, enemy.y)) enemy.x = next.x;
+          if (canMove(enemy.x, next.y)) enemy.y = next.y;
+        }
       }
     }
   }
@@ -114,7 +123,7 @@ export function updateCombat(state, dt, hunt = false) {
     const animal = Boolean(animalTypes[encounter.enemy.kind]);
     if (hunt ? !animal : animal && !encounter.enemy.hunted) continue;
     const distance = Math.hypot(player.x - encounter.enemy.x, player.y - encounter.enemy.y);
-    if (distance > range) continue;
+    if (distance > range || (state.dungeonBlocks && !clearDungeonLine(player, encounter.enemy, state.dungeonBlocks))) continue;
     range = distance;
     nearest = encounter;
   }
@@ -127,7 +136,7 @@ export function updateCombat(state, dt, hunt = false) {
     if (!animalTypes[enemy.kind]) recordDefeat(state, enemy.kind);
     if (nearest.home) {
       nearest.enemy = null;
-      nearest.remaining = config.spawnDelay;
+      nearest.defeatedDay = day;
     } else {
       removeMob(state.mobWorld, enemy);
     }

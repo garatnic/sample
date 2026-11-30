@@ -1,12 +1,13 @@
+import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=73';
 import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=72';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
 import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=70';
 import { recoveryDelay } from './recovery.js?v=69';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=72';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=73';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=63';
-import { cave, field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=55';
+import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=73';
 import { enemyTypes, mobTypes, settings } from './settings.js?v=49';
 import { canEquipItem, items } from './equipment.js?v=69';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
@@ -23,9 +24,9 @@ import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
 import { createAdventurers, weaponClasses } from './adventurers.js?v=72';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 21;
+export const saveVersion = 22;
 export class UnsupportedSaveVersion extends Error {}
-export const areas = [field, cave];
+export const areas = [field, ...dungeonFloors];
 
 export function makeSave(state, areaStates, clock) {
   const { player, harvest } = state;
@@ -43,9 +44,12 @@ export function makeSave(state, areaStates, clock) {
       individuals: [...world.mobs.values()].map(({ id, kind, x, y, hp, cooldown, flash, flee, hunted, angle, turnIn, playerClaim = false }) =>
         ({ id, kind, x, y, hp, cooldown, flash, flee, hunted, angle, turnIn, playerClaim })) },
     areas: areas.map(area => {
-      const { encounters, lootDrops } = areaStates.get(area);
-      return { id: area.id, lootDrops, encounters: encounters.map(({ home, enemy, remaining, generation }) => ({
-        id: home.id, remaining, generation,
+      const { encounters, lootDrops, unlockedDay, chestOpened } = areaStates.get(area);
+      return { id: area.id, lootDrops,
+        ...(area.returnDoor ? { unlockedDay: unlockedDay ?? null } : {}),
+        ...(area.chest ? { chestOpened: chestOpened ?? false } : {}),
+        encounters: encounters.map(({ home, enemy, generation, defeatedDay }) => ({
+        id: home.id, generation, defeatedDay,
         enemy: enemy && { x: enemy.x, y: enemy.y, hp: enemy.hp, cooldown: enemy.cooldown, flee: enemy.flee ?? 0, hunted: enemy.hunted ?? false },
       })) };
     }),
@@ -101,6 +105,8 @@ function restorePlayer(data, area) {
     const probe = { x: x - 0.001, y };
     movePlayer(probe, 1, 0, 0.001 / settings.player.speed, area);
     check(Math.abs(probe.x - x) < 1e-8);
+  } else {
+    check(dungeonWalkable(area, x, y, settings.player.radius, (tx, ty) => isDungeonWall(area, tx, ty)));
   }
   const inventory = entries(data.inventory);
   for (const [id, count] of inventory) check(items.has(id) && integer(count, 1));
@@ -173,17 +179,21 @@ function restoreMerchants(data, clock, adventurers) {
   }) };
 }
 
-function restoreArea(data, area) {
+function restoreArea(data, area, day) {
   check(data?.id === area.id && Array.isArray(data.encounters) && data.encounters.length === area.spawns.length
     && Array.isArray(data.lootDrops));
+  if (area.returnDoor) check(data.unlockedDay === null || integer(data.unlockedDay, gameDay(0), day));
+  if (area.chest) check(typeof data.chestOpened === 'boolean');
   const encounters = area.spawns.map((home, index) => {
-    const { id, remaining, generation, enemy } = data.encounters[index];
-    check(id === home.id && integer(generation) && number(remaining, 0, settings.enemy.spawnDelay));
+    const { id, generation, enemy, defeatedDay } = data.encounters[index];
+    check(id === home.id && integer(generation)
+      && (defeatedDay === null || (integer(defeatedDay, gameDay(0), day) && generation > 0
+        && (defeatedDay < day || enemy === null))));
     const maxHp = mobTypes[home.kind].maxHp;
-    check(enemy === null || (generation > 0 && position(enemy, area)
+    check(enemy === null || (generation > 0 && position(enemy, area) && !isDungeonWall(area, enemy.x, enemy.y)
       && number(enemy.hp, Number.MIN_VALUE, maxHp) && number(enemy.cooldown)
       && number(enemy.flee, 0, 3) && typeof enemy.hunted === 'boolean'));
-    return { home, remaining, generation, enemy: enemy && {
+    return { home, generation, defeatedDay, enemy: enemy && {
       id: `enemy-${home.id}-${generation}`, kind: home.kind, x: enemy.x, y: enemy.y,
       hp: enemy.hp, maxHp, cooldown: enemy.cooldown, flash: 0, flee: enemy.flee, hunted: enemy.hunted,
     } };
@@ -204,7 +214,10 @@ function restoreArea(data, area) {
       ...(playerClaim === undefined ? {} : { playerClaim }),
       ...(contents === undefined ? {} : { contents: structuredClone(contents) }) };
   });
-  return { encounters, lootDrops };
+  return { encounters, lootDrops,
+    ...(area.returnDoor ? { unlockedDay: data.unlockedDay } : {}),
+    ...(area.chest ? { chestOpened: data.chestOpened } : {}),
+  };
 }
 
 function restoreMobs(data, clock) {
@@ -292,7 +305,7 @@ export function restoreSave(data) {
   const area = areas.find(entry => entry.id === data.area);
   check(area && Array.isArray(data.areas) && data.areas.length === areas.length);
   const player = restorePlayer(data.player, area);
-  const areaStates = new Map(areas.map((entry, index) => [entry, restoreArea(data.areas[index], entry)]));
+  const areaStates = new Map(areas.map((entry, index) => [entry, restoreArea(data.areas[index], entry, gameDay(data.clock))]));
   const adventurers = restoreAdventurers(data.adventurers, data.clock);
   const merchants = restoreMerchants(data.merchants, data.clock, adventurers);
   const guilds = restoreGuilds(data.guilds, data.clock, adventurers);

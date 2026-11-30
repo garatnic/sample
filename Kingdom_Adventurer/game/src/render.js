@@ -1,6 +1,7 @@
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=72';
+import { dungeons } from './dungeons.js?v=73';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=73';
 import { animalTypes, settings } from './settings.js?v=49';
-import { buildings, cave, field } from './world.js?v=55';
+import { buildings, field } from './world.js?v=73';
 
 import { modeFor, residentPosition } from './nation-simulation.js?v=72';
 
@@ -74,24 +75,64 @@ export function createRenderer(canvas) {
     }
   }
 
-  function caveTile(x, y, size) {
-    const wall = x === 0 || y === 0 || (x + 1) * size === cave.width || (y + 1) * size === cave.height;
+  function dungeonTile(area, x, y, size, blocked) {
+    const cell = area.tiles[y][x];
+    const { wall, floor, accent, motif } = area.appearance;
     const px = x * size;
     const py = y * size;
     const variation = ((x * 37) ^ (y * 53)) & 15;
-    rect(px, py, size, size, wall ? '#292833' : '#51474a');
-    rect(px + variation, py + 7 + variation, wall ? 14 : 5, wall ? 5 : 2, wall ? '#403943' : '#65575a');
+    rect(px, py, size, size, cell === '#' ? wall : floor);
+    if (cell === '#') {
+      rect(px + variation, py + 7 + variation, 14, 3, accent + '38');
+    } else {
+      rect(px + variation, py + 7 + variation, 5, 2, accent + '70');
+      if (area.terrain !== '自然地形型') {
+        rect(px, py + size - 1, size, 1, wall);
+        rect(px + (y % 2 ? 7 : 23), py, 1, size, wall + '80');
+      }
+      if (cell === '.' && ((x * 31 + y * 17) % 13 === 0)) {
+        drawDungeonDetail(px + 8, py + 10, accent, motif);
+      }
+      if (cell === '+' || (area.bossGate && px + size / 2 === area.bossGate.x && py + size / 2 === area.bossGate.y)) {
+        const closed = blocked(px + size / 2, py + size / 2);
+        rect(px + 2, py + 2, size - 4, size - 4, '#282326');
+        rect(px + 5, py + 5, size - 10, size - 10, closed ? '#805049' : '#626b58');
+        for (let offset = 7; offset <= 23; offset += 4) rect(px + offset, py + 6, 2, 20, closed ? '#b77a5c' : floor);
+      }
+    }
   }
 
-  function drawPortal({ x, y }, outdoors) {
-    rect(x - 23, y - 30, 46, 36, '#4c494e');
-    rect(x - 18, y - 39, 36, 16, '#74696d');
-    rect(x - 14, y - 24, 28, 30, outdoors ? '#211d28' : '#d6b074');
-    rect(x - 20, y + 5, 40, 4, '#a48862');
+  function drawDungeonDetail(x, y, accent, motif) {
+    const mark = (dx, dy, w, h) => rect(x + dx, y + dy, w, h, accent);
+    switch (motif) {
+      case 'rails': mark(1, 2, 2, 19); mark(13, 2, 2, 19); mark(0, 7, 16, 2); mark(0, 15, 16, 2); break;
+      case 'driftwood': case 'roots': mark(0, 10, 17, 3); mark(4, 7, 9, 3); mark(12, 13, 7, 2); break;
+      case 'mushrooms': mark(4, 7, 8, 4); mark(7, 10, 2, 6); mark(13, 13, 6, 3); break;
+      case 'crystals': mark(3, 9, 4, 10); mark(7, 4, 5, 14); mark(13, 9, 3, 7); break;
+      case 'water': mark(0, 7, 18, 2); mark(4, 11, 17, 2); mark(1, 15, 12, 2); break;
+      case 'embers': mark(4, 9, 4, 7); mark(9, 4, 4, 10); mark(14, 11, 3, 5); break;
+      case 'shelves': mark(0, 2, 18, 2); mark(0, 14, 18, 2); mark(2, 4, 4, 10); mark(8, 6, 3, 8); mark(13, 4, 3, 10); break;
+      case 'crates': mark(1, 4, 13, 12); rect(x + 4, y + 6, 7, 8, '#504341'); break;
+      case 'sacks': mark(2, 7, 9, 8); mark(4, 5, 5, 2); mark(12, 9, 7, 7); break;
+      case 'barrels': mark(2, 4, 11, 14); rect(x + 2, y + 8, 11, 2, '#514238'); rect(x + 2, y + 13, 11, 2, '#514238'); break;
+      case 'urns': mark(4, 4, 7, 2); mark(3, 7, 9, 9); mark(5, 16, 5, 2); break;
+      case 'pillars': mark(1, 3, 14, 3); mark(4, 6, 8, 10); mark(1, 16, 14, 3); break;
+    }
+  }
+
+  function drawPortal({ x, y, label, kind }, outdoors) {
+    if (outdoors || !kind) {
+      const scale = outdoors ? 1 : 0.65;
+      rect(x - 23 * scale, y - 30 * scale, 46 * scale, 36 * scale, '#4c494e');
+      rect(x - 14 * scale, y - 24 * scale, 28 * scale, 30 * scale, outdoors ? '#211d28' : '#d6b074');
+    } else {
+      rect(x - 10, y - 10, 20, 20, kind === 'return' ? '#567875' : '#72654e');
+      for (let step = -6; step <= 6; step += 4) rect(x - 8, y + step, 16, 2, '#d7bd8e');
+    }
     ctx.fillStyle = '#fff1cd';
     ctx.textAlign = 'center';
-    ctx.font = 'bold 14px system-ui';
-    ctx.fillText(outdoors ? '洞窟入口' : '出口', x, y - 48);
+    ctx.font = 'bold 13px system-ui';
+    ctx.fillText(label, x, y - (outdoors ? 37 : 24));
   }
 
   function drawTree({ x, y }, quantity) {
@@ -190,7 +231,8 @@ export function createRenderer(canvas) {
     const { tile: size } = settings;
     const area = state.area ?? field;
     const outdoors = area === field;
-    const drawTile = outdoors ? tile : caveTile;
+    const drawTile = outdoors ? tile
+      : (x, y, size) => dungeonTile(area, x, y, size, state.dungeonBlocks ?? (() => false));
     for (let y = Math.max(0, Math.floor(top / size)); y * size < Math.min(area.height, top + height); y++) {
       for (let x = Math.max(0, Math.floor(left / size)); x * size < Math.min(area.width, left + width); x++) {
         drawTile(x, y, size);
@@ -237,7 +279,17 @@ export function createRenderer(canvas) {
         ctx.fillText('行商人', merchant.x, merchant.y - 24);
       }
     }
-    drawPortal(outdoors ? cave.entrance : cave.exit, outdoors);
+    if (outdoors) {
+      for (const { portal } of dungeons) if (visible(portal)) drawPortal(portal, true);
+    } else {
+      for (const portal of area.portals) if (visible(portal)) drawPortal(portal, false);
+      if (area.chest && visible(area.chest)) {
+        const { x, y } = area.chest;
+        rect(x - 9, y - 7, 18, 14, '#59402e');
+        rect(x - 8, y - 6, 16, 5, state.dungeonRoom.chestOpened ? '#342b29' : '#bd8952');
+        rect(x - 2, y - 2, 4, 4, '#e6c16b');
+      }
+    }
     for (const { x, y, materials, equipment, contents } of state.lootDrops) {
       rect(x - 5, y - 5, 10, 10, '#654319');
       rect(x - 4, y - 4, 8, 8, materials.length || equipment || contents?.length ? '#bc8a55' : '#f2bc35');
@@ -248,8 +300,10 @@ export function createRenderer(canvas) {
         if (visible(enemy)) actor(enemy, false, time);
       }
     } else {
-      for (const { enemy } of encounters) {
-        if (enemy) actor(enemy, false, time);
+      for (const { home, enemy } of encounters) {
+        if (!enemy || !visible(enemy)) continue;
+        if (home.boss) rect(enemy.x - 12, enemy.y + 9, 24, 4, '#af6963');
+        actor(enemy, false, time);
       }
     }
     actor(player, true, time);

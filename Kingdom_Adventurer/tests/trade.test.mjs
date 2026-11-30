@@ -6,7 +6,7 @@ import { captureNations, restoreNations } from '../game/src/nation-save.js?v=72'
 import { settleNationDay } from '../game/src/nation-economy.js?v=69';
 import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=69';
 import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';
-import { shopDoors } from '../game/src/world.js?v=55';
+import { shopDoors } from '../game/src/world.js?v=73';
 
 const door = nation => nation.cities[0].tradePost.id;
 const snapshot = simulation => JSON.parse(JSON.stringify(captureNations(simulation)));

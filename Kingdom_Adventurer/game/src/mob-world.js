@@ -1,9 +1,10 @@
+import { dungeons } from './dungeons.js?v=73';
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=72';
+import { physicalDamage } from './combat.js?v=73';
 import { mobSettings as config } from './mob-settings.js?v=51';
 import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=72';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
-import { buildings, cave, field, terrainAt } from './world.js?v=55';
+import { buildings, field, terrainAt } from './world.js?v=73';
 
 export const mobGroup = kind => Object.hasOwn(animalTypes, kind) ? 'animal' : 'enemy';
 const groups = ['animal', 'enemy'];
@@ -198,7 +199,7 @@ function spawn(world, chunk, group, player, random) {
     const tile = candidates[index];
     candidates[index] = candidates.at(-1);
     candidates.pop();
-    if (!positionAllowed(world, tile.x, tile.y) || distanceSquared(tile, cave.entrance) <= range ** 2
+    if (!positionAllowed(world, tile.x, tile.y) || dungeons.some(({ entrance }) => distanceSquared(tile, entrance) <= range ** 2)
       || (player && distanceSquared(tile, player) < range ** 2)) continue;
     let occupied = false;
     for (const neighbor of chunksIn(world, tile.x - range, tile.y - range, tile.x + range, tile.y + range)) {

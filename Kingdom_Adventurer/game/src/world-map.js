@@ -1,6 +1,7 @@
+import { dungeons } from './dungeons.js?v=73';
 import { settings } from './settings.js?v=49';
-import { chunkAt } from './mob-world.js?v=72';
-import { cave, field } from './world.js?v=55';
+import { chunkAt } from './mob-world.js?v=73';
+import { field } from './world.js?v=73';
 
 const colors = { grass: '#658753', forest: '#41664a', road: '#b7a276', town: '#999365' };
 
@@ -22,8 +23,8 @@ export function setupWorldMap(state, input) {
 
   button.addEventListener('click', () => {
     input.clear();
-    const underground = state.area === cave;
-    const point = underground ? cave.entrance : state.player;
+    const underground = state.area !== field;
+    const point = underground ? state.area.entrance : state.player;
     const chunk = chunkAt(state.mobWorld, point.x, point.y);
     if (chunk) state.exploredChunks.add(chunk.id);
 
@@ -36,6 +37,12 @@ export function setupWorldMap(state, input) {
       }
     }
 
+    for (const { entrance } of dungeons) {
+      const entranceChunk = chunkAt(state.mobWorld, entrance.x, entrance.y);
+      if (!state.exploredChunks.has(entranceChunk?.id)) continue;
+      context.fillStyle = '#d7af88';
+      context.fillRect(entrance.x * scale - 4, entrance.y * scale - 4, 8, 8);
+    }
     const x = point.x * scale;
     const y = point.y * scale;
     context.beginPath();
@@ -45,7 +52,7 @@ export function setupWorldMap(state, input) {
     context.lineWidth = 5;
     context.strokeStyle = '#151c18';
     context.stroke();
-    location.textContent = underground ? '現在地：岩陰の洞窟（地図上は入口）' : '● 現在地';
+    location.textContent = underground ? `現在地：${state.area.label}（地図上は入口）` : '● 現在地';
     dialog.showModal();
   });
 }

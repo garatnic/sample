@@ -1,4 +1,4 @@
-import { guildDoors } from './world.js?v=55';
+import { guildDoors } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
 import { enemyTypes } from './settings.js?v=49';
 import { items } from './equipment.js?v=69';

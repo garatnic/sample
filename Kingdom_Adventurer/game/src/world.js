@@ -1,3 +1,4 @@
+import { dungeonWalkable, isDungeonWall } from './dungeons.js?v=73';
 import { settings } from './settings.js?v=49';
 
 import { inSettlement, nationLayouts, nationTerrainAt } from './nation-layout.js?v=53';
@@ -70,31 +71,17 @@ function walkable(x, y, previous, settlementBuildings) {
     });
 }
 
-export const cave = {
-  id: 'cave-spider',
-  name: '岩陰の洞窟',
-  width: 768,
-  height: 576,
-  entrance: { x: 1376, y: 496 },
-  fieldArrival: { x: 1376, y: 536 },
-  exit: { x: 384, y: 512 },
-  caveArrival: { x: 384, y: 472 },
-  spawns: [
-    { id: 'cave-west', kind: 'rat', x: 192, y: 320 },
-    { id: 'cave-east', kind: 'spider', x: 568, y: 288 },
-    { id: 'cave-north', kind: 'spider', x: 384, y: 144 },
-  ],
-};
-
 export const field = { id: 'field', width: settings.mapWidth, height: settings.mapHeight, spawns: [] };
-export const portalRadius = 19;
 
-export function movePlayer(player, dx, dy, dt, area = field, settlementBuildings = []) {
+export function movePlayer(player, dx, dy, dt, area = field, settlementBuildings = [], blocks) {
   const length = Math.max(1, Math.hypot(dx, dy));
   const step = settings.player.speed * dt / length;
-  const margin = settings.player.radius + (area === cave ? settings.tile : 0);
+  const margin = settings.player.radius;
   const x = Math.max(margin, Math.min(area.width - margin, player.x + dx * step));
   const y = Math.max(margin, Math.min(area.height - margin, player.y + dy * step));
-  if (area === cave || walkable(x, player.y, player, settlementBuildings)) player.x = x;
-  if (area === cave || walkable(player.x, y, player, settlementBuildings)) player.y = y;
+  const canMove = area === field
+    ? (px, py) => walkable(px, py, player, settlementBuildings)
+    : (px, py) => dungeonWalkable(area, px, py, margin, blocks ?? ((tx, ty) => isDungeonWall(area, tx, ty)), player);
+  if (canMove(x, player.y)) player.x = x;
+  if (canMove(player.x, y)) player.y = y;
 }

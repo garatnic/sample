@@ -9,7 +9,7 @@ export const settings = {
   difficulty: { playerDamageMultiplier: 1, enemyDamageMultiplier: 1 },
   currency: { startingGold: 10, pickupRadius: 18 },
   inn: { price: 10 },
-  enemy: { reach: 15, aggro: 175, leash: 245, spawnDelay: 8 },
+  enemy: { reach: 15, aggro: 175, leash: 245 },
 };
 
 export const enemyTypes = {

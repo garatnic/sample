@@ -1,4 +1,4 @@
-import { buildings, field } from './world.js?v=55';
+import { buildings, field } from './world.js?v=73';
 import { settings } from './settings.js?v=49';
 
 function interior(point, box) {

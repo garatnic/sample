@@ -1,16 +1,19 @@
+import { dungeons } from '../game/src/dungeons.js?v=73';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createSkills } from '../game/src/skills.js?v=49';
-import { nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=72';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=72';
+import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=73';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=73';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
 import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=72';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=72';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=73';
 import { mobTypes } from '../game/src/settings.js?v=49';
 import { collectLoot, dropLoot } from '../game/src/loot.js?v=69';
 import { items } from '../game/src/equipment.js?v=69';
-import { cave, field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=55';
+import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=73';
+
+const floor = dungeons[0].floors[0];
 
 function rng(seed = 28) {
   return () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
@@ -23,9 +26,9 @@ function animalAt(id, kind, x, y) {
 }
 
 function gameState(nations, mobWorld) {
-  return { nations, mobWorld, area: cave, gold: 30, harvest: null, guilds: new Map(),
+  return { nations, mobWorld, area: floor, gold: 30, harvest: null, guilds: new Map(),
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 100])),
-    player: { ...cave.caveArrival, level: 1, hp: 100, mp: 100, experience: 0, cooldown: 0, pendingPoison: 0, recoveryCooldown: 0,
+    player: { ...dungeons[0].portal.arrival, level: 1, hp: 100, mp: 100, experience: 0, cooldown: 0, pendingPoison: 0, recoveryCooldown: 0,
       skills: createSkills(), inventory: new Map(), armor: new Map(), weaponId: null } };
 }
 
@@ -95,7 +98,7 @@ test('MOB-03: resident combat in an unloaded region persists through save and re
   assert.ok(restored.mobWorld.chunks[enemy.chunkId].mobs.enemy.has(restored.mobWorld.mobs.get(enemy.id)));
 });
 
-test('MOB-04: overnight replenishment remains finite, and current cave timers restore', () => {
+test('MOB-04: overnight replenishment remains finite, and dungeon defeat day restores', () => {
   const nations = createNationSimulation();
   const world = createMobWorld(0);
   const random = rng();
@@ -111,12 +114,12 @@ test('MOB-04: overnight replenishment remains finite, and current cave timers re
   }
 
   const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
-  areaStates.get(cave).encounters[0].enemy = null;
-  areaStates.get(cave).encounters[0].remaining = 5;
-  areaStates.get(cave).encounters[0].generation = 2;
+  areaStates.get(floor).encounters[0].enemy = null;
+  areaStates.get(floor).encounters[0].defeatedDay = gameDay(0);
+  areaStates.get(floor).encounters[0].generation = 2;
   const restored = restoreSave(JSON.parse(JSON.stringify(makeSave(gameState(nations, world), areaStates, nations.minute))));
-  assert.equal(restored.areaStates.get(cave).encounters[0].remaining, 5);
-  assert.equal(restored.areaStates.get(cave).encounters[0].generation, 2);
+  assert.equal(restored.areaStates.get(floor).encounters[0].defeatedDay, gameDay(0));
+  assert.equal(restored.areaStates.get(floor).encounters[0].generation, 2);
   assert.equal(restored.areaStates.get(field).encounters.length, 0);
   assert.deepEqual(restored.mobWorld.counts, world.counts);
 });

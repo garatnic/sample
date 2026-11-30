@@ -1,15 +1,16 @@
+import { blockedDungeonTile, bossDefeated, chestGold, portalAt, unlockReturnDoor } from './dungeons.js?v=73';
 import { convertResidents } from './free-population.js?v=72';
 import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=72';
 import { advanceRecovery, castRecovery } from './recovery.js?v=69';
-import { discoverLocation, setupWorldMap } from './world-map.js?v=72';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=73';
 import { createSkills } from './skills.js?v=63';
 import { setupSkillMenu } from './skill-menu.js?v=63';
 import { settings } from './settings.js?v=49';
-import { cave, field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, portalRadius, start } from './world.js?v=55';
-import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=72';
+import { field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, start } from './world.js?v=73';
+import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=73';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=72';
+import { createRenderer } from './render.js?v=73';
 import { setupGearMenus } from './gear-ui.js?v=69';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
 import { maxMp } from './consumables.js?v=69';
@@ -20,11 +21,11 @@ import { collectLoot } from './loot.js?v=69';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=69';
-import { areas, makeSave, restoreSave } from './save-data.js?v=72';
-import { setupSaveMenu } from './save-menu.js?v=72';
+import { areas, makeSave, restoreSave } from './save-data.js?v=73';
+import { setupSaveMenu } from './save-menu.js?v=73';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=72';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=72';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=73';
 import { inSettlement } from './nation-layout.js?v=53';
 import { setupNationMenu } from './nation-menu.js?v=72';
 
@@ -105,6 +106,10 @@ const startingWeaponId = 'iron-dagger';
 const state = {
   player: createPlayer({ inventory: new Map([[startingWeaponId, 1]]), weaponId: startingWeaponId }),
   area: field,
+  portalContact: null,
+  get dungeonDay() { return gameDay(currentGameMinute()); },
+  get dungeonRoom() { return areaStates.get(this.area); },
+  dungeonBlocks: null,
   exploredChunks: new Set(),
   nations: createNationSimulation(),
   mobWorld: createMobWorld(0),
@@ -119,6 +124,8 @@ Object.assign(state, { guilds: new Map(), guildContact: null });
 function applySave({ areaStates: savedAreas, clock, ...savedState }) {
   Object.assign(state, savedState, { strike: null, notice: null });
   for (const [area, value] of savedAreas) areaStates.set(area, value);
+  state.portalContact = portalAt(state.area, state.player);
+  state.dungeonBlocks = null;
   clockBaseMinute = clock;
   elapsedPlaySeconds = 0;
   state.centerContact = nearbyCenter()?.id ?? null;
@@ -190,6 +197,8 @@ death.addEventListener('cancel', event => event.preventDefault());
 death.addEventListener('close', () => {
   state.player = createPlayer(state.player);
   state.area = field;
+  state.portalContact = null;
+  state.dungeonBlocks = null;
   state.harvest = null;
   state.strike = null;
   state.notice = null;
@@ -222,21 +231,33 @@ function update(dt, minute, blockers) {
   advanceRecovery(player, dt);
   const direction = input.read();
   const { x, y } = player;
-  movePlayer(player, direction.x, direction.y, dt, state.area, blockers);
+  const outdoors = state.area === field;
+  const area = state.area;
+  const day = gameDay(minute);
+  const room = state.dungeonRoom;
+  if (!outdoors && unlockReturnDoor(area, room, player, direction, day)) {
+    state.notice = { text: '帰還扉を内側から開錠した', remaining: 2 };
+  }
+  state.dungeonBlocks = outdoors ? null : (tx, ty) => blockedDungeonTile(area, tx, ty, room, day);
+  movePlayer(player, direction.x, direction.y, dt, area, blockers, state.dungeonBlocks);
   discoverLocation(state);
   player.moving = x !== player.x || y !== player.y;
   player.flash = Math.max(0, player.flash - dt);
   if (state.notice && (state.notice.remaining -= dt) <= 0) state.notice = null;
   if (state.strike && (state.strike.remaining -= dt) <= 0) state.strike = null;
 
-  const outdoors = state.area === field;
-  const portal = outdoors ? cave.entrance : cave.exit;
-  if (Math.hypot(player.x - portal.x, player.y - portal.y) <= portalRadius) {
-    state.area = outdoors ? cave : field;
-    Object.assign(player, outdoors ? cave.caveArrival : cave.fieldArrival);
+  const portal = portalAt(area, player);
+  const enteringPortal = portal && portal !== state.portalContact;
+  state.portalContact = portal;
+  if (enteringPortal) {
+    state.area = portal.target ?? field;
+    Object.assign(player, portal.arrival);
+    state.portalContact = portalAt(state.area, player);
+    state.dungeonBlocks = state.area === field ? null
+      : (tx, ty) => blockedDungeonTile(state.area, tx, ty, state.dungeonRoom, day);
     state.harvest = null;
     state.strike = null;
-    state.notice = null;
+    state.notice = outdoors ? { text: state.area.background.currentState, remaining: 5 } : null;
     player.moving = false;
     discoverLocation(state);
     void saves.autoSave();
@@ -252,6 +273,12 @@ function update(dt, minute, blockers) {
   }
 
   collectLoot(state);
+  if (area.chest && !room.chestOpened && bossDefeated(room, day)
+    && Math.hypot(player.x - area.chest.x, player.y - area.chest.y) <= 14) {
+    room.chestOpened = true;
+    state.gold += chestGold;
+    state.notice = { text: `宝箱から${chestGold}Gを入手した`, remaining: 2.5 };
+  }
 
   const touchingInn = nearbyDoor(innDoors);
   const enteringInn = touchingInn && touchingInn !== state.innContact;
@@ -346,8 +373,8 @@ function frame(time) {
   setText(gold, `${state.gold}G`);
   setText(mp, `MP ${Math.ceil(state.player.mp * 10) / 10} / ${maxMp}`);
   setText(hp, `${Math.ceil(currentHp * 10) / 10} / ${maxHp}`);
-  if (state.area === cave) {
-    setText(locationLabel, cave.name);
+  if (state.area !== field) {
+    setText(locationLabel, state.area.label);
   } else {
     const city = state.nations.nations.find(nation => inSettlement(nation.cities[0], state.player))?.cities[0];
     setText(locationLabel, city?.name ?? '街道とその周辺');
