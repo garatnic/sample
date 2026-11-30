@@ -29,7 +29,7 @@ Phase 2の世界シミュレーションは、2国家の採集・運搬・日次
 現在のPhase：2（反復開発中）。詳細な開発順序は固定しない。
 
 ### Phase 2 追加工程：国際交易・自由民
-DEV-090 三国交易・生産・国庫（完了。検証状況はTODOを参照） → DEV-091 行商人と交易所在庫上限の撤廃（完了）。独立して DEV-092 冒険者（完了） → DEV-093 成長（完了）。両系統を統合する DEV-094 護衛、DEV-095 住民転向。詳細は[横断仕様](../specifications/TRADE_FREE_PEOPLE_SPECIFICATION.md)。
+DEV-090 三国交易・生産・国庫（完了。検証状況はTODOを参照） → DEV-091 行商人と交易所在庫上限の撤廃（完了）。独立して DEV-092 冒険者（完了） → DEV-093 成長（完了）。両系統を統合する DEV-094 護衛（完了）、DEV-095 住民転向。詳細は[横断仕様](../specifications/TRADE_FREE_PEOPLE_SPECIFICATION.md)。
 
 ### Phase 2 追加工程：冒険者の生存と国家間依頼
 DEV-107 → 108 → 109 → 110は完了。[横断仕様](../specifications/ADVENTURER_DELIVERY_SPECIFICATION.md)を参照。既存工程は維持。
