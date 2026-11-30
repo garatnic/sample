@@ -27,3 +27,6 @@
 完了前に[開発基本方針の完了チェック](docs/development/DEVELOPMENT_POLICY.md#完了チェック)を実施する。現行仕様とコード、基準情報・件数、仕様IDと双方向索引、実装コミットの完全SHA、検証記録、TODOと開発状況が一致していることを確認する。必要な資料を一つずつ確認し、更新不要の理由も作業記録に残す。
 
 詳細手順は開発基本方針を正本とし、本書はその必須入口とする。
+
+## ダンジョン制作
+固定ダンジョンの設計・追加時は [ダンジョン作成ルール](docs/specifications/DUNGEON_CREATION_RULES.md)、[動作仕様](docs/specifications/DUNGEON_SPECIFICATION.md)、[制作一覧](docs/specifications/DUNGEON_CATALOG.md) を必読とする。
