@@ -1,5 +1,11 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-11-30 — 固定ダンジョン制作標準（DEV-060準備・資料のみ）
+- 固定制作、ASCII、二軸分類、階層独立、階段座標自由、帰還経路、検証手順を登録。関連 EXPLORE-002/003/014、WORLD-002。
+- 資料コミット：`4ad67ce98eecf9b16cc0abd41b3351175805c6e8`、`6bb28f3a59fd666da4d69417f6fa3edcf4798bdb`、`5e5da78b30f324d81e428e13ad5506fc4602ad0b`。
+- ゲーム変更なし。現行仕様・対応表・表示版・セーブ形式は据え置き。ロードマップの段階変更なし。ゲームテスト省略。DEV-060未完了。
+
+
 ## 2026-11-30 — 住民生成と自由民転向（ver.72 / DEV-095）
 
 - 実装コミット [a4252e87990c6b746d9044baa7a64c4803f1b405](https://github.com/garatnic/sample/commit/a4252e87990c6b746d9044baa7a64c4803f1b405)。TRADE-006、CUR-NATION-007、CUR-NATION-003、CUR-NATION-005、CUR-ADV-001、CUR-MER-001、CUR-SYS-004。
