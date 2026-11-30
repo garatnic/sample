@@ -1,0 +1,297 @@
+{
+  "id": "dungeon-016",
+  "difficulty": 2,
+  "floors": [
+    {
+      "floor": 1,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-016-b1-g01",
+          "name": "熟成樽跡の鼠群",
+          "anchor": [24, 12],
+          "approachTiles": [
+            [24, 12]
+          ],
+          "battleSpace": [
+            [24, 6],
+            [23, 7],
+            [24, 7],
+            [25, 7],
+            [24, 8],
+            [24, 9],
+            [24, 10],
+            [24, 11],
+            [21, 12],
+            [22, 12],
+            [23, 12],
+            [24, 12],
+            [25, 12],
+            [26, 12],
+            [27, 12],
+            [21, 13],
+            [22, 13],
+            [23, 13],
+            [24, 13],
+            [25, 13],
+            [26, 13],
+            [27, 13],
+            [20, 14],
+            [21, 14],
+            [22, 14],
+            [23, 14],
+            [24, 14],
+            [25, 14],
+            [26, 14],
+            [27, 14],
+            [21, 15],
+            [22, 15],
+            [23, 15],
+            [24, 15],
+            [25, 15],
+            [26, 15],
+            [27, 15],
+            [22, 16],
+            [23, 16],
+            [24, 16],
+            [25, 16],
+            [26, 16],
+            [24, 17],
+            [24, 18]
+          ],
+          "members": [
+            {
+              "name": "大ネズミ",
+              "status": "既存",
+              "runtimeKind": "rat",
+              "role": "近接",
+              "tile": [24, 14]
+            },
+            {
+              "name": "大ネズミ",
+              "status": "既存",
+              "runtimeKind": "rat",
+              "role": "近接",
+              "tile": [24, 8]
+            },
+            {
+              "name": "大ネズミ",
+              "status": "既存",
+              "runtimeKind": "rat",
+              "role": "近接",
+              "tile": [22, 12]
+            },
+            {
+              "name": "大ネズミ",
+              "status": "既存",
+              "runtimeKind": "rat",
+              "role": "近接",
+              "tile": [26, 12]
+            }
+          ],
+          "intent": "樽跡の鼠が一斉に逃げ口を塞ぎに寄る。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [4, 6]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [9, 9]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [14, 12]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [8, 20]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [22, 22]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [27, 25]
+        }
+      ],
+      "boss": null,
+      "landmarks": [
+        {
+          "name": "石麹の大樽",
+          "type": "熟成樽",
+          "anchor": [23, 11],
+          "bounds": [22, 10, 2, 2],
+          "passable": false,
+          "viewFrom": [24, 11],
+          "reason": "発酵に使った大樽と樽を支える石台を壁龕に残す"
+        }
+      ]
+    },
+    {
+      "floor": 2,
+      "previousRegularCount": 2,
+      "groups": [
+        {
+          "id": "dungeon-016-b2-g01",
+          "name": "樽裏の営巣群",
+          "anchor": [16, 21],
+          "approachTiles": [
+            [16, 21]
+          ],
+          "battleSpace": [
+            [17, 18],
+            [18, 18],
+            [19, 18],
+            [17, 19],
+            [18, 19],
+            [19, 19],
+            [20, 19],
+            [17, 20],
+            [18, 20],
+            [19, 20],
+            [20, 20],
+            [21, 20],
+            [15, 21],
+            [16, 21],
+            [17, 21],
+            [18, 21],
+            [19, 21],
+            [20, 21],
+            [21, 21],
+            [22, 21],
+            [15, 22],
+            [17, 22],
+            [18, 22],
+            [19, 22],
+            [20, 22],
+            [21, 22],
+            [15, 23],
+            [17, 23],
+            [18, 23],
+            [19, 23],
+            [20, 23],
+            [13, 24],
+            [14, 24],
+            [15, 24],
+            [17, 24],
+            [18, 24],
+            [19, 24]
+          ],
+          "members": [
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [18, 21]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [17, 19]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [17, 23]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [15, 21]
+            }
+          ],
+          "intent": "樽裏のクモ群が近接する。鼠は別に配置する。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [11, 3]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [24, 4]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [16, 7]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [27, 9]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [20, 12]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [5, 20]
+        },
+        {
+          "name": "大ネズミ",
+          "status": "既存",
+          "runtimeKind": "rat",
+          "role": "近接",
+          "tile": [15, 22]
+        }
+      ],
+      "boss": {
+        "name": "石麹の樽裏グモ（大クモ）",
+        "status": "既存の未実装派生",
+        "role": "近接・踏み込み",
+        "tile": [5, 24],
+        "intent": "樽裏のような狭い待ち場所から素早く出て、短い咬みつきの後に引く。",
+        "base": "小型クモ"
+      },
+      "landmarks": []
+    }
+  ]
+}

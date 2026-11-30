@@ -1,0 +1,327 @@
+{
+  "id": "dungeon-017",
+  "difficulty": 3,
+  "floors": [
+    {
+      "floor": 1,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-017-b1-g01",
+          "name": "帳簿外の荷を守る密輸団",
+          "anchor": [8, 23],
+          "approachTiles": [
+            [8, 23]
+          ],
+          "battleSpace": [
+            [5, 20],
+            [4, 21],
+            [5, 21],
+            [6, 21],
+            [12, 21],
+            [4, 22],
+            [5, 22],
+            [6, 22],
+            [12, 22],
+            [13, 22],
+            [4, 23],
+            [5, 23],
+            [6, 23],
+            [7, 23],
+            [8, 23],
+            [9, 23],
+            [10, 23],
+            [11, 23],
+            [12, 23],
+            [4, 24],
+            [5, 24],
+            [6, 24],
+            [12, 24],
+            [13, 24],
+            [4, 25],
+            [5, 25],
+            [6, 25],
+            [12, 25]
+          ],
+          "members": [
+            {
+              "name": "盗賊弓兵",
+              "status": "既存の未実装派生",
+              "role": "遠隔・弓",
+              "base": "盗賊",
+              "tile": [8, 23]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [5, 23]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [12, 23]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [6, 21]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [6, 25]
+            }
+          ],
+          "intent": "前衛が荷の前に出て弓兵が援護する。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [13, 5]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [23, 5]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [18, 7]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [14, 12]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [27, 13]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [23, 17]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [5, 20]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [24, 24]
+        }
+      ],
+      "boss": null,
+      "landmarks": []
+    },
+    {
+      "floor": 2,
+      "previousRegularCount": 2,
+      "groups": [
+        {
+          "id": "dungeon-017-b2-g01",
+          "name": "狭所の護送隊",
+          "anchor": [11, 13],
+          "approachTiles": [
+            [11, 13]
+          ],
+          "battleSpace": [
+            [13, 9],
+            [11, 10],
+            [12, 10],
+            [13, 10],
+            [14, 10],
+            [8, 11],
+            [11, 11],
+            [12, 11],
+            [13, 11],
+            [14, 11],
+            [15, 11],
+            [6, 12],
+            [7, 12],
+            [8, 12],
+            [9, 12],
+            [11, 12],
+            [12, 12],
+            [13, 12],
+            [14, 12],
+            [15, 12],
+            [16, 12],
+            [5, 13],
+            [6, 13],
+            [7, 13],
+            [8, 13],
+            [9, 13],
+            [10, 13],
+            [11, 13],
+            [12, 13],
+            [6, 14],
+            [7, 14],
+            [8, 14],
+            [9, 14],
+            [10, 14],
+            [11, 14],
+            [7, 15],
+            [8, 15],
+            [9, 15],
+            [10, 15],
+            [11, 15],
+            [8, 16],
+            [9, 16],
+            [10, 16],
+            [9, 17],
+            [10, 17],
+            [11, 17],
+            [10, 18]
+          ],
+          "members": [
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [11, 10]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [12, 12]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [9, 13]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [10, 15]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [14, 11]
+            }
+          ],
+          "intent": "狭所の前後で荷の護送隊が合流する。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [22, 3]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [27, 6]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [16, 8]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [20, 9]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [18, 12]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [4, 14]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [13, 17]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [10, 24]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [15, 26]
+        }
+      ],
+      "boss": {
+        "name": "墨潮の荷改め（双短剣の密輸頭）",
+        "status": "既存の未実装派生",
+        "role": "近接・双短剣",
+        "tile": [12, 26],
+        "intent": "短い二段切りを続け、手数で狭所を圧迫する。連撃後には息継ぎを挟む。",
+        "base": "盗賊",
+        "escorts": [
+          [10, 24],
+          [15, 26]
+        ]
+      },
+      "landmarks": []
+    }
+  ]
+}

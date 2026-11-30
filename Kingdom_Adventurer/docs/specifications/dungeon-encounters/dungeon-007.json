@@ -1,0 +1,368 @@
+{
+  "id": "dungeon-007",
+  "difficulty": 4,
+  "floors": [
+    {
+      "floor": 1,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-007-b1-g01",
+          "name": "選別場のクモ群",
+          "anchor": [15, 14],
+          "approachTiles": [
+            [15, 14],
+            [14, 15]
+          ],
+          "battleSpace": [
+            [12, 11],
+            [11, 12],
+            [12, 12],
+            [13, 12],
+            [11, 13],
+            [12, 13],
+            [11, 14],
+            [12, 14],
+            [13, 14],
+            [14, 14],
+            [15, 14],
+            [16, 14],
+            [17, 14],
+            [11, 15],
+            [12, 15],
+            [13, 15],
+            [14, 15],
+            [15, 15],
+            [16, 15],
+            [17, 15],
+            [18, 15],
+            [16, 16],
+            [17, 16],
+            [18, 16],
+            [15, 17],
+            [16, 17],
+            [17, 17],
+            [18, 17],
+            [15, 18],
+            [16, 18],
+            [17, 18],
+            [16, 19]
+          ],
+          "members": [
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [17, 14]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [13, 14]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [15, 15]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [16, 17]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [12, 12]
+            }
+          ],
+          "intent": "選別場の横穴からクモが寄る。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [5, 3]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [23, 5]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [18, 7]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [4, 8]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [10, 9]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [25, 18]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [11, 21]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [19, 22]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [27, 24]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [6, 26]
+        }
+      ],
+      "boss": null,
+      "landmarks": [
+        {
+          "name": "藍色の母晶",
+          "type": "水晶群",
+          "anchor": [18, 14],
+          "bounds": [18, 13, 3, 2],
+          "passable": false,
+          "viewFrom": [18, 15],
+          "reason": "切り出せなかった太い結晶脈が岩壁からのぞく"
+        }
+      ]
+    },
+    {
+      "floor": 2,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-007-b2-g01",
+          "name": "巣の糸道の番",
+          "anchor": [21, 18],
+          "approachTiles": [
+            [21, 18],
+            [22, 19]
+          ],
+          "battleSpace": [
+            [23, 14],
+            [22, 15],
+            [23, 15],
+            [24, 15],
+            [22, 16],
+            [23, 16],
+            [24, 16],
+            [25, 16],
+            [21, 17],
+            [22, 17],
+            [23, 17],
+            [24, 17],
+            [25, 17],
+            [26, 17],
+            [21, 18],
+            [22, 18],
+            [23, 18],
+            [24, 18],
+            [25, 18],
+            [26, 18],
+            [27, 18],
+            [21, 19],
+            [22, 19],
+            [25, 19],
+            [17, 20],
+            [18, 20],
+            [19, 20],
+            [20, 20],
+            [21, 20],
+            [22, 20],
+            [18, 21],
+            [19, 21],
+            [20, 21],
+            [21, 21],
+            [22, 21],
+            [19, 22],
+            [20, 22]
+          ],
+          "members": [
+            {
+              "name": "大クモ",
+              "status": "既存の未実装派生",
+              "role": "近接",
+              "base": "小型クモ",
+              "tile": [23, 17]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [21, 20]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [25, 18]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [19, 21]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [22, 19]
+            },
+            {
+              "name": "小型クモ",
+              "status": "既存",
+              "runtimeKind": "spider",
+              "role": "近接",
+              "tile": [22, 15]
+            }
+          ],
+          "intent": "大クモの足止めに小型の近接役が続く。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [19, 4]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [24, 6]
+        },
+        {
+          "name": "大クモ",
+          "status": "既存の未実装派生",
+          "role": "近接",
+          "base": "小型クモ",
+          "tile": [20, 7]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [23, 10]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [21, 13]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [26, 14]
+        },
+        {
+          "name": "大クモ",
+          "status": "既存の未実装派生",
+          "role": "近接",
+          "base": "小型クモ",
+          "tile": [16, 20]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [14, 22]
+        },
+        {
+          "name": "大クモ",
+          "status": "既存の未実装派生",
+          "role": "近接",
+          "base": "小型クモ",
+          "tile": [8, 25]
+        },
+        {
+          "name": "小型クモ",
+          "status": "既存",
+          "runtimeKind": "spider",
+          "role": "近接",
+          "tile": [15, 25]
+        },
+        {
+          "name": "大クモ",
+          "status": "既存の未実装派生",
+          "role": "近接",
+          "base": "小型クモ",
+          "tile": [13, 27]
+        }
+      ],
+      "boss": {
+        "name": "藍脈の糸后（大クモ）",
+        "status": "既存の未実装派生",
+        "role": "術・足止め",
+        "tile": [21, 5],
+        "intent": "前脚を上げてから通路方向へ毒糸を放つ。脇へ避けられる広さをボス室で使う。",
+        "base": "小型クモ",
+        "escorts": [
+          [19, 4],
+          [24, 6]
+        ]
+      },
+      "landmarks": []
+    }
+  ]
+}

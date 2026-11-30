@@ -1,0 +1,300 @@
+{
+  "id": "dungeon-005",
+  "difficulty": 2,
+  "floors": [
+    {
+      "floor": 1,
+      "previousRegularCount": 2,
+      "groups": [
+        {
+          "id": "dungeon-005-b1-g01",
+          "name": "軌条を見張る採掘班",
+          "anchor": [8, 6],
+          "approachTiles": [
+            [8, 6]
+          ],
+          "battleSpace": [
+            [4, 4],
+            [5, 4],
+            [6, 4],
+            [3, 5],
+            [4, 5],
+            [5, 5],
+            [6, 5],
+            [10, 5],
+            [11, 5],
+            [4, 6],
+            [5, 6],
+            [6, 6],
+            [7, 6],
+            [8, 6],
+            [10, 6],
+            [11, 6],
+            [12, 6],
+            [4, 7],
+            [5, 7],
+            [6, 7],
+            [8, 7],
+            [9, 7],
+            [10, 7],
+            [11, 7],
+            [4, 8],
+            [5, 8],
+            [6, 8],
+            [10, 8],
+            [11, 8],
+            [12, 8],
+            [10, 9],
+            [11, 9]
+          ],
+          "members": [
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [8, 6]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [5, 6]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [10, 7]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [6, 4]
+            }
+          ],
+          "intent": "密採者が掘削路の横から寄る。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [23, 5]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [17, 8]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [25, 11]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [13, 12]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [12, 19]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [16, 23]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [26, 25]
+        }
+      ],
+      "boss": null,
+      "landmarks": [
+        {
+          "name": "裂けた巻上機",
+          "type": "採掘設備",
+          "anchor": [7, 5],
+          "bounds": [7, 4, 2, 2],
+          "passable": false,
+          "viewFrom": [7, 6],
+          "reason": "試掘時の巻上機が坑壁の軌条端に残る"
+        }
+      ]
+    },
+    {
+      "floor": 2,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-005-b2-g01",
+          "name": "支保工脇の坑長配下",
+          "anchor": [18, 12],
+          "approachTiles": [
+            [18, 12]
+          ],
+          "battleSpace": [
+            [15, 9],
+            [16, 9],
+            [14, 10],
+            [15, 10],
+            [16, 10],
+            [13, 11],
+            [14, 11],
+            [15, 11],
+            [16, 11],
+            [17, 11],
+            [18, 11],
+            [14, 12],
+            [15, 12],
+            [16, 12],
+            [18, 12],
+            [15, 13],
+            [16, 13],
+            [18, 13],
+            [18, 14],
+            [19, 14],
+            [20, 14],
+            [21, 14],
+            [22, 14],
+            [18, 15],
+            [19, 15],
+            [20, 15],
+            [21, 15],
+            [18, 16],
+            [19, 16],
+            [20, 16],
+            [19, 17]
+          ],
+          "members": [
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [18, 11]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [18, 14]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [15, 11]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [20, 15]
+            },
+            {
+              "name": "盗賊",
+              "status": "既存",
+              "runtimeKind": "bandit",
+              "role": "近接",
+              "tile": [16, 9]
+            }
+          ],
+          "intent": "挟まれる前に支保工の手前へ戻る余地がある。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [5, 3]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [10, 9]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [11, 13]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [27, 16]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [21, 19]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [18, 24]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [25, 25]
+        },
+        {
+          "name": "盗賊",
+          "status": "既存",
+          "runtimeKind": "bandit",
+          "role": "近接",
+          "tile": [21, 27]
+        }
+      ],
+      "boss": {
+        "name": "赤鉄の坑長（両手槌の盗賊）",
+        "status": "既存の未実装派生",
+        "role": "近接・両手槌",
+        "tile": [21, 26],
+        "intent": "振りかぶりの長い槌で押し返す。振り切った直後に攻められる。",
+        "base": "盗賊"
+      },
+      "landmarks": []
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "dungeon-002",
+  "difficulty": 2,
+  "floors": [
+    {
+      "floor": 1,
+      "previousRegularCount": 2,
+      "groups": [
+        {
+          "id": "dungeon-002-b1-g01",
+          "name": "白根の縄張り",
+          "anchor": [11, 19],
+          "approachTiles": [
+            [11, 19],
+            [10, 20]
+          ],
+          "battleSpace": [
+            [9, 15],
+            [10, 15],
+            [8, 16],
+            [9, 16],
+            [10, 16],
+            [10, 17],
+            [11, 17],
+            [10, 18],
+            [11, 18],
+            [13, 18],
+            [14, 18],
+            [15, 18],
+            [16, 18],
+            [10, 19],
+            [11, 19],
+            [12, 19],
+            [13, 19],
+            [14, 19],
+            [15, 19],
+            [16, 19],
+            [17, 19],
+            [10, 20],
+            [11, 20],
+            [12, 20],
+            [13, 20],
+            [14, 20],
+            [15, 20],
+            [16, 20],
+            [10, 21],
+            [11, 21],
+            [12, 21],
+            [13, 21],
+            [14, 21],
+            [15, 21],
+            [12, 22],
+            [13, 22],
+            [14, 22],
+            [12, 23],
+            [13, 23]
+          ],
+          "members": [
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [10, 21]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [13, 19]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [10, 18]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [12, 20]
+            }
+          ],
+          "intent": "狼が白根の側から寄り、通路入口まで後退できる。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [10, 4]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [16, 6]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [12, 9]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [8, 13]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [18, 22]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [26, 25]
+        }
+      ],
+      "boss": null,
+      "landmarks": [
+        {
+          "name": "石灰をまとった白根",
+          "type": "巨根",
+          "anchor": [11, 22],
+          "bounds": [9, 22, 3, 2],
+          "passable": false,
+          "viewFrom": [12, 22],
+          "reason": "白根が裂け目を横切り洞の名の由来を見せる"
+        }
+      ]
+    },
+    {
+      "floor": 2,
+      "previousRegularCount": 3,
+      "groups": [
+        {
+          "id": "dungeon-002-b2-g01",
+          "name": "避難室を占める狼群",
+          "anchor": [16, 23],
+          "approachTiles": [
+            [16, 23]
+          ],
+          "battleSpace": [
+            [14, 19],
+            [13, 20],
+            [14, 20],
+            [15, 20],
+            [13, 21],
+            [14, 21],
+            [15, 21],
+            [12, 22],
+            [13, 22],
+            [14, 22],
+            [15, 22],
+            [16, 22],
+            [21, 22],
+            [10, 23],
+            [11, 23],
+            [12, 23],
+            [13, 23],
+            [14, 23],
+            [15, 23],
+            [16, 23],
+            [17, 23],
+            [18, 23],
+            [19, 23],
+            [20, 23],
+            [21, 23],
+            [13, 24],
+            [14, 24],
+            [15, 24],
+            [17, 24],
+            [18, 24],
+            [19, 24],
+            [20, 24],
+            [21, 24],
+            [13, 25],
+            [14, 25],
+            [15, 25],
+            [13, 26],
+            [14, 26],
+            [15, 26]
+          ],
+          "members": [
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [16, 22]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [14, 23]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [18, 23]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [15, 25]
+            },
+            {
+              "name": "オオカミ",
+              "status": "既存",
+              "runtimeKind": "wolf",
+              "role": "近接",
+              "tile": [14, 20]
+            }
+          ],
+          "intent": "群れが前後から寄る。分岐の向きを把握して退く。"
+        }
+      ],
+      "ungrouped": [
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [8, 4]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [18, 6]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [11, 9]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [15, 13]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [5, 21]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [25, 21]
+        },
+        {
+          "name": "オオカミ",
+          "status": "既存",
+          "runtimeKind": "wolf",
+          "role": "近接",
+          "tile": [21, 26]
+        }
+      ],
+      "boss": {
+        "name": "白根の群れ長（大狼）",
+        "status": "既存の未実装派生",
+        "role": "近接・突進",
+        "tile": [26, 24],
+        "intent": "身を低くしてから直線に飛びかかる。通常の狼より踏み込みが深い。",
+        "base": "オオカミ"
+      },
+      "landmarks": []
+    }
+  ]
+}
