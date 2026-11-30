@@ -81,6 +81,9 @@ export function fillGuildBoard(guildId, day, retained) {
 
 export const playerActiveQuests = quests => quests.filter(quest => quest.status === 'active' && quest.assignee === null);
 
+// Derived from the current boards. Loading replaces the map and starts a new schedule.
+const nextQuestDeadlines = new WeakMap();
+
 export function acceptQuest(state, guildId, quest, minute, actor = null) {
   const board = state.guilds.get(guildId);
   const nation = guildNation(state, guildId);
@@ -92,6 +95,8 @@ export function acceptQuest(state, guildId, quest, minute, actor = null) {
   quest.status = 'active';
   quest.assignee = actor?.id ?? null;
   quest.deadline = minute + questDuration;
+  const nextDeadline = nextQuestDeadlines.get(state.guilds);
+  if (nextDeadline !== undefined && quest.deadline < nextDeadline) nextQuestDeadlines.set(state.guilds, quest.deadline);
   return true;
 }
 
@@ -144,12 +149,19 @@ export function failQuest(state, guildId, board, quest) {
 }
 
 export function expireQuests(state, minute) {
-  if (!state.guilds) return;
-  for (const [guildId, board] of state.guilds) {
+  const { guilds } = state;
+  if (!guilds || minute < (nextQuestDeadlines.get(guilds) ?? -Infinity)) return;
+
+  let nextDeadline = Infinity;
+  for (const [guildId, board] of guilds) {
     for (const quest of board.quests) {
-      if (quest.status === 'active' && minute >= quest.deadline) failQuest(state, guildId, board, quest);
+      if (quest.status !== 'active') continue;
+      if (minute >= quest.deadline) failQuest(state, guildId, board, quest);
+      else nextDeadline = Math.min(nextDeadline, quest.deadline);
     }
   }
+  // A quest settled early can leave an earlier deadline here, which is safe to recheck once.
+  nextQuestDeadlines.set(guilds, nextDeadline);
 }
 
 export function reportQuest(state, guildId, quest, actor = null) {

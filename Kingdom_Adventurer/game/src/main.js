@@ -1,37 +1,37 @@
 import { blockedDungeonTile, bossDefeated, chestGold, portalAt, unlockReturnDoor } from './dungeons.js?v=73';
-import { convertResidents } from './free-population.js?v=72';
-import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=72';
+import { convertResidents } from './free-population.js?v=74';
+import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=74';
 import { advanceRecovery, castRecovery } from './recovery.js?v=69';
-import { discoverLocation, setupWorldMap } from './world-map.js?v=73';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=74';
 import { createSkills } from './skills.js?v=63';
 import { setupSkillMenu } from './skill-menu.js?v=63';
 import { settings } from './settings.js?v=49';
 import { field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, start } from './world.js?v=73';
-import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=73';
+import { createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=74';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=49';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=73';
+import { createRenderer } from './render.js?v=74';
 import { setupGearMenus } from './gear-ui.js?v=69';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
 import { maxMp } from './consumables.js?v=69';
 
-import { expireQuests, setupQuestMenus } from './quests.js?v=70';
+import { expireQuests, setupQuestMenus } from './quests.js?v=74';
 
 import { collectLoot } from './loot.js?v=69';
 
 import { updateTrees } from './trees.js?v=53';
 import { items } from './equipment.js?v=69';
-import { areas, makeSave, restoreSave } from './save-data.js?v=73';
-import { setupSaveMenu } from './save-menu.js?v=73';
+import { areas, makeSave, restoreSave } from './save-data.js?v=74';
+import { setupSaveMenu } from './save-menu.js?v=74';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=72';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=73';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=74';
 import { inSettlement } from './nation-layout.js?v=53';
 import { setupNationMenu } from './nation-menu.js?v=72';
 
 import { createShopStock, settleShops, startingShopGold } from './shop.js?v=69';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=72';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=74';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [
@@ -144,6 +144,7 @@ function saveNotice(text) {
 const retailDoors = { ...shopDoors, ...tradeDoors };
 const fieldLoot = () => areaStates.get(field).lootDrops;
 function updateFreeNpcs(minute, dt) {
+  expireQuests(state, minute);
   const loot = fieldLoot();
   advanceAdventurers(state, loot, minute, dt);
   advanceMerchants(state, loot, minute, dt);

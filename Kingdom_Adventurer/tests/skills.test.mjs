@@ -1,14 +1,14 @@
 import { dungeons } from '../game/src/dungeons.js?v=73';
 import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=69';
-import { createMobWorld } from '../game/src/mob-world.js?v=73';
+import { createMobWorld } from '../game/src/mob-world.js?v=74';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=49';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
-import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=73';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=73';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=73';
+import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=74';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=74';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=74';
 import { field, shopDoors, start } from '../game/src/world.js?v=73';
 import { items } from '../game/src/equipment.js?v=69';
 

@@ -9,10 +9,10 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=69';
 import { field } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=73';
-import { hitMob, physicalDamage } from './combat.js?v=73';
-import { acceptQuest, activeNpcQuests, canFundQuest, expireQuests, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=70';
+import { mobsIn, removeMob } from './mob-world.js?v=74';
+import { hitMob, physicalDamage } from './combat.js?v=74';
+import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=74';
 import { dropLoot, takeDrop } from './loot.js?v=69';
 import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=69';
 
@@ -216,7 +216,6 @@ function seekQuest(state, actor, guild, nearby, loot, minute, blockers, previous
 export function advanceAdventurers(state, loot, minute, dt, random = Math.random) {
   const group = state.adventurers;
   const world = state.mobWorld;
-  expireQuests(state, minute);
   const assignments = activeNpcQuests(state);
   let blockers;
   for (let index = 0; index < group.individuals.length; index++) {

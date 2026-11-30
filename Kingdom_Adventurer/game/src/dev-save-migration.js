@@ -1,6 +1,6 @@
-import { createMerchants } from './merchants.js?v=72';
-import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=70';
-import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=73';
+import { createMerchants } from './merchants.js?v=74';
+import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=74';
+import { saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=74';
 import { guildDoors } from './world.js?v=73';
 
 const steps = new Map([[16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants], [19, expandGuildBoards], [20, addGuardSlots]]);

@@ -2,9 +2,9 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=73';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=63';
 import { field } from './world.js?v=73';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=73';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=74';
 import { attackInterval, defenseRating, items } from './equipment.js?v=69';
-import { recordDefeat } from './quests.js?v=70';
+import { recordDefeat } from './quests.js?v=74';
 import { dropLoot } from './loot.js?v=69';
 
 export function physicalDamage(attack, defense, damageMultiplier) {
