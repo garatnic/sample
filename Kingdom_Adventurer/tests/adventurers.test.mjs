@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=74';
-import { nearestInnRoute } from '../game/src/inn-route.js?v=65';
-import { hitMob } from '../game/src/combat.js?v=74';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=74';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=76';
+import { nearestInnRoute } from '../game/src/inn-route.js?v=76';
+import { hitMob } from '../game/src/combat.js?v=76';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=76';
 import { items } from '../game/src/equipment.js?v=69';
 import { createShopStock } from '../game/src/shop.js?v=69';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=73';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=72';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=76';
 import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=74';
 
 function setup(enemies = []) {
@@ -298,6 +298,15 @@ test('ADV-12: nearest accessible inn is used instead of the familiar inn', () =>
   const detour = nearestInnRoute(origin, inns.slice(0, 1), [wall]);
   assert.equal(detour.inn, inns[0]);
   assert.ok(detour.points.length > 1);
+  const nations = createNationSimulation();
+  const initial = settlementBuildings(nations);
+  assert.strictEqual(settlementBuildings(nations), initial);
+  assert.equal(nearestInnRoute(origin, inns, initial).inn, inns[0]);
+  nations.nations[0].cities[0].buildings.push(wall);
+  const constructed = settlementBuildings(nations);
+  assert.notStrictEqual(constructed, initial);
+  assert.equal(nearestInnRoute(origin, inns, constructed).inn, inns[1]);
+  assert.equal(nearestInnRoute(origin, inns, initial).inn, inns[0]);
   assert.equal(nearestInnRoute(origin, inns.slice(0, 1), [{ x: 4090, y: 3990, w: 20, h: 20 }]), null);
 });
 

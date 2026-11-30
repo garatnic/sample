@@ -1,9 +1,9 @@
 import { dungeons } from './dungeons.js?v=73';
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=74';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=76';
 import { animalTypes, settings } from './settings.js?v=49';
 import { buildings, field } from './world.js?v=73';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=72';
+import { modeFor, residentPosition } from './nation-simulation.js?v=76';
 
 import { harvestSeconds, sourceQuantity } from './trees.js?v=53';
 

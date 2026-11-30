@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createSkills } from '../game/src/skills.js?v=49';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=74';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=74';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=76';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=76';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
-import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=72';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=75';
+import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=76';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=76';
 import { mobTypes } from '../game/src/settings.js?v=49';
 import { collectLoot, dropLoot } from '../game/src/loot.js?v=69';
 import { items } from '../game/src/equipment.js?v=69';
@@ -67,6 +67,27 @@ test('MOB-02: offscreen movement crosses chunks and carries a hostile into town'
   assert.equal(world.chunks[0].mobs.animal.size, 0);
   assert.ok(inTown(enemy));
   assert.equal(world.mobs.get(enemy.id), enemy);
+
+  // Chunk order sees the merchant first, but an equal-distance adventurer has priority.
+  const wolf = animalAt(1, 'wolf', 511, 500);
+  const deer = animalAt(2, 'deer', 511, 650);
+  deer.flee = 2;
+  const indexed = createMobWorld(0, { tick: 1, individuals: [wolf, deer], nextId: 3 });
+  const adventurers = [
+    { x: 521, y: 500, sleepUntil: 700 },
+    { x: 551, y: 500, sleepUntil: null },
+    { x: 551, y: 650, sleepUntil: null },
+  ];
+  const merchants = [{ x: 471, y: 500, sleepUntil: null }];
+  advanceMobWorld(indexed, createNationSimulation(), 0.4, null, rng(), undefined, undefined, adventurers, merchants);
+  assert.ok(wolf.x > 511);
+  assert.ok(deer.x < 511);
+
+  const boundary = animalAt(3, 'wolf', 512, 500);
+  const boundaryWorld = createMobWorld(0, { tick: 1, individuals: [boundary], nextId: 4 });
+  advanceMobWorld(boundaryWorld, createNationSimulation(), 0.4, null, rng(), undefined, undefined,
+    [{ x: 512, y: 675, sleepUntil: null }]);
+  assert.equal(boundary.y, 500);
 });
 
 test('MOB-03: resident combat in an unloaded region persists through save and releases claims', () => {

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { dungeonData } from '../game/src/dungeon-data.js?v=73';
 import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=73';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=74';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=76';
 import { createSkills } from '../game/src/skills.js?v=63';
 import { enemyTypes, settings } from '../game/src/settings.js?v=49';
 import { field, inTown, movePlayer } from '../game/src/world.js?v=73';

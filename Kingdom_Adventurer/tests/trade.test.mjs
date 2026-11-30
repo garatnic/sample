@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay } from '../game/src/clock.js?v=34';
-import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=72';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=72';
+import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=76';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=76';
 import { settleNationDay } from '../game/src/nation-economy.js?v=69';
 import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=69';
 import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';

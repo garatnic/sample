@@ -1,5 +1,5 @@
-import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=69';
-import { settlementBuildings } from './nation-simulation.js?v=72';
+import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=76';
+import { settlementBuildings } from './nation-simulation.js?v=76';
 import { advanceRecovery, castRecovery } from './recovery.js?v=69';
 import { createSkills } from './skills.js?v=63';
 import { maxHealth } from './growth.js?v=49';
@@ -9,8 +9,8 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=49';
 import { equipItem, items, defenseRating } from './equipment.js?v=69';
 import { field } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { mobsIn, removeMob } from './mob-world.js?v=74';
-import { hitMob, physicalDamage } from './combat.js?v=74';
+import { mobsIn, removeMob } from './mob-world.js?v=76';
+import { hitMob, physicalDamage } from './combat.js?v=76';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
   recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=74';
 import { dropLoot, takeDrop } from './loot.js?v=69';

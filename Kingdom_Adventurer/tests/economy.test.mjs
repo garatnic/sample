@@ -5,10 +5,10 @@ import { items } from '../game/src/equipment.js?v=69';
 import { start, shopDoors } from '../game/src/world.js?v=73';
 import { nationLayouts } from '../game/src/nation-layout.js?v=53';
 import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=69';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=72';
-import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=72';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=76';
+import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=76';
 import { reserves, settleNationDay, storageRoom, updateNationDemand } from '../game/src/nation-economy.js?v=69';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=74';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=76';
 
 const midnight = firstMinuteOfDay(gameDay(0) + 1);
 const makeShops = () => ({

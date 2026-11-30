@@ -182,7 +182,7 @@ function completeTask(nation, city, resident, minute) {
     }
     case 'buildHouse':
     case 'buildWarehouse':
-      city.buildings.push(city.project.site);
+      city.buildings = [...city.buildings, city.project.site];
       city.project = null;
       break;
   }
@@ -364,8 +364,16 @@ export function advanceNations(simulation, toMinute, refresh = false, settleShop
   simulation.minute = toMinute;
 }
 
+const settlementSnapshots = new WeakMap();
+
 export function settlementBuildings(simulation) {
-  return simulation.nations.flatMap(nation => nation.cities.flatMap(city => city.buildings));
+  const lists = simulation.nations.flatMap(nation => nation.cities.map(city => city.buildings));
+  const previous = settlementSnapshots.get(simulation);
+  if (previous && lists.length === previous.lists.length
+    && lists.every((list, i) => list === previous.lists[i] && list.length === previous.counts[i])) return previous.buildings;
+  const buildings = Object.freeze(lists.flat());
+  settlementSnapshots.set(simulation, { lists, counts: lists.map(list => list.length), buildings });
+  return buildings;
 }
 
 export function removeResident(nation, city, resident, minute) {

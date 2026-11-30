@@ -1,4 +1,4 @@
-import { nearestInnRoute } from './inn-route.js?v=65';
+import { nearestInnRoute } from './inn-route.js?v=76';
 import { settings } from './settings.js?v=49';
 import { field, movePlayer } from './world.js?v=73';
 
@@ -28,10 +28,9 @@ export function walkRoute(actor, route, dt, blockers) {
 
 export function visitRoute(actor, destinations, blockers, previousRoute) {
   if (previousRoute && destinations.includes(previousRoute.inn)
-    && blockers.length === previousRoute.blockers.length
-    && blockers.every((building, i) => building === previousRoute.blockers[i])) return previousRoute;
+    && (blockers === previousRoute.blockers || (blockers.length === previousRoute.blockers.length
+      && blockers.every((building, i) => building === previousRoute.blockers[i])))) return previousRoute;
   const route = nearestInnRoute(actor, destinations, blockers);
   if (route) route.blockers = blockers;
   return route;
 }
-

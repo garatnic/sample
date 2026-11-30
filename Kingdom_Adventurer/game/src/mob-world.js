@@ -1,8 +1,8 @@
 import { dungeons } from './dungeons.js?v=73';
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=74';
+import { physicalDamage } from './combat.js?v=76';
 import { mobSettings as config } from './mob-settings.js?v=51';
-import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=72';
+import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=76';
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { buildings, field, terrainAt } from './world.js?v=73';
 
@@ -383,6 +383,41 @@ function residentCombat(world) {
   }
 }
 
+function indexAwakeActors(world, groups) {
+  const byChunk = new Map();
+  let order = 0;
+  for (const group of groups) {
+    for (const actor of group) {
+      if (actor.sleepUntil !== null) continue;
+      const chunk = chunkAt(world, actor.x, actor.y);
+      if (!chunk) continue;
+      if (!byChunk.has(chunk.id)) byChunk.set(chunk.id, []);
+      byChunk.get(chunk.id).push({ actor, order: order++ });
+    }
+  }
+  return byChunk;
+}
+
+function findMobFocus(world, mob, byChunk) {
+  const range = settings.enemy.aggro;
+  let closest = range ** 2;
+  let first = -1;
+  let focus = null;
+  for (const { id } of chunksIn(world, mob.x - range, mob.y - range, mob.x + range, mob.y + range)) {
+    const actors = byChunk.get(id);
+    if (!actors) continue;
+    for (const { actor, order } of actors) {
+      const gap = distanceSquared(mob, actor);
+      if (gap < closest || (gap === closest && focus && order < first)) {
+        closest = gap;
+        first = order;
+        focus = actor;
+      }
+    }
+  }
+  return focus;
+}
+
 export function advanceMobWorld(world, nations, toMinute, player = null, random = Math.random, settleShops, onTick, adventurers = [], merchants = [], onPopulation) {
   indexSettlement(world, nations);
   if (!world.tick) {
@@ -396,19 +431,11 @@ export function advanceMobWorld(world, nations, toMinute, player = null, random 
     advanceNations(nations, world.minute, false, settleShops, onPopulation);
     indexSettlement(world, nations);
     indexResidents(world, nations);
+    const actorsByChunk = indexAwakeActors(world, groups);
     for (const mob of world.mobs.values()) {
       if (player && distanceSquared(mob, player) <= config.nearDistance ** 2) continue;
-      let focus = null;
-      let closest = settings.enemy.aggro ** 2;
-      for (const group of groups) {
-        for (const actor of group) {
-          if (actor.sleepUntil !== null) continue;
-          const gap = distanceSquared(mob, actor);
-          if (gap >= closest) continue;
-          focus = actor;
-          closest = gap;
-        }
-      }
+      const needsFocus = actorsByChunk.size && (mob.flee > 0 || mobGroup(mob.kind) === 'enemy');
+      const focus = needsFocus ? findMobFocus(world, mob, actorsByChunk) : null;
       moveMob(world, mob, focus, tickSeconds, random);
     }
     onTick?.(world.minute, tickSeconds);

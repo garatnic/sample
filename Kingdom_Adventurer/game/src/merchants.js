@@ -1,16 +1,16 @@
 import { animalTypes, mobTypes, settings } from './settings.js?v=49';
 import { field } from './world.js?v=73';
 import { nationLayouts } from './nation-layout.js?v=53';
-import { settlementBuildings } from './nation-simulation.js?v=72';
+import { settlementBuildings } from './nation-simulation.js?v=76';
 import { shopPrice, buyItem, sellItem } from './shop.js?v=69';
-import { mobsIn } from './mob-world.js?v=74';
-import { physicalDamage } from './combat.js?v=74';
+import { mobsIn } from './mob-world.js?v=76';
+import { physicalDamage } from './combat.js?v=76';
 import { advanceRecovery } from './recovery.js?v=69';
 import { maxHealth } from './growth.js?v=49';
 import { maxMp } from './consumables.js?v=69';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { getAdventurerActivity, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
-import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=69';
+import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=76';
 
 export const guardReward = 50;
 const recruitmentRange = 520;
@@ -63,6 +63,7 @@ function buyPlan(actor, source, markets, blockers) {
   let best = null;
   for (const market of markets) {
     if (market === source) continue;
+    let offer = best;
     for (const [id, count] of source.nation.trade.stock) {
       const price = shopPrice(source.post.id, id, true);
       const resale = shopPrice(market.post.id, id, false);
@@ -70,10 +71,10 @@ function buyPlan(actor, source, markets, blockers) {
       const quantity = Math.min(cargoLimit, count, Math.floor(actor.gold / price),
         Math.floor(market.nation.treasury / resale));
       const profit = quantity * (resale - price);
-      if (profit <= (best?.profit ?? 0)) continue;
-      if (!visitRoute(source.post.door, [market.post], blockers, null)) continue;
-      best = { id, quantity, profit, price, resale, post: market.post };
+      if (profit <= (offer?.profit ?? 0)) continue;
+      offer = { id, quantity, profit, price, resale, post: market.post };
     }
+    if (offer !== best && visitRoute(source.post.door, [market.post], blockers, null)) best = offer;
   }
   return best;
 }
