@@ -1,5 +1,9 @@
 # 現在の開発状況
 
+## DEV-060 固定ダンジョン20個
+
+ver.73・セーブ形式22。[実装コミット](https://github.com/garatnic/sample/commit/aff546d1bf4b58fbdf587e74fba84559739bb9ce)。旧岩陰の洞窟を制作済みマップ20個・40階層へ差し替えた。[一覧](../specifications/DUNGEON_CATALOG.md)から名前、固有ID、入口、各階の特徴を確認できる。仮の敵・ボス、帰還扉と日次復活、宝箱、階層別保存を実装。正式な敵・報酬調整、NPC攻略、攻略後の世界変化は[未決事項](OPEN_QUESTIONS.md#固定ダンジョン制作dev-060)。検証結果は[変更履歴](CHANGELOG.md)を参照。
+
 ## DEV-095 住民生成と自由民転向
 
 ver.72・セーブ形式21。日次精算後に空き家への入居、次いで住民の自由民転向を判定する。自由民の死亡時は補充せず、人数上限を設けない。初期配置・戦闘・撤退・死亡時の所持品や契約の処理は従来通り。自動テスト58件、ESLint・構文検査、Chromiumの保存・再読込を確認。短縮試験100・365・1000日の結果と連続試験の取得範囲は[変更履歴](CHANGELOG.md)を参照。資産引き継ぎ・復帰・人口バランスは[未決事項](OPEN_QUESTIONS.md#open-042-交易自由民の詳細)に記録。
@@ -233,4 +237,4 @@ ver.67・形式17。起動・手動ロード・JSON取り込みで形式16のギ
 ver.68・形式18。討伐・素材収集・配達をNPCとプレイヤーで排他受注し、双方15日の期限、NPC死亡時失敗、国庫からの報酬確保と返還を実装。形式16・17の読込補完を追加。DEV-112は正式リリース前の撤去として未実施。検証は[変更履歴](CHANGELOG.md)を参照。
 
 ## 2026-11-30 固定ダンジョン制作方針
-[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[制作標準](../specifications/DUNGEON_CREATION_RULES.md)・[一覧](../specifications/DUNGEON_CATALOG.md) を登録。DEV-060は未実装。試作マップは未採用。
+[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[制作標準](../specifications/DUNGEON_CREATION_RULES.md)・[一覧](../specifications/DUNGEON_CATALOG.md) を登録した時点の記録。のちにDEV-060で制作済み20個を実装。
