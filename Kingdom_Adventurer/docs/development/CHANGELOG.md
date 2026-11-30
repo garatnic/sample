@@ -1,5 +1,12 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-11-30 — 固定ダンジョンの敵配置案（DEV-114・資料のみ）
+
+- 資料コミット [`69a463405e7c38b94fba4c2b0e446459f4aec88a`](https://github.com/garatnic/sample/commit/69a463405e7c38b94fba4c2b0e446459f4aec88a)。関連 CUR-WORLD-006、CUR-COMBAT-001/003/006、EXPLORE-002/003。
+- [個別資料](../specifications/dungeon-encounters/README.md)に20個の敵構成、各階の数と座標、ボス、5段階の相対難易度を登録。既存敵と新種・派生型を区別し、Skyrimの参照資料を一覧に記録。
+- 40階層の127座標（既存55、未実装72。ボス20を含む）について、床、重複、施錠時の到達性、予約座標、既存ボス座標、個体数および種別区分を単発スクリプトで確認。通常敵の階層別構成とボス名は20個すべて異なる。
+- 企画資料のみ。現行仕様書と実装対応表はゲーム挙動、ロードマップは開発段階、原資料は既存の決定履歴に変更がないため更新不要。表示版・セーブ形式は据え置き。ゲームの自動テスト、静的解析、試遊による難易度検証は省略。採否と実装後の調整は未決事項へ記録。
+
 ## 2026-11-30 — 固定ダンジョン20個（ver.73 / DEV-060）
 
 - 実装コミット [`aff546d1bf4b58fbdf587e74fba84559739bb9ce`](https://github.com/garatnic/sample/commit/aff546d1bf4b58fbdf587e74fba84559739bb9ce)。関連 EXPLORE-002/003、WORLD-002、CUR-WORLD-006、CUR-SYS-004、CUR-MOVE-002、CUR-COMBAT-001/003/006、CUR-UI-006。
