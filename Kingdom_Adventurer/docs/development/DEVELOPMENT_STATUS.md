@@ -233,4 +233,4 @@ ver.67・形式17。起動・手動ロード・JSON取り込みで形式16のギ
 ver.68・形式18。討伐・素材収集・配達をNPCとプレイヤーで排他受注し、双方15日の期限、NPC死亡時失敗、国庫からの報酬確保と返還を実装。形式16・17の読込補完を追加。DEV-112は正式リリース前の撤去として未実施。検証は[変更履歴](CHANGELOG.md)を参照。
 
 ## 2026-11-30 固定ダンジョン制作方針
-[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[制作標準](../specifications/DUNGEON_CREATION_RULES.md)・[一覧](../specifications/DUNGEON_CATALOG.md) を登録。DEV-060は未実装。試作マップは未採用。
+[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[制作標準](../specifications/DUNGEON_CREATION_RULES.md)・[一覧](../specifications/DUNGEON_CATALOG.md) を登録。新規の固定マップ20個（40階層）を一覧へ登録し、地形と攻略・帰還経路を検証済み。DEV-060はこのデータの読み込み・フィールド配置・ゲーム内動作の検証から再開する。
