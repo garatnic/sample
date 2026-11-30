@@ -1,5 +1,9 @@
 # 現在の開発状況
 
+## DEV-114 固定ダンジョンの敵配置案
+
+[個別資料20件](../specifications/dungeon-encounters/README.md)に背景に沿う敵、階ごとの配置とボス、5段階の相対難易度を登録。40階層の127座標を検証済み。ver.73のゲーム内は暫定配置。採用する敵・能力と戦闘バランスは次の検討事項。
+
 ## DEV-060 固定ダンジョン20個
 
 ver.73・セーブ形式22。[実装コミット](https://github.com/garatnic/sample/commit/aff546d1bf4b58fbdf587e74fba84559739bb9ce)。旧岩陰の洞窟を制作済みマップ20個・40階層へ差し替えた。[一覧](../specifications/DUNGEON_CATALOG.md)から名前、固有ID、入口、各階の特徴を確認できる。仮の敵・ボス、帰還扉と日次復活、宝箱、階層別保存を実装。正式な敵・報酬調整、NPC攻略、攻略後の世界変化は[未決事項](OPEN_QUESTIONS.md#固定ダンジョン制作dev-060)。検証結果は[変更履歴](CHANGELOG.md)を参照。

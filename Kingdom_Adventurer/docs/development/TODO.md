@@ -145,6 +145,8 @@
 
 - [x] DEV-059 固定1チャンクの洞窟、入口と出口、フィールドと独立した敵配置を実装する。関連 CUR-WORLD-006、EXPLORE-002。往復と戦闘、マップ別状態、死亡復帰を確認する。
   - ver.29 [6ce2ec496d99a05c1b31d7021572c53a6448e8bf](https://github.com/garatnic/sample/commit/6ce2ec496d99a05c1b31d7021572c53a6448e8bf)。Nodeの模擬DOMで往復、マップ別の敵・戦利品と再出現待ち、戦闘・素材拾得・経験値、外周制限、死亡復帰、宿の接触を確認。端末実機は未検証。
+- [x] DEV-114 固定ダンジョン20個の敵配置案。CUR-WORLD-006、CUR-COMBAT-001/003/006、EXPLORE-002/003。個別資料に背景・敵構成・階層座標・ボス・相対難易度を記録し、全候補座標を実マップと照合する。
+  - [個別資料の一覧](../specifications/dungeon-encounters/README.md)。20個・40階層・127座標（既存55、未実装72）を照合済み。戦闘の実装・試遊は別工程。
 - [x] DEV-060 事前制作した固定ダンジョン、複数階層、ボス、帰還用ショートカットを実装する。[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[作成ルール](../specifications/DUNGEON_CREATION_RULES.md)。関連 DEV-012、DEV-018、EXPLORE-002。固定データの読み込み、階層間移動、ボス遭遇、帰還扉と日次再施錠を確認する。攻略後の世界変化・永続化は EXPLORE-003 と DEV-056 の進捗を確認する。
   - ver.73 [実装コミット](https://github.com/garatnic/sample/commit/aff546d1bf4b58fbdf587e74fba84559739bb9ce)。制作済み20個・40階層、入口と固有ID、背景に沿う外観、仮の敵・ボス、返りの導線と保存を実装。既存58件と DUNGEON-01〜02 合格。正式な敵・報酬、NPC攻略と攻略後の世界変化は[後続課題](OPEN_QUESTIONS.md#固定ダンジョン制作dev-060)。
 
