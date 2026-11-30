@@ -146,6 +146,7 @@
 - [x] DEV-059 固定1チャンクの洞窟、入口と出口、フィールドと独立した敵配置を実装する。関連 CUR-WORLD-006、EXPLORE-002。往復と戦闘、マップ別状態、死亡復帰を確認する。
   - ver.29 [6ce2ec496d99a05c1b31d7021572c53a6448e8bf](https://github.com/garatnic/sample/commit/6ce2ec496d99a05c1b31d7021572c53a6448e8bf)。Nodeの模擬DOMで往復、マップ別の敵・戦利品と再出現待ち、戦闘・素材拾得・経験値、外周制限、死亡復帰、宿の接触を確認。端末実機は未検証。
 - [ ] DEV-060 事前制作した固定ダンジョン、複数階層、ボス、帰還用ショートカットを実装する。[仕様](../specifications/DUNGEON_SPECIFICATION.md)・[作成ルール](../specifications/DUNGEON_CREATION_RULES.md)。関連 DEV-012、DEV-018、EXPLORE-002。固定データの読み込み、階層間移動、ボス遭遇、帰還扉と日次再施錠を確認する。攻略後の世界変化・永続化は EXPLORE-003 と DEV-056 の進捗を確認する。
+  - [x] 2026-11-30 制作工程。EXPLORE-002・WORLD-002。20個の固定地形データを個別に保存し、階段・施錠・攻略と帰還の経路を検証して[制作一覧](../specifications/DUNGEON_CATALOG.md)へ登録。残作業はフィールド配置・読み込み・ゲーム内動作の検証。
 
 - [x] DEV-061 宿泊成立で翌日06:00に進める。関連 DEV-028、CUR-INN-002、CUR-SYS-005、SYSTEM-003。承諾・取消・料金不足と暦境界を確認する。
   - ver.30 [88b1d3e230933dc30a276fe5e369234182d35044](https://github.com/garatnic/sample/commit/88b1d3e230933dc30a276fe5e369234182d35044)。Nodeの模擬DOMで宿泊成功・取消・料金不足、HP、連泊、果樹補充、通常時計の再開、年末の繰り上がりを確認。ブラウザ・端末実機は未検証。
