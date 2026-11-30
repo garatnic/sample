@@ -42,6 +42,7 @@
 
 **出典**
 
+- [2026-11-30 固定ダンジョン制作](../history/2026-11-30-fixed-dungeons.md)（最新決定）
 - [v0.6.md Q3](../history/v0.6.md#q3) ダンジョンの生成 ／ 採用「固定＋自動生成ダンジョン」
 
 **関連仕様** [COMBAT-001](04_combat.md#combat-001) · [ITEM-001](06_items_equipment.md#item-001) · [GROWTH-002](05_character_growth.md#growth-002)
