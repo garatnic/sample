@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Fine",
+    "minWithoutMatchingPerk": 14,
+    "minWithMatchingPerk": 14,
+    "bodyArmorBonus": 2,
+    "weaponAndOtherArmorBonus": 1,
+    "source": "SM"
+  },
+  {
+    "name": "Superior",
+    "minWithoutMatchingPerk": 31,
+    "minWithMatchingPerk": 22,
+    "bodyArmorBonus": 6,
+    "weaponAndOtherArmorBonus": 3,
+    "source": "SM"
+  },
+  {
+    "name": "Exquisite",
+    "minWithoutMatchingPerk": 65,
+    "minWithMatchingPerk": 40,
+    "bodyArmorBonus": 10,
+    "weaponAndOtherArmorBonus": 5,
+    "source": "SM"
+  },
+  {
+    "name": "Flawless",
+    "minWithoutMatchingPerk": 100,
+    "minWithMatchingPerk": 57,
+    "bodyArmorBonus": 13,
+    "weaponAndOtherArmorBonus": 7,
+    "source": "SM"
+  },
+  {
+    "name": "Epic",
+    "minWithoutMatchingPerk": 134,
+    "minWithMatchingPerk": 74,
+    "bodyArmorBonus": 17,
+    "weaponAndOtherArmorBonus": 8,
+    "source": "SM"
+  },
+  {
+    "name": "Legendary",
+    "minWithoutMatchingPerk": 168,
+    "minWithMatchingPerk": 91,
+    "bodyArmorBonus": 20,
+    "weaponAndOtherArmorBonus": 10,
+    "source": "SM"
+  }
+]

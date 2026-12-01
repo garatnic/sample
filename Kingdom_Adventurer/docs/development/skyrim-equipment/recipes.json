@@ -1,0 +1,722 @@
+[
+  {
+    "id": "recipe-iron-dagger",
+    "itemId": "eq-iron-dagger",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-sword",
+    "itemId": "eq-iron-sword",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-war-axe",
+    "itemId": "eq-iron-war-axe",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-mace",
+    "itemId": "eq-iron-mace",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 3
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-greatsword",
+    "itemId": "eq-iron-greatsword",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-battleaxe",
+    "itemId": "eq-iron-battleaxe",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-warhammer",
+    "itemId": "eq-iron-warhammer",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-armor",
+    "itemId": "eq-iron-armor",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 5
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-boots",
+    "itemId": "eq-iron-boots",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 3
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-gauntlets",
+    "itemId": "eq-iron-gauntlets",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-helmet",
+    "itemId": "eq-iron-helmet",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 3
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-iron-shield",
+    "itemId": "eq-iron-shield",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-hide-armor",
+    "itemId": "eq-hide-armor",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-hide-boots",
+    "itemId": "eq-hide-boots",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-hide-bracers",
+    "itemId": "eq-hide-bracers",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-hide-helmet",
+    "itemId": "eq-hide-helmet",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-hide-shield",
+    "itemId": "eq-hide-shield",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-leather-armor",
+    "itemId": "eq-leather-armor",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Leather",
+        "quantity": 4
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Leather",
+        "quantity": 1
+      }
+    ],
+    "perk": "none",
+    "condition": null,
+    "source": "CRAFT"
+  },
+  {
+    "id": "recipe-steel-dagger",
+    "itemId": "eq-steel-dagger",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Steel Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Steel Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Steel Smithing",
+    "condition": null,
+    "source": "SD"
+  },
+  {
+    "id": "recipe-steel-sword",
+    "itemId": "eq-steel-sword",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Steel Ingot",
+        "quantity": 2
+      },
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 2
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Steel Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Steel Smithing",
+    "condition": null,
+    "source": "SS"
+  },
+  {
+    "id": "recipe-dwarven-sword",
+    "itemId": "eq-dwarven-sword",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Dwarven Metal Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      },
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Steel Ingot",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Dwarven Metal Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Dwarven Smithing",
+    "condition": null,
+    "source": "DS"
+  },
+  {
+    "id": "recipe-steel-plate-armor",
+    "itemId": "eq-steel-plate-armor",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Steel Ingot",
+        "quantity": 3
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      },
+      {
+        "material": "Corundum Ingot",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Corundum Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Advanced Armors",
+    "condition": null,
+    "source": "SP"
+  },
+  {
+    "id": "recipe-gold-ring",
+    "itemId": "eq-gold-ring",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Gold Ingot",
+        "quantity": 1
+      }
+    ],
+    "output": 2,
+    "temperStation": null,
+    "temperIngredients": [],
+    "perk": "none",
+    "condition": null,
+    "source": "GR"
+  },
+  {
+    "id": "recipe-silver-ring",
+    "itemId": "eq-silver-ring",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Silver Ingot",
+        "quantity": 1
+      }
+    ],
+    "output": 2,
+    "temperStation": null,
+    "temperIngredients": [],
+    "perk": "none",
+    "condition": null,
+    "source": "SR"
+  },
+  {
+    "id": "recipe-silver-crossbow",
+    "itemId": "eq-silver-crossbow",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Silver Ingot",
+        "quantity": 3
+      },
+      {
+        "material": "Firewood",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Quicksilver Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Advanced Armors",
+    "condition": null,
+    "source": "CCX"
+  },
+  {
+    "id": "recipe-golden-sword",
+    "itemId": "eq-golden-sword",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Gold Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Daedra Heart",
+        "quantity": 1
+      },
+      {
+        "material": "Refined Moonstone",
+        "quantity": 2
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 1
+      }
+    ],
+    "output": 1,
+    "temperStation": "grindstone",
+    "temperIngredients": [
+      {
+        "material": "Gold Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Daedric Smithing",
+    "condition": "Golden and Dark Smithingの解禁条件は追加照合",
+    "source": "CCG"
+  },
+  {
+    "id": "recipe-silver-armor",
+    "itemId": "eq-silver-armor",
+    "craftStation": "forge",
+    "ingredients": [
+      {
+        "material": "Silver Ingot",
+        "quantity": 4
+      },
+      {
+        "material": "Iron Ingot",
+        "quantity": 1
+      },
+      {
+        "material": "Leather Strips",
+        "quantity": 3
+      }
+    ],
+    "output": 1,
+    "temperStation": "workbench",
+    "temperIngredients": [
+      {
+        "material": "Silver Ingot",
+        "quantity": 1
+      }
+    ],
+    "perk": "Advanced Armors",
+    "condition": "When the Cat's Awayに関係する作成解禁は版・進行条件を追加照合",
+    "source": "CCS"
+  }
+]

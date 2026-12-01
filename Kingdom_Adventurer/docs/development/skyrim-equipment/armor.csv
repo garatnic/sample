@@ -1,0 +1,318 @@
+id,name,ja,form,category,slot,armorClass,material,edition,pack,unique,special,enchanted,tempered,availability,baseAttack,baseArmor,reportedAttack,weight,baseValue,listedValue,speed,reach,skill,critical,stagger,ammo,set,effectId,source,notes,craftable,temperable,acquire
+"eq-hide-armor","Hide Armor",,"00013911","light-armor","body","light","hide","BASE",,"no","no","no","no","unverified-specific",,20,,5,50,,,,"light-armor",,,,"hide",,"P:1563",,"yes","yes",
+"eq-hide-boots","Hide Boots",,,"light-armor","feet","light","hide","BASE",,"no","no","no","no","unverified-specific",,5,,1,10,,,,"light-armor",,,,"hide",,"P:1564",,"yes","yes",
+"eq-hide-bracers","Hide Bracers",,,"light-armor","hands","light","hide","BASE",,"no","no","no","no","unverified-specific",,5,,1,10,,,,"light-armor",,,,"hide",,"P:1565",,"yes","yes",
+"eq-hide-helmet","Hide Helmet",,,"light-armor","head","light","hide","BASE",,"no","no","no","no","unverified-specific",,10,,2,25,,,,"light-armor",,,,"hide",,"P:1566",,"yes","yes",
+"eq-hide-shield","Hide Shield",,,"shield","shield","light","hide","BASE",,"no","no","no","no","unverified-specific",,15,,4,25,,,,"block",,,,"hide",,"P:1567",,"yes","yes",
+"eq-leather-armor","Leather Armor","革の鎧","0003619E","light-armor","body","light","leather","BASE",,"no","no","no","no","unverified-specific",,26,,6,125,,,,"light-armor",,,,"leather",,"P:1568",,"yes","yes",
+"eq-leather-boots","Leather Boots",,,"light-armor","feet","light","leather","BASE",,"no","no","no","no","unverified-specific",,7,,2,25,,,,"light-armor",,,,"leather",,"P:1569",,,,
+"eq-leather-bracers","Leather Bracers",,,"light-armor","hands","light","leather","BASE",,"no","no","no","no","unverified-specific",,7,,2,25,,,,"light-armor",,,,"leather",,"P:1570",,,,
+"eq-leather-helmet","Leather Helmet",,,"light-armor","head","light","leather","BASE",,"no","no","no","no","unverified-specific",,12,,2,60,,,,"light-armor",,,,"leather",,"P:1571",,,,
+"eq-chitin-armor","Chitin Armor",,,"light-armor","body","light","chitin","DB",,"no","no","no","no","unverified-specific",,30,,4,240,,,,"light-armor",,,,"chitin",,"P:1572",,,,
+"eq-chitin-boots","Chitin Boots",,,"light-armor","feet","light","chitin","DB",,"no","no","no","no","unverified-specific",,9,,1,50,,,,"light-armor",,,,"chitin",,"P:1573",,,,
+"eq-chitin-bracers","Chitin Bracers",,,"light-armor","hands","light","chitin","DB",,"no","no","no","no","unverified-specific",,9,,2,50,,,,"light-armor",,,,"chitin",,"P:1574",,,,
+"eq-chitin-helmet","Chitin Helmet",,,"light-armor","head","light","chitin","DB",,"no","no","no","no","unverified-specific",,14,,1,125,,,,"light-armor",,,,"chitin",,"P:1575",,,,
+"eq-chitin-shield","Chitin Shield",,,"shield","shield","light","chitin","DB",,"no","no","no","no","unverified-specific",,25,,8,215,,,,"block",,,,"chitin",,"P:1576",,,,
+"eq-elven-armor","Elven Armor",,,"light-armor","body","light","elven","BASE",,"no","no","no","no","unverified-specific",,29,,4,225,,,,"light-armor",,,,"elven",,"P:1577",,,,
+"eq-elven-boots","Elven Boots",,,"light-armor","feet","light","elven","BASE",,"no","no","no","no","unverified-specific",,8,,1,45,,,,"light-armor",,,,"elven",,"P:1578",,,,
+"eq-elven-gauntlets","Elven Gauntlets",,,"light-armor","hands","light","elven","BASE",,"no","no","no","no","unverified-specific",,8,,1,45,,,,"light-armor",,,,"elven",,"P:1579",,,,
+"eq-elven-helmet","Elven Helmet",,,"light-armor","head","light","elven","BASE",,"no","no","no","no","unverified-specific",,13,,1,110,,,,"light-armor",,,,"elven",,"P:1580",,,,
+"eq-elven-shield","Elven Shield",,,"shield","shield","light","elven","BASE",,"no","no","no","no","unverified-specific",,21,,4,115,,,,"block",,,,"elven",,"P:1581",,,,
+"eq-scaled-armor","Scaled Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,32,,6,350,,,,"light-armor",,,,,,"P:1582",,,,
+"eq-scaled-horn-armor","Scaled Horn Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,32,,6,350,,,,"light-armor",,,,,,"P:1583",,,,
+"eq-scaled-boots","Scaled Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,9,,2,70,,,,"light-armor",,,,,,"P:1584",,,,
+"eq-scaled-bracers","Scaled Bracers",,,"light-armor","hands","light",,"BASE",,"no","no","no","no","unverified-specific",,9,,2,70,,,,"light-armor",,,,,,"P:1585",,,,
+"eq-scaled-helmet","Scaled Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,14,,2,175,,,,"light-armor",,,,,,"P:1586",,,,
+"eq-stalhrim-light-armor","Stalhrim Light Armor",,,"light-armor","body","light","stalhrim","DB",,"no","no","no","no","unverified-specific",,39,,7,925,,,,"light-armor",,,,"stalhrim",,"P:1587",,,,
+"eq-stalhrim-light-boots","Stalhrim Light Boots",,,"light-armor","feet","light","stalhrim","DB",,"no","no","no","no","unverified-specific",,12,,2,215,,,,"light-armor",,,,"stalhrim",,"P:1588",,,,
+"eq-stalhrim-light-bracers","Stalhrim Light Bracers",,,"light-armor","hands","light","stalhrim","DB",,"no","no","no","no","unverified-specific",,12,,2,215,,,,"light-armor",,,,"stalhrim",,"P:1589",,,,
+"eq-stalhrim-light-helmet","Stalhrim Light Helmet",,,"light-armor","head","light","stalhrim","DB",,"no","no","no","no","unverified-specific",,17,,2,465,,,,"light-armor",,,,"stalhrim",,"P:1590",,,,
+"eq-stalhrim-shield","Stalhrim Shield",,,"shield","shield","light","stalhrim","DB",,"no","no","no","no","unverified-specific",,30,,10,600,,,,"block",,,,"stalhrim",,"P:1591",,,,
+"eq-glass-armor","Glass Armor",,,"light-armor","body","light","glass","BASE",,"no","no","no","no","unverified-specific",,38,,7,900,,,,"light-armor",,,,"glass",,"P:1592",,,,
+"eq-glass-boots","Glass Boots",,,"light-armor","feet","light","glass","BASE",,"no","no","no","no","unverified-specific",,11,,2,190,,,,"light-armor",,,,"glass",,"P:1593",,,,
+"eq-glass-gauntlets","Glass Gauntlets",,,"light-armor","hands","light","glass","BASE",,"no","no","no","no","unverified-specific",,11,,2,190,,,,"light-armor",,,,"glass",,"P:1594",,,,
+"eq-glass-helmet","Glass Helmet",,,"light-armor","head","light","glass","BASE",,"no","no","no","no","unverified-specific",,16,,2,450,,,,"light-armor",,,,"glass",,"P:1595",,,,
+"eq-glass-shield","Glass Shield",,,"shield","shield","light","glass","BASE",,"no","no","no","no","unverified-specific",,27,,6,450,,,,"block",,,,"glass",,"P:1596",,,,
+"eq-dragonscale-armor","Dragonscale Armor",,,"light-armor","body","light","dragonscale","BASE",,"no","no","no","no","unverified-specific",,41,,10,1500,,,,"light-armor",,,,"dragonscale",,"P:1597",,,,
+"eq-dragonscale-boots","Dragonscale Boots",,,"light-armor","feet","light","dragonscale","BASE",,"no","no","no","no","unverified-specific",,12,,3,300,,,,"light-armor",,,,"dragonscale",,"P:1598",,,,
+"eq-dragonscale-gauntlets","Dragonscale Gauntlets",,,"light-armor","hands","light","dragonscale","BASE",,"no","no","no","no","unverified-specific",,12,,3,300,,,,"light-armor",,,,"dragonscale",,"P:1599",,,,
+"eq-dragonscale-helmet","Dragonscale Helmet",,,"light-armor","head","light","dragonscale","BASE",,"no","no","no","no","unverified-specific",,17,,4,750,,,,"light-armor",,,,"dragonscale",,"P:1600",,,,
+"eq-dragonscale-shield","Dragonscale Shield",,,"shield","shield","light","dragonscale","BASE",,"no","no","no","no","unverified-specific",,29,,6,750,,,,"block",,,,"dragonscale",,"P:1601",,,,
+"eq-dawnguard-armor","Dawnguard Armor",,,"light-armor","body","light",,"DG",,"no","no","no","no","unknown",,29,,6,220,,,,"light-armor",,,,,,"P:1605",,,,
+"eq-dawnguard-boots","Dawnguard Boots",,,"light-armor","feet","light",,"DG",,"no","no","no","no","unknown",,8,,1.5,25,,,,"light-armor",,,,,,"P:1606",,,,
+"eq-dawnguard-gauntlets","Dawnguard Gauntlets",,,"light-armor","hands","light",,"DG",,"no","no","no","no","unknown",,8,,1.5,40,,,,"light-armor",,,,,,"P:1607",,,,
+"eq-dawnguard-helmet","Dawnguard Helmet",,,"light-armor","head","light",,"DG",,"no","yes","yes","no","unknown",,16,,1.5,,100,,,"light-armor",,,,,"fx-110","P:1608",,,,
+"eq-dawnguard-heavy-armor","Dawnguard Heavy Armor",,,"heavy-armor","body","heavy",,"DG",,"no","no","no","no","unknown",,34,,42,425,,,,"heavy-armor",,,,,,"P:1610",,,,
+"eq-dawnguard-heavy-boots","Dawnguard Heavy Boots",,,"heavy-armor","feet","heavy",,"DG",,"no","no","no","no","unknown",,13,,9,85,,,,"heavy-armor",,,,,,"P:1611",,,,
+"eq-dawnguard-heavy-gauntlets","Dawnguard Heavy Gauntlets",,,"heavy-armor","hands","heavy",,"DG",,"no","no","no","no","unknown",,13,,7,85,,,,"heavy-armor",,,,,,"P:1612",,,,
+"eq-dawnguard-full-helmet","Dawnguard Full Helmet",,,"heavy-armor","head","heavy",,"DG",,"no","yes","yes","no","unknown",,18,,10,,220,,,"heavy-armor",,,,,"fx-111","P:1613",,,,
+"eq-dawnguard-shield","Dawnguard Shield",,,"shield","shield","heavy",,"DG",,"no","yes","yes","no","unknown",,26,,10,,240,,,"block",,,,,"fx-112","P:1615",,,,
+"eq-ancient-nord-armor","Ancient Nord Armor",,,"heavy-armor","body","heavy","ancient nord","BASE",,"no","no","no","no","unverified-specific",,25,,28,125,,,,"heavy-armor",,,,"ancient nord",,"P:1620",,,,
+"eq-ancient-nord-boots","Ancient Nord Boots",,,"heavy-armor","feet","heavy","ancient nord","BASE",,"no","no","no","no","unverified-specific",,10,,5,25,,,,"heavy-armor",,,,"ancient nord",,"P:1621",,,,
+"eq-ancient-nord-gauntlets","Ancient Nord Gauntlets",,,"heavy-armor","hands","heavy","ancient nord","BASE",,"no","no","no","no","unverified-specific",,10,,4,25,,,,"heavy-armor",,,,"ancient nord",,"P:1622",,,,
+"eq-ancient-nord-helmet","Ancient Nord Helmet",,,"heavy-armor","head","heavy","ancient nord","BASE",,"no","no","no","no","unverified-specific",,15,,4,60,,,,"heavy-armor",,,,"ancient nord",,"P:1623",,,,
+"eq-blades-armor","Blades Armor",,,"heavy-armor","body","heavy",,"BASE",,"no","no","no","no","unverified-specific",,44,,45,400,,,,"heavy-armor",,,,,,"P:1624",,,,
+"eq-blades-boots","Blades Boots",,,"heavy-armor","feet","heavy",,"BASE",,"no","no","no","no","unverified-specific",,13,,10,85,,,,"heavy-armor",,,,,,"P:1625",,,,
+"eq-blades-gauntlets","Blades Gauntlets",,,"heavy-armor","hands","heavy",,"BASE",,"no","no","no","no","unverified-specific",,13,,8,85,,,,"heavy-armor",,,,,,"P:1626",,,,
+"eq-blades-helmet","Blades Helmet",,,"heavy-armor","head","heavy",,"BASE",,"no","no","no","no","unverified-specific",,18,,12,200,,,,"heavy-armor",,,,,,"P:1627",,,,
+"eq-blades-shield","Blades Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,26,,12,225,,,,"block",,,,,,"P:1628",,,,
+"eq-cultist-mask","Cultist Mask",,,"heavy-armor","head","heavy",,"DB",,"no","no","no","no","unverified-specific",,17,,5,50,,,,"heavy-armor",,,,,,"P:1629",,,,
+"eq-cultist-gloves","Cultist Gloves",,,"light-armor","hands","light",,"DB",,"no","no","no","no","unverified-specific",,7,,1.5,30,,,,"light-armor",,,,,,"P:1633",,,,
+"eq-dented-iron-shield","Dented Iron Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,15,,12,30,,,,"block",,,,,,"P:1634",,,,
+"eq-falmer-armor","Falmer Armor",,,"heavy-armor","body","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,31,,20,275,,,,"heavy-armor",,,,"falmer",,"P:1635",,,,
+"eq-falmer-boots","Falmer Boots",,,"heavy-armor","feet","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,12,,4,55,,,,"heavy-armor",,,,"falmer",,"P:1636",,,,
+"eq-falmer-gauntlets","Falmer Gauntlets",,,"heavy-armor","hands","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,12,,4,55,,,,"heavy-armor",,,,"falmer",,"P:1637",,,,
+"eq-falmer-helmet","Falmer Helmet",,,"heavy-armor","head","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,10,,5,25,,,,"heavy-armor",,,,"falmer",,"P:1638",,,,
+"eq-falmer-hardened-armor","Falmer Hardened Armor",,,"heavy-armor","body","heavy","falmer","DG",,"no","no","no","no","unverified-specific",,34,,40,250,,,,"heavy-armor",,,,"falmer",,"P:1639",,,,
+"eq-falmer-hardened-boots","Falmer Hardened Boots",,,"heavy-armor","feet","heavy","falmer","DG",,"no","no","no","no","unverified-specific",,13,,8,50,,,,"heavy-armor",,,,"falmer",,"P:1640",,,,
+"eq-falmer-hardened-gauntlets","Falmer Hardened Gauntlets",,,"heavy-armor","hands","heavy","falmer","DG",,"no","no","no","no","unverified-specific",,13,,7,60,,,,"heavy-armor",,,,"falmer",,"P:1641",,,,
+"eq-falmer-hardened-helm","Falmer Hardened Helm",,,"heavy-armor","head","heavy","falmer","DG",,"no","no","no","no","unverified-specific",,18,,10,150,,,,"heavy-armor",,,,"falmer",,"P:1642",,,,
+"eq-falmer-heavy-armor","Falmer Heavy Armor",,"XX0023E9","heavy-armor","body","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,43,,35,1200,,,,"heavy-armor",,,,"falmer",,"P:1643; A:Falmer Heavy",,,,
+"eq-falmer-heavy-boots","Falmer Heavy Boots",,"XX0023EF","heavy-armor","feet","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,16,,6,225,,,,"heavy-armor",,,,"falmer",,"P:1644; A:Falmer Heavy",,,,
+"eq-falmer-heavy-gauntlets","Falmer Heavy Gauntlets",,"XX0023ED","heavy-armor","hands","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,16,,6,225,,,,"heavy-armor",,,,"falmer",,"P:1645; A:Falmer Heavy",,,,
+"eq-falmer-heavy-helm","Falmer Heavy Helm",,"XX0023EB","heavy-armor","head","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,21,,8,600,,,,"heavy-armor",,,,"falmer",,"P:1646; A:Falmer Heavy",,,,
+"eq-falmer-shield","Falmer Shield",,,"shield","shield","heavy","falmer","BASE",,"no","no","no","no","unverified-specific",,28,,15,10,,,,"block",,,,"falmer",,"P:1647",,,,
+"eq-forsworn-armor","Forsworn Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,26,,6,100,,,,"light-armor",,,,,,"P:1648",,,,
+"eq-forsworn-boots","Forsworn Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,2,20,,,,"light-armor",,,,,,"P:1649",,,,
+"eq-forsworn-gauntlets","Forsworn Gauntlets",,,"light-armor","hands","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,2,20,,,,"light-armor",,,,,,"P:1650",,,,
+"eq-forsworn-headdress","Forsworn Headdress",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,12,,2,50,,,,"light-armor",,,,,,"P:1651",,,,
+"eq-fur-armor","Fur Armor",,,"light-armor","body","light","fur","BASE",,"no","no","no","no","unverified-specific",,23,,6,50,,,,"light-armor",,,,"fur",,"P:1652",,,,
+"eq-fur-bracers","Fur Bracers",,,"light-armor","hands","light","fur","BASE",,"no","no","no","no","unverified-specific",,6,,1,10,,,,"light-armor",,,,"fur",,"P:1653",,,,
+"eq-fur-helmet","Fur Helmet",,,"light-armor","head","light","fur","BASE",,"no","no","no","no","unverified-specific",,11,,1,23,,,,"light-armor",,,,"fur",,"P:1654",,,,
+"eq-fur-shoes","Fur Shoes",,,"light-armor","feet","light","fur","BASE",,"no","no","no","no","unverified-specific",,6,,2,4,,,,"light-armor",,,,"fur",,"P:1655",,,,
+"eq-morag-tong-armor","Morag Tong Armor",,,"light-armor","body","light",,"DB",,"no","no","no","no","unverified-specific",,26,,5,150,,,,"light-armor",,,,,,"P:1656",,,,
+"eq-morag-tong-boots","Morag Tong Boots",,,"light-armor","feet","light",,"DB",,"no","no","no","no","unverified-specific",,8,,2,35,,,,"light-armor",,,,,,"P:1657",,,,
+"eq-morag-tong-bracers","Morag Tong Bracers",,,"light-armor","hands","light",,"DB",,"no","no","no","no","unverified-specific",,7,,2,25,,,,"light-armor",,,,,,"P:1658",,,,
+"eq-morag-tong-hood","Morag Tong Hood",,,"light-armor","head","light",,"DB",,"no","no","no","no","unverified-specific",,12,,1.5,2,,,,"light-armor",,,,,,"P:1659",,,,
+"eq-penitus-oculatus-armor","Penitus Oculatus Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1660",,,,
+"eq-penitus-oculatus-boots","Penitus Oculatus Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,6,,1,15,,,,"light-armor",,,,,,"P:1661",,,,
+"eq-penitus-oculatus-bracers","Penitus Oculatus Bracers",,,"light-armor","hands","light",,"BASE",,"no","no","no","no","unverified-specific",,6,,1,15,,,,"light-armor",,,,,,"P:1662",,,,
+"eq-penitus-oculatus-helmet","Penitus Oculatus Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,1,35,,,,"light-armor",,,,,,"P:1663",,,,
+"eq-elven-light-armor","Elven Light Armor",,,"light-armor","body","light","elven","BASE",,"no","no","no","no","unverified-specific",,26,,4,125,,,,"light-armor",,,,"elven",,"P:1670",,,,
+"eq-elven-light-boots","Elven Light Boots",,,"light-armor","feet","light","elven","BASE",,"no","no","no","no","unverified-specific",,7,,1,25,,,,"light-armor",,,,"elven",,"P:1671",,,,
+"eq-elven-light-gauntlets","Elven Light Gauntlets",,,"light-armor","hands","light","elven","BASE",,"no","no","no","no","unverified-specific",,7,,1,25,,,,"light-armor",,,,"elven",,"P:1672",,,,
+"eq-elven-light-helmet","Elven Light Helmet",,,"light-armor","head","light","elven","BASE",,"no","no","no","no","unverified-specific",,12,,1,60,,,,"light-armor",,,,"elven",,"P:1673",,,,
+"eq-wolf-armor","Wolf Armor",,,"heavy-armor","body","heavy",,"BASE",,"no","no","no","no","unverified-specific",,31,,20,55,,,,"heavy-armor",,,,,,"P:1674",,,,
+"eq-wolf-boots","Wolf Boots",,,"heavy-armor","feet","heavy",,"BASE",,"no","no","no","no","unverified-specific",,12,,4,11,,,,"heavy-armor",,,,,,"P:1675",,,,
+"eq-wolf-gauntlets","Wolf Gauntlets",,,"heavy-armor","hands","heavy",,"BASE",,"no","no","no","no","unverified-specific",,12,,4,11,,,,"heavy-armor",,,,,,"P:1676",,,,
+"eq-wolf-helmet","Wolf Helmet",,,"heavy-armor","head","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,4,125,,,,"heavy-armor",,,,,,"P:1677",,,,
+"eq-imperial-light-armor","Imperial Light Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1682",,,,
+"eq-imperial-light-boots","Imperial Light Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,6,,2,15,,,,"light-armor",,,,,,"P:1683",,,,
+"eq-imperial-light-bracers","Imperial Light Bracers",,,"light-armor","hands","light",,"BASE",,"no","no","no","no","unverified-specific",,6,,1,15,,,,"light-armor",,,,,,"P:1684",,,,
+"eq-imperial-light-helmet","Imperial Light Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1685",,,,
+"eq-imperial-light-shield","Imperial Light Shield",,,"shield","shield","light",,"BASE",,"no","no","no","no","unverified-specific",,19,,4,40,,,,"block",,,,,,"P:1686",,,,
+"eq-studded-imperial-armor","Studded Imperial Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,125,,,,"light-armor",,,,,,"P:1687",,,,
+"eq-imperial-armor","Imperial Armor",,,"heavy-armor","body","heavy",,"BASE",,"no","no","no","no","unverified-specific",,25,,35,100,,,,"heavy-armor",,,,,,"P:1689",,,,
+"eq-imperial-boots","Imperial Boots",,,"heavy-armor","feet","heavy",,"BASE",,"no","no","no","no","unverified-specific",,10,,8,20,,,,"heavy-armor",,,,,,"P:1690",,,,
+"eq-imperial-bracers","Imperial Bracers",,,"heavy-armor","hands","heavy",,"BASE",,"no","no","no","no","unverified-specific",,10,,4,15,,,,"heavy-armor",,,,,,"P:1691",,,,
+"eq-imperial-helmet","Imperial Helmet",,,"heavy-armor","head","heavy",,"BASE",,"no","no","no","no","unverified-specific",,15,,5,50,,,,"heavy-armor",,,,,,"P:1692",,,,
+"eq-imperial-helmet-2","Imperial Helmet",,,"heavy-armor","head","heavy",,"BASE",,"no","no","no","no","unverified-specific",,18,,5,30,,,,"heavy-armor",,,,,,"P:1694",,,,
+"eq-imperial-officers-helmet","Imperial Officer's Helmet",,,"heavy-armor","head","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,4,30,,,,"heavy-armor",,,,,,"P:1695",,,,
+"eq-imperial-shield","Imperial Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,20,,12,50,,,,"block",,,,,,"P:1696",,,,
+"eq-stormcloak-cuirass","Stormcloak Cuirass",,,"light-armor","unknown","light",,"BASE",,"no","no","no","no","unverified-specific",,21,,8,25,,,,"light-armor",,,,,,"P:1697",,,,
+"eq-stormcloak-helmet","Stormcloak Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,10,,2,12,,,,"light-armor",,,,,,"P:1698",,,,
+"eq-fur-boots","Fur Boots",,,"light-armor","feet","light","fur","BASE",,"no","no","no","no","unverified-specific",,5,,2,5,,,,"light-armor",,,,"fur",,"P:1699",,,,
+"eq-fur-gauntlets","Fur Gauntlets",,,"light-armor","hands","light","fur","BASE",,"no","no","no","no","unverified-specific",,5,,2,5,,,,"light-armor",,,,"fur",,"P:1700",,,,
+"eq-stormcloak-officer-armor","Stormcloak Officer Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,27,,8,35,,,,"light-armor",,,,,,"P:1701",,,,
+"eq-stormcloak-officer-boots","Stormcloak Officer Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,2,7,,,,"light-armor",,,,,,"P:1702",,,,
+"eq-stormcloak-officer-bracers","Stormcloak Officer Bracers",,,"light-armor","hands","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,2,7,,,,"light-armor",,,,,,"P:1703",,,,
+"eq-stormcloak-officer-helmet","Stormcloak Officer Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,12,,2,15,,,,"light-armor",,,,,,"P:1704",,,,
+"eq-eastmarch-guard-helmet","Eastmarch Guard Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,12,,2,12,,,,"light-armor",,,,,,"P:1705",,,,
+"eq-falkreath-guards-armor","Falkreath Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1706",,,,
+"eq-falkreath-guards-helmet","Falkreath Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1707",,,,
+"eq-falkreath-guards-shield","Falkreath Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1708",,,,
+"eq-hjaalmarch-guards-armor","Hjaalmarch Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1709",,,,
+"eq-hjaalmarch-guards-helmet","Hjaalmarch Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1710",,,,
+"eq-hjaalmarch-guards-shield","Hjaalmarch Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1711",,,,
+"eq-markarth-guards-armor","Markarth Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1712",,,,
+"eq-markarth-guards-helmet","Markarth Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1713",,,,
+"eq-markarth-guards-shield","Markarth Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1714",,,,
+"eq-pale-guards-armor","Pale Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1715",,,,
+"eq-pale-guards-helmet","Pale Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1716",,,,
+"eq-pale-guards-shield","Pale Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1717",,,,
+"eq-riften-guards-armor","Riften Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1718",,,,
+"eq-riften-guards-helmet","Riften Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1719",,,,
+"eq-riften-guards-shield","Riften Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1720",,,,
+"eq-solitude-guards-armor","Solitude Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1721",,,,
+"eq-solitude-guards-helmet","Solitude Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1722",,,,
+"eq-solitude-guards-shield","Solitude Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1723",,,,
+"eq-whiterun-guards-armor","Whiterun Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1724",,,,
+"eq-whiterun-guards-helmet","Whiterun Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1725",,,,
+"eq-whiterun-guards-shield","Whiterun Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1726",,,,
+"eq-windhelm-guards-shield","Windhelm Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1727",,,,
+"eq-winterhold-guards-armor","Winterhold Guard's Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1728",,,,
+"eq-winterhold-guards-helmet","Winterhold Guard's Helmet",,,"light-armor","head","light",,"BASE",,"no","no","no","no","unverified-specific",,11,,2,35,,,,"light-armor",,,,,,"P:1729",,,,
+"eq-winterhold-guards-shield","Winterhold Guard's Shield",,,"shield","shield","heavy",,"BASE",,"no","no","no","no","unverified-specific",,17,,3,40,,,,"block",,,,,,"P:1730",,,,
+"eq-banded-iron-armor","Banded Iron Armor",,,"heavy-armor","body","heavy","banded iron","BASE",,"no","no","no","no","unverified-specific",,28,,35,200,,,,"heavy-armor",,,,"banded iron",,"P:1735",,,,
+"eq-banded-iron-shield","Banded Iron Shield",,,"shield","shield","heavy","banded iron","BASE",,"no","no","no","no","unverified-specific",,22,,12,100,,,,"block",,,,"banded iron",,"P:1737",,,,
+"eq-studded-armor","Studded Armor",,,"light-armor","body","light",,"BASE",,"no","no","no","no","unverified-specific",,23,,6,75,,,,"light-armor",,,,,,"P:1739",,,,
+"eq-elven-gilded-armor","Elven Gilded Armor",,,"light-armor","body","light","elven","BASE",,"no","no","no","no","unverified-specific",,35,,4,550,,,,"light-armor",,,,"elven",,"P:1741",,,,
+"eq-vampire-armor","Vampire Armor",,,"light-armor","body","light",,"DG",,"no","no","no","no","unknown",,25,,5,175,,,,"light-armor",,,,,,"P:1750",,,,
+"eq-vampire-boots-2","Vampire Boots",,,"light-armor","feet","light",,"DG",,"no","no","no","no","unknown",,7,,2,25,,,,"light-armor",,,,,,"P:1751",,,,
+"eq-vampire-gauntlets","Vampire Gauntlets",,,"light-armor","hands","light",,"DG",,"no","no","no","no","unknown",,8,,1.5,25,,,,"light-armor",,,,,,"P:1752",,,,
+"eq-hevnoraak","Hevnoraak",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,891,,,"heavy-armor",,,,,"fx-143","P:1871",,,,
+"eq-konahrik","Konahrik",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,24,,7,,3200,,,"heavy-armor",,,,,"fx-144","P:1872",,,,
+"eq-krosis","Krosis",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","unknown",,21,,5,,1615,,,"light-armor",,,,,"fx-145","P:1873",,,,
+"eq-morokei","Morokei",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","unknown",,5,,4,,637,,,"light-armor",,,,,"fx-146","P:1874",,,,
+"eq-nahkriin","Nahkriin",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,2173,,,"heavy-armor",,,,,"fx-147","P:1875",,,,
+"eq-otar","Otar",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,1521,,,"heavy-armor",,,,,"fx-148","P:1876",,,,
+"eq-rahgot","Rahgot",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,962,,,"heavy-armor",,,,,"fx-149","P:1877",,,,
+"eq-vokun","Vokun",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,2182,,,"heavy-armor",,,,,"fx-150","P:1878",,,,
+"eq-volsung","Volsung",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","unknown",,23,,9,,4611,,,"light-armor",,,,,"fx-151","P:1879",,,,
+"eq-wooden-mask","Wooden Mask",,,"light-armor","head","light","wooden","BASE",,"yes","no","yes","no","unknown",,2,,2,,40,,,"light-armor",,,,"wooden","fx-152","P:1880",,,,
+"eq-ancient-helmet-of-the-unburned","Ancient Helmet of the Unburned",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","dungeon",,15,,4,,841,,,"heavy-armor",,,,,"fx-153","P:1884",,,,
+"eq-diadem-of-the-savant","Diadem of the Savant",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","dungeon",,7,,4,,1201,,,"light-armor",,,,,"fx-154","P:1885",,,,
+"eq-gloves-of-the-pugilist","Gloves of the Pugilist",,,"light-armor","hands","light",,"BASE",,"yes","yes","yes","no","dungeon",,5,,2,,194,,,"light-armor",,,,,"fx-155","P:1887",,,,
+"eq-helm-of-yngol","Helm of Yngol",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","yes","no","dungeon",,21,,8,,565,,,"heavy-armor",,,,,"fx-156","P:1888",,,,
+"eq-ironhand-gauntlets","Ironhand Gauntlets",,,"heavy-armor","hands","heavy",,"BASE",,"yes","no","yes","no","dungeon",,12,,4,,444,,,"heavy-armor",,,,,"fx-157","P:1889",,,,
+"eq-movarths-boots","Movarth's Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","dungeon",,5,,1,,792,,,"light-armor",,,,,"fx-159","P:1891",,,,
+"eq-predators-grace","Predator's Grace",,,"light-armor","unknown","light",,"BASE",,"yes","no","yes","no","dungeon",,5,,1,,117,,,"light-armor",,,,,"fx-160","P:1892",,,,
+"eq-targe-of-the-blooded","Targe of the Blooded",,,"shield","shield","heavy",,"BASE",,"yes","yes","yes","no","dungeon",,20,,8,,300,,,"block",,,,,"fx-161","P:1893",,,,
+"eq-hrolfdirs-shield","Hrolfdir's Shield",,,"shield","shield","heavy",,"BASE",,"yes","no","no","no","quest-item",,24,,12,60,,,,"block",,,,,,"P:1906",,,,"quest-item"
+"eq-jagged-crown","Jagged Crown",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","no","no","quest-item",,23,,9,5000,,,,"heavy-armor",,,,,,"P:1908",,,,"quest-item"
+"eq-nosters-helmet","Noster's Helmet",,,"light-armor","head","light",,"BASE",,"yes","no","no","no","quest-item",,11,,2,35,,,,"light-armor",,,,,,"P:1912",,,,"quest-item"
+"eq-roggis-ancestral-shield","Roggi's Ancestral Shield",,,"shield","shield","heavy",,"BASE",,"yes","no","no","no","quest-item",,20,,12,60,,,,"block",,,,,,"P:1919",,,,"quest-item"
+"eq-the-forgemasters-fingers","The Forgemaster's Fingers",,,"heavy-armor","unknown","heavy",,"BASE",,"yes","no","yes","no","quest-item",,10,,5,,394,,,"heavy-armor",,,,,"fx-169","P:1923",,,,"quest-item"
+"eq-ancient-shrouded-armor","Ancient Shrouded Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,33,,5,,617,,,"light-armor",,,,,"fx-171","P:1931",,,,"quest-reward"
+"eq-ancient-shrouded-boots","Ancient Shrouded Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,12,,0.5,,355,,,"light-armor",,,,,"fx-172","P:1932",,,,"quest-reward"
+"eq-ancient-shrouded-cowl","Ancient Shrouded Cowl",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,15,,1,,1199,,,"light-armor",,,,,"fx-173","P:1933",,,,"quest-reward"
+"eq-ancient-shrouded-gloves","Ancient Shrouded Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,12,,1,,175,,,"light-armor",,,,,"fx-174","P:1934",,,,"quest-reward"
+"eq-armor-of-the-old-gods","Armor of the Old Gods",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,24,,3,,611,,,"light-armor",,,,,"fx-176","P:1936",,,,"quest-reward"
+"eq-boots-of-the-old-gods","Boots of the Old Gods",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,7,,1.5,,1104,,,"light-armor",,,,,"fx-178","P:1939",,,,"quest-reward"
+"eq-gauntlets-of-the-old-gods","Gauntlets of the Old Gods",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,8,,0.5,,592,,,"light-armor",,,,,"fx-184","P:1947",,,,"quest-reward"
+"eq-guild-masters-armor","Guild Master's Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,38,,10,,1779,,,"light-armor",,,,,"fx-185","P:1948",,,,"quest-reward"
+"eq-guild-masters-boots","Guild Master's Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,11,,2,,649,,,"light-armor",,,,,"fx-186","P:1949",,,,"quest-reward"
+"eq-guild-masters-gloves","Guild Master's Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,11,,2,,599,,,"light-armor",,,,,"fx-187","P:1950",,,,"quest-reward"
+"eq-guild-masters-hood","Guild Master's Hood",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,16,,3,,1252,,,"light-armor",,,,,"fx-188","P:1951",,,,"quest-reward"
+"eq-helm-of-winterhold","Helm of Winterhold",,,"heavy-armor","head","heavy",,"BASE",,"yes","no","no","no","quest-reward",,17,,5,125,,,,"heavy-armor",,,,,,"P:1952",,,,"quest-reward"
+"eq-helmet-of-the-old-gods","Helmet of the Old Gods",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,12,,1,,345,,,"light-armor",,,,,"fx-140","P:1953",,,,"quest-reward"
+"eq-linwes-armor","Linwe's Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,31,,8,,368,,,"light-armor",,,,,"fx-191","P:1959",,,,"quest-reward"
+"eq-linwes-boots","Linwe's Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,11,,2,,837,,,"light-armor",,,,,"fx-192","P:1960",,,,"quest-reward"
+"eq-linwes-gloves","Linwe's Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,11,,2,,483,,,"light-armor",,,,,"fx-193","P:1961",,,,"quest-reward"
+"eq-linwes-hood","Linwe's Hood",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,16,,2,,563,,,"light-armor",,,,,"fx-194","P:1962",,,,"quest-reward"
+"eq-nightingale-armor","Nightingale Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,34,,12,,1249,,,"light-armor",,,,,"fx-198","P:1968",,,,"quest-reward"
+"eq-nightingale-boots","Nightingale Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,10,,2,,295,,,"light-armor",,,,,"fx-172","P:1969",,,,"quest-reward"
+"eq-nightingale-gloves","Nightingale Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,10,,2,,819,,,"light-armor",,,,,"fx-199","P:1970",,,,"quest-reward"
+"eq-nightingale-hood","Nightingale Hood",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,15,,2,,804,,,"light-armor",,,,,"fx-200","P:1971",,,,"quest-reward"
+"eq-shield-of-solitude","Shield of Solitude",,,"shield","shield","heavy",,"BASE",,"yes","no","yes","no","quest-reward",,26,,12,,555,,,"block",,,,,"fx-203","P:1975",,,,"quest-reward"
+"eq-shield-of-ysgramor","Shield of Ysgramor",,,"shield","shield","heavy",,"BASE",,"yes","no","yes","no","quest-reward",,30,,12,,1715,,,"block",,,,,"fx-204","P:1977",,,,"quest-reward"
+"eq-shrouded-armor","Shrouded Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,29,,7,,373,,,"light-armor",,,,,"fx-205","P:1978",,,,"quest-reward"
+"eq-shrouded-boots","Shrouded Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,8,,2,,305,,,"light-armor",,,,,"fx-172","P:1979",,,,"quest-reward"
+"eq-shrouded-cowl","Shrouded Cowl",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,13,,2,,677,,,"light-armor",,,,,"fx-206","P:1980",,,,"quest-reward"
+"eq-shrouded-cowl-maskless","Shrouded Cowl Maskless",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,13,,2,,677,,,"light-armor",,,,,"fx-206","P:1981",,,,"quest-reward"
+"eq-shrouded-gloves","Shrouded Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,8,,2,,125,,,"light-armor",,,,,"fx-207","P:1982",,,,"quest-reward"
+"eq-shrouded-hand-wraps","Shrouded Hand Wraps",,,"light-armor","unknown","light",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,50,,,"light-armor",,,,,"fx-208","P:1983",,,,"quest-reward"
+"eq-shrouded-hood","Shrouded Hood",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,1485,,,"light-armor",,,,,"fx-209","P:1984",,,,"quest-reward"
+"eq-shrouded-robes","Shrouded Robes",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,711,,,"light-armor",,,,,"fx-210","P:1985",,,,"quest-reward"
+"eq-thieves-guild-armor","Thieves Guild Armor",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,29,,7,,665,,,"light-armor",,,,,"fx-214","P:1990",,,,"quest-reward"
+"eq-thieves-guild-armor-improved","Thieves Guild Armor (Improved)",,,"light-armor","body","light",,"BASE",,"yes","no","yes","no","quest-reward",,30,,6,,1299,,,"light-armor",,,,,"fx-215","P:1991",,,,"quest-reward"
+"eq-thieves-guild-boots","Thieves Guild Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,9,,1.5,,241,,,"light-armor",,,,,"fx-216","P:1992",,,,"quest-reward"
+"eq-thieves-guild-boots-improved","Thieves Guild Boots (Improved)",,,"light-armor","feet","light",,"BASE",,"yes","no","yes","no","quest-reward",,10,,1,,479,,,"light-armor",,,,,"fx-217","P:1993",,,,"quest-reward"
+"eq-thieves-guild-gloves","Thieves Guild Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,9,,1,,222,,,"light-armor",,,,,"fx-218","P:1994",,,,"quest-reward"
+"eq-thieves-guild-gloves-improved","Thieves Guild Gloves (Improved)",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,10,,1,,445,,,"light-armor",,,,,"fx-219","P:1995",,,,"quest-reward"
+"eq-thieves-guild-hood","Thieves Guild Hood",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,13,,1.5,,551,,,"light-armor",,,,,"fx-220","P:1996",,,,"quest-reward"
+"eq-thieves-guild-hood-improved","Thieves Guild Hood (Improved)",,,"light-armor","head","light",,"BASE",,"yes","no","yes","no","quest-reward",,15,,1,,967,,,"light-armor",,,,,"fx-221","P:1997",,,,"quest-reward"
+"eq-tumblerbane-gloves","Tumblerbane Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,7,,2,,325,,,"light-armor",,,,,"fx-222","P:1998",,,,"quest-reward"
+"eq-worn-shrouded-armor","Worn Shrouded Armor",,,"light-armor","body","light",,"BASE",,"yes","no","no","no","quest-reward",,20,,6,80,,,,"light-armor",,,,,,"P:2000",,,,"quest-reward"
+"eq-worn-shrouded-boots","Worn Shrouded Boots",,,"light-armor","feet","light",,"BASE",,"yes","no","no","no","quest-reward",,3,,2,45,,,,"light-armor",,,,,,"P:2001",,,,"quest-reward"
+"eq-worn-shrouded-cowl","Worn Shrouded Cowl",,,"light-armor","head","light",,"BASE",,"yes","no","no","no","quest-reward",,8,,2,50,,,,"light-armor",,,,,,"P:2002",,,,"quest-reward"
+"eq-worn-shrouded-gloves","Worn Shrouded Gloves",,,"light-armor","hands","light",,"BASE",,"yes","no","yes","no","quest-reward",,4,,2,,50,,,"light-armor",,,,,"fx-207","P:2003",,,,"quest-reward"
+"eq-aetherial-shield","Aetherial Shield",,,"shield","shield",,,"DG",,"yes","no","yes","no","unknown",,26,,12,,2000,,,"block",,,,,"fx-224","P:2008",,,,
+"eq-ancient-falmer-boots","Ancient Falmer Boots",,,"light-armor","feet","light",,"DG",,"yes","no","no","no","unknown",,9,,2,190,,,,"light-armor",,,,,,"P:2013",,,,
+"eq-ancient-falmer-cuirass","Ancient Falmer Cuirass",,,"light-armor","unknown","light",,"DG",,"yes","no","no","no","unknown",,32,,5,900,,,,"light-armor",,,,,,"P:2014",,,,
+"eq-ancient-falmer-gauntlets","Ancient Falmer Gauntlets",,,"light-armor","hands","light",,"DG",,"yes","no","no","no","unknown",,9,,2,190,,,,"light-armor",,,,,,"P:2015",,,,
+"eq-auriels-shield","Auriel’s Shield",,,"shield","shield",,,"DG",,"yes","yes","yes","no","unknown",,32,,14,,755,,,"block",,,,,"fx-227","P:2016",,,,
+"eq-dawnguard-rune-shield","Dawnguard Rune Shield",,,"shield","shield",,,"DG",,"yes","yes","yes","no","unknown",,27,,6,,450,,,"block",,,,,"fx-228","P:2019",,,,
+"eq-shellbug-helmet","Shellbug Helmet",,,"heavy-armor","head","heavy",,"DG",,"yes","no","no","no","unknown",,22,,6,600,,,,"heavy-armor",,,,,,"P:2025",,,,
+"eq-vampire-royal-armor","Vampire Royal Armor",,,"light-armor","body","light",,"DG",,"yes","no","yes","no","unknown",,30,,9,,655,,,"light-armor",,,,,"fx-128","P:2027",,,,
+"eq-ahzidal","Ahzidal",,,"heavy-armor","head","heavy",,"DB",,"yes","no","yes","no","unknown",,23,,9,,1165,,,"heavy-armor",,,,,"fx-233","P:2032",,,,
+"eq-dukaan","Dukaan",,,"heavy-armor","head","heavy",,"DB",,"yes","no","yes","no","unknown",,23,,9,,1202,,,"heavy-armor",,,,,"fx-234","P:2033",,,,
+"eq-zahkriisos","Zahkriisos",,,"heavy-armor","head","heavy",,"DB",,"yes","no","yes","no","unknown",,23,,9,,1239,,,"heavy-armor",,,,,"fx-235","P:2034",,,,
+"eq-visage-of-mzund","Visage of Mzund",,,"heavy-armor","unknown","heavy",,"DB",,"yes","no","yes","no","dungeon",,24,,12,,1542,,,"heavy-armor",,,,,"fx-236","P:2039",,,,
+"eq-ahzidals-armor-of-retribution","Ahzidal's Armor of Retribution",,,"heavy-armor","body","heavy",,"DB",,"yes","no","yes","no","quest-reward",,40,,38,,2750,,,"heavy-armor",,,,,"fx-237","P:2043",,,,"quest-reward"
+"eq-ahzidals-boots-of-waterwalking","Ahzidal's Boots of Waterwalking",,,"heavy-armor","feet","heavy",,"DB",,"yes","no","yes","no","quest-reward",,14,,9,,1125,,,"heavy-armor",,,,,"fx-238","P:2044",,,,"quest-reward"
+"eq-ahzidals-gauntlets-of-warding","Ahzidal's Gauntlets of Warding",,,"heavy-armor","hands","heavy",,"DB",,"yes","no","yes","no","quest-reward",,14,,6,,1750,,,"heavy-armor",,,,,"fx-239","P:2045",,,,"quest-reward"
+"eq-ahzidals-helm-of-vision","Ahzidal's Helm of Vision",,,"heavy-armor","head","heavy",,"DB",,"yes","no","yes","no","quest-reward",,19,,6,,1250,,,"heavy-armor",,,,,"fx-240","P:2046",,,,"quest-reward"
+"eq-blackguards-armor","Blackguard's Armor",,,"light-armor","body","light",,"DB",,"yes","no","yes","no","quest-reward",,33,,7,,2079,,,"light-armor",,,,,"fx-185","P:2049",,,,"quest-reward"
+"eq-blackguards-boots","Blackguard's Boots",,,"light-armor","feet","light",,"DB",,"yes","no","yes","no","quest-reward",,13,,2,,836,,,"light-armor",,,,,"fx-243","P:2050",,,,"quest-reward"
+"eq-blackguards-gloves","Blackguard's Gloves",,,"light-armor","hands","light",,"DB",,"yes","no","yes","no","quest-reward",,8,,2,,778,,,"light-armor",,,,,"fx-244","P:2051",,,,"quest-reward"
+"eq-blackguards-hood","Blackguard's Hood",,,"light-armor","head","light",,"DB",,"yes","no","yes","no","quest-reward",,18,,2,,1745,,,"light-armor",,,,,"fx-245","P:2052",,,,"quest-reward"
+"eq-deathbrand-armor","Deathbrand Armor",,,"light-armor","body","light",,"DB",,"yes","no","yes","no","quest-reward",,39,,7,,1600,,,"light-armor",,,,,"fx-246","P:2053",,,,"quest-reward"
+"eq-deathbrand-boots","Deathbrand Boots",,,"light-armor","feet","light",,"DB",,"yes","no","yes","no","quest-reward",,12,,2,,2000,,,"light-armor",,,,,"fx-247","P:2054",,,,"quest-reward"
+"eq-deathbrand-gauntlets","Deathbrand Gauntlets",,,"light-armor","hands","light",,"DB",,"yes","no","yes","no","quest-reward",,12,,2,,3571,,,"light-armor",,,,,"fx-248","P:2055",,,,"quest-reward"
+"eq-deathbrand-helm","Deathbrand Helm",,,"light-armor","head","light",,"DB",,"yes","no","yes","no","quest-reward",,16.5,,2,,750,,,"light-armor",,,,,"fx-249","P:2056",,,,"quest-reward"
+"eq-miraaks-gloves","Miraak's Gloves",,,"light-armor","hands","light",,"DB",,"yes","no","yes","no","quest-reward",,7,,1.5,,30,,,"light-armor",,,,,"fx-251","P:2058",,,,"quest-reward"
+"eq-miraaks-mask","Miraak's Mask",,,"heavy-armor","head","heavy",,"DB",,"yes","no","yes","no","quest-reward",,23,,9,,739,,,"heavy-armor",,,,,"fx-252","P:2059",,,,"quest-reward"
+"eq-college-boots","College Boots",,,"light-armor","feet","light",,"BASE",,"no","no","no","no","unverified-specific",,8,,0,0,,,,"light-armor",,,,,,"P:2088",,,,
+"eq-fine-armguards","Fine Armguards",,,"light-armor","unknown","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,0.5,25,,,,"light-armor",,,,,,"P:2096",,,,
+"eq-gilded-wristguards","Gilded Wristguards",,,"light-armor","unknown","light",,"BASE",,"no","no","no","no","unverified-specific",,7,,0.5,21,,,,"light-armor",,,,,,"P:2106",,,,
+"eq-skaal-boots","Skaal Boots",,,"light-armor","feet","light",,"DB",,"no","no","no","no","unverified-specific",,7,,1.5,30,,,,"light-armor",,,,,,"P:2138",,,,
+"eq-skaal-coat","Skaal Coat",,,"light-armor","unknown","light",,"DB",,"no","no","no","no","unverified-specific",,26,,5,100,,,,"light-armor",,,,,,"P:2139",,,,
+"eq-skaal-gloves","Skaal Gloves",,,"light-armor","hands","light",,"DB",,"no","no","no","no","unverified-specific",,7,,1.5,30,,,,"light-armor",,,,,,"P:2140",,,,
+"eq-skaal-hat","Skaal Hat",,,"light-armor","head","light",,"DB",,"no","no","no","no","unverified-specific",,6,,1.5,400,,,,"light-armor",,,,,,"P:2141",,,,
+"eq-ulfrics-bracers","Ulfric's Bracers",,,"light-armor","hands","light",,"BASE",,"yes","no","no","no","unknown",,5,,0.5,25,,,,"light-armor",,,,,,"P:2164",,,,
+"eq-general-tullius-armor","General Tullius' Armor",,,"heavy-armor","body","heavy",,"BASE",,"yes","no","no","no","unknown",,31,,18,65,,,,"heavy-armor",,,,,,"P:2168",,,,
+"eq-iron-armor","Iron Armor","鉄の鎧","00012E49","heavy-armor","body","heavy","iron","BASE",,"no","no","no","no","unknown",,25,,30,125,,,,"heavy-armor",,,,"Iron",,"A:Iron",,"yes","yes",
+"eq-iron-boots","Iron Boots","鉄のブーツ","00012E4B","heavy-armor","feet","heavy","iron","BASE",,"no","no","no","no","unknown",,10,,6,25,,,,"heavy-armor",,,,"Iron",,"A:Iron",,"yes","yes",
+"eq-iron-gauntlets","Iron Gauntlets","鉄の篭手","00012E46","heavy-armor","hands","heavy","iron","BASE",,"no","no","no","no","unknown",,10,,5,25,,,,"heavy-armor",,,,"Iron",,"A:Iron",,"yes","yes",
+"eq-iron-helmet","Iron Helmet","鉄の兜","00012E4D","heavy-armor","head","heavy","iron","BASE",,"no","no","no","no","unknown",,15,,5,60,,,,"heavy-armor",,,,"Iron",,"A:Iron",,"yes","yes",
+"eq-iron-shield","Iron Shield","鉄の盾","00012EB6","shield","shield","heavy","iron","BASE",,"no","no","no","no","unknown",,20,,12,60,,,,"block",,,,"Iron",,"A:Iron",,"yes","yes",
+"eq-steel-armor","Steel Armor",,"00013952","heavy-armor","body","heavy","steel","BASE",,"no","no","no","no","unknown",,31,,35,275,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-cuffed-boots","Steel Cuffed Boots",,"00013951","heavy-armor","feet","heavy","steel","BASE",,"no","no","no","no","unknown",,12,,8,55,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-nordic-gauntlets","Steel Nordic Gauntlets",,"00013953","heavy-armor","hands","heavy","steel","BASE",,"no","no","no","no","unknown",,12,,4,55,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-helmet","Steel Helmet",,"00013954","heavy-armor","head","heavy","steel","BASE",,"no","no","no","no","unknown",,17,,5,125,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-shield","Steel Shield",,"00013955","shield","shield","heavy","steel","BASE",,"no","no","no","no","unknown",,24,,12,150,,,,"block",,,,"Steel",,"A:Steel",,,,
+"eq-steel-armor-2","Steel Armor",,"000F6F22","heavy-armor","body","heavy","steel","BASE",,"no","no","no","no","unknown",,31,,35,275,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-shin-boots","Steel Shin Boots",,"000F6F21","heavy-armor","feet","heavy","steel","BASE",,"no","no","no","no","unknown",,12,,8,55,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-imperial-gauntlets","Steel Imperial Gauntlets",,"000F6F23","heavy-armor","hands","heavy","steel","BASE",,"no","no","no","no","unknown",,12,,4,55,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-steel-horned-helmet","Steel Horned Helmet",,"000F6F24","heavy-armor","head","heavy","steel","BASE",,"no","no","no","no","unknown",,17,,5,125,,,,"heavy-armor",,,,"Steel",,"A:Steel",,,,
+"eq-dwarven-armor","Dwarven Armor",,"0001394D","heavy-armor","body","heavy","dwarven","BASE",,"no","no","no","no","unknown",,34,,45,400,,,,"heavy-armor",,,,"Dwarven",,"A:Dwarven",,,,
+"eq-dwarven-boots","Dwarven Boots",,"0001394C","heavy-armor","feet","heavy","dwarven","BASE",,"no","no","no","no","unknown",,13,,10,85,,,,"heavy-armor",,,,"Dwarven",,"A:Dwarven",,,,
+"eq-dwarven-gauntlets","Dwarven Gauntlets",,"0001394E","heavy-armor","hands","heavy","dwarven","BASE",,"no","no","no","no","unknown",,13,,8,85,,,,"heavy-armor",,,,"Dwarven",,"A:Dwarven",,,,
+"eq-dwarven-helmet","Dwarven Helmet",,"0001394F","heavy-armor","head","heavy","dwarven","BASE",,"no","no","no","no","unknown",,18,,12,200,,,,"heavy-armor",,,,"Dwarven",,"A:Dwarven",,,,
+"eq-dwarven-shield","Dwarven Shield",,"00013950","shield","shield","heavy","dwarven","BASE",,"no","no","no","no","unknown",,26,,12,225,,,,"block",,,,"Dwarven",,"A:Dwarven",,,,
+"eq-orcish-armor","Orcish Armor",,"00013957","heavy-armor","body","heavy","orcish","BASE",,"no","no","no","no","unknown",,40,,35,1000,,,,"heavy-armor",,,,"Orcish",,"A:Orcish",,,,
+"eq-orcish-boots","Orcish Boots",,"00013956","heavy-armor","feet","heavy","orcish","BASE",,"no","no","no","no","unknown",,15,,7,200,,,,"heavy-armor",,,,"Orcish",,"A:Orcish",,,,
+"eq-orcish-gauntlets","Orcish Gauntlets",,"00013958","heavy-armor","hands","heavy","orcish","BASE",,"no","no","no","no","unknown",,15,,7,200,,,,"heavy-armor",,,,"Orcish",,"A:Orcish",,,,
+"eq-orcish-helmet","Orcish Helmet",,"00013959","heavy-armor","head","heavy","orcish","BASE",,"no","no","no","no","unknown",,20,,8,500,,,,"heavy-armor",,,,"Orcish",,"A:Orcish",,,,
+"eq-orcish-shield","Orcish Shield",,"00013946","shield","shield","heavy","orcish","BASE",,"no","no","no","no","unknown",,30,,14,500,,,,"block",,,,"Orcish",,"A:Orcish",,,,
+"eq-ebony-armor","Ebony Armor",,"00013961","heavy-armor","body","heavy","ebony","BASE",,"no","no","no","no","unknown",,43,,38,1500,,,,"heavy-armor",,,,"Ebony",,"A:Ebony",,,,
+"eq-ebony-boots","Ebony Boots",,"00013960","heavy-armor","feet","heavy","ebony","BASE",,"no","no","no","no","unknown",,16,,7,275,,,,"heavy-armor",,,,"Ebony",,"A:Ebony",,,,
+"eq-ebony-gauntlets","Ebony Gauntlets",,"00013962","heavy-armor","hands","heavy","ebony","BASE",,"no","no","no","no","unknown",,16,,7,275,,,,"heavy-armor",,,,"Ebony",,"A:Ebony",,,,
+"eq-ebony-helmet","Ebony Helmet",,"00013963","heavy-armor","head","heavy","ebony","BASE",,"no","no","no","no","unknown",,21,,10,750,,,,"heavy-armor",,,,"Ebony",,"A:Ebony",,,,
+"eq-ebony-shield","Ebony Shield",,"00013964","shield","shield","heavy","ebony","BASE",,"no","no","no","no","unknown",,32,,14,750,,,,"block",,,,"Ebony",,"A:Ebony",,,,
+"eq-daedric-armor","Daedric Armor",,"0001396B","heavy-armor","body","heavy","daedric","BASE",,"no","no","no","no","unknown",,49,,50,3200,,,,"heavy-armor",,,,"Daedric",,"A:Daedric",,,,
+"eq-daedric-boots","Daedric Boots",,"0001396A","heavy-armor","feet","heavy","daedric","BASE",,"no","no","no","no","unknown",,18,,10,625,,,,"heavy-armor",,,,"Daedric",,"A:Daedric",,,,
+"eq-daedric-gauntlets","Daedric Gauntlets",,"0001396C","heavy-armor","hands","heavy","daedric","BASE",,"no","no","no","no","unknown",,18,,6,625,,,,"heavy-armor",,,,"Daedric",,"A:Daedric",,,,
+"eq-daedric-helmet","Daedric Helmet",,"0001396D","heavy-armor","head","heavy","daedric","BASE",,"no","no","no","no","unknown",,23,,15,1600,,,,"heavy-armor",,,,"Daedric",,"A:Daedric",,,,
+"eq-daedric-shield","Daedric Shield",,"0001396E","shield","shield","heavy","daedric","BASE",,"no","no","no","no","unknown",,36,,15,1600,,,,"block",,,,"Daedric",,"A:Daedric",,,,
+"eq-dragonplate-armor","Dragonplate Armor",,"00013966","heavy-armor","body","heavy","dragonplate","BASE",,"no","no","no","no","unknown",,46,,40,2125,,,,"heavy-armor",,,,"Dragonplate",,"A:Dragonplate",,,,
+"eq-dragonplate-boots","Dragonplate Boots",,"00013965","heavy-armor","feet","heavy","dragonplate","BASE",,"no","no","no","no","unknown",,17,,8,425,,,,"heavy-armor",,,,"Dragonplate",,"A:Dragonplate",,,,
+"eq-dragonplate-gauntlets","Dragonplate Gauntlets",,"00013967","heavy-armor","hands","heavy","dragonplate","BASE",,"no","no","no","no","unknown",,17,,8,425,,,,"heavy-armor",,,,"Dragonplate",,"A:Dragonplate",,,,
+"eq-dragonplate-helmet","Dragonplate Helmet",,"00013969","heavy-armor","head","heavy","dragonplate","BASE",,"no","no","no","no","unknown",,22,,8,1050,,,,"heavy-armor",,,,"Dragonplate",,"A:Dragonplate",,,,
+"eq-dragonplate-shield","Dragonplate Shield",,"00013968","shield","shield","heavy","dragonplate","BASE",,"no","no","no","no","unknown",,34,,15,1050,,,,"block",,,,"Dragonplate",,"A:Dragonplate",,,,
+"eq-nordic-carved-armor","Nordic Carved Armor",,"XX01CD97","heavy-armor","body","heavy","nordic","DB",,"no","no","no","no","unknown",,43,,37,1600,,,,"heavy-armor",,,,"Nordic Carved",,"A:Nordic Carved",,,,
+"eq-nordic-carved-boots","Nordic Carved Boots",,"XX01CD96","heavy-armor","feet","heavy","nordic","DB",,"no","no","no","no","unknown",,15,,6,220,,,,"heavy-armor",,,,"Nordic Carved",,"A:Nordic Carved",,,,
+"eq-nordic-carved-gauntlets","Nordic Carved Gauntlets",,"XX01CD98","heavy-armor","hands","heavy","nordic","DB",,"no","no","no","no","unknown",,15,,6,220,,,,"heavy-armor",,,,"Nordic Carved",,"A:Nordic Carved",,,,
+"eq-nordic-carved-helmet","Nordic Carved Helmet",,"XX01CD99","heavy-armor","head","heavy","nordic","DB",,"no","no","no","no","unknown",,20,,7,550,,,,"heavy-armor",,,,"Nordic Carved",,"A:Nordic Carved",,,,
+"eq-stalhrim-armor","Stalhrim Armor",,"XX01CD9F","heavy-armor","body","heavy","stalhrim","DB",,"no","no","no","no","unknown",,46,,38,2200,,,,"heavy-armor",,,,"Stalhrim Heavy",,"A:Stalhrim Heavy",,,,
+"eq-stalhrim-boots","Stalhrim Boots",,"XX01CD9E","heavy-armor","feet","heavy","stalhrim","DB",,"no","no","no","no","unknown",,17,,7,450,,,,"heavy-armor",,,,"Stalhrim Heavy",,"A:Stalhrim Heavy",,,,
+"eq-stalhrim-gauntlets","Stalhrim Gauntlets",,"XX01CDA0","heavy-armor","hands","heavy","stalhrim","DB",,"no","no","no","no","unknown",,17,,7,450,,,,"heavy-armor",,,,"Stalhrim Heavy",,"A:Stalhrim Heavy",,,,
+"eq-stalhrim-helmet","Stalhrim Helmet",,"XX01CDA1","heavy-armor","head","heavy","stalhrim","DB",,"no","no","no","no","unknown",,22,,7,1135,,,,"heavy-armor",,,,"Stalhrim Heavy",,"A:Stalhrim Heavy",,,,
+"eq-bonemold-armor","Bonemold Armor",,"XX01CD93","heavy-armor","body","heavy","bonemold","DB",,"no","no","no","no","unknown",,32,,34,290,,,,"heavy-armor",,,,"Bonemold",,"A:Bonemold",,,,
+"eq-bonemold-boots","Bonemold Boots",,"XX01CD92","heavy-armor","feet","heavy","bonemold","DB",,"no","no","no","no","unknown",,12,,7,60,,,,"heavy-armor",,,,"Bonemold",,"A:Bonemold",,,,
+"eq-bonemold-gauntlets","Bonemold Gauntlets",,"XX01CD94","heavy-armor","hands","heavy","bonemold","DB",,"no","no","no","no","unknown",,12,,3.5,60,,,,"heavy-armor",,,,"Bonemold",,"A:Bonemold",,,,
+"eq-bonemold-helmet","Bonemold Helmet",,"XX01CD95","heavy-armor","head","heavy","bonemold","DB",,"no","no","no","no","unknown",,17,,4.5,135,,,,"heavy-armor",,,,"Bonemold",,"A:Bonemold",,,,
+"eq-bonemold-shield","Bonemold Shield",,"XX026234","shield","shield","heavy","bonemold","DB",,"no","no","no","no","unknown",,21.5,,8,95,,,,"block",,,,"Bonemold",,"A:Bonemold",,,,
+"eq-chitin-heavy-armor","Chitin Heavy Armor",,"XX01CD8A","heavy-armor","body","heavy","chitin","DB",,"no","no","no","no","unknown",,40,,35,650,,,,"heavy-armor",,,,"Chitin Heavy",,"A:Chitin Heavy",,,,
+"eq-chitin-heavy-boots","Chitin Heavy Boots",,"XX01CD82","heavy-armor","feet","heavy","chitin","DB",,"no","no","no","no","unknown",,14,,6,135,,,,"heavy-armor",,,,"Chitin Heavy",,"A:Chitin Heavy",,,,
+"eq-chitin-heavy-gauntlets","Chitin Heavy Gauntlets",,"XX01CD8B","heavy-armor","hands","heavy","chitin","DB",,"no","no","no","no","unknown",,14,,5,135,,,,"heavy-armor",,,,"Chitin Heavy",,"A:Chitin Heavy",,,,
+"eq-chitin-heavy-helmet","Chitin Heavy Helmet",,"XX01CD8C","heavy-armor","head","heavy","chitin","DB",,"no","no","no","no","unknown",,19,,5,135,,,,"heavy-armor",,,,"Chitin Heavy",,"A:Chitin Heavy",,,,
+"eq-silver-armor","Silver Armor",,"FEXXX801","heavy-armor","body","heavy","silver","CC","Alternative Armors – Silver","no","no","no","no","unknown",,42,,40,400,,,,"heavy-armor",,,,"silver",,"CCS",,"yes","yes",
+"eq-silver-boots","Silver Boots",,,"heavy-armor","feet","heavy","silver","CC","Alternative Armors – Silver","no","no","no","no","unknown",,15,,8,,,,,"heavy-armor",,,,"silver",,"CCS",,,,
+"eq-silver-gauntlets","Silver Gauntlets",,,"heavy-armor","hands","heavy","silver","CC","Alternative Armors – Silver","no","no","no","no","unknown",,15,,7,,,,,"heavy-armor",,,,"silver",,"CCS",,,,
+"eq-silver-helmet","Silver Helmet",,,"heavy-armor","head","heavy","silver","CC","Alternative Armors – Silver","no","no","no","no","unknown",,20,,7,,,,,"heavy-armor",,,,"silver",,"CCS",,,,
+"eq-steel-plate-armor","Steel Plate Armor",,"0001395C","heavy-armor","body","heavy","steel plate","BASE",,"no","no","no","no","unknown",,40,,38,625,,,,"heavy-armor",,,,"Steel Plate",,"A:Steel Plate",,"yes","yes",
+"eq-steel-plate-boots","Steel Plate Boots",,,"heavy-armor","feet","heavy","steel plate","BASE",,"no","no","no","no","unknown",,14,,9,,,,,"heavy-armor",,,,"Steel Plate",,"A:Steel Plate",,,,
+"eq-steel-plate-gauntlets","Steel Plate Gauntlets",,,"heavy-armor","hands","heavy","steel plate","BASE",,"no","no","no","no","unknown",,14,,6,,,,,"heavy-armor",,,,"Steel Plate",,"A:Steel Plate",,,,
+"eq-steel-plate-helmet","Steel Plate Helmet",,,"heavy-armor","head","heavy","steel plate","BASE",,"no","no","no","no","unknown",,19,,6,,,,,"heavy-armor",,,,"Steel Plate",,"A:Steel Plate",,,,

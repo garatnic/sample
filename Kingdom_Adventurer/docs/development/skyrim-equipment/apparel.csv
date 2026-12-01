@@ -1,0 +1,210 @@
+id,name,ja,form,category,slot,armorClass,material,edition,pack,unique,special,enchanted,tempered,availability,baseAttack,baseArmor,reportedAttack,weight,baseValue,listedValue,speed,reach,skill,critical,stagger,ammo,set,effectId,source,notes,craftable,temperable,acquire
+"eq-cultist-robes","Cultist Robes",,,"clothing","body","none",,"DB",,"no","no","no","no","unverified-specific",,0,,1,331,,,,,,,,,,"P:1630",,,,
+"eq-cultist-boots","Cultist Boots",,,"clothing","feet","none",,"DB",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:1632",,,,
+"eq-thalmor-boots","Thalmor Boots",,,"other-wearable","feet",,,"BASE",,"no","no","no","no","unverified-specific",,5,,1,10,,,,,,,,,,"P:1664",,,,
+"eq-thalmor-gloves","Thalmor Gloves",,,"other-wearable","hands",,,"BASE",,"no","no","no","no","unverified-specific",,5,,1,10,,,,,,,,,,"P:1665",,,,
+"eq-thalmor-hood","Thalmor Hood",,,"other-wearable","head",,,"BASE",,"no","no","no","no","unverified-specific",,5,,1,10,,,,,,,,,,"P:1666",,,,
+"eq-thalmor-robes","Thalmor Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,4,410,,,,,,,,,,"P:1667",,,,
+"eq-hooded-thalmor-robes","Hooded Thalmor Robes",,,"other-wearable","body+head",,,"BASE",,"no","no","yes","no","unverified-specific",,20,,5,,410,,,,,,,,"fx-113","P:1668",,,,
+"eq-vaermina-robes","Vaermina Robes",,,"other-wearable","body",,,"BASE",,"no","no","no","no","unverified-specific",,8,,5,10,,,,,,,,,,"P:1678",,,,
+"eq-vampire-robes","Vampire Robes",,,"clothing","body","none",,"DG",,"no","no","no","no","unknown",,0,,1,5,,,,,,,,,,"P:1746",,,,
+"eq-vampire-gloves","Vampire Gloves",,,"clothing","hands","none",,"DG",,"no","no","no","no","unknown",,0,,0.5,1,,,,,,,,,,"P:1747",,,,
+"eq-vampire-hood","Vampire Hood",,,"clothing","head","none",,"DG",,"no","no","no","no","unknown",,0,,0.5,1,,,,,,,,,,"P:1748",,,,
+"eq-vampire-boots","Vampire Boots",,,"clothing","feet","none",,"DG",,"no","no","no","no","unknown",,0,,1,2,,,,,,,,,,"P:1749",,,,
+"eq-copper-and-onyx-circlet","Copper and Onyx Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,50,,,,,,,,,,"P:1788",,,,
+"eq-copper-and-moonstone-circlet","Copper and Moonstone Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,100,,,,,,,,,,"P:1789",,,,
+"eq-copper-and-ruby-circlet","Copper and Ruby Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,150,,,,,,,,,,"P:1790",,,,
+"eq-copper-and-sapphire-circlet","Copper and Sapphire Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,200,,,,,,,,,,"P:1791",,,,
+"eq-silver-and-moonstone-circlet","Silver and Moonstone Circlet",,,"circlet","head","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,2,250,,,,,,,,,,"P:1792",,,,
+"eq-jade-and-sapphire-circlet","Jade and Sapphire Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,300,,,,,,,,,,"P:1793",,,,
+"eq-jade-and-emerald-circlet","Jade and Emerald Circlet",,,"circlet","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,350,,,,,,,,,,"P:1794",,,,
+"eq-silver-and-sapphire-circlet","Silver and Sapphire Circlet",,,"circlet","head","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,2,400,,,,,,,,,,"P:1795",,,,
+"eq-gold-and-ruby-circlet","Gold and Ruby Circlet",,,"circlet","head","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,2,450,,,,,,,,,,"P:1796",,,,
+"eq-gold-and-emerald-circlet","Gold and Emerald Circlet",,,"circlet","head","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,2,500,,,,,,,,,,"P:1797",,,,
+"eq-amulet-of-akatosh","Amulet of Akatosh",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,89,,,,,,,,"fx-130","P:1801",,,,
+"eq-amulet-of-arkay","Amulet of Arkay",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,114,,,,,,,,"fx-131","P:1802",,,,
+"eq-amulet-of-dibella","Amulet of Dibella",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,118,,,,,,,,"fx-132","P:1803",,,,
+"eq-amulet-of-julianos","Amulet of Julianos",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,108,,,,,,,,"fx-133","P:1804",,,,
+"eq-amulet-of-kynareth","Amulet of Kynareth",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,96,,,,,,,,"fx-134","P:1805",,,,
+"eq-amulet-of-mara","Amulet of Mara",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,316,,,,,,,,"fx-135","P:1806",,,,
+"eq-amulet-of-stendarr","Amulet of Stendarr",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,196,,,,,,,,"fx-136","P:1807",,,,
+"eq-amulet-of-talos","Amulet of Talos",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,25,,,,,,,,"fx-137","P:1808",,,,
+"eq-amulet-of-zenithar","Amulet of Zenithar",,,"amulet","neck","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,511,,,,,,,,"fx-138","P:1809",,,,
+"eq-silver-necklace","Silver Necklace",,,"amulet","neck","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,60,,,,,,,,,,"P:1814",,,,
+"eq-gold-necklace","Gold Necklace",,,"amulet","neck","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,120,,,,,,,,,,"P:1815",,,,
+"eq-silver-jeweled-necklace","Silver Jeweled Necklace",,,"amulet","neck","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,380,,,,,,,,,,"P:1816",,,,
+"eq-gold-jeweled-necklace","Gold Jeweled Necklace",,,"amulet","neck","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,485,,,,,,,,,,"P:1817",,,,
+"eq-gold-ruby-necklace","Gold Ruby Necklace",,,"amulet","neck","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,550,,,,,,,,,,"P:1818",,,,
+"eq-silver-sapphire-necklace","Silver Sapphire Necklace",,,"amulet","neck","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,580,,,,,,,,,,"P:1819",,,,
+"eq-silver-emerald-necklace","Silver Emerald Necklace",,,"amulet","neck","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,830,,,,,,,,,,"P:1820",,,,
+"eq-gold-diamond-necklace","Gold Diamond Necklace",,,"amulet","neck","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1200,,,,,,,,,,"P:1821",,,,
+"eq-ancient-nord-amulet","Ancient Nord Amulet",,,"amulet","neck","none","ancient nord","BASE",,"no","no","no","no","unverified-specific",,0,,1,100,,,,,,,,,,"P:1822",,,,
+"eq-silver-ring","Silver Ring","銀の指輪","0003B97C","ring","finger","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,30,,,,,,,,,,"P:1827",,"yes",,
+"eq-gold-ring","Gold Ring","金の指輪","0001CF2B","ring","finger","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,75,,,,,,,,,,"P:1828",,"yes",,
+"eq-silver-garnet-ring","Silver Garnet Ring",,,"ring","finger","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,160,,,,,,,,,,"P:1829",,,,
+"eq-silver-amethyst-ring","Silver Amethyst Ring",,,"ring","finger","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,180,,,,,,,,,,"P:1830",,,,
+"eq-silver-ruby-ring","Silver Ruby Ring",,,"ring","finger","none","silver","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,260,,,,,,,,,,"P:1831",,,,
+"eq-gold-sapphire-ring","Gold Sapphire Ring",,,"ring","finger","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,500,,,,,,,,,,"P:1832",,,,
+"eq-gold-emerald-ring","Gold Emerald Ring",,,"ring","finger","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,700,,,,,,,,,,"P:1833",,,,
+"eq-gold-diamond-ring","Gold Diamond Ring",,,"ring","finger","none","gold","BASE",,"no","no","no","no","unverified-specific",,0,,0.25,900,,,,,,,,,,"P:1834",,,,
+"eq-black-robes","Black Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1839",,,,
+"eq-blue-robes","Blue Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1840",,,,
+"eq-college-robes","College Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,10,,,,,,,,,,"P:1841",,,,
+"eq-hooded-black-robes","Hooded Black Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1842",,,,
+"eq-hooded-blue-robes","Hooded Blue Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1843",,,,
+"eq-mantled-college-robes","Mantled College Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1844",,,,
+"eq-black-mage-robes","Black Mage Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,153,,,,,,,,,,"P:1845",,,,
+"eq-hooded-black-mage-robes","Hooded Black Mage Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,55,,,,,,,,,,"P:1846",,,,
+"eq-necromancer-robes","Necromancer Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,55,,,,,,,,,,"P:1847",,,,
+"eq-hooded-necromancer-robes","Hooded Necromancer Robes",,,"clothing","head","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,55,,,,,,,,"fx-139","P:1848",,,,
+"eq-robes","Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:1850",,,,
+"eq-novice-robes","Novice Robes",,,"clothing","body","none",,"BASE",,"no","yes","unknown","no","unverified-specific",,0,,1,,153,,,,,,,,,"P:1852","特殊効果の内訳は掲載行参照",,,
+"eq-apprentice-robes","Apprentice Robes",,,"clothing","body","none",,"BASE",,"no","yes","unknown","no","unverified-specific",,0,,1,,539,,,,,,,,,"P:1854","特殊効果の内訳は掲載行参照",,,
+"eq-adept-robes","Adept Robes",,,"clothing","body","none",,"BASE",,"no","yes","unknown","no","unverified-specific",,0,,1,,977,,,,,,,,,"P:1856","特殊効果の内訳は掲載行参照",,,
+"eq-expert-robes","Expert Robes",,,"clothing","body","none",,"BASE",,"no","yes","unknown","no","unverified-specific",,0,,1,,1517,,,,,,,,,"P:1858","特殊効果の内訳は掲載行参照",,,
+"eq-master-robes","Master Robes",,,"clothing","body","none",,"BASE",,"no","yes","unknown","no","unverified-specific",,0,,1,,2298,,,,,,,,,"P:1860","特殊効果の内訳は掲載行参照",,,
+"eq-novice-hood","Novice Hood",,,"clothing","head","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,305,,,,,,,,"fx-140","P:1862",,,,
+"eq-apprentice-hood","Apprentice Hood",,,"clothing","head","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,415,,,,,,,,"fx-141","P:1864",,,,
+"eq-adept-hood","Adept Hood",,,"clothing","head","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,1,,528,,,,,,,,"fx-142","P:1866",,,,
+"eq-fjolas-wedding-band","Fjola's Wedding Band",,,"clothing","unknown","none",,"BASE",,"yes","no","no","no","dungeon",,0,,0.3,150,,,,,,,,,,"P:1886",,,,
+"eq-kynes-token","Kyne's Token",,,"clothing","unknown","none",,"BASE",,"yes","no","yes","no","dungeon",,0,,1,,325,,,,,,,,"fx-158","P:1890",,,,
+"eq-andurs-amulet-of-arkay","Andurs' Amulet of Arkay",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,1,,294,,,,,,,,"fx-131","P:1897",,,,"quest-item"
+"eq-calcelmos-ring","Calcelmo's Ring",,,"ring","finger","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.3,20,,,,,,,,,,"P:1898",,,,"quest-item"
+"eq-charmed-necklace","Charmed Necklace",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,0.5,,790,,,,,,,,"fx-162","P:1899",,,,"quest-item"
+"eq-cursed-ring-of-hircine","Cursed Ring of Hircine",,,"ring","finger","none",,"BASE",,"yes","yes","yes","no","quest-item",,0,,0.3,,50,,,,,,,,"fx-163","P:1900",,,,"quest-item"
+"eq-enchanted-ring","Enchanted Ring",,,"ring","finger","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,0.3,,207,,,,,,,,"fx-164","P:1902",,,,"quest-item"
+"eq-execution-hood","Execution Hood",,,"clothing","head","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.5,5,,,,,,,,,,"P:1903",,,,"quest-item"
+"eq-fjotlis-silver-locket","Fjotli's Silver Locket",,,"clothing","unknown","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.5,30,,,,,,,,,,"P:1904",,,,"quest-item"
+"eq-focusing-gloves","Focusing Gloves",,,"clothing","hands","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0,0,,,,,,,,,,"P:1905",,,,"quest-item"
+"eq-ilas-teis-ring","Ilas-Tei's Ring",,,"ring","finger","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.3,40,,,,,,,,,,"P:1907",,,,"quest-item"
+"eq-leather-hood","Leather Hood",,,"clothing","head","none","leather","BASE",,"yes","no","no","no","quest-item",,0,,1,10,,,,,,,,,,"P:1909",,,,"quest-item"
+"eq-madesis-silver-ring","Madesi's Silver Ring",,,"ring","finger","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.3,10,,,,,,,,,,"P:1910",,,,"quest-item"
+"eq-moon-amulet","Moon Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.5,250,,,,,,,,,,"P:1911",,,,"quest-item"
+"eq-ogmunds-amulet-of-talos","Ogmund's Amulet of Talos",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,1,,25,,,,,,,,"fx-165","P:1913",,,,"quest-item"
+"eq-party-boots","Party Boots",,,"clothing","feet","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0,25,,,,,,,,,,"P:1914",,,,"quest-item"
+"eq-party-clothes","Party Clothes",,,"clothing","body","none",,"BASE",,"yes","no","no","no","quest-item",,0,,1,25,,,,,,,,,,"P:1915",,,,"quest-item"
+"eq-raereks-inscribed-amulet-of-talos","Raerek's Inscribed Amulet of Talos",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,1,,205,,,,,,,,"fx-165","P:1916",,,,"quest-item"
+"eq-reydas-necklace","Reyda's Necklace",,,"amulet","neck","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.5,30,,,,,,,,,,"P:1917",,,,"quest-item"
+"eq-ring-of-pure-mixtures","Ring of Pure Mixtures",,,"ring","finger","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,0.3,,337,,,,,,,,"fx-166","P:1918",,,,"quest-item"
+"eq-saarthal-amulet","Saarthal Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,0.8,,184,,,,,,,,"fx-167","P:1920",,,,"quest-item"
+"eq-shahvees-amulet-of-zenithar","Shahvee's Amulet of Zenithar",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-item",,0,,1,,691,,,,,,,,"fx-168","P:1921",,,,"quest-item"
+"eq-strange-amulet","Strange Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0,1000,,,,,,,,,,"P:1922",,,,"quest-item"
+"eq-violas-gold-ring","Viola's Gold Ring",,,"ring","finger","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.3,75,,,,,,,,,,"P:1924",,,,"quest-item"
+"eq-yisras-necklace","Yisra's Necklace",,,"amulet","neck","none",,"BASE",,"yes","no","no","no","quest-item",,0,,0.5,50,,,,,,,,,,"P:1925",,,,"quest-item"
+"eq-amulet-of-articulation","Amulet of Articulation",,,"amulet","neck","light",,"BASE",,"yes","no","yes","no","quest-reward",,2,,1,,1067,,,"light-armor",,,,,"fx-170","P:1929",,,,"quest-reward"
+"eq-archmages-robes","Archmage's Robes",,,"clothing","body","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,2409,,,,,,,,"fx-175","P:1935",,,,"quest-reward"
+"eq-asgeirs-wedding-band","Asgeir's Wedding Band",,,"clothing","unknown","none",,"BASE",,"yes","no","no","no","quest-reward",,0,,0.3,100,,,,,,,,,,"P:1937",,,,"quest-reward"
+"eq-boots","Boots",,,"clothing","feet","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,603,,,,,,,,"fx-177","P:1938",,,,"quest-reward"
+"eq-ciceros-boots","Cicero's Boots",,,"clothing","feet","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,355,,,,,,,,"fx-172","P:1940",,,,"quest-reward"
+"eq-ciceros-clothes","Cicero's Clothes",,,"clothing","body","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,1946,,,,,,,,"fx-179","P:1941",,,,"quest-reward"
+"eq-ciceros-gloves","Cicero's Gloves",,,"clothing","hands","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,175,,,,,,,,"fx-174","P:1942",,,,"quest-reward"
+"eq-ciceros-hat","Cicero's Hat",,,"clothing","head","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,2168,,,,,,,,"fx-180","P:1943",,,,"quest-reward"
+"eq-gauldur-amulet-fragment-folgunthur","Gauldur Amulet Fragment (Folgunthur)",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,816,,,,,,,,"fx-181","P:1944",,,,"quest-reward"
+"eq-gauldur-amulet-fragment-geirmunds-hall","Gauldur Amulet Fragment (Geirmund's Hall)",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,753,,,,,,,,"fx-182","P:1945",,,,"quest-reward"
+"eq-gauldur-amulet-fragment-saarthal","Gauldur Amulet Fragment (Saarthal)",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,795,,,,,,,,"fx-183","P:1946",,,,"quest-reward"
+"eq-jesters-boots","Jester's Boots",,,"clothing","feet","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,305,,,,,,,,"fx-172","P:1954",,,,"quest-reward"
+"eq-jesters-clothes","Jester's Clothes",,,"clothing","body","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,1163,,,,,,,,"fx-189","P:1955",,,,"quest-reward"
+"eq-jesters-gloves","Jester's Gloves",,,"clothing","hands","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,125,,,,,,,,"fx-174","P:1956",,,,"quest-reward"
+"eq-jesters-hat","Jester's Hat",,,"clothing","head","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,1806,,,,,,,,"fx-190","P:1957",,,,"quest-reward"
+"eq-jeweled-amulet","Jeweled Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","no","no","quest-reward",,0,,0.5,1000,,,,,,,,,,"P:1958",,,,"quest-reward"
+"eq-mages-circlet","Mage's Circlet",,,"clothing","head","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,2,,509,,,,,,,,"fx-195","P:1963",,,,"quest-reward"
+"eq-muiris-ring","Muiri's Ring",,,"ring","finger","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.3,,434,,,,,,,,"fx-196","P:1965",,,,"quest-reward"
+"eq-necromancer-amulet","Necromancer Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,2635,,,,,,,,"fx-197","P:1967",,,,"quest-reward"
+"eq-nightweavers-band","Nightweaver's Band",,,"clothing","unknown","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.3,,1131,,,,,,,,"fx-201","P:1973",,,,"quest-reward"
+"eq-savos-arens-amulet","Savos Aren's Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,1,,818,,,,,,,,"fx-202","P:1974",,,,"quest-reward"
+"eq-shrouded-shoes","Shrouded Shoes",,,"clothing","feet","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.5,,150,,,,,,,,"fx-172","P:1986",,,,"quest-reward"
+"eq-silver-blood-family-ring","Silver-Blood Family Ring",,,"ring","finger","none","silver","BASE",,"yes","no","yes","no","quest-reward",,0,,0.3,,772,,,,,,,,"fx-211","P:1987",,,,"quest-reward"
+"eq-the-bond-of-matrimony","The Bond of Matrimony",,,"clothing","unknown","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0.3,,496,,,,,,,,"fx-212","P:1988",,,,"quest-reward"
+"eq-the-gauldur-amulet","The Gauldur Amulet",,,"amulet","neck","none",,"BASE",,"yes","no","yes","no","quest-reward",,0,,0,,1864,,,,,,,,"fx-213","P:1989",,,,"quest-reward"
+"eq-vittorias-wedding-band","Vittoria's Wedding Band",,,"clothing","unknown","none",,"BASE",,"yes","no","no","no","quest-reward",,0,,0.3,100,,,,,,,,,,"P:1999",,,,"quest-reward"
+"eq-aetherial-crown","Aetherial Crown",,,"clothing","head","none",,"DG",,"yes","no","yes","no","unknown",,0,,2,,2250,,,,,,,,"fx-223","P:2007",,,,
+"eq-amulet-of-bats","Amulet of Bats",,,"amulet","neck","none",,"DG",,"yes","no","yes","no","unknown",,0,,0.5,,1000,,,,,,,,"fx-225","P:2009",,,,
+"eq-amulet-of-the-gargoyle","Amulet of the Gargoyle",,,"amulet","neck","none",,"DG",,"yes","yes","yes","no","unknown",,0,,0.5,,1000,,,,,,,,"fx-226","P:2011",,,,
+"eq-bone-hawk-amulet","Bone Hawk Amulet",,,"amulet","neck","none",,"DG",,"yes","no","no","no","unknown",,0,,1,100,,,,,,,,,,"P:2017",,,,
+"eq-bone-hawk-ring","Bone Hawk Ring",,,"ring","finger","none",,"DG",,"yes","no","no","no","unknown",,0,,0.3,75,,,,,,,,,,"P:2018",,,,
+"eq-locket-of-saint-jiub","Locket of Saint Jiub",,,"amulet","neck","none",,"DG",,"yes","no","yes","no","unknown",,5,,0.5,,2422,,,,,,,,"fx-229","P:2020",,,,
+"eq-ring-of-the-beast","Ring of the Beast",,,"ring","finger","none",,"DG",,"yes","yes","yes","no","unknown",,0,,0.3,,1927,,,,,,,,"fx-230","P:2021",,,,
+"eq-ring-of-the-erudite","Ring of the Erudite",,,"ring","finger","none",,"DG",,"yes","no","yes","no","unknown",,0,,0.3,,1803,,,,,,,,"fx-231","P:2023",,,,
+"eq-taron-dreths-robes","Taron Dreth’s Robes",,,"clothing","body","none",,"DG",,"yes","no","yes","no","unknown",,0,,1,,1113,,,,,,,,"fx-232","P:2026",,,,
+"eq-ahzidals-ring-of-arcana","Ahzidal's Ring of Arcana",,,"ring","finger","none",,"DB",,"yes","no","yes","no","quest-reward",,0,,0.3,,1425,,,,,,,,"fx-241","P:2047",,,,"quest-reward"
+"eq-ahzidals-ring-of-necromancy","Ahzidal's Ring of Necromancy",,,"ring","finger","none",,"DB",,"yes","no","yes","no","quest-reward",,0,,0.3,,1100,,,,,,,,"fx-242","P:2048",,,,"quest-reward"
+"eq-miraaks-boots","Miraak's Boots",,,"other-wearable","feet",,,"DB",,"yes","no","yes","no","quest-reward",,11,,2,,25,,,,,,,,"fx-250","P:2057",,,,"quest-reward"
+"eq-miraaks-robes","Miraak's Robes",,,"clothing","body","none",,"DB",,"yes","no","yes","no","quest-reward",,0,,1,,100,,,,,,,,"fx-253","P:2061",,,,"quest-reward"
+"eq-ring-of-bloodlust","Ring of Bloodlust",,,"ring","finger","none",,"DB",,"yes","yes","yes","no","quest-reward",,0,,0.3,,1500,,,,,,,,"fx-254","P:2062",,,,"quest-reward"
+"eq-ring-of-instinct","Ring of Instinct",,,"ring","finger","none",,"DB",,"yes","yes","yes","no","quest-reward",,0,,0.3,,3000,,,,,,,,"fx-255","P:2063",,,,"quest-reward"
+"eq-ring-of-the-hunt","Ring of the Hunt",,,"ring","finger","none",,"DB",,"yes","yes","yes","no","quest-reward",,0,,0.3,,3500,,,,,,,,"fx-256","P:2064",,,,"quest-reward"
+"eq-ring-of-the-moon","Ring of the Moon",,,"ring","finger","none",,"DB",,"yes","yes","yes","no","quest-reward",,0,,0.3,,2250,,,,,,,,"fx-257","P:2065",,,,"quest-reward"
+"eq-telvanni-robes","Telvanni Robes",,,"clothing","body","none",,"DB",,"yes","no","yes","no","quest-reward",,0,,2,,75,,,,,,,,"fx-258","P:2066",,,,"quest-reward"
+"eq-beras-necklace","Bera's Necklace",,,"amulet","neck","none",,"DB",,"yes","no","no","no","quest-item",,0,,0.5,580,,,,,,,,,,"P:2071",,,,"quest-item"
+"eq-neloths-ring-of-tracking","Neloth's Ring of Tracking",,,"ring","finger","none",,"DB",,"yes","no","no","no","quest-item",,0,,0.3,100,,,,,,,,,,"P:2072",,,,"quest-item"
+"eq-arm-bandages","Arm Bandages",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2081",,,,
+"eq-belted-tunic","Belted Tunic",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,2,,,,,,,,,,"P:2082",,,,
+"eq-blacksmiths-apron","Blacksmith's Apron",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,8,,,,,,,,,,"P:2083",,,,
+"eq-boots-2","Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,3,,,,,,,,,,"P:2084",,,,
+"eq-brown-robes","Brown Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2085",,,,
+"eq-childs-clothes","Child's Clothes",,,"clothing","body","none",,"HF",,"no","no","no","no","child-only",,0,,1,4,,,,,,,,,,"P:2086","児童用。成人プレイヤーの装備可否は未照合",,,"養子向け"
+"eq-clothes","Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2087",,,,
+"eq-cowl","Cowl",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2089",,,,
+"eq-cuffed-boots","Cuffed Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:2090",,,,
+"eq-dunmer-outfit","Dunmer Outfit",,,"clothing","body","none",,"DB",,"no","no","yes","no","unverified-specific",,0,,2,,75,,,,,,,,"fx-126","P:2091",,,,
+"eq-dunmer-shoes","Dunmer Shoes",,,"clothing","feet","none",,"DB",,"no","no","no","no","unverified-specific",,0,,2,25,,,,,,,,,,"P:2093",,,,
+"eq-embellished-robes","Embellished Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,2,,3,100,,,,,,,,,,"P:2094",,,,
+"eq-embroidered-garment","Embroidered Garment",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,100,,,,,,,,,,"P:2095",,,,
+"eq-fine-boots","Fine Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0,20,,,,,,,,,,"P:2097",,,,
+"eq-fine-boots-2","Fine Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:2098",,,,
+"eq-fine-clothes","Fine Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,50,,,,,,,,,,"P:2099",,,,
+"eq-fine-clothes-2","Fine Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,35,,,,,,,,,,"P:2100",,,,
+"eq-fine-hat","Fine Hat",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,25,,,,,,,,,,"P:2101",,,,
+"eq-fine-raiment","Fine Raiment",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,100,,,,,,,,,,"P:2102",,,,
+"eq-footwraps","Footwraps",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2103",,,,
+"eq-fur-lined-boots","Fur-lined Boots",,,"clothing","feet","none","fur","BASE",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:2104",,,,
+"eq-fur-trimmed-cloak","Fur-Trimmed Cloak",,,"clothing","unknown","none","fur","BASE",,"no","no","no","no","unverified-specific",,0,,1,100,,,,,,,,,,"P:2105",,,,
+"eq-gloves","Gloves",,,"clothing","hands","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2107",,,,
+"eq-green-robes","Green Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2108",,,,
+"eq-grey-robes","Grey Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2109",,,,
+"eq-hammerfell-garb","Hammerfell Garb",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2110",,,,
+"eq-hat","Hat",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2111",,,,
+"eq-head-bandages","Head bandages",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,5,,0,0,,,,,,,,,,"P:2112",,,,
+"eq-hooded-brown-robes","Hooded Brown Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2113",,,,
+"eq-hooded-green-robes","Hooded Green Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2114",,,,
+"eq-hooded-grey-robes","Hooded Grey Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2115",,,,
+"eq-hooded-monk-robes","Hooded Monk Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2116",,,,
+"eq-hooded-necromancer-robes-2","Hooded Necromancer Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2117",,,,
+"eq-hooded-red-robes","Hooded Red Robes",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2118",,,,
+"eq-mage-hood","Mage Hood",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2119",,,,
+"eq-mantled-college-robes-2","Mantled College Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2120",,,,
+"eq-miners-clothes","Miner's Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,2,,,,,,,,,,"P:2121",,,,
+"eq-monk-robes","Monk Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2122",,,,
+"eq-necromancer-robes-2","Necromancer Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2123",,,,
+"eq-moth-priest-robes","Moth Priest Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2124",,,,
+"eq-moth-priest-sandals","Moth Priest Sandals",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2125",,,,
+"eq-noble-clothes","Noble Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,2,,3,100,,,,,,,,,,"P:2126",,,,
+"eq-pleated-shoes","Pleated Shoes",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:2127",,,,
+"eq-radiant-raiment-fine-clothes","Radiant Raiment Fine Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,55,,,,,,,,,,"P:2128",,,,
+"eq-ragged-boots","Ragged Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2129",,,,
+"eq-ragged-cap","Ragged Cap",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2130",,,,
+"eq-ragged-robes","Ragged Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,1,,1,1,,,,,,,,,,"P:2131",,,,
+"eq-ragged-trousers","Ragged Trousers",,,"clothing","unknown","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2132",,,,
+"eq-red-robes","Red Robes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,5,,,,,,,,,,"P:2133",,,,
+"eq-redguard-boots","Redguard Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,3,,,,,,,,,,"P:2134",,,,
+"eq-refined-tunic","Refined Tunic",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,2,,3,100,,,,,,,,,,"P:2135",,,,
+"eq-roughspun-tunic","Roughspun Tunic",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,1,,,,,,,,,,"P:2136",,,,
+"eq-shoes","Shoes",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,1,,0,2,,,,,,,,,,"P:2137",,,,
+"eq-temple-priest-boots","Temple Priest Boots",,,"clothing","feet","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,25,,,,,,,,,,"P:2142",,,,
+"eq-temple-priest-hood","Temple Priest Hood",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,2,25,,,,,,,,,,"P:2143",,,,
+"eq-temple-priest-robes","Temple Priest Robes",,,"clothing","body","none",,"BASE",,"no","no","yes","no","unverified-specific",,0,,2,,75,,,,,,,,"fx-126","P:2144",,,,
+"eq-chefs-tunic","Chef's Tunic",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,8,,,,,,,,,,"P:2146",,,,
+"eq-chefs-hat","Chef's Hat",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2147",,,,
+"eq-mourners-hat","Mourner's Hat",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,1,,,,,,,,,,"P:2148",,,,
+"eq-mourners-clothes","Mourner's Clothes",,,"clothing","body","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,1,2,,,,,,,,,,"P:2149",,,,
+"eq-alikr-hood","Alik'r Hood",,,"clothing","head","none",,"BASE",,"no","no","no","no","unverified-specific",,0,,0.5,2,,,,,,,,,,"P:2150",,,,
+"eq-emperors-robes","Emperor's Robes",,,"clothing","body","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,100,,,,,,,,,,"P:2157",,,,
+"eq-mythic-dawn-boots","Mythic Dawn Boots",,,"clothing","feet","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,15,,,,,,,,,,"P:2158",,,,
+"eq-mythic-dawn-gloves","Mythic Dawn Gloves",,,"clothing","hands","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,25,,,,,,,,,,"P:2159",,,,
+"eq-mythic-dawn-robes","Mythic Dawn Robes",,,"clothing","body","none",,"BASE",,"yes","no","no","no","unknown",,0,,2,25,,,,,,,,,,"P:2160",,,,
+"eq-mythic-dawn-robes-2","Mythic Dawn Robes",,,"clothing","body","none",,"BASE",,"yes","no","no","no","unknown",,0,,2,25,,,,,,,,,,"P:2161",,,,
+"eq-ulfrics-clothes","Ulfric's Clothes",,,"clothing","body","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,100,,,,,,,,,,"P:2162",,,,
+"eq-ulfrics-boots","Ulfric's Boots",,,"clothing","feet","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,25,,,,,,,,,,"P:2163",,,,
+"eq-wedding-dress","Wedding Dress",,,"clothing","body","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,50,,,,,,,,,,"P:2165",,,,
+"eq-wedding-sandals","Wedding Sandals",,,"clothing","feet","none",,"BASE",,"yes","no","no","no","unknown",,0,,1,20,,,,,,,,,,"P:2166",,,,
+"eq-wedding-wreath","Wedding Wreath",,,"clothing","unknown","none",,"BASE",,"yes","no","no","no","unknown",,0,,0.5,10,,,,,,,,,,"P:2167",,,,

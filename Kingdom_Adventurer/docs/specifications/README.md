@@ -56,3 +56,5 @@
 - [固定ダンジョン仕様](DUNGEON_SPECIFICATION.md)・[作成ルール](DUNGEON_CREATION_RULES.md)・[制作一覧](DUNGEON_CATALOG.md)：2026-11-30追加決定。DEV-060で20個を実装。
 
 - [汎用MOBカタログ（DEV-122）](mob-catalog/README.md)。全611参照行の本作向け定義案と既存配置への対応。
+
+- [Skyrim汎用装備品DB（DEV-123）](../development/skyrim-equipment/README.md)。基礎装備、付呪、鍛冶強化と生産の参照資料。

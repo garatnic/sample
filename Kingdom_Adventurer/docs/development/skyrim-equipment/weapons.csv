@@ -1,0 +1,308 @@
+id,name,ja,form,category,slot,armorClass,material,edition,pack,unique,special,enchanted,tempered,availability,baseAttack,baseArmor,reportedAttack,weight,baseValue,listedValue,speed,reach,skill,critical,stagger,ammo,set,effectId,source,notes,craftable,temperable,acquire
+"eq-iron-arrow","Iron Arrow",,,"arrow","ammunition",,"iron","BASE",,"no","no","no","no","unknown",8,,,0,1,,,,,,,,,,"P:1170",,,,
+"eq-steel-arrow","Steel Arrow","鋼鉄の矢",,"arrow","ammunition",,"steel","BASE",,"no","no","no","no","unknown",10,,,0,2,,,,,,,,,,"P:1171",,,,
+"eq-orcish-arrow","Orcish Arrow",,,"arrow","ammunition",,"orcish","BASE",,"no","no","no","no","unknown",12,,,0,3,,,,,,,,,,"P:1172",,,,
+"eq-nordic-arrow","Nordic Arrow",,,"arrow","ammunition",,"nordic","DB",,"no","no","no","no","unknown",12,,,0,3,,,,,,,,,,"P:1173",,,,
+"eq-dwarven-arrow","Dwarven Arrow",,,"arrow","ammunition",,"dwarven","BASE",,"no","no","no","no","unknown",14,,,0,4,,,,,,,,,,"P:1174",,,,
+"eq-elven-arrow","Elven Arrow",,,"arrow","ammunition",,"elven","BASE",,"no","no","no","no","unknown",16,,,0,5,,,,,,,,,,"P:1175",,,,
+"eq-glass-arrow","Glass Arrow",,,"arrow","ammunition",,"glass","BASE",,"no","no","no","no","unknown",18,,,0,6,,,,,,,,,,"P:1176",,,,
+"eq-ebony-arrow","Ebony Arrow",,,"arrow","ammunition",,"ebony","BASE",,"no","no","no","no","unknown",20,,,0,7,,,,,,,,,,"P:1177",,,,
+"eq-stalhrim-arrow","Stalhrim Arrow",,,"arrow","ammunition",,"stalhrim","DB",,"no","no","no","no","unknown",20,,,0,7,,,,,,,,,,"P:1178",,,,
+"eq-daedric-arrow","Daedric Arrow",,,"arrow","ammunition",,"daedric","BASE",,"no","no","no","no","unknown",24,,,0,8,,,,,,,,,,"P:1179",,,,
+"eq-dragonbone-arrow","Dragonbone Arrow",,,"arrow","ammunition",,"dragonbone","DG",,"no","no","no","no","unknown",25,,,0,9,,,,,,,,,,"P:1180",,,,
+"eq-steel-bolt","Steel Bolt",,,"bolt","ammunition",,"steel","DG",,"no","no","no","no","unknown",10,,,0,1,,,,,,,,,,"P:1184",,,,
+"eq-exploding-steel-bolt-of-fire","Exploding Steel Bolt of Fire",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",10,,,0,,5,,,,,,,,"fx-001","P:1185",,,,
+"eq-exploding-steel-bolt-of-ice","Exploding Steel Bolt of Ice",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",10,,,0,,5,,,,,,,,"fx-002","P:1187",,,,
+"eq-exploding-steel-bolt-of-shock","Exploding Steel Bolt of Shock",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",10,,,0,,5,,,,,,,,"fx-003","P:1189",,,,
+"eq-dwarven-bolt","Dwarven Bolt",,,"bolt","ammunition",,"dwarven","DG",,"no","no","no","no","unknown",14,,,0,3,,,,,,,,,,"P:1191",,,,
+"eq-exploding-dwarven-bolt-of-fire","Exploding Dwarven Bolt of Fire",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",14,,,0,,15,,,,,,,,"fx-004","P:1192",,,,
+"eq-exploding-dwarven-bolt-of-ice","Exploding Dwarven Bolt of Ice",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",14,,,0,,15,,,,,,,,"fx-005","P:1194",,,,
+"eq-exploding-dwarven-bolt-of-shock","Exploding Dwarven Bolt of Shock",,,"bolt","ammunition",,,"DG",,"no","yes","unknown","no","unknown",14,,,0,,15,,,,,,,,"fx-006","P:1196",,,,
+"eq-crossbow","Crossbow","クロスボウ",,"crossbow","two-hands",,,"DG",,"no","no","no","no","unknown",19,,,14,120,,,,"archery",,,"bolt",,,"P:1202",,,,
+"eq-enhanced-crossbow","Enhanced Crossbow",,,"crossbow","two-hands",,,"DG",,"no","yes","unknown","no","unknown",19,,,15,,200,,,"archery",,,"bolt",,"fx-007","P:1204",,,,
+"eq-dwarven-crossbow","Dwarven Crossbow",,,"crossbow","two-hands",,"dwarven","DG",,"no","no","no","no","unknown",22,,,20,350,,,,"archery",,,"bolt",,,"P:1206",,,,
+"eq-enhanced-dwarven-crossbow","Enhanced Dwarven Crossbow",,,"crossbow","two-hands",,,"DG",,"no","no","no","no","unknown",22,,,21,550,,,,"archery",,,"bolt",,"fx-007","P:1208",,,,
+"eq-ancient-nord-battle-axe","Ancient Nord Battle Axe",,,"battleaxe","two-hands",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",18,,,22,28,,,,"two-handed",,,,,,"P:1213",,,,
+"eq-ancient-nord-greatsword","Ancient Nord Greatsword",,,"greatsword","two-hands",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",17,,,18,35,,,,"two-handed",,,,,,"P:1214",,,,
+"eq-ancient-nord-sword","Ancient Nord Sword",,,"sword","one-hand",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",8,,,12,13,,,,"one-handed",,,,,,"P:1215",,,,
+"eq-ancient-nord-war-axe","Ancient Nord War Axe",,,"war-axe","one-hand",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",9,,,14,15,,,,"one-handed",,,,,,"P:1216",,,,
+"eq-ancient-nord-bow","Ancient Nord Bow",,,"bow","two-hands",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",8,,,12,45,,,,"archery",,,"arrow",,,"P:1217",,,,
+"eq-dawnguard-war-axe","Dawnguard War Axe",,,"war-axe","one-hand",,,"BASE",,"no","yes","unknown","no","unverified-specific",11,,,13,,55,,,"one-handed",,,,,,"P:1218","特殊効果の内訳は掲載行参照",,,
+"eq-dawnguard-warhammer","Dawnguard Warhammer",,,"warhammer","two-hands",,,"BASE",,"no","yes","unknown","no","unverified-specific",22,,,26,,110,,,"two-handed",,,,,,"P:1220","特殊効果の内訳は掲載行参照",,,
+"eq-honed-ancient-nord-battle-axe","Honed Ancient Nord Battle Axe",,,"battleaxe","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",21,,,25,50,,,,"two-handed",,,,,,"P:1222",,,,
+"eq-honed-ancient-nord-greatsword","Honed Ancient Nord Greatsword",,,"greatsword","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",20,,,21,63,,,,"two-handed",,,,,,"P:1223",,,,
+"eq-honed-ancient-nord-sword","Honed Ancient Nord Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",11,,,15,23,,,,"one-handed",,,,,,"P:1224",,,,
+"eq-honed-ancient-nord-war-axe","Honed Ancient Nord War Axe",,,"war-axe","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",12,,,16,27,,,,"one-handed",,,,,,"P:1225",,,,
+"eq-supple-ancient-nord-bow","Supple Ancient Nord Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",14,,,18,235,,,,"archery",,,"arrow",,,"P:1226",,,,
+"eq-ancient-nord-arrow","Ancient Nord Arrow",,,"arrow","ammunition",,"ancient nord","BASE",,"no","no","no","no","unverified-specific",10,,,0,1,,,,,,,,,,"P:1228",,,,
+"eq-dragon-priest-dagger","Dragon Priest Dagger",,,"dagger","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",6,,,5,9,,,,"one-handed",,,,,,"P:1229",,,,
+"eq-falmer-bow","Falmer Bow",,,"bow","two-hands",,"falmer","BASE",,"no","no","no","no","unverified-specific",12,,,15,135,,,,"archery",,,"arrow",,,"P:1230",,,,
+"eq-falmer-sword","Falmer Sword",,,"sword","one-hand",,"falmer","BASE",,"no","no","no","no","unverified-specific",10,,,18,67,,,,"one-handed",,,,,,"P:1231",,,,
+"eq-falmer-war-axe","Falmer War Axe",,,"war-axe","one-hand",,"falmer","BASE",,"no","no","no","no","unverified-specific",11,,,21,82,,,,"one-handed",,,,,,"P:1232",,,,
+"eq-falmer-supple-bow","Falmer Supple Bow",,,"bow","two-hands",,"falmer","BASE",,"no","no","no","no","unverified-specific",15,,,20,410,,,,"archery",,,"arrow",,,"P:1233",,,,
+"eq-falmer-arrow","Falmer Arrow",,,"arrow","ammunition",,"falmer","BASE",,"no","no","no","no","unverified-specific",7,,,0,1,,,,,,,,,,"P:1234",,,,
+"eq-honed-falmer-sword","Honed Falmer Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",12,,,18,205,,,,"one-handed",,,,,,"P:1235",,,,
+"eq-honed-falmer-war-axe","Honed Falmer War Axe",,,"war-axe","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",13,,,21,245,,,,"one-handed",,,,,,"P:1236",,,,
+"eq-forsworn-axe","Forsworn Axe",,,"war-axe","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",14,,,14,81,,,,"one-handed",,,,,,"P:1237",,,,
+"eq-forsworn-bow","Forsworn Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",8,,,9,95,,,,"archery",,,"arrow",,,"P:1238",,,,
+"eq-forsworn-sword","Forsworn Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",8,,,12,5,,,,"one-handed",,,,,,"P:1239",,,,
+"eq-forsworn-arrow","Forsworn Arrow",,,"arrow","ammunition",,,"BASE",,"no","no","no","no","unverified-specific",7,,,0,1,,,,,,,,,,"P:1240",,,,
+"eq-riekling-spear","Riekling Spear",,,"other-weapon","unknown",,,"DB",,"no","no","no","no","unverified-specific",10,,,0,2,,,,,,,,,,"P:1241",,,,
+"eq-silver-greatsword","Silver Greatsword",,,"greatsword","two-hands",,"silver","BASE",,"no","yes","no","no","unverified-specific",17,,,12,160,,,,"two-handed",,,,,"fx-008","P:1242",,,,
+"eq-silver-sword","Silver Sword",,,"sword","one-hand",,"silver","BASE",,"no","yes","no","no","unverified-specific",8,,,7,100,,,,"one-handed",,,,,"fx-008","P:1243",,,,
+"eq-imperial-bow","Imperial Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",9,,,8,90,,,,"archery",,,"arrow",,,"P:1244",,,,
+"eq-imperial-sword","Imperial Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",8,,,10,23,,,,"one-handed",,,,,,"P:1245",,,,
+"eq-skyforge-steel-battleaxe","Skyforge Steel Battleaxe",,,"battleaxe","two-hands",,"skyforge steel","BASE",,"no","no","no","no","unverified-specific",23,,,23,150,,,,"two-handed",,,,,,"P:1250",,,,
+"eq-skyforge-steel-dagger","Skyforge Steel Dagger",,,"dagger","one-hand",,"skyforge steel","BASE",,"no","no","no","no","unverified-specific",8,,,2.5,25,,,,"one-handed",,,,,,"P:1251",,,,
+"eq-skyforge-steel-greatsword","Skyforge Steel Greatsword",,,"greatsword","two-hands",,"skyforge steel","BASE",,"no","no","no","no","unverified-specific",19,,,17,140,,,,"two-handed",,,,,,"P:1252",,,,
+"eq-skyforge-steel-sword","Skyforge Steel Sword",,,"sword","one-hand",,"skyforge steel","BASE",,"no","no","no","no","unverified-specific",10,,,10,70,,,,"one-handed",,,,,,"P:1253",,,,
+"eq-skyforge-steel-war-axe","Skyforge Steel War Axe",,,"war-axe","one-hand",,"skyforge steel","BASE",,"no","no","no","no","unverified-specific",14,,,12,80,,,,"one-handed",,,,,,"P:1254",,,,
+"eq-nord-hero-battle-axe","Nord Hero Battle Axe",,,"battleaxe","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",18,,,22,28,,,,"two-handed",,,,,,"P:1256",,,,
+"eq-nord-hero-bow","Nord Hero Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",8,,,12,45,,,,"archery",,,"arrow",,,"P:1257",,,,
+"eq-nord-hero-greatsword","Nord Hero Greatsword",,,"greatsword","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",17,,,18,35,,,,"two-handed",,,,,,"P:1258",,,,
+"eq-nord-hero-sword","Nord Hero Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",8,,,12,13,,,,"one-handed",,,,,,"P:1259",,,,
+"eq-nord-hero-war-axe","Nord Hero War Axe",,,"war-axe","one-hand",,,"BASE",,"no","no","no","no","unverified-specific",9,,,14,15,,,,"one-handed",,,,,,"P:1260",,,,
+"eq-long-bow","Long Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",6,,,5,30,,,,"archery",,,"arrow",,,"P:1266",,,,
+"eq-hunting-bow","Hunting Bow",,,"bow","two-hands",,,"BASE",,"no","no","no","no","unverified-specific",7,,,7,50,,,,"archery",,,"arrow",,,"P:1267",,,,
+"eq-orcish-bow","Orcish Bow",,,"bow","two-hands",,"orcish","BASE",,"no","no","no","no","unverified-specific",10,,,9,150,,,,"archery",,,"arrow",,,"P:1268",,,,
+"eq-dwarven-bow","Dwarven Bow",,,"bow","two-hands",,"dwarven","BASE",,"no","no","no","no","unverified-specific",12,,,10,270,,,,"archery",,,"arrow",,,"P:1269",,,,
+"eq-elven-bow","Elven Bow",,,"bow","two-hands",,"elven","BASE",,"no","no","no","no","unverified-specific",13,,,12,470,,,,"archery",,,"arrow",,,"P:1270",,,,
+"eq-nordic-bow","Nordic Bow",,,"bow","two-hands",,"nordic","DB",,"no","no","no","no","unverified-specific",13,,,11,580,,,,"archery",,,"arrow",,,"P:1271",,,,
+"eq-glass-bow","Glass Bow",,,"bow","two-hands",,"glass","BASE",,"no","no","no","no","unverified-specific",15,,,14,820,,,,"archery",,,"arrow",,,"P:1272",,,,
+"eq-ebony-bow","Ebony Bow",,,"bow","two-hands",,"ebony","BASE",,"no","no","no","no","unverified-specific",17,,,16,1440,,,,"archery",,,"arrow",,,"P:1273",,,,
+"eq-stalhrim-bow","Stalhrim Bow",,,"bow","two-hands",,"stalhrim","DB",,"no","no","no","no","unverified-specific",17,,,15,1800,,,,"archery",,,"arrow",,,"P:1274",,,,
+"eq-daedric-bow","Daedric Bow",,,"bow","two-hands",,"daedric","BASE",,"no","no","no","no","unverified-specific",19,,,18,2500,,,,"archery",,,"arrow",,,"P:1275",,,,
+"eq-dragonbone-bow","Dragonbone Bow",,,"bow","two-hands",,"dragonbone","DG",,"no","no","no","no","unverified-specific",20,,,20,2725,,,,"archery",,,"arrow",,,"P:1276",,,,
+"eq-iron-dagger","Iron Dagger","鉄のダガー","0001397E","dagger","one-hand",,"iron","BASE",,"no","no","no","no","unverified-specific",4,,,2,10,,1.3,0.7,"one-handed",,0,,,,"P:1280; WS",,"yes","yes",
+"eq-iron-mace","Iron Mace","鉄のメイス","00013982","mace","one-hand",,"iron","BASE",,"no","no","no","no","unverified-specific",9,,,13,35,,0.8,1,"one-handed",,1,,,,"P:1281; WS",,"yes","yes",
+"eq-iron-sword","Iron Sword","鉄の剣","00012EB7","sword","one-hand",,"iron","BASE",,"no","no","no","no","unverified-specific",7,,,9,25,,1,1,"one-handed",,0.75,,,,"P:1282; WS",,"yes","yes",
+"eq-iron-war-axe","Iron War Axe","鉄の片手斧","00013790","war-axe","one-hand",,"iron","BASE",,"no","no","no","no","unverified-specific",8,,,11,30,,0.9,1,"one-handed",,0.85,,,,"P:1283; WS",,"yes","yes",
+"eq-steel-dagger","Steel Dagger",,"00013986","dagger","one-hand",,"steel","BASE",,"no","no","no","no","unverified-specific",5,,,2.5,18,,,,"one-handed",,,,,,"P:1284",,"yes","yes",
+"eq-steel-mace","Steel Mace",,,"mace","one-hand",,"steel","BASE",,"no","no","no","no","unverified-specific",10,,,14,65,,,,"one-handed",,,,,,"P:1285",,,,
+"eq-steel-sword","Steel Sword","鋼鉄の剣","00013989","sword","one-hand",,"steel","BASE",,"no","no","no","no","unverified-specific",8,,,10,45,,,,"one-handed",,,,,,"P:1286",,"yes","yes",
+"eq-steel-war-axe","Steel War Axe",,,"war-axe","one-hand",,"steel","BASE",,"no","no","no","no","unverified-specific",9,,,12,55,,,,"one-handed",,,,,,"P:1287",,,,
+"eq-orcish-dagger","Orcish Dagger",,,"dagger","one-hand",,"orcish","BASE",,"no","no","no","no","unverified-specific",6,,,3,30,,,,"one-handed",,,,,,"P:1288",,,,
+"eq-orcish-mace","Orcish Mace",,,"mace","one-hand",,"orcish","BASE",,"no","no","no","no","unverified-specific",11,,,15,105,,,,"one-handed",,,,,,"P:1289",,,,
+"eq-orcish-sword","Orcish Sword",,,"sword","one-hand",,"orcish","BASE",,"no","no","no","no","unverified-specific",9,,,11,75,,,,"one-handed",,,,,,"P:1290",,,,
+"eq-orcish-war-axe","Orcish War Axe",,,"war-axe","one-hand",,"orcish","BASE",,"no","no","no","no","unverified-specific",10,,,13,90,,,,"one-handed",,,,,,"P:1291",,,,
+"eq-dwarven-dagger","Dwarven Dagger",,,"dagger","one-hand",,"dwarven","BASE",,"no","no","no","no","unverified-specific",7,,,3.5,55,,,,"one-handed",,,,,,"P:1292",,,,
+"eq-dwarven-mace","Dwarven Mace",,,"mace","one-hand",,"dwarven","BASE",,"no","no","no","no","unverified-specific",12,,,16,190,,,,"one-handed",,,,,,"P:1293",,,,
+"eq-dwarven-sword","Dwarven Sword",,,"sword","one-hand",,"dwarven","BASE",,"no","no","no","no","unverified-specific",10,,,12,135,,,,"one-handed",,,,,,"P:1294",,"yes","yes",
+"eq-dwarven-war-axe","Dwarven War Axe",,,"war-axe","one-hand",,"dwarven","BASE",,"no","no","no","no","unverified-specific",11,,,14,165,,,,"one-handed",,,,,,"P:1295",,,,
+"eq-elven-dagger","Elven Dagger",,,"dagger","one-hand",,"elven","BASE",,"no","no","no","no","unverified-specific",8,,,4,95,,,,"one-handed",,,,,,"P:1296",,,,
+"eq-elven-mace","Elven Mace",,,"mace","one-hand",,"elven","BASE",,"no","no","no","no","unverified-specific",13,,,17,330,,,,"one-handed",,,,,,"P:1297",,,,
+"eq-elven-sword","Elven Sword",,,"sword","one-hand",,"elven","BASE",,"no","no","no","no","unverified-specific",11,,,13,235,,,,"one-handed",,,,,,"P:1298",,,,
+"eq-elven-war-axe","Elven War Axe",,,"war-axe","one-hand",,"elven","BASE",,"no","no","no","no","unverified-specific",12,,,15,280,,,,"one-handed",,,,,,"P:1299",,,,
+"eq-nordic-dagger","Nordic Dagger",,,"dagger","one-hand",,"nordic","DB",,"no","no","no","no","unverified-specific",8,,,3.5,115,,,,"one-handed",,,,,,"P:1300",,,,
+"eq-nordic-mace","Nordic Mace",,,"mace","one-hand",,"nordic","DB",,"no","no","no","no","unverified-specific",13,,,16,410,,,,"one-handed",,,,,,"P:1301",,,,
+"eq-nordic-sword","Nordic Sword",,,"sword","one-hand",,"nordic","DB",,"no","no","no","no","unverified-specific",11,,,12,290,,,,"one-handed",,,,,,"P:1302",,,,
+"eq-nordic-war-axe","Nordic War Axe",,,"war-axe","one-hand",,"nordic","DB",,"no","no","no","no","unverified-specific",12,,,14,350,,,,"one-handed",,,,,,"P:1303",,,,
+"eq-glass-dagger","Glass Dagger",,,"dagger","one-hand",,"glass","BASE",,"no","no","no","no","unverified-specific",9,,,4.5,165,,,,"one-handed",,,,,,"P:1304",,,,
+"eq-glass-mace","Glass Mace",,,"mace","one-hand",,"glass","BASE",,"no","no","no","no","unverified-specific",14,,,18,575,,,,"one-handed",,,,,,"P:1305",,,,
+"eq-glass-sword","Glass Sword",,,"sword","one-hand",,"glass","BASE",,"no","no","no","no","unverified-specific",12,,,14,410,,,,"one-handed",,,,,,"P:1306",,,,
+"eq-glass-war-axe","Glass War Axe",,,"war-axe","one-hand",,"glass","BASE",,"no","no","no","no","unverified-specific",13,,,16,490,,,,"one-handed",,,,,,"P:1307",,,,
+"eq-ebony-dagger","Ebony Dagger",,,"dagger","one-hand",,"ebony","BASE",,"no","no","no","no","unverified-specific",10,,,5,290,,,,"one-handed",,,,,,"P:1308",,,,
+"eq-ebony-mace","Ebony Mace",,,"mace","one-hand",,"ebony","BASE",,"no","no","no","no","unverified-specific",16,,,19,1000,,,,"one-handed",,,,,,"P:1309",,,,
+"eq-ebony-sword","Ebony Sword",,,"sword","one-hand",,"ebony","BASE",,"no","no","no","no","unverified-specific",13,,,15,720,,,,"one-handed",,,,,,"P:1310",,,,
+"eq-ebony-war-axe","Ebony War Axe",,,"war-axe","one-hand",,"ebony","BASE",,"no","no","no","no","unverified-specific",15,,,17,865,,,,"one-handed",,,,,,"P:1311",,,,
+"eq-stalhrim-dagger","Stalhrim Dagger",,,"dagger","one-hand",,"stalhrim","DB",,"no","no","no","no","unverified-specific",10,,,4.5,395,,,,"one-handed",,,,,,"P:1312",,,,
+"eq-stalhrim-mace","Stalhrim Mace",,,"mace","one-hand",,"stalhrim","DB",,"no","no","no","no","unverified-specific",16,,,18,1375,,,,"one-handed",,,,,,"P:1313",,,,
+"eq-stalhrim-sword","Stalhrim Sword",,,"sword","one-hand",,"stalhrim","DB",,"no","no","no","no","unverified-specific",13,,,14,985,,,,"one-handed",,,,,,"P:1314",,,,
+"eq-stalhrim-war-axe","Stalhrim War Axe",,,"war-axe","one-hand",,"stalhrim","DB",,"no","no","no","no","unverified-specific",15,,,16,1180,,,,"one-handed",,,,,,"P:1315",,,,
+"eq-daedric-dagger","Daedric Dagger",,,"dagger","one-hand",,"daedric","BASE",,"no","no","no","no","unverified-specific",11,,,6,500,,,,"one-handed",,,,,,"P:1316",,,,
+"eq-daedric-mace","Daedric Mace",,,"mace","one-hand",,"daedric","BASE",,"no","no","no","no","unverified-specific",16,,,20,1750,,,,"one-handed",,,,,,"P:1317",,,,
+"eq-daedric-sword","Daedric Sword",,,"sword","one-hand",,"daedric","BASE",,"no","no","no","no","unverified-specific",14,,,16,1250,,,,"one-handed",,,,,,"P:1318",,,,
+"eq-daedric-war-axe","Daedric War Axe",,,"war-axe","one-hand",,"daedric","BASE",,"no","no","no","no","unverified-specific",15,,,18,1500,,,,"one-handed",,,,,,"P:1319",,,,
+"eq-dragonbone-dagger","Dragonbone Dagger",,,"dagger","one-hand",,"dragonbone","DG",,"no","no","no","no","unverified-specific",12,,,6.5,600,,,,"one-handed",,,,,,"P:1320",,,,
+"eq-dragonbone-mace","Dragonbone Mace",,,"mace","one-hand",,"dragonbone","DG",,"no","no","no","no","unverified-specific",17,,,22,2000,,,,"one-handed",,,,,,"P:1321",,,,
+"eq-dragonbone-sword","Dragonbone Sword",,,"sword","one-hand",,"dragonbone","DG",,"no","no","no","no","unverified-specific",15,,,19,1500,,,,"one-handed",,,,,,"P:1322",,,,
+"eq-dragonbone-war-axe","Dragonbone War Axe",,,"war-axe","one-hand",,"dragonbone","DG",,"no","no","no","no","unverified-specific",16,,,21,1700,,,,"one-handed",,,,,,"P:1323",,,,
+"eq-iron-battleaxe","Iron Battleaxe","鉄の両手斧","00013980","battleaxe","two-hands",,"iron","BASE",,"no","no","no","no","unverified-specific",16,,,20,55,,,,"two-handed",,,,,,"P:1327",,"yes","yes",
+"eq-iron-greatsword","Iron Greatsword","鉄のグレートソード","0001359D","greatsword","two-hands",,"iron","BASE",,"no","no","no","no","unverified-specific",15,,,16,50,,,,"two-handed",,,,,,"P:1328",,"yes","yes",
+"eq-iron-warhammer","Iron Warhammer","鉄の戦鎚","00013981","warhammer","two-hands",,"iron","BASE",,"no","no","no","no","unverified-specific",18,,,24,60,,,,"two-handed",,,,,,"P:1329",,"yes","yes",
+"eq-steel-battleaxe","Steel Battleaxe",,,"battleaxe","two-hands",,"steel","BASE",,"no","no","no","no","unverified-specific",18,,,21,100,,,,"two-handed",,,,,,"P:1330",,,,
+"eq-steel-greatsword","Steel Greatsword",,,"greatsword","two-hands",,"steel","BASE",,"no","no","no","no","unverified-specific",17,,,17,90,,,,"two-handed",,,,,,"P:1331",,,,
+"eq-steel-warhammer","Steel Warhammer",,,"warhammer","two-hands",,"steel","BASE",,"no","no","no","no","unverified-specific",20,,,25,110,,,,"two-handed",,,,,,"P:1332",,,,
+"eq-orcish-battleaxe","Orcish Battleaxe",,,"battleaxe","two-hands",,"orcish","BASE",,"no","no","no","no","unverified-specific",19,,,25,165,,,,"two-handed",,,,,,"P:1333",,,,
+"eq-orcish-greatsword","Orcish Greatsword",,,"greatsword","two-hands",,"orcish","BASE",,"no","no","no","no","unverified-specific",18,,,18,75,,,,"two-handed",,,,,,"P:1334",,,,
+"eq-orcish-warhammer","Orcish Warhammer",,,"warhammer","two-hands",,"orcish","BASE",,"no","no","no","no","unverified-specific",21,,,26,180,,,,"two-handed",,,,,,"P:1335",,,,
+"eq-dwarven-battleaxe","Dwarven Battleaxe",,,"battleaxe","two-hands",,"dwarven","BASE",,"no","no","no","no","unverified-specific",20,,,23,300,,,,"two-handed",,,,,,"P:1336",,,,
+"eq-dwarven-greatsword","Dwarven Greatsword",,,"greatsword","two-hands",,"dwarven","BASE",,"no","no","no","no","unverified-specific",19,,,19,270,,,,"two-handed",,,,,,"P:1337",,,,
+"eq-dwarven-warhammer","Dwarven Warhammer",,,"warhammer","two-hands",,"dwarven","BASE",,"no","no","no","no","unverified-specific",22,,,27,325,,,,"two-handed",,,,,,"P:1338",,,,
+"eq-elven-battleaxe","Elven Battleaxe",,,"battleaxe","two-hands",,"elven","BASE",,"no","no","no","no","unverified-specific",21,,,24,520,,,,"two-handed",,,,,,"P:1339",,,,
+"eq-elven-greatsword","Elven Greatsword",,,"greatsword","two-hands",,"elven","BASE",,"no","no","no","no","unverified-specific",20,,,20,470,,,,"two-handed",,,,,,"P:1340",,,,
+"eq-elven-warhammer","Elven Warhammer",,,"warhammer","two-hands",,"elven","BASE",,"no","no","no","no","unverified-specific",23,,,28,565,,,,"two-handed",,,,,,"P:1341",,,,
+"eq-nordic-battleaxe","Nordic Battleaxe",,,"battleaxe","two-hands",,"nordic","DB",,"no","no","no","no","unverified-specific",21,,,23,650,,,,"two-handed",,,,,,"P:1342",,,,
+"eq-nordic-greatsword","Nordic Greatsword",,,"greatsword","two-hands",,"nordic","DB",,"no","no","no","no","unverified-specific",20,,,19,585,,,,"two-handed",,,,,,"P:1343",,,,
+"eq-nordic-warhammer","Nordic Warhammer",,,"warhammer","two-hands",,"nordic","DB",,"no","no","no","no","unverified-specific",23,,,27,700,,,,"two-handed",,,,,,"P:1344",,,,
+"eq-glass-battleaxe","Glass Battleaxe",,,"battleaxe","two-hands",,"glass","BASE",,"no","no","no","no","unverified-specific",22,,,25,900,,,,"two-handed",,,,,,"P:1345",,,,
+"eq-glass-greatsword","Glass Greatsword",,,"greatsword","two-hands",,"glass","BASE",,"no","no","no","no","unverified-specific",21,,,22,820,,,,"two-handed",,,,,,"P:1346",,,,
+"eq-glass-warhammer","Glass Warhammer",,,"warhammer","two-hands",,"glass","BASE",,"no","no","no","no","unverified-specific",24,,,29,985,,,,"two-handed",,,,,,"P:1347",,,,
+"eq-ebony-battleaxe","Ebony Battleaxe",,,"battleaxe","two-hands",,"ebony","BASE",,"no","no","no","no","unverified-specific",23,,,26,1585,,,,"two-handed",,,,,,"P:1348",,,,
+"eq-ebony-greatsword","Ebony Greatsword",,,"greatsword","two-hands",,"ebony","BASE",,"no","no","no","no","unverified-specific",22,,,22,1440,,,,"two-handed",,,,,,"P:1349",,,,
+"eq-ebony-warhammer","Ebony Warhammer",,,"warhammer","two-hands",,"ebony","BASE",,"no","no","no","no","unverified-specific",25,,,30,1725,,,,"two-handed",,,,,,"P:1350",,,,
+"eq-stalhrim-battleaxe","Stalhrim Battleaxe",,,"battleaxe","two-hands",,"stalhrim","DB",,"no","no","no","no","unverified-specific",24,,,25,2150,,,,"two-handed",,,,,,"P:1351",,,,
+"eq-stalhrim-greatsword","Stalhrim Greatsword",,,"greatsword","two-hands",,"stalhrim","DB",,"no","no","no","no","unverified-specific",23,,,21,1970,,,,"two-handed",,,,,,"P:1352",,,,
+"eq-stalhrim-warhammer","Stalhrim Warhammer",,,"warhammer","two-hands",,"stalhrim","DB",,"no","no","no","no","unverified-specific",26,,,29,2850,,,,"two-handed",,,,,,"P:1353",,,,
+"eq-daedric-battleaxe","Daedric Battleaxe",,,"battleaxe","two-hands",,"daedric","BASE",,"no","no","no","no","unverified-specific",25,,,27,2750,,,,"two-handed",,,,,,"P:1354",,,,
+"eq-daedric-greatsword","Daedric Greatsword",,,"greatsword","two-hands",,"daedric","BASE",,"no","no","no","no","unverified-specific",24,,,23,2500,,,,"two-handed",,,,,,"P:1355",,,,
+"eq-daedric-warhammer","Daedric Warhammer",,,"warhammer","two-hands",,"daedric","BASE",,"no","no","no","no","unverified-specific",27,,,31,4000,,,,"two-handed",,,,,,"P:1356",,,,
+"eq-dragonbone-battleaxe","Dragonbone Battleaxe",,,"battleaxe","two-hands",,"dragonbone","DG",,"no","no","no","no","unverified-specific",26,,,30,3000,,,,"two-handed",,,,,,"P:1357",,,,
+"eq-dragonbone-greatsword","Dragonbone Greatsword",,,"greatsword","two-hands",,"dragonbone","DG",,"no","no","no","no","unverified-specific",25,,,27,2725,,,,"two-handed",,,,,,"P:1358",,,,
+"eq-dragonbone-warhammer","Dragonbone Warhammer",,,"warhammer","two-hands",,"dragonbone","DG",,"no","no","no","no","unverified-specific",28,,,33,4275,,,,"two-handed",,,,,,"P:1359",,,,
+"eq-wooden-sword","Wooden Sword","木の剣","03004D91","sword","one-hand",,"wooden","HF",,"no","no","no","no","unknown",2,,,3,25,,,,"one-handed",,,,,,"P:1364; HF",,,,
+"eq-ancient-nordic-pickaxe","Ancient Nordic Pickaxe",,,"other-weapon","unknown",,,"DB",,"no","no","no","no","unknown",5,,,10,500,,,,,,,,,,"P:1370",,,,
+"eq-blades-sword","Blades Sword",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unknown",11,,,10,300,,,,"one-handed",,,,,,"P:1371",,,,
+"eq-pickaxe","Pickaxe",,,"other-weapon","unknown",,,"BASE",,"no","no","no","no","unknown",5,,,10,5,,,,,,,,,,"P:1372",,,,
+"eq-scimitar","Scimitar",,,"sword","one-hand",,,"BASE",,"no","no","no","no","unknown",11,,,10,5,,,,"one-handed",,,,,,"P:1374",,,,
+"eq-woodcutters-axe","Woodcutter's Axe",,,"war-axe","one-hand",,,"BASE",,"no","no","no","no","unknown",5,,,10,5,,,,"one-handed",,,,,,"P:1375",,,,
+"eq-forsworn-staff","Forsworn Staff",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,183,,,,,,,,"fx-009","P:1380",,,,
+"eq-grand-staff-of-charming","Grand Staff of Charming",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1393,,,,,,,,"fx-010","P:1381",,,,
+"eq-grand-staff-of-repulsion","Grand Staff of Repulsion",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1289,,,,,,,,"fx-011","P:1382",,,,
+"eq-grand-staff-of-turning","Grand Staff of Turning",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1520,,,,,,,,"fx-012","P:1383",,,,
+"eq-minor-staff-of-turning","Minor Staff of Turning",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,556,,,,,,,,"fx-013","P:1384",,,,
+"eq-staff-of-banishing","Staff of Banishing",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,926,,,,,,,,"fx-014","P:1385",,,,
+"eq-staff-of-chain-lightning","Staff of Chain Lightning",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1494,,,,,,,,"fx-015","P:1386",,,,
+"eq-staff-of-chain-lightning-falmer","Staff of Chain Lightning, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1494,,,,,,,,"fx-015","P:1387",,,,
+"eq-staff-of-calm","Staff of Calm",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1153,,,,,,,,"fx-010","P:1388",,,,
+"eq-staff-of-courage","Staff of Courage",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,79,,,,,,,,"fx-016","P:1389",,,,
+"eq-staff-of-daedric-command","Staff of Daedric Command",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,2307,,,,,,,,"fx-017","P:1390",,,,
+"eq-staff-of-dread-zombies","Staff of Dread Zombies",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1248,,,,,,,,"fx-018","P:1391",,,,
+"eq-staff-of-expulsion","Staff of Expulsion",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,2092,,,,,,,,"fx-019","P:1392",,,,
+"eq-staff-of-fear","Staff of Fear",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,2443,,,,,,,,"fx-020","P:1393",,,,
+"eq-staff-of-fireballs","Staff of Fireballs",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1309,,,,,,,,"fx-021","P:1394",,,,
+"eq-staff-of-fireballs-falmer","Staff of Fireballs, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1309,,,,,,,,"fx-021","P:1395",,,,
+"eq-staff-of-firebolts","Staff of Firebolts",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,456,,,,,,,,"fx-022","P:1396",,,,
+"eq-staff-of-firebolts-falmer","Staff of Firebolts, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,396,,,,,,,,"fx-022","P:1397",,,,
+"eq-staff-of-the-flame-atronach-falmer","Staff of the Flame Atronach, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,727,,,,,,,,"fx-023","P:1398",,,,
+"eq-staff-of-flames","Staff of Flames",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,183,,,,,,,,"fx-009","P:1399",,,,
+"eq-staff-of-frenzy","Staff of Frenzy",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1149,,,,,,,,"fx-024","P:1400",,,,
+"eq-staff-of-frostbite","Staff of Frostbite",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,198,,,,,,,,"fx-025","P:1401",,,,
+"eq-staff-of-fury","Staff of Fury",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,803,,,,,,,,"fx-026","P:1402",,,,
+"eq-staff-of-ice-spikes","Staff of Ice Spikes",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,511,,,,,,,,"fx-027","P:1403",,,,
+"eq-staff-of-ice-storms","Staff of Ice Storms",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1401,,,,,,,,"fx-028","P:1404",,,,
+"eq-staff-of-icy-spear","Staff of Icy Spear",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,2931,,,,,,,,"fx-029","P:1405",,,,
+"eq-staff-of-ice-spikes-falmer","Staff of Ice Spikes, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,511,,,,,,,,"fx-027","P:1406",,,,
+"eq-staff-of-ice-storms-falmer","Staff of Ice Storms, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1401,,,,,,,,"fx-028","P:1407",,,,
+"eq-staff-of-incineration","Staff of Incineration",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,2750,,,,,,,,"fx-030","P:1408",,,,
+"eq-staff-of-inspiration","Staff of Inspiration",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,317,,,,,,,,"fx-031","P:1409",,,,
+"eq-staff-of-lightning-bolts","Staff of Lightning Bolts",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,538,,,,,,,,"fx-032","P:1410",,,,
+"eq-staff-of-lightning-bolts-falmer","Staff of Lightning Bolts, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,538,,,,,,,,"fx-032","P:1411",,,,
+"eq-staff-of-magelight","Staff of Magelight",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,239,,,,,,,,"fx-033","P:1412",,,,
+"eq-staff-of-mending","Staff of Mending",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,613,,,,,,,,"fx-034","P:1413",,,,
+"eq-staff-of-paralysis","Staff of Paralysis",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,3965,,,,,,,,"fx-035","P:1414",,,,
+"eq-staff-of-reanimation","Staff of Reanimation",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,949,,,,,,,,"fx-036","P:1415",,,,
+"eq-staff-of-repulsion","Staff of Repulsion",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,675,,,,,,,,"fx-037","P:1416",,,,
+"eq-staff-of-revenants","Staff of Revenants",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,824,,,,,,,,"fx-038","P:1417",,,,
+"eq-staff-of-soul-trapping","Staff of Soul Trapping",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,986,,,,,,,,"fx-039","P:1418",,,,
+"eq-staff-of-sparks","Staff of Sparks",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,218,,,,,,,,"fx-040","P:1419",,,,
+"eq-staff-of-the-familiar","Staff of the Familiar",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,926,,,,,,,,"fx-041","P:1420",,,,
+"eq-staff-of-the-flame-atronach","Staff of the Flame Atronach",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,727,,,,,,,,"fx-023","P:1421",,,,
+"eq-staff-of-the-flame-wall","Staff of the Flame Wall",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1310,,,,,,,,"fx-042","P:1422",,,,
+"eq-staff-of-the-frost-atronach","Staff of the Frost Atronach",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1106,,,,,,,,"fx-043","P:1423",,,,
+"eq-staff-of-the-frost-atronach-falmer","Staff of the Frost Atronach, Falmer",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1106,,,,,,,,"fx-043","P:1424",,,,
+"eq-staff-of-the-frost-wall","Staff of the Frost Wall",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1468,,,,,,,,"fx-044","P:1425",,,,
+"eq-staff-of-the-healing-hand","Staff of the Healing Hand",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,198,,,,,,,,"fx-045","P:1426",,,,
+"eq-staff-of-the-storm-atronach","Staff of the Storm Atronach",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1656,,,,,,,,"fx-046","P:1427",,,,
+"eq-staff-of-the-storm-wall","Staff of the Storm Wall",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1531,,,,,,,,"fx-047","P:1428",,,,
+"eq-staff-of-thunderbolts","Staff of Thunderbolts",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,778,,,,,,,,"fx-048","P:1429",,,,
+"eq-staff-of-turning","Staff of Turning",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1036,,,,,,,,"fx-049","P:1430",,,,
+"eq-staff-of-vanquishment","Staff of Vanquishment",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,1807,,,,,,,,"fx-050","P:1431",,,,
+"eq-staff-of-zombies","Staff of Zombies",,,"staff","one-hand",,,"BASE",,"no","no","yes","no","unknown",,,,8,,449,,,,,,,,"fx-051","P:1432",,,,
+"eq-aegisbane","Aegisbane",,,"warhammer","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",18,,,24,,135,,,"two-handed",,,,,"fx-052","P:1436; U:1106",,,,"Raldbthar"
+"eq-angis-bow","Angi's Bow",,,"bow","two-hands",,,"BASE",,"yes","no","no","no","dungeon",7,,,7,50,,,,"archery",,,"arrow",,,"P:1437; U:1144",,,,"Angi's Camp"
+"eq-bloodthorn","Bloodthorn",,,"dagger","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",5,,,2.5,,183,,,"one-handed",,,,,"fx-053","P:1438; U:1117",,,,"Deepwood Redoubt"
+"eq-bolars-oathblade","Bolar's Oathblade",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",11,,,10,,1014,,,"one-handed",,,,,"fx-054","P:1439; U:1141",,,,"Bloated Man's Grotto"
+"eq-borvirs-dagger","Borvir's Dagger",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","dungeon",8,,,4,18,,,,"one-handed",,,,,,"P:1440; U:1111",,,,"Journeyman's Nook"
+"eq-bow-of-the-hunt","Bow of the Hunt",,,"bow","two-hands",,,"BASE",,"yes","yes","yes","no","dungeon",10,,,7,,434,,,"archery",,,"arrow",,"fx-055","P:1441; U:1152",,,,"Clearspring Tarn"
+"eq-ceremonial-axe","Ceremonial Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","no","no","dungeon",9,,,14,5,,,,"one-handed",,,,,,"P:1442; U:1102",,,,"Volunruud"
+"eq-ceremonial-sword","Ceremonial Sword",,,"sword","one-hand",,,"BASE",,"yes","no","no","no","dungeon",8,,,12,5,,,,"one-handed",,,,,,"P:1443; U:1101",,,,"Volunruud"
+"eq-dragon-priest-staff","Dragon Priest Staff",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1570,,,,,,,,"fx-042","P:1444; U:1159",,,,"Skuldfn"
+"eq-dragon-priest-staff-2","Dragon Priest Staff",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1431,,,,,,,,"fx-047","P:1445; U:1159",,,,"Skuldfn"
+"eq-drainblood-battleaxe","Drainblood Battleaxe",,,"battleaxe","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",21,,,5,,266,,,"two-handed",,,,,"fx-056","P:1446; U:1094",,,,"Labyrinthian"
+"eq-drainheart-sword","Drainheart Sword",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",11,,,3,,73,,,"one-handed",,,,,"fx-057","P:1447; U:1095",,,,"Labyrinthian"
+"eq-drainspell-bow","Drainspell Bow",,,"bow","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",14,,,6,,458,,,"archery",,,"arrow",,"fx-058","P:1448; U:1096",,,,"Labyrinthian"
+"eq-eduj","Eduj",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",11,,,9,,300,,,"one-handed",,,,,"fx-059","P:1449; U:1103",,,,"Volunruud"
+"eq-eye-of-melka","Eye of Melka",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1234,,,,,,,,"fx-060","P:1450; U:1119",,,,"Blind Cliff Cave"
+"eq-frokis-bow","Froki's Bow",,,"bow","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",6,,,5,,307,,,"archery",,,"arrow",,"fx-061","P:1451; U:1135",,,,"Graywinter Watch"
+"eq-gadnors-staff-of-charming","Gadnor's Staff of Charming",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,803,,,,,,,,"fx-026","P:1452; U:1156",,,,"Crystaldrift Cave"
+"eq-gauldur-blackblade","Gauldur Blackblade",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,8,12,,234,,,"one-handed",,,,,"fx-062","P:1453; U:1092","レベル別の掲載例",,,"Folgunthur"
+"eq-gauldur-blackbow","Gauldur Blackbow",,,"bow","two-hands",,,"BASE",,"yes","no","yes","unknown","dungeon",,,14,18,,750,,,"archery",,,"arrow",,"fx-063","P:1454; U:1151","レベル別の掲載例",,,"Geirmund's Hall"
+"eq-ghostblade","Ghostblade",,,"sword","one-hand",,,"BASE",,"yes","yes","yes","no","dungeon",8,,,1,,300,,,"one-handed",,,,,"fx-064","P:1455; U:1139",,,,"Ansilvund"
+"eq-halldirs-staff","Halldir's Staff",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1874,,,,,,,,"fx-065","P:1456; U:1142",,,,"Halldir's Cairn"
+"eq-hevnoraaks-staff","Hevnoraak's Staff",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1791,,,,,,,,"fx-047","P:1457; U:1123",,,,"Valthume"
+"eq-lunar-iron-mace","Lunar Iron Mace",,,"mace","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,9,13,,99,,,"one-handed",,,,,"fx-066","P:1458; U:1128","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-lunar-iron-sword","Lunar Iron Sword",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,7,9,,89,,,"one-handed",,,,,"fx-066","P:1459; U:1129","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-lunar-iron-war-axe","Lunar Iron War Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,8,11,,94,,,"one-handed",,,,,"fx-066","P:1460; U:1130","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-lunar-steel-mace","Lunar Steel Mace",,,"mace","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,10,14,,129,,,"one-handed",,,,,"fx-066","P:1461; U:1131","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-lunar-steel-sword","Lunar Steel Sword",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,8,10,,69,,,"one-handed",,,,,"fx-066","P:1462; U:1132","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-lunar-steel-war-axe","Lunar Steel War Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,9,12,,119,,,"one-handed",,,,,"fx-066","P:1463; U:1133","レベル別の掲載例",,,"Silent Moons Camp"
+"eq-notched-pickaxe","Notched Pickaxe",,,"other-weapon","unknown",,,"BASE",,"yes","no","yes","no","dungeon",5,,,10,,303,,,,,,,,"fx-067","P:1464; U:1136","Can be used to mine ore.",,,"Throat of the World"
+"eq-okin","Okin",,,"war-axe","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",12,,,11,,320,,,"one-handed",,,,,"fx-059","P:1465; U:1104",,,,"Volunruud"
+"eq-poachers-axe","Poacher's Axe",,,"war-axe","one-hand",,,"BASE",,"yes","yes","yes","no","dungeon",5,,,10,,31,,,"one-handed",,,,,"fx-068","P:1466; U:1134",,,,"Halted Stream Camp"
+"eq-red-eagles-bane","Red Eagle's Bane",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",11,,,15,,345,,,"one-handed",,,,,"fx-069","P:1467; U:1121",,,,"Rebel's Cairn"
+"eq-red-eagles-fury","Red Eagle's Fury",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",8,,,12,,97,,,"one-handed",,,,,"fx-070","P:1468; U:1120",,,,"Red Eagle Redoubt"
+"eq-rundis-dagger","Rundi's Dagger",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","dungeon",5,,,2.5,18,,,,"one-handed",,,,,,"P:1469; U:1112",,,,"Rundi's Mistake"
+"eq-spider-control-rod","Spider Control Rod",,,"other-weapon","unknown",,,"BASE",,"yes","no","yes","no","dungeon",1,,,8,,153,,,,,,,,"fx-071","P:1470; U:1116",,,,"Markarth (Understone Keep)"
+"eq-staff-of-hags-wrath","Staff of Hag's Wrath",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,1310,,,,,,,,"fx-042","P:1471; U:1155",,,,"Darklight Tower"
+"eq-staff-of-jyrik-gauldurson","Staff of Jyrik Gauldurson",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","dungeon",,,,8,,594,,,,,,,,"fx-032","P:1472; U:1109",,,,"Saarthal"
+"eq-steel-battleaxe-of-fiery-souls","Steel Battleaxe of Fiery Souls",,,"battleaxe","two-hands",,"steel","BASE",,"yes","no","yes","no","dungeon",18,,,21,,320,,,"two-handed",,,,,"fx-072","P:1473; U:1110",,,,"Ironbind Barrow"
+"eq-the-longhammer","The Longhammer",,,"warhammer","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",21,,,18,,90,,,"two-handed",,,,,"fx-073","P:1474; U:1118",,,,"Liar's Retreat"
+"eq-the-pale-blade","The Pale Blade",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","dungeon",,,8,12,,169,,,"one-handed",,,,,"fx-074","P:1475; U:1099","レベル別の掲載例",,,"Frostmere Crypt"
+"eq-the-woodsmans-friend","The Woodsman's Friend",,,"battleaxe","two-hands",,,"BASE",,"yes","no","no","no","dungeon",17,,,20,28,,,,"two-handed",,,,,,"P:1476; U:1146",,,,"The Conjuror's Altar: Lake Ilinalta"
+"eq-trollsbane","Trollsbane",,,"warhammer","two-hands",,,"BASE",,"yes","no","yes","no","dungeon",20,,,25,,121,,,"two-handed",,,,,"fx-075","P:1477; U:1124",,,,"Cradle Stone Crag"
+"eq-windshear","Windshear",,,"sword","one-hand",,,"BASE",,"yes","yes","yes","no","dungeon",11,,,10,,40,,,"one-handed",,,,,"fx-076","P:1478; U:1091",,,,"The Katariah"
+"eq-aetherial-staff","Aetherial Staff",,,"staff","one-hand",,,"DG",,"yes","no","yes","no","unknown",,,,8,,1970,,,,,,,,"fx-077","P:1482",,,,
+"eq-auriels-bow","Auriel’s Bow",,,"bow","two-hands",,,"DG",,"yes","no","yes","no","unknown",13,,,11,,1436,,,"archery",,,"arrow",,"fx-078","P:1483",,,,
+"eq-bloodcursed-elven-arrow","Bloodcursed Elven Arrow",,,"arrow","ammunition",,,"DG",,"yes","no","yes","no","unknown",16,,,0,,6,,,,,,,,"fx-079","P:1484",,,,
+"eq-sunhallowed-elven-arrow","Sunhallowed Elven Arrow",,,"arrow","ammunition",,,"DG",,"yes","no","yes","no","unknown",16,,,0,,16,,,,,,,,"fx-080","P:1485",,,,
+"eq-dawnguard-rune-axe","Dawnguard Rune Axe",,,"war-axe","one-hand",,,"DG",,"yes","yes","yes","no","unknown",11,,,13,,175,,,"one-handed",,,,,"fx-081","P:1486",,,,
+"eq-dawnguard-rune-hammer","Dawnguard Rune Hammer",,,"warhammer","two-hands",,,"DG",,"yes","yes","yes","no","unknown",22,,,26,,500,,,"two-handed",,,,,"fx-082","P:1487",,,,
+"eq-harkons-sword","Harkon’s Sword",,,"sword","one-hand",,,"DG",,"yes","no","yes","no","unknown",8,,,9,,1472,,,"one-handed",,,,,"fx-083","P:1488",,,,
+"eq-staff-of-ruunvald","Staff of Ruunvald",,,"staff","one-hand",,,"DG",,"yes","no","yes","no","unknown",,,,8,,1393,,,,,,,,"fx-084","P:1489",,,,
+"eq-zephyr","Zephyr",,,"bow","two-hands",,,"DG",,"yes","no","yes","no","unknown",12,,,10,,670,,,"archery",,,"arrow",,"fx-085","P:1490",,,,
+"eq-bloodscythe","Bloodscythe",,,"sword","one-hand",,,"DB",,"yes","no","yes","no","unknown",13,,,10,,1859,,,"one-handed",,,,,"fx-086","P:1494",,,,
+"eq-bloodskal-blade","Bloodskal Blade",,,"greatsword","two-hands",,,"DB",,"yes","yes","unknown","no","unknown",21,,,16,,500,,,"two-handed",,,,,"fx-087","P:1495",,,,
+"eq-glass-bow-of-the-stag-prince","Glass Bow of the Stag Prince",,,"bow","two-hands",,"glass","DB",,"yes","no","yes","no","unknown",16,,,14,,375,,,"archery",,,"arrow",,"fx-088","P:1496",,,,
+"eq-champions-cudgel","Champion's Cudgel",,,"warhammer","two-hands",,,"DB",,"yes","no","yes","no","unknown",24,,,27,,1767,,,"two-handed",,,,,"fx-089","P:1497",,,,
+"eq-dwarven-black-bow-of-fate","Dwarven Black Bow of Fate",,,"bow","two-hands",,"dwarven","DB",,"yes","no","yes","no","unknown",13,,,10,,1446,,,"archery",,,"arrow",,"fx-090","P:1498",,,,
+"eq-hoarfrost","Hoarfrost",,,"other-weapon","unknown",,,"DB",,"yes","no","yes","no","unknown",5,,,10,,946,,,,,,,,"fx-091","P:1499","Counts as an Ancient Nordic Pickaxe",,,
+"eq-horksbane","Horksbane",,,"mace","one-hand",,,"DB",,"yes","no","yes","no","unknown",10,,,14,,250,,,"one-handed",,,,,"fx-092","P:1500",,,,
+"eq-miraaks-staff","Miraak's Staff",,,"staff","one-hand",,,"DB",,"yes","no","yes","unknown","unknown",,,0,8,,1130,,,,,,,,"fx-093","P:1501","レベル別の掲載例",,,
+"eq-miraaks-sword","Miraak's Sword",,,"sword","one-hand",,,"DB",,"yes","no","yes","unknown","unknown",,,12,3,,427,,,"one-handed",,,,,"fx-094","P:1502","レベル別の掲載例",,,
+"eq-soulrender","Soulrender",,,"sword","one-hand",,,"DB",,"yes","no","yes","no","unknown",13,,,10,,1892,,,"one-handed",,,,,"fx-095","P:1503",,,,
+"eq-stormfang","Stormfang",,,"greatsword","two-hands",,,"DB",,"yes","no","yes","no","unknown",17,,,17,,1175,,,"two-handed",,,,,"fx-096","P:1504",,,,
+"eq-alessandras-dagger","Alessandra's Dagger",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","quest-item",5,,,1,10,,,,"one-handed",,,,,,"P:1508; U:1148",,,,"Riften (Hall of the Dead)"
+"eq-amrens-family-sword","Amren's Family Sword",,,"sword","one-hand",,,"BASE",,"yes","no","no","no","quest-item",7,,,9,25,,,,"one-handed",,,,,,"P:1509; U:1160",,,,"[Random Bandit Camp]"
+"eq-balgruufs-greatsword","Balgruuf's Greatsword",,,"greatsword","two-hands",,,"BASE",,"yes","no","no","no","quest-item",17,,,17,200,,,,"two-handed",,,,,,"P:1510; U:1125",,,,"Whiterun (Warmaiden's)"
+"eq-blade-of-sacrifice","Blade of Sacrifice",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","quest-item",10,,,4,144,,,,"one-handed",,,,,,"P:1511; U:1138",,,,"Sacellum of Boethiah"
+"eq-broken-staff","Broken Staff",,,"staff","one-hand",,,"BASE",,"yes","no","no","no","quest-item",,,,10,5,,,,,,,,,,"P:1512",,,,"quest-item"
+"eq-dravins-bow","Dravin's Bow",,,"bow","two-hands",,,"BASE",,"yes","no","no","no","quest-item",8,,,7,50,,,,"archery",,,"arrow",,,"P:1513; U:1150",,,,"Riften (Ratway Warrens)"
+"eq-ghorbashs-ancestral-axe","Ghorbash's Ancestral Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","no","no","quest-item",8,,,11,30,,,,"one-handed",,,,,,"P:1514; U:1161",,,,"[Random Dungeon]"
+"eq-grimsever","Grimsever",,,"sword","one-hand",,,"BASE",,"yes","no","yes","no","quest-item",12,,,14,,727,,,"one-handed",,,,,"fx-097","P:1515; U:1093",,,,"Mzinchaleft"
+"eq-headsmans-axe","Headsman's Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","no","no","quest-item",17,,,11,15,,,,"one-handed",,,,,,"P:1516; U:1087",,,,"Solitude"
+"eq-hjaltis-sword","Hjalti's Sword",,,"sword","one-hand",,,"BASE",,"yes","no","no","no","quest-item",8,,,12,13,,,,"one-handed",,,,,,"P:1517; U:1162",,,,"[Random Dungeon]"
+"eq-kahvozeins-fang","Kahvozein's Fang",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","quest-item",6,,,5,9,,,,"one-handed",,,,,,"P:1518; U:1163",,,,"[Random Dragon Priest Dungeon]"
+"eq-nettlebane","Nettlebane",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","quest-item",6,,,10,5,,,,"one-handed",,,,,,"P:1519; U:1145",,,,"Orphan Rock"
+"eq-queen-freydiss-sword","Queen Freydis's Sword",,,"sword","one-hand",,,"BASE",,"yes","no","no","no","quest-item",8,,,10,45,,,,"one-handed",,,,,,"P:1520; U:1165",,,,"[Random Cave]"
+"eq-rusty-mace","Rusty Mace",,,"mace","one-hand",,,"BASE",,"yes","no","no","no","quest-item",7,,,13,5,,,,"one-handed",,,,,,"P:1521; U:1113",,,,"Markarth (Abandoned House)"
+"eq-shagrols-warhammer","Shagrol's Warhammer",,,"warhammer","two-hands",,,"BASE",,"yes","no","no","no","quest-item",21,,,26,200,,,,"two-handed",,,,,,"P:1522; U:1153",,,,"Fallowstone Cave (Giant's Grove)"
+"eq-staff-of-arcane-authority","Staff of Arcane Authority",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","quest-item",,,,8,,2443,,,,,,,,"fx-020","P:1523; U:1108",,,,"Winterhold (The Frozen Hearth)"
+"eq-staff-of-tandil","Staff of Tandil",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","quest-item",,,,8,,2530,,,,,,,,"fx-098","P:1524; U:1166",,,,"[Random Dungeon]"
+"eq-steel-sword-2","Steel Sword","鋼鉄の剣",,"sword","one-hand",,"steel","BASE",,"yes","no","no","no","quest-item",8,,,10,23,,,,"one-handed",,,,,,"P:1525; U:1149","同名別行のFormIDは未照合",,,"Riften (The Scorched Hammer Blacksmith)"
+"eq-blade-of-woe","Blade of Woe",,,"dagger","one-hand",,,"BASE",,"yes","no","yes","no","quest-reward",12,,,7,,880,,,"one-handed",,,,,"fx-099","P:1529; U:1143",,,,"Dark Brotherhood Sanctuary"
+"eq-chillrend","Chillrend",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","quest-reward",,,10,11,,552,,,"one-handed",,,,,"fx-100","P:1530; U:1147","レベル別の掲載例",,,"Riften (Riftweald Manor)"
+"eq-dragonbane","Dragonbane",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","quest-reward",,,10,10,,789,,,"one-handed",,,,,"fx-101","P:1531; U:1122","レベル別の掲載例",,,"Sky Haven Temple"
+"eq-firiniels-end","Firiniel's End",,,"bow","two-hands",,,"BASE",,"yes","no","yes","no","quest-reward",13,,,12,,785,,,"archery",,,"arrow",,"fx-102","P:1532; U:1088",,,,"Solitude"
+"eq-keening","Keening",,,"dagger","one-hand",,,"BASE",,"yes","no","yes","no","quest-reward",8,,,4,,13,,,"one-handed",,,,,"fx-103","P:1533; U:1164",,,,"[Random Dungeon]"
+"eq-nightingale-blade","Nightingale Blade",,,"sword","one-hand",,,"BASE",,"yes","no","yes","unknown","quest-reward",,,10,11,,426,,,"one-handed",,,,,"fx-104","P:1534; U:1107","レベル別の掲載例",,,"Winterhold"
+"eq-nightingale-bow","Nightingale Bow",,,"bow","two-hands",,,"BASE",,"yes","no","yes","unknown","quest-reward",,,12,9,,493,,,"archery",,,"arrow",,"fx-105","P:1535; U:1105","レベル別の掲載例",,,"Bronze Water Cave"
+"eq-shiv","Shiv",,,"dagger","one-hand",,,"BASE",,"yes","no","no","no","quest-reward",5,,,2,5,,,,"one-handed",,,,,,"P:1536; U:1115",,,,"Markarth (Cidhna Mine)"
+"eq-staff-of-magnus","Staff of Magnus",,,"staff","one-hand",,,"BASE",,"yes","no","yes","no","quest-reward",,,,8,,1468,,,,,,,,"fx-106","P:1537; U:1097",,,,"Labyrinthian"
+"eq-the-rueful-axe","The Rueful Axe",,,"war-axe","one-hand",,,"BASE",,"yes","no","yes","no","quest-reward",22,,,10,,1183,,,"one-handed",,,,,"fx-107","P:1538; U:1089",,,,"Rimerock Burrow"
+"eq-valdrs-lucky-dagger","Valdr's Lucky Dagger",,,"dagger","one-hand",,,"BASE",,"yes","yes","unknown","no","quest-reward",5,,,2.5,,15,,,"one-handed",,,,,"fx-108","P:1539; U:1140",,,,"Moss Mother Cavern"
+"eq-wuuthrad","Wuuthrad",,,"battleaxe","two-hands",,,"BASE",,"yes","no","yes","no","quest-reward",25,,,25,,2000,,,"two-handed",,,,,"fx-109","P:1540; U:1126",,,,"Whiterun (Skyforge)"
+"eq-silver-crossbow","Silver Crossbow",,"FEXXX80E","crossbow","two-hands",,"silver","CC","Expanded Crossbow Pack","no","no","no","no","unknown",21,,,14,600,,1,,"archery",,,"bolt",,,"CCX",,"yes","yes","ソリチュードの弓屋または鍛造"
+"eq-golden-sword","Golden Sword",,"XX000822","sword","one-hand",,"golden","CC","Saints & Seducers","no","no","no","no","unknown",11,,,11,250,,1,,"one-handed",,,,,,"CCG",,"yes","yes",
+"eq-giant-club","Giant Club",,,"other-weapon","unknown",,,"BASE",,"unknown","no","no","no","npc-only",,,60,,,,,,,,,,,,"NPC","掲載攻撃値。使用者側の補正と入手不可区分を別管理",,,"通常入手不可"
+"eq-dark-sword","Dark Sword",,"XX000823","sword","one-hand",,,"CC","Saints & Seducers","no","no","no","no","unknown",12,,,11,250,,1,,"one-handed",,,,,,"CCD",,,,
