@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=77';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=78';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=77';
-import { hitMob } from '../game/src/combat.js?v=77';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=77';
+import { hitMob } from '../game/src/combat.js?v=78';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=78';
 import { items } from '../game/src/equipment.js?v=77';
 import { createShopStock } from '../game/src/shop.js?v=77';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=77';
@@ -67,7 +67,7 @@ test('ADV-02: real shop balance, weapon upgrades, overnight rest and complete de
   assert.equal(actor.sleepUntil, nextMorningMinute(3));
   advanceAdventurers(state, loot, actor.sleepUntil - 0.4, 0.5);
   assert.equal(actor.hp, 30.25);
-  assert.equal(actor.mp, 90);
+  assert.equal(actor.mp, 100 - 10 * (1 - 15 / 400) ** 0.65);
   advanceAdventurers(state, loot, actor.sleepUntil, 0.5);
   assert.equal(actor.hp, 100);
   assert.equal(actor.mp, 100);
@@ -170,7 +170,7 @@ test('ADV-06: retreat reevaluates health after casting and cancels before the in
 
   advanceAdventurers(state, [], 0.4, 0.5);
   assert.equal(actor.hp, 55);
-  assert.equal(actor.mp, 90);
+  assert.equal(actor.mp, 100 - 10 * (1 - 15 / 400) ** 0.65);
   moveAdventurers(state, [], 0.05, []);
   assert.ok(actor.x < 3000);
 
@@ -211,7 +211,7 @@ test('ADV-08: recovery above the threshold at the inn does not spend the lodging
   Object.assign(actor, innDoors[actor.innId], { hp: 50 });
   advanceAdventurers(state, [], 0.4, 0.5, () => 0.5);
   assert.equal(actor.hp, 60.25);
-  assert.equal(actor.mp, 90);
+  assert.equal(actor.mp, 100 - 10 * (1 - 15 / 400) ** 0.65);
   assert.equal(actor.sleepUntil, null);
   assert.equal(actor.gold, 10);
 });

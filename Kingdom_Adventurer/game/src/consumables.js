@@ -1,7 +1,7 @@
 import { items } from './equipment.js?v=77';
 import { maxHealth } from './growth.js?v=77';
 
-export const maxMp = 100;
+import { maxMp, restoreResources } from './recovery.js?v=78';
 
 export function canUseItem(player, id) {
   const effect = items.get(id)?.effect;
@@ -14,8 +14,7 @@ export function useItem(player, id) {
   if (!canUseItem(player, id)) return false;
   const { effect } = items.get(id);
   if (effect.poison) player.pendingPoison = effect.poison;
-  if (effect.hp) player.hp = Math.min(maxHealth(player.level), player.hp + effect.hp);
-  if (effect.mp) player.mp = Math.min(maxMp, player.mp + effect.mp);
+  restoreResources(player, effect.hp, effect.mp);
 
   const count = player.inventory.get(id);
   if (count === 1) player.inventory.delete(id);

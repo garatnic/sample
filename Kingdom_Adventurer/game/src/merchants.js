@@ -3,11 +3,10 @@ import { field } from './world.js?v=77';
 import { nationLayouts } from './nation-layout.js?v=77';
 import { settlementBuildings } from './nation-simulation.js?v=77';
 import { shopPrice, buyItem, sellItem } from './shop.js?v=77';
-import { mobsIn } from './mob-world.js?v=77';
-import { physicalDamage } from './combat.js?v=77';
-import { advanceRecovery } from './recovery.js?v=77';
+import { mobsIn } from './mob-world.js?v=78';
+import { physicalDamage } from './combat.js?v=78';
+import { maxMp, restoreAtInn, advanceRecovery } from './recovery.js?v=78';
 import { maxHealth } from './growth.js?v=77';
-import { maxMp } from './consumables.js?v=77';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { getAdventurerActivity, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
 import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=77';
@@ -213,8 +212,7 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
       if (minute < actor.sleepUntil) continue;
       actor.sleepUntil = null;
       actor.innId = null;
-      actor.hp = maxHealth(actor.level);
-      actor.mp = maxMp;
+      restoreAtInn(actor);
     }
     advanceRecovery(actor, dt);
     const { x, y } = actor;

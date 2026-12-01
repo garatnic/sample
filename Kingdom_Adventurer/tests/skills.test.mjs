@@ -1,15 +1,16 @@
-import { difficultyLevels, settings } from '../game/src/settings.js?v=77';
+import { useItem } from '../game/src/consumables.js?v=78';
+import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
-import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=77';
-import { createMobWorld } from '../game/src/mob-world.js?v=77';
+import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=78';
+import { createMobWorld } from '../game/src/mob-world.js?v=78';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=77';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=77';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=77';
+import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=78';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=78';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=78';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
 import { armorDefense, defenseRating, items } from '../game/src/equipment.js?v=77';
 
@@ -268,17 +269,17 @@ test('SKILL-08: recovery caps, actual healing XP, recast wait, regeneration and 
   actor.skills.get('restoration').experience = 147;
   assert.equal(castRecovery(actor), 4.25);
   assert.equal(actor.hp, 100);
-  assert.equal(actor.mp, 90);
+  const firstCost = 10 * (1 - 15 / 400) ** 0.65;
+  assert.equal(actor.mp, 100 - firstCost);
   assert.deepEqual(actor.skills.get('restoration'), { value: 16, experience: 1.25 });
   assert.equal(actor.experience, 16);
   actor.hp = 80;
   advanceRecovery(actor, 1.5);
   assert.equal(castRecovery(actor), 0);
   assert.equal(actor.hp, 80.75);
-  assert.equal(actor.mp, 91.5);
+  assert.equal(actor.mp, 100 - firstCost + 1.5);
   advanceRecovery(actor, 0.5);
   assert.equal(castRecovery(actor), 10);
-  actor.mp = 9;
   advanceRecovery(actor, 2);
   actor.mp = 9;
   assert.equal(castRecovery(actor), 0);
@@ -291,4 +292,36 @@ test('SKILL-08: recovery caps, actual healing XP, recast wait, regeneration and 
   assert.equal(castRecovery(actor), 0);
   assert.equal(actor.hp, 0);
   assert.equal(actor.mp, 20);
+  restoreAtInn(actor);
+  assert.equal(actor.hp, 0);
+  Object.assign(actor, { hp: 99.5, mp: 99.75, recoveryCooldown: 1 });
+  actor.inventory.set('bread', 1);
+  assert.equal(useItem(actor, 'bread'), true);
+  assert.deepEqual([actor.hp, actor.mp], [100, 100]);
+  restoreAtInn(actor);
+  assert.equal(actor.recoveryCooldown, 0);
+
+  const target = { kind: 'wolf', hp: 100 };
+  const wolf = mobTypes.wolf;
+  actor.inventory.set('weak-poison', 2);
+  assert.equal(useItem(actor, 'weak-poison'), true);
+  assert.equal(useItem(actor, 'weak-poison'), false);
+  const previousDifficulty = settings.difficulty;
+  try {
+    settings.difficulty = difficultyLevels.legendary;
+    wolf.poisonResistance = 0.5;
+    hitMob(actor, target, true);
+    const physical = physicalDamage(playerAttack(actor), wolf.defense, 0.25);
+    assert.equal(target.hp, 100 - (physical + 1));
+    assert.equal(actor.pendingPoison, 0);
+    assert.equal(useItem(actor, 'weak-poison'), true);
+    wolf.poisonResistance = 1;
+    const hpBefore = target.hp;
+    hitMob(actor, target, true);
+    assert.equal(target.hp, hpBefore - physical);
+    assert.equal(actor.pendingPoison, 0);
+  } finally {
+    settings.difficulty = previousDifficulty;
+    delete wolf.poisonResistance;
+  }
 });

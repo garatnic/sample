@@ -2,7 +2,7 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
 import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=77';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=78';
 import { attackInterval, defenseRating, items } from './equipment.js?v=77';
 import { recordDefeat } from './quests.js?v=77';
 import { dropLoot } from './loot.js?v=77';
@@ -151,11 +151,13 @@ export function updateCombat(state, dt, hunt = false) {
 export function hitMob(actor, enemy, playerHit = false) {
   const weapon = items.get(actor.weaponId);
   actor.cooldown = attackInterval(weapon);
-  const damage = physicalDamage(playerAttack(actor, weapon), mobTypes[enemy.kind].defense,
-    playerHit ? settings.difficulty.playerDamageMultiplier : 1);
-  const total = damage + (actor.pendingPoison ?? 0);
+  const type = mobTypes[enemy.kind];
+  const multiplier = playerHit ? settings.difficulty.playerDamageMultiplier : 1;
+  const damage = physicalDamage(playerAttack(actor, weapon), type.defense, multiplier);
+  const poison = (actor.pendingPoison ?? 0) * Math.max(0, 1 - (type.poisonResistance ?? 0)) * multiplier;
+  const total = damage + poison;
   actor.pendingPoison = 0;
-  enemy.hp -= total;
+  enemy.hp = Math.max(0, enemy.hp - total);
   if (playerHit && total > 0) enemy.playerClaim = true;
   recordWeaponHit(actor, weapon, damage);
   enemy.flash = 0.18;

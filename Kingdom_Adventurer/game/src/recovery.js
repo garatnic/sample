@@ -1,16 +1,35 @@
-import { maxMp } from './consumables.js?v=77';
 import { maxHealth } from './growth.js?v=77';
-import { gainSkillExperience } from './skills.js?v=77';
+import { initialSkill, gainSkillExperience } from './skills.js?v=77';
 
+export const maxMp = 100;
 const healAmount = 10;
-const mpCost = 10;
+const baseMpCost = 10;
 export const recoveryDelay = 2;
 
-export function castRecovery(actor) {
-  if (actor.hp <= 0 || actor.mp < mpCost || actor.recoveryCooldown > 0) return 0;
-  const restored = Math.min(healAmount, maxHealth(actor.level) - actor.hp);
-  if (restored <= 0) return 0;
+function recover(current, maximum, amount) {
+  return Math.max(0, Math.min(amount, maximum - current));
+}
+
+export function restoreResources(actor, hp = 0, mp = 0) {
+  if (actor.hp <= 0) return 0;
+  const restored = recover(actor.hp, maxHealth(actor.level), hp);
   actor.hp += restored;
+  actor.mp += recover(actor.mp, maxMp, mp);
+  return restored;
+}
+
+export function restoreAtInn(actor) {
+  if (actor.hp <= 0) return;
+  restoreResources(actor, maxHealth(actor.level), maxMp);
+  actor.recoveryCooldown = 0;
+}
+
+export function castRecovery(actor) {
+  const skill = actor.skills?.get('restoration')?.value ?? initialSkill;
+  const mpCost = baseMpCost * (1 - skill / 400) ** 0.65;
+  if (actor.hp <= 0 || actor.mp < mpCost || actor.recoveryCooldown > 0) return 0;
+  const restored = restoreResources(actor, healAmount);
+  if (restored <= 0) return 0;
   actor.mp -= mpCost;
   actor.recoveryCooldown = recoveryDelay;
   gainSkillExperience(actor, 'restoration', restored);
@@ -20,7 +39,6 @@ export function castRecovery(actor) {
 export function advanceRecovery(actor, seconds) {
   if (actor.hp <= 0) return;
   const maxHp = maxHealth(actor.level);
-  actor.hp = Math.min(maxHp, actor.hp + maxHp * 0.005 * seconds);
-  actor.mp = Math.min(maxMp, actor.mp + maxMp * 0.01 * seconds);
+  restoreResources(actor, maxHp * 0.005 * seconds, maxMp * 0.01 * seconds);
   actor.recoveryCooldown = Math.max(0, actor.recoveryCooldown - seconds);
 }

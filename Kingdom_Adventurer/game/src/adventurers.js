@@ -1,16 +1,15 @@
 import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=77';
 import { settlementBuildings } from './nation-simulation.js?v=77';
-import { advanceRecovery, castRecovery } from './recovery.js?v=77';
+import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=78';
 import { createSkills } from './skills.js?v=77';
 import { maxHealth } from './growth.js?v=77';
-import { maxMp } from './consumables.js?v=77';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { settings, animalTypes, mobTypes } from './settings.js?v=77';
 import { equipItem, items, defenseRating } from './equipment.js?v=77';
 import { field } from './world.js?v=77';
 import { nationLayouts } from './nation-layout.js?v=77';
-import { mobsIn, removeMob } from './mob-world.js?v=77';
-import { hitMob, physicalDamage } from './combat.js?v=77';
+import { mobsIn, removeMob } from './mob-world.js?v=78';
+import { hitMob, physicalDamage } from './combat.js?v=78';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
   recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=77';
 import { dropLoot, takeDrop } from './loot.js?v=77';
@@ -230,9 +229,7 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
     if (actor.sleepUntil !== null) {
       if (minute < actor.sleepUntil) continue;
       actor.sleepUntil = null;
-      actor.hp = maxHealth(actor.level);
-      actor.mp = maxMp;
-      actor.recoveryCooldown = 0;
+      restoreAtInn(actor);
     }
     advanceRecovery(actor, dt);
     actor.cooldown = Math.max(0, actor.cooldown - dt);

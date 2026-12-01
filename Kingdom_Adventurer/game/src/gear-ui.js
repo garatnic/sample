@@ -2,7 +2,8 @@ import { playerAttack } from './weapon-skill.js?v=77';
 import { maxHealth } from './growth.js?v=77';
 import { armorDefense, attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=77';
 import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=77';
-import { canUseItem, maxMp, useItem } from './consumables.js?v=77';
+import { canUseItem, useItem } from './consumables.js?v=78';
+import { maxMp } from './recovery.js?v=78';
 
 export function setupGearMenus(state, input) {
   const shop = document.querySelector('#equipment-shop');
@@ -69,7 +70,7 @@ export function setupGearMenus(state, input) {
     ? `基礎攻撃 ${item.bonus} / 射程${item.range} / 攻撃間隔${attackInterval(item).toFixed(2)}秒`
     : item.slot ? `実防御 ${Math.round(armorDefense(item))}` : '';
   const effectText = ({ hp, mp, poison } = {}) => {
-    if (poison) return `次の通常攻撃で毒ダメージ+${poison}`;
+    if (poison) return `次の通常攻撃で毒の基礎ダメージ ${poison}`;
     return [hp && `HP+${hp}`, mp && `MP+${mp}`].filter(Boolean).join(' / ');
   };
   const details = item => [item.name, itemStats(item) || effectText(item.effect)].filter(Boolean).join('　');
