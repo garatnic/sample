@@ -147,3 +147,7 @@
 ## DEV-141 新規近接MOB
 
 `mob.frostbite-spider.large-red.6` → `large-spider`、`mob.skeletons.skeleton.1h-warrior.1` → `skeleton`。DBのHP150/50とスケルトンの毒無効を採用。大クモの未確認攻防と両種の移動速度は暫定。スケルトンは実装済み鉄の剣を暫定使用し、冷気耐性50%は参照値として保持する（冷気攻撃未実装）。正式配置は⑫。
+
+## DEV-142 盗賊弓兵
+
+`mob.bandits.bandit.archer.1` → `bandit-archer`。DBのHP35を採用し、長弓、鉄の矢12本、鉄の短剣、技能15、射程5マスを暫定設定。固定ダンジョンで遠隔戦闘を使う。正式配置は⑫。
