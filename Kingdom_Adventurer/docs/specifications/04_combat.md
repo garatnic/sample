@@ -20,6 +20,8 @@
 
 関連分野 [冒険・探索](03_exploration.md) · [キャラクター成長](05_character_growth.md) · [装備・アイテム](06_items_equipment.md) · [仲間・組織](08_companions_guilds.md) · [魔物・生態系](09_ecosystem.md) · [ゲーム基盤](15_game_system.md)
 
+工程⑦で確定した計算式と移行範囲は[共通戦闘計算式の目標仕様](COMBAT_FORMULA_DECISIONS.md)を参照する。COMBAT-003〜005に関する共通戦闘の適用範囲・倍率・MP・回復の採用値はこの目標仕様に従う。
+
 <a id="combat-001"></a>
 
 ## COMBAT-001 半自動戦闘の操作
