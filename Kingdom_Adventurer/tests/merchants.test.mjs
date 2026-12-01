@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=76';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=76';
-import { createShopStock } from '../game/src/shop.js?v=69';
-import { acceptQuest, refreshGuild, deliverySlot } from '../game/src/quests.js?v=74';
-import { createMobWorld } from '../game/src/mob-world.js?v=76';
-import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=76';
+import { advanceMerchants, createMerchants, moveMerchants } from '../game/src/merchants.js?v=77';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=77';
+import { createShopStock } from '../game/src/shop.js?v=77';
+import { acceptQuest, refreshGuild, deliverySlot } from '../game/src/quests.js?v=77';
+import { createMobWorld } from '../game/src/mob-world.js?v=77';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=77';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { guildDoors, innDoors, shopDoors, tradeDoors } from '../game/src/world.js?v=73';
+import { guildDoors, innDoors, shopDoors, tradeDoors } from '../game/src/world.js?v=77';
 
 const createState = () => ({
   nations: createNationSimulation(), merchants: createMerchants(), mobWorld: createMobWorld(0),

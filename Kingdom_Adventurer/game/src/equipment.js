@@ -1,3 +1,4 @@
+import { initialSkill } from './skills.js?v=77';
 import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
 
 export const slots = new Map([
@@ -21,7 +22,13 @@ export function attackInterval(weapon) {
   return weapon?.attackInterval ?? attackIntervals[weapon?.category] ?? attackIntervals.unarmed;
 }
 
-const armorPieceBonus = 25;
+const armorSlotBonus = { head: 25, body: 25, 'arm-r': 12.5, 'arm-l': 12.5, legs: 25, shield: 25 };
+
+export function armorDefense(item, wearer) {
+  if (!item?.armorSkill) return 0;
+  const skill = wearer?.skills?.get(item.armorSkill)?.value ?? initialSkill;
+  return item.defense * (1 + skill * 0.004) + (armorSlotBonus[item.slot] ?? 0);
+}
 
 export const items = new Map([
   ...[...tradeGoods].map(([id, good]) => [id, { category: 'trade', name: good.name, price: tradeSettings.basePrice }]),
@@ -29,15 +36,15 @@ export const items = new Map([
   ['iron-sword', { slot: 'weapon', category: 'sword', skill: 'one-handed', name: '鉄の剣', price: 20, range: 30, bonus: 5 }],
   ['iron-mace', { slot: 'weapon', category: 'mace', skill: 'one-handed', name: '鉄のメイス', price: 30, range: 30, bonus: 8 }],
   ['iron-hammer', { slot: 'weapon', category: 'hammer', skill: 'two-handed', name: '鉄の槌', price: 40, range: 34, bonus: 14 }],
-  ['iron-helmet', { slot: 'head', name: '鉄の兜', price: 20, defense: armorPieceBonus + 12 }],
-  ['leather-armor', { slot: 'body', name: '革の鎧', price: 20, defense: armorPieceBonus + 18 }],
-  ['iron-armor', { slot: 'body', name: '鉄の鎧', price: 40, defense: armorPieceBonus + 25 }],
-  ['leather-right', { slot: 'arm-r', name: '革の右腕当て', price: 5, defense: armorPieceBonus + 4 }],
-  ['leather-left', { slot: 'arm-l', name: '革の左腕当て', price: 5, defense: armorPieceBonus + 4 }],
+  ['iron-helmet', { slot: 'head', name: '鉄の兜', price: 20, armorSkill: 'light-armor', defense: 12 }],
+  ['leather-armor', { slot: 'body', name: '革の鎧', price: 20, armorSkill: 'light-armor', defense: 18 }],
+  ['iron-armor', { slot: 'body', name: '鉄の鎧', price: 40, armorSkill: 'heavy-armor', defense: 25 }],
+  ['leather-right', { slot: 'arm-r', name: '革の右腕当て', price: 5, armorSkill: 'light-armor', defense: 4 }],
+  ['leather-left', { slot: 'arm-l', name: '革の左腕当て', price: 5, armorSkill: 'light-armor', defense: 4 }],
   ['leather-belt', { slot: 'waist', name: '革のベルト', price: 5, defense: 0 }],
-  ['leather-leggings', { slot: 'legs', name: '革の脚絆', price: 10, defense: armorPieceBonus + 7 }],
-  ['leather-boots', { slot: 'feet', name: '革のブーツ', price: 10, defense: armorPieceBonus + 7 }],
-  ['iron-shield', { slot: 'shield', name: '鉄の盾', price: 25, defense: armorPieceBonus + 20 }],
+  ['leather-leggings', { slot: 'legs', name: '革の脚絆', price: 10, armorSkill: 'light-armor', defense: 7 }],
+  ['leather-boots', { slot: 'feet', name: '革のブーツ', price: 10, armorSkill: 'light-armor', defense: 7 }],
+  ['iron-shield', { slot: 'shield', name: '鉄の盾', price: 25, armorSkill: 'heavy-armor', defense: 20 }],
   ['travel-cloak', { slot: 'cloak', name: '旅人のマント', price: 10, defense: 0 }],
   ['bronze-necklace', { slot: 'neck', name: '青銅の首飾り', price: 10, defense: 0 }],
   ['bronze-ring', { slot: 'ring', name: '青銅の指輪', price: 10, defense: 0 }],
@@ -91,6 +98,6 @@ export function unequipSlot(player, slot) {
 
 export function defenseRating(player) {
   let rating = 0;
-  for (const id of player.armor.values()) rating += items.get(id).defense;
+  for (const id of player.armor.values()) rating += armorDefense(items.get(id), player);
   return rating;
 }

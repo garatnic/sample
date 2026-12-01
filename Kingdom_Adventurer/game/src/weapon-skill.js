@@ -1,13 +1,12 @@
-import { attackDamage } from './growth.js?v=49';
-import { gainSkillExperience, initialSkill } from './skills.js?v=63';
+import { settings } from './settings.js?v=77';
+import { gainSkillExperience, initialSkill } from './skills.js?v=77';
 
-const oneHanded = 'one-handed';
-
-export function playerAttack(player, weapon) {
-  const bonus = weapon?.bonus ?? 0;
-  const value = player.skills?.get(oneHanded)?.value ?? initialSkill;
-  const multiplier = weapon?.skill === oneHanded ? 1 + value / 200 : 1;
-  return attackDamage(player.level) + bonus * multiplier;
+export function playerAttack(player, weapon, ammunition) {
+  if (!weapon) return settings.player.damage;
+  const base = weapon.bonus + (ammunition?.bonus ?? 0);
+  if (!weapon.skill) return base;
+  const skill = player.skills?.get(weapon.skill)?.value ?? initialSkill;
+  return base * (1 + skill / 200);
 }
 
 export function recordWeaponHit(player, weapon, physicalDamage) {

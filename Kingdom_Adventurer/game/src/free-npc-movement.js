@@ -1,6 +1,6 @@
-import { nearestInnRoute } from './inn-route.js?v=76';
-import { settings } from './settings.js?v=49';
-import { field, movePlayer } from './world.js?v=73';
+import { nearestInnRoute } from './inn-route.js?v=77';
+import { settings } from './settings.js?v=77';
+import { field, movePlayer } from './world.js?v=77';
 
 export const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 export const movementSteps = dt => Math.ceil(dt * settings.player.speed / settings.player.radius);

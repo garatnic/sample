@@ -1,16 +1,17 @@
-import { dungeons } from '../game/src/dungeons.js?v=73';
-import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=69';
-import { createMobWorld } from '../game/src/mob-world.js?v=76';
+import { difficultyLevels, settings } from '../game/src/settings.js?v=77';
+import { dungeons } from '../game/src/dungeons.js?v=77';
+import { advanceRecovery, castRecovery } from '../game/src/recovery.js?v=77';
+import { createMobWorld } from '../game/src/mob-world.js?v=77';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=49';
-import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=49';
-import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=49';
-import { createEncounters, markHuntedAnimal, updateCombat } from '../game/src/combat.js?v=76';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=76';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=76';
-import { field, shopDoors, start } from '../game/src/world.js?v=73';
-import { items } from '../game/src/equipment.js?v=69';
+import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
+import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
+import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
+import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=77';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=77';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=77';
+import { field, shopDoors, start } from '../game/src/world.js?v=77';
+import { armorDefense, defenseRating, items } from '../game/src/equipment.js?v=77';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -20,7 +21,7 @@ const character = () => ({ ...start, level: 1, hp: 100, mp: 100, experience: 0, 
 
 test('SKILL-01: roster, independent progress, thresholds, cap and inert skills', () => {
   const p = character();
-  assert.equal(skillDefinitions.size, 18);
+  assert.equal(skillDefinitions.size, 17);
   assert.equal(new Set([...skillDefinitions.values()].map(s => s.group)).size, 3);
   assert.deepEqual(p.skills.get(id), { value: 15, experience: 0 });
   assert(required(25) > required(15));
@@ -37,8 +38,8 @@ test('SKILL-01: roster, independent progress, thresholds, cap and inert skills',
 test('SKILL-02: base weapon XP, matching damage calculation and level carryover', () => {
   const p = character();
   const sword = items.get('iron-sword');
-  assert.equal(playerAttack(p, sword), 17 + 5 * 1.075);
-  assert.equal(playerAttack(p, items.get('iron-hammer')), 31);
+  assert.equal(playerAttack(p, sword), 5 * 1.075);
+  assert.equal(playerAttack(p, items.get('iron-hammer')), 14 * 1.075);
   recordWeaponHit(p, sword, 0);
   recordWeaponHit(p, items.get('iron-hammer'), 31);
   assert.equal(p.skills.get(id).experience, 0);
@@ -46,10 +47,31 @@ test('SKILL-02: base weapon XP, matching damage calculation and level carryover'
   recordWeaponHit(p, sword, 23);
   assert.equal(p.skills.get(id).experience, 30);
   p.skills.get(id).value = 100;
-  assert.equal(playerAttack(p, sword), 24.5);
+  assert.equal(playerAttack(p, sword), 7.5);
+  p.skills.get('archery').value = 50;
+  assert.equal(playerAttack(p, { bonus: 8, skill: 'archery' }, { bonus: 4 }), 15);
+  p.skills.get('heavy-armor').value = 50;
+  p.armor.set('shield', 'iron-shield');
+  p.armor.set('arm-l', 'leather-left');
+  assert.equal(armorDefense(items.get('iron-shield'), p), 49);
+  assert.equal(defenseRating(p), 49 + 4 * 1.06 + 12.5);
+  assert.equal(physicalDamage(100, 100, 0.25), 22);
+  assert.equal(physicalDamage(100, 1000), 20);
+  const target = { kind: 'rat', hp: 100 };
+  p.weaponId = 'iron-sword';
+  const previousDifficulty = settings.difficulty;
+  try {
+    settings.difficulty = difficultyLevels.legendary;
+    hitMob(p, target, true);
+    hitMob(p, target);
+    assert.equal(target.hp, 100 - 7.5 * 0.25 - 7.5);
+  } finally {
+    settings.difficulty = previousDifficulty;
+  }
+
   assert.deepEqual([1, 2, 3, 5, 10, 20, 50].map(experienceToNextLevel), [100, 125, 150, 200, 325, 575, 1325]);
   gainExperience(p, 240);
-  assert.deepEqual([p.level, p.experience, p.hp, p.mp, playerAttack(p)], [3, 15, 120, 100, 21]);
+  assert.deepEqual([p.level, p.experience, p.hp, p.mp, playerAttack(p)], [3, 15, 120, 100, 17]);
 });
 
 test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewards', () => {
@@ -69,6 +91,8 @@ test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewar
   assert(enemy.hp > 0);
   p.cooldown = 0;
   p.weaponId = null;
+  updateCombat(state, 0);
+  p.cooldown = 0;
   updateCombat(state, 0);
   assert.equal(encounters[0].enemy, null);
   assert.equal(p.experience, 0);
@@ -90,7 +114,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 22);
+  assert.equal(data.version, 23);
   const shipment = structuredClone(data);
   const merchant = shipment.merchants.individuals[0];
   merchant.gold = 0;
@@ -108,7 +132,12 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
         ({ id, generation: 0, remaining: 0, enemy: null })),
     }],
   };
+  for (const actor of [legacy.player, ...legacy.adventurers.individuals]) {
+    actor.skills.push(['block', { value: 15, experience: 0 }]);
+  }
   const original = structuredClone(legacy);
+  const previous = { ...structuredClone(legacy), version: 22, areas: structuredClone(data.areas) };
+  assert.deepEqual(completeDevSave(previous), data);
   assert.deepEqual(completeDevSave(legacy), data);
   assert.deepEqual(restoreSave(completeDevSave(legacy)).player.skills, player.skills);
   assert.deepEqual(legacy, original);
@@ -116,7 +145,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   legacy.areas[1].encounters[0].generation = 1;
   assert.throws(() => completeDevSave(legacy), UnsupportedSaveVersion);
   assert.throws(() => completeDevSave({ ...original, areas: [] }), SyntaxError);
-  for (const version of [15, 23]) {
+  for (const version of [15, 24]) {
     assert.throws(() => completeDevSave({ ...original, version }), UnsupportedSaveVersion);
   }
   const contract = structuredClone(data);
@@ -149,7 +178,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 21 }, (_, index) => index + 1), 23]) {
+  for (const version of [...Array.from({ length: 22 }, (_, index) => index + 1), 24]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest', 'merchants']) {

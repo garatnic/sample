@@ -1,6 +1,6 @@
-import { maxMp } from './consumables.js?v=69';
-import { maxHealth } from './growth.js?v=49';
-import { gainSkillExperience } from './skills.js?v=63';
+import { maxMp } from './consumables.js?v=77';
+import { maxHealth } from './growth.js?v=77';
+import { gainSkillExperience } from './skills.js?v=77';
 
 const healAmount = 10;
 const mpCost = 10;

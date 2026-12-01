@@ -1,15 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=76';
-import { nearestInnRoute } from '../game/src/inn-route.js?v=76';
-import { hitMob } from '../game/src/combat.js?v=76';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=76';
-import { items } from '../game/src/equipment.js?v=69';
-import { createShopStock } from '../game/src/shop.js?v=69';
-import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=73';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=77';
+import { nearestInnRoute } from '../game/src/inn-route.js?v=77';
+import { hitMob } from '../game/src/combat.js?v=77';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=77';
+import { items } from '../game/src/equipment.js?v=77';
+import { createShopStock } from '../game/src/shop.js?v=77';
+import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=77';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=76';
-import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=74';
+import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=77';
+import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=77';
 
 function setup(enemies = []) {
   return { adventurers: createAdventurers(), mobWorld: createMobWorld(0, { individuals: enemies }),
@@ -34,7 +34,7 @@ test('ADV-01: six independent adventurers, shared combat progression and player 
   }
   const actor = individuals[0];
   const { x, y } = actor;
-  const enemy = { id: 'field-1', kind: 'rabbit', x, y, hp: 30, cooldown: 0 };
+  const enemy = { id: 'field-1', kind: 'rabbit', x, y, hp: 4, cooldown: 0 };
   const player = structuredClone(actor);
   hitMob(player, enemy, true);
   state.mobWorld = createMobWorld(0, { individuals: [enemy] });
@@ -108,12 +108,12 @@ test('ADV-04: chase, pickup, shop and retreat use frame movement with actions on
   const frames = () => {
     for (let i = 0; i < 36; i++) moveAdventurers(state, loot, 1 / 60, []);
   };
-  const enemy = { id: 'field-1', kind: 'rabbit', x: actor.x - 100, y: actor.y, hp: 20, cooldown: 0 };
+  const enemy = { id: 'field-1', kind: 'rabbit', x: actor.x - 100, y: actor.y, hp: 2, cooldown: 0 };
   state.mobWorld = createMobWorld(0, { individuals: [enemy] });
   advanceAdventurers(state, loot, 1, 0.5);
   enemy.x -= 8;
   frames();
-  assert.equal(enemy.hp, 20);
+  assert.equal(enemy.hp, 2);
   advanceAdventurers(state, loot, 2, 0.5);
   advanceAdventurers(state, loot, 3, 0.5);
   assert.equal(state.mobWorld.mobs.size, 0);

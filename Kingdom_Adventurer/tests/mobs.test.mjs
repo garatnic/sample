@@ -1,17 +1,17 @@
-import { dungeons } from '../game/src/dungeons.js?v=73';
+import { dungeons } from '../game/src/dungeons.js?v=77';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createSkills } from '../game/src/skills.js?v=49';
+import { createSkills } from '../game/src/skills.js?v=77';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=76';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=76';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=77';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=77';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
-import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=76';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=76';
-import { mobTypes } from '../game/src/settings.js?v=49';
-import { collectLoot, dropLoot } from '../game/src/loot.js?v=69';
-import { items } from '../game/src/equipment.js?v=69';
-import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=73';
+import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=77';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=77';
+import { mobTypes } from '../game/src/settings.js?v=77';
+import { collectLoot, dropLoot } from '../game/src/loot.js?v=77';
+import { items } from '../game/src/equipment.js?v=77';
+import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=77';
 
 const floor = dungeons[0].floors[0];
 

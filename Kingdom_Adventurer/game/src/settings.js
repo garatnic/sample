@@ -1,12 +1,21 @@
 const tile = 32;
 
+export const difficultyLevels = {
+  novice: { playerDamageMultiplier: 2, enemyDamageMultiplier: 0.5 },
+  apprentice: { playerDamageMultiplier: 1.5, enemyDamageMultiplier: 0.75 },
+  adept: { playerDamageMultiplier: 1, enemyDamageMultiplier: 1 },
+  expert: { playerDamageMultiplier: 0.75, enemyDamageMultiplier: 1.5 },
+  master: { playerDamageMultiplier: 0.5, enemyDamageMultiplier: 2 },
+  legendary: { playerDamageMultiplier: 0.25, enemyDamageMultiplier: 3 },
+};
+
 export const settings = {
   tile,
   mapTiles: 256,
   get mapWidth() { return this.mapTiles * this.tile; },
   get mapHeight() { return this.mapTiles * this.tile; },
   player: { maxHp: 100, speed: 180, range: 16, damage: 17, radius: 10 },
-  difficulty: { playerDamageMultiplier: 1, enemyDamageMultiplier: 1 },
+  difficulty: difficultyLevels.adept,
   currency: { startingGold: 10, pickupRadius: 18 },
   inn: { price: 10 },
   enemy: { reach: 15, aggro: 175, leash: 245 },

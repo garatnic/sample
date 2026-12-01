@@ -1,4 +1,4 @@
-import { maxSkill, skillDefinitions, skillGroups } from './skills.js?v=63';
+import { maxSkill, skillDefinitions, skillGroups } from './skills.js?v=77';
 
 export function setupSkillMenu(state, input) {
   const dialog = document.querySelector('#skill-menu');

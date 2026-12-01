@@ -1,8 +1,7 @@
-import { settings } from './settings.js?v=49';
+import { settings } from './settings.js?v=77';
 
 const growth = {
   hpPerLevel: 10,
-  damagePerLevel: 2,
 };
 
 export function experienceToNextLevel(level) {
@@ -11,10 +10,6 @@ export function experienceToNextLevel(level) {
 
 export function maxHealth(level) {
   return settings.player.maxHp + (level - 1) * growth.hpPerLevel;
-}
-
-export function attackDamage(level) {
-  return settings.player.damage + (level - 1) * growth.damagePerLevel;
 }
 
 export function gainExperience(player, amount) {

@@ -1,12 +1,12 @@
-import { createEncounters } from './combat.js?v=76';
-import { createMerchants } from './merchants.js?v=76';
-import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=74';
-import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=76';
-import { field, guildDoors } from './world.js?v=73';
+import { createEncounters } from './combat.js?v=77';
+import { createMerchants } from './merchants.js?v=77';
+import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=77';
+import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=77';
+import { field, guildDoors } from './world.js?v=77';
 
 const steps = new Map([
   [16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants],
-  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons],
+  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons], [22, removeBlockSkill],
 ]);
 
 function addDeliverySlots(data) {
@@ -115,6 +115,14 @@ function addFixedDungeons(data) {
   }
   data.areas = [savedField, ...areas.slice(1).map(area =>
     captureArea(area, { encounters: createEncounters(area.spawns), lootDrops: [] }))];
+}
+
+function removeBlockSkill(data) {
+  if (!Array.isArray(data.adventurers?.individuals)) throw new SyntaxError('Invalid legacy adventurers');
+  for (const actor of [data.player, ...data.adventurers.individuals]) {
+    if (!Array.isArray(actor?.skills)) throw new SyntaxError('Invalid legacy skills');
+    actor.skills = actor.skills.filter(entry => entry?.[0] !== 'block');
+  }
 }
 
 export function completeDevSave(data) {

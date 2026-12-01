@@ -1,16 +1,16 @@
-import { animalTypes, mobTypes, settings } from './settings.js?v=49';
-import { field } from './world.js?v=73';
-import { nationLayouts } from './nation-layout.js?v=53';
-import { settlementBuildings } from './nation-simulation.js?v=76';
-import { shopPrice, buyItem, sellItem } from './shop.js?v=69';
-import { mobsIn } from './mob-world.js?v=76';
-import { physicalDamage } from './combat.js?v=76';
-import { advanceRecovery } from './recovery.js?v=69';
-import { maxHealth } from './growth.js?v=49';
-import { maxMp } from './consumables.js?v=69';
+import { animalTypes, mobTypes, settings } from './settings.js?v=77';
+import { field } from './world.js?v=77';
+import { nationLayouts } from './nation-layout.js?v=77';
+import { settlementBuildings } from './nation-simulation.js?v=77';
+import { shopPrice, buyItem, sellItem } from './shop.js?v=77';
+import { mobsIn } from './mob-world.js?v=77';
+import { physicalDamage } from './combat.js?v=77';
+import { advanceRecovery } from './recovery.js?v=77';
+import { maxHealth } from './growth.js?v=77';
+import { maxMp } from './consumables.js?v=77';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { getAdventurerActivity, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
-import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=76';
+import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=77';
 
 export const guardReward = 50;
 const recruitmentRange = 520;
@@ -229,7 +229,7 @@ export function advanceMerchants(state, loot, minute, dt, random = Math.random) 
       }
       if (gap <= settings.enemy.reach && mob.cooldown === 0) {
         const type = mobTypes[mob.kind];
-        actor.hp = Math.max(0, actor.hp - physicalDamage(type.damage, 0, settings.difficulty.enemyDamageMultiplier));
+        actor.hp = Math.max(0, actor.hp - physicalDamage(type.damage, 0));
         mob.cooldown = type.attackDelay;
         if (!actor.hp) break;
       }
