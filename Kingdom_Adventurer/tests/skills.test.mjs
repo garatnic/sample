@@ -2,15 +2,15 @@ import { useItem } from '../game/src/consumables.js?v=81';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
 import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=81';
-import { createMobWorld } from '../game/src/mob-world.js?v=81';
+import { createMobWorld } from '../game/src/mob-world.js?v=82';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=81';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=81';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=81';
+import { castFireball, castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=82';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=82';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=82';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
 import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=80';
 
@@ -391,4 +391,28 @@ test('SKILL-09: Firebolt selects a hostile in range and spends MP only on a cast
     delete type.spellAbsorption;
     delete type.maxMp;
   }
+});
+
+test('SKILL-10: area fire damage hits nearby hostiles once and spends MP once', () => {
+  const player = character();
+  Object.assign(player, { x: 3000, y: 3000, pendingPoison: 8 });
+  const individuals = [
+    { id: 'field-1', kind: 'wolf', x: 3240, hp: 42, maxHp: 42 },
+    { id: 'field-2', kind: 'rat', x: 3304, hp: 26, maxHp: 26 },
+    { id: 'field-3', kind: 'wolf', x: 3305, hp: 42, maxHp: 42 },
+    { id: 'field-4', kind: 'rabbit', x: 3250, hp: 20, maxHp: 20 },
+  ].map(enemy => ({ ...enemy, y: 3000 }));
+  const [primary, secondary, outside, rabbit] = individuals;
+  const mobWorld = createMobWorld(0, { individuals, nextId: 5 });
+  const state = { area: field, player, mobWorld, lootDrops: [], guilds: new Map() };
+  assert.equal(castFireball(state), true);
+  assert.equal(primary.hp, 2);
+  assert.equal(mobWorld.mobs.has(secondary.id), false);
+  assert.equal(outside.hp, 42);
+  assert.equal(rabbit.hp, 20);
+  assert.equal(player.mp, 100 - 65 * (1 - 15 / 400) ** 0.65);
+  assert.equal(player.pendingPoison, 8);
+  assert.equal(player.cooldown, 2.5);
+  assert.equal(state.lootDrops.length, 1);
+  assert.equal(castFireball(state), false);
 });

@@ -1,5 +1,5 @@
 import { dungeons } from './dungeons.js?v=77';
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=81';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=82';
 import { animalTypes, settings } from './settings.js?v=77';
 import { buildings, field } from './world.js?v=77';
 

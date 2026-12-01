@@ -2,7 +2,7 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
 import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=81';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=82';
 import { attackInterval, defenseRating, items } from './equipment.js?v=80';
 import { recordDefeat } from './quests.js?v=80';
 import { spellMpCost } from './recovery.js?v=81';
@@ -158,41 +158,79 @@ function finishPlayerDefeat(state, encounter, day) {
   state.notice = { text: `${mobTypes[enemy.kind].name}を撃破`, remaining: 1.7 };
 }
 
-const firebolt = { damage: 25, baseMp: 41, interval: 1.5, range: 8 * settings.tile };
+const firebolt = { name: '火炎弾', damage: 25, baseMp: 41, interval: 1.5, range: 8 * settings.tile };
+const fireball = { name: '爆裂火球', damage: 40, baseMp: 65, interval: 2.5, range: 8 * settings.tile, radius: 2 * settings.tile };
 
 export function castFirebolt(state, random = Math.random) {
-  const { player } = state;
+  return castFireSpell(state, firebolt, random);
+}
+
+export function castFireball(state, random = Math.random) {
+  return castFireSpell(state, fireball, random);
+}
+
+function castFireSpell(state, spell, random) {
+  const { player, dungeonBlocks } = state;
   if (player.hp <= 0 || player.cooldown > 0) return false;
-  const cost = spellMpCost(player, firebolt.baseMp, 'destruction');
+  const cost = spellMpCost(player, spell.baseMp, 'destruction');
   if (player.mp < cost) return false;
-  const target = closestTarget(state, localEncounters(state, firebolt.range), firebolt.range,
-    enemy => !animalTypes[enemy.kind]);
+
+  const radius = spell.radius ?? 0;
+  const encounters = [...localEncounters(state, spell.range + radius)];
+  const target = closestTarget(state, encounters, spell.range, enemy => !animalTypes[enemy.kind]);
   if (!target) return false;
 
-  const { enemy } = target;
-  const type = mobTypes[enemy.kind];
+  const impact = target.enemy;
+  const targets = radius ? encounters.filter(({ enemy }) =>
+    enemy && enemy.hp > 0 && !animalTypes[enemy.kind]
+      && Math.hypot(enemy.x - impact.x, enemy.y - impact.y) <= radius
+      && (!dungeonBlocks || clearDungeonLine(impact, enemy, dungeonBlocks))) : [target];
+
   player.mp -= cost;
-  player.cooldown = firebolt.interval;
-  state.strike = { x: enemy.x, y: enemy.y, remaining: 0.16 };
-  const absorption = Math.min(1, type.spellAbsorption ?? 0);
-  if (absorption > 0 && random() < absorption) {
-    if (Number.isFinite(enemy.mp) && Number.isFinite(type.maxMp)) {
-      enemy.mp = Math.min(type.maxMp, enemy.mp + firebolt.baseMp);
+  player.cooldown = spell.interval;
+  state.strike = { x: impact.x, y: impact.y, remaining: 0.16 };
+  let total = 0;
+  let absorbed = 0;
+  let defeated = 0;
+  for (const encounter of targets) {
+    const { enemy } = encounter;
+    const damage = fireSpellDamage(enemy, spell, random);
+    if (damage === null) {
+      absorbed++;
+      continue;
     }
-    state.notice = { text: '火炎弾が吸収された', remaining: 1.5 };
-    return true;
-  }
-  const magic = 1 - Math.min(0.85, type.magicResistance ?? 0);
-  const fire = 1 - Math.min(0.85, type.fireResistance ?? 0);
-  const damage = type.fireImmune ? 0 : firebolt.damage * magic * fire * settings.difficulty.playerDamageMultiplier;
-  if (damage > 0) {
+    if (damage <= 0) continue;
+    total += damage;
     enemy.hp = Math.max(0, enemy.hp - damage);
     enemy.playerClaim = true;
     enemy.flash = 0.18;
+    if (enemy.hp === 0) {
+      finishPlayerDefeat(state, encounter, state.dungeonDay ?? 0);
+      defeated++;
+    }
   }
-  if (enemy.hp <= 0) finishPlayerDefeat(state, target, state.dungeonDay ?? 0);
-  else state.notice = { text: `火炎弾：${damage > 0 && damage < 1 ? '1未満' : Math.round(damage)}ダメージ`, remaining: 1.5 };
+  if (radius || defeated === 0) {
+    const shown = total > 0 && total < 1 ? '1未満' : Math.round(total);
+    const result = radius ? `${targets.length}体、合計${shown}ダメージ（撃破${defeated}・吸収${absorbed}）`
+      : absorbed ? '吸収された' : `${shown}ダメージ`;
+    state.notice = { text: `${spell.name}：${result}`, remaining: 1.5 };
+  }
   return true;
+}
+
+function fireSpellDamage(enemy, spell, random) {
+  const type = mobTypes[enemy.kind];
+  const absorption = Math.min(1, type.spellAbsorption ?? 0);
+  if (absorption > 0 && random() < absorption) {
+    if (Number.isFinite(enemy.mp) && Number.isFinite(type.maxMp)) {
+      enemy.mp = Math.min(type.maxMp, enemy.mp + spell.baseMp);
+    }
+    return null;
+  }
+  if (type.fireImmune) return 0;
+  const magic = 1 - Math.min(0.85, type.magicResistance ?? 0);
+  const fire = 1 - Math.min(0.85, type.fireResistance ?? 0);
+  return spell.damage * magic * fire * settings.difficulty.playerDamageMultiplier;
 }
 
 export function hitMob(actor, enemy, playerHit = false) {
