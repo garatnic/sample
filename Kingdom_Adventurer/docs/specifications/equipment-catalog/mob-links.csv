@@ -1,0 +1,841 @@
+mob_id,enemy_reference_id,profile_id,relation,reference_text,equipment_id,evidence
+mob.dremora.dremora-churl.6,sk.dremora.dremora-churl.6,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.dremora-caitiff.12,sk.dremora.dremora-caitiff.12,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.25,sk.dremora.25,gear-006,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,gear-005,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.giants.giant.32,sk.giants.giant.32,gear-008,weapon,Giant Club,ka-eq-giant-club,exact_name
+mob.giants.frost-giant.50,sk.giants.frost-giant.50,gear-008,weapon,Giant Club,ka-eq-giant-club,exact_name
+mob.giants.karstaag.60,sk.giants.karstaag.60,gear-008,weapon,Giant Club,ka-eq-giant-club,exact_name
+mob.werebears.werebear.human.17,sk.werebears.werebear.human.17,gear-010,armor,Ragged Trousers,ka-eq-ragged-trousers,exact_name
+mob.werewolves.werewolf.1,sk.werewolves.werewolf.1,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.werewolves.werewolf-savage.6,sk.werewolves.werewolf-savage.6,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.werewolves.werewolf-brute.12,sk.werewolves.werewolf-brute.12,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.werewolves.werewolf-skinwalker.20,sk.werewolves.werewolf-skinwalker.20,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.werewolves.werewolf-beastmaster.28,sk.werewolves.werewolf-beastmaster.28,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.werewolves.werewolf-vargr.38,sk.werewolves.werewolf-vargr.38,loot-049,loot,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.1,sk.afflicted.archer.1,gear-011,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.1,sk.afflicted.archer.1,gear-011,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.1,sk.afflicted.archer.1,gear-011,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.1,sk.afflicted.archer.1,gear-011,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.1,sk.afflicted.archer.1,gear-011,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.mage.1,sk.afflicted.mage.1,gear-013,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.afflicted.mage.1,sk.afflicted.mage.1,gear-013,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.mage.1,sk.afflicted.mage.1,gear-013,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.5,sk.afflicted.archer.5,gear-015,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.mage.5,sk.afflicted.mage.5,gear-013,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.afflicted.mage.5,sk.afflicted.mage.5,gear-013,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.mage.5,sk.afflicted.mage.5,gear-013,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.9,sk.afflicted.archer.9,gear-016,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.mage.9,sk.afflicted.mage.9,gear-017,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.afflicted.mage.9,sk.afflicted.mage.9,gear-017,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.mage.9,sk.afflicted.mage.9,gear-017,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.14,sk.afflicted.archer.14,gear-016,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.mage.14,sk.afflicted.mage.14,gear-018,weapon,Dwarven Dagger,ka-eq-dwarven-dagger,exact_name
+mob.afflicted.mage.14,sk.afflicted.mage.14,gear-018,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.afflicted.mage.14,sk.afflicted.mage.14,gear-018,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.mage.14,sk.afflicted.mage.14,gear-018,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.19,sk.afflicted.archer.19,gear-016,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.mage.19,sk.afflicted.mage.19,gear-018,weapon,Dwarven Dagger,ka-eq-dwarven-dagger,exact_name
+mob.afflicted.mage.19,sk.afflicted.mage.19,gear-018,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.afflicted.mage.19,sk.afflicted.mage.19,gear-018,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.mage.19,sk.afflicted.mage.19,gear-018,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.warrior.19,sk.afflicted.warrior.19,gear-019,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,armor,Clothes,ka-eq-clothes,exact_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,armor,Gloves,ka-eq-gloves,exact_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,armor,Hat,ka-eq-hat,exact_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,armor,Boots,ka-eq-boots,ambiguous_name
+mob.afflicted.archer.24,sk.afflicted.archer.24,gear-016,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.afflicted.warrior.24,sk.afflicted.warrior.24,gear-019,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.alikr.alikr-warrior.archer.1,sk.alikr.alikr-warrior.archer.1,gear-020,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.archer.1,sk.alikr.alikr-warrior.archer.1,gear-020,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.1,sk.alikr.alikr-warrior.archer.1,gear-020,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.1,sk.alikr.alikr-warrior.berserker.1,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.1,sk.alikr.alikr-warrior.berserker.1,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.1,sk.alikr.alikr-warrior.berserker.1,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.1,sk.alikr.alikr-warrior.warrior.1,gear-022,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.1,sk.alikr.alikr-warrior.warrior.1,gear-022,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.1,sk.alikr.alikr-warrior.warrior.1,gear-022,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.1,sk.alikr.alikr-warrior.warrior.1,gear-022,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.archer.6,sk.alikr.alikr-warrior.archer.6,gear-020,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.archer.6,sk.alikr.alikr-warrior.archer.6,gear-020,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.6,sk.alikr.alikr-warrior.archer.6,gear-020,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.6,sk.alikr.alikr-warrior.berserker.6,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.6,sk.alikr.alikr-warrior.berserker.6,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.6,sk.alikr.alikr-warrior.berserker.6,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.6,sk.alikr.alikr-warrior.warrior.6,gear-022,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.6,sk.alikr.alikr-warrior.warrior.6,gear-022,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.6,sk.alikr.alikr-warrior.warrior.6,gear-022,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.6,sk.alikr.alikr-warrior.warrior.6,gear-022,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.archer.14,sk.alikr.alikr-warrior.archer.14,gear-023,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.archer.14,sk.alikr.alikr-warrior.archer.14,gear-023,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.14,sk.alikr.alikr-warrior.archer.14,gear-023,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.14,sk.alikr.alikr-warrior.berserker.14,gear-024,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.14,sk.alikr.alikr-warrior.berserker.14,gear-024,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.14,sk.alikr.alikr-warrior.berserker.14,gear-024,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.14,sk.alikr.alikr-warrior.warrior.14,gear-025,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.14,sk.alikr.alikr-warrior.warrior.14,gear-025,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.14,sk.alikr.alikr-warrior.warrior.14,gear-025,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.14,sk.alikr.alikr-warrior.warrior.14,gear-025,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.archer.24,sk.alikr.alikr-warrior.archer.24,gear-023,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.archer.24,sk.alikr.alikr-warrior.archer.24,gear-023,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.24,sk.alikr.alikr-warrior.archer.24,gear-023,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.24,sk.alikr.alikr-warrior.berserker.24,gear-024,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.24,sk.alikr.alikr-warrior.berserker.24,gear-024,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.24,sk.alikr.alikr-warrior.berserker.24,gear-024,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.24,sk.alikr.alikr-warrior.warrior.24,gear-025,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.24,sk.alikr.alikr-warrior.warrior.24,gear-025,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.24,sk.alikr.alikr-warrior.warrior.24,gear-025,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.24,sk.alikr.alikr-warrior.warrior.24,gear-025,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.archer.34,sk.alikr.alikr-warrior.archer.34,gear-023,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.archer.34,sk.alikr.alikr-warrior.archer.34,gear-023,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.34,sk.alikr.alikr-warrior.archer.34,gear-023,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.34,sk.alikr.alikr-warrior.berserker.34,gear-026,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.34,sk.alikr.alikr-warrior.berserker.34,gear-026,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.34,sk.alikr.alikr-warrior.berserker.34,gear-026,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.34,sk.alikr.alikr-warrior.warrior.34,gear-027,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.34,sk.alikr.alikr-warrior.warrior.34,gear-027,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.34,sk.alikr.alikr-warrior.warrior.34,gear-027,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.34,sk.alikr.alikr-warrior.warrior.34,gear-027,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.archer.44,sk.alikr.alikr-warrior.archer.44,gear-023,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.alikr.alikr-warrior.archer.44,sk.alikr.alikr-warrior.archer.44,gear-023,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.archer.44,sk.alikr.alikr-warrior.archer.44,gear-023,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.berserker.44,sk.alikr.alikr-warrior.berserker.44,gear-026,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.alikr.alikr-warrior.berserker.44,sk.alikr.alikr-warrior.berserker.44,gear-026,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.berserker.44,sk.alikr.alikr-warrior.berserker.44,gear-026,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,gear-021,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,gear-021,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,gear-021,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.alikr.alikr-warrior.warrior.44,sk.alikr.alikr-warrior.warrior.44,gear-027,weapon,Scimitar,ka-eq-scimitar,exact_name
+mob.alikr.alikr-warrior.warrior.44,sk.alikr.alikr-warrior.warrior.44,gear-027,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.alikr.alikr-warrior.warrior.44,sk.alikr.alikr-warrior.warrior.44,gear-027,armor,Hammerfell Garb,ka-eq-hammerfell-garb,exact_name
+mob.alikr.alikr-warrior.warrior.44,sk.alikr.alikr-warrior.warrior.44,gear-027,armor,Redguard Boots,ka-eq-redguard-boots,exact_name
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,gear-032,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,gear-032,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,gear-032,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,gear-032,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,gear-032,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,gear-032,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,gear-032,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,gear-032,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,gear-034,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,gear-034,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,gear-034,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,gear-034,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.bandits.bandit-plunderer.2h-warrior.19,sk.bandits.bandit-plunderer.2h-warrior.19,gear-036,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-plunderer.berserker.19,sk.bandits.bandit-plunderer.berserker.19,gear-036,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-plunderer.guardian.19,sk.bandits.bandit-plunderer.guardian.19,gear-037,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.bandits.bandit-marauder.2h-warrior.25,sk.bandits.bandit-marauder.2h-warrior.25,gear-036,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-marauder.berserker.25,sk.bandits.bandit-marauder.berserker.25,gear-036,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-marauder.guardian.25,sk.bandits.bandit-marauder.guardian.25,gear-037,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.19,sk.conjurer.19,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.19,sk.conjurer.19,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.cultists.cultist.12,sk.cultists.cultist.12,gear-039,armor,Cultist Robes,ka-eq-cultist-robes,exact_name
+mob.cultists.cultist.12,sk.cultists.cultist.12,gear-039,armor,Cultist Mask,ka-eq-cultist-mask,exact_name
+mob.cultists.cultist.12,sk.cultists.cultist.12,gear-039,armor,Cultist Boots,ka-eq-cultist-boots,exact_name
+mob.cultists.cultist.12,sk.cultists.cultist.12,gear-039,armor,Cultist Gloves,ka-eq-cultist-gloves,exact_name
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,gear-039,armor,Cultist Robes,ka-eq-cultist-robes,exact_name
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,gear-039,armor,Cultist Mask,ka-eq-cultist-mask,exact_name
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,gear-039,armor,Cultist Boots,ka-eq-cultist-boots,exact_name
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,gear-039,armor,Cultist Gloves,ka-eq-cultist-gloves,exact_name
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,gear-039,armor,Cultist Robes,ka-eq-cultist-robes,exact_name
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,gear-039,armor,Cultist Mask,ka-eq-cultist-mask,exact_name
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,gear-039,armor,Cultist Boots,ka-eq-cultist-boots,exact_name
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,gear-039,armor,Cultist Gloves,ka-eq-cultist-gloves,exact_name
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,gear-039,armor,Cultist Robes,ka-eq-cultist-robes,exact_name
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,gear-039,armor,Cultist Mask,ka-eq-cultist-mask,exact_name
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,gear-039,armor,Cultist Boots,ka-eq-cultist-boots,exact_name
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,gear-039,armor,Cultist Gloves,ka-eq-cultist-gloves,exact_name
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,gear-039,armor,Cultist Robes,ka-eq-cultist-robes,exact_name
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,gear-039,armor,Cultist Mask,ka-eq-cultist-mask,exact_name
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,gear-039,armor,Cultist Boots,ka-eq-cultist-boots,exact_name
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,gear-039,armor,Cultist Gloves,ka-eq-cultist-gloves,exact_name
+mob.dawnguard.crossbowman.1,sk.dawnguard.crossbowman.1,gear-040,weapon,Crossbow,ka-eq-crossbow,exact_name
+mob.dawnguard.crossbowman.1,sk.dawnguard.crossbowman.1,gear-040,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.crossbowman.1,sk.dawnguard.crossbowman.1,gear-040,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.crossbowman.1,sk.dawnguard.crossbowman.1,gear-040,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.dawnguard.warrior.1,sk.dawnguard.warrior.1,gear-041,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.1,sk.dawnguard.warrior.1,gear-041,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.5,sk.dawnguard.warrior.5,gear-042,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.5,sk.dawnguard.warrior.5,gear-042,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.5,sk.dawnguard.warrior.5,gear-042,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.dawnguard.warrior.9,sk.dawnguard.warrior.9,gear-042,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.9,sk.dawnguard.warrior.9,gear-042,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.9,sk.dawnguard.warrior.9,gear-042,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.dawnguard.crossbowman.10,sk.dawnguard.crossbowman.10,gear-043,weapon,Crossbow,ka-eq-crossbow,exact_name
+mob.dawnguard.crossbowman.10,sk.dawnguard.crossbowman.10,gear-043,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.crossbowman.10,sk.dawnguard.crossbowman.10,gear-043,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,gear-044,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,gear-044,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,gear-044,armor,Dawnguard Gauntlets,ka-eq-dawnguard-gauntlets,exact_name
+mob.dawnguard.warrior.10,sk.dawnguard.warrior.10,gear-045,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.10,sk.dawnguard.warrior.10,gear-045,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.14,sk.dawnguard.warrior.14,gear-042,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.14,sk.dawnguard.warrior.14,gear-042,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.14,sk.dawnguard.warrior.14,gear-042,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.dawnguard.warrior.19,sk.dawnguard.warrior.19,gear-042,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.19,sk.dawnguard.warrior.19,gear-042,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.19,sk.dawnguard.warrior.19,gear-042,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.dawnguard.warrior.25,sk.dawnguard.warrior.25,gear-042,armor,Dawnguard Armor,ka-eq-dawnguard-armor,exact_name
+mob.dawnguard.warrior.25,sk.dawnguard.warrior.25,gear-042,armor,Dawnguard Boots,ka-eq-dawnguard-boots,exact_name
+mob.dawnguard.warrior.25,sk.dawnguard.warrior.25,gear-042,armor,Dawnguard Helmet,ka-eq-dawnguard-helmet,exact_name
+mob.falmer.archer.9,sk.falmer.archer.9,gear-048,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.archer.9,sk.falmer.archer.9,gear-048,weapon,Falmer Sword,ka-eq-falmer-sword,exact_name
+mob.falmer.warrior.9,sk.falmer.warrior.9,gear-050,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,gear-051,armor,Ancient Falmer Cuirass,ka-eq-ancient-falmer-cuirass,exact_name
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,gear-051,armor,Ancient Falmer Boots,ka-eq-ancient-falmer-boots,exact_name
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,gear-051,armor,Ancient Falmer Gauntlets,ka-eq-ancient-falmer-gauntlets,exact_name
+mob.falmer.falmer-skulker.archer.15,sk.falmer.falmer-skulker.archer.15,gear-052,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.falmer-skulker.warrior.15,sk.falmer.falmer-skulker.warrior.15,gear-050,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-skulker.warrior.18,sk.falmer.falmer-skulker.warrior.18,gear-050,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-gloomlurker.archer.22,sk.falmer.falmer-gloomlurker.archer.22,gear-053,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.falmer-gloomlurker.archer.22,sk.falmer.falmer-gloomlurker.archer.22,gear-053,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-gloomlurker.spellsword.22,sk.falmer.falmer-gloomlurker.spellsword.22,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-gloomlurker.warrior.22,sk.falmer.falmer-gloomlurker.warrior.22,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-gloomlurker.warrior.22,sk.falmer.falmer-gloomlurker.warrior.22,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-gloomlurker.spellsword.26,sk.falmer.falmer-gloomlurker.spellsword.26,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-gloomlurker.warrior.26,sk.falmer.falmer-gloomlurker.warrior.26,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-gloomlurker.warrior.26,sk.falmer.falmer-gloomlurker.warrior.26,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-nightprowler.archer.30,sk.falmer.falmer-nightprowler.archer.30,gear-053,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.falmer-nightprowler.archer.30,sk.falmer.falmer-nightprowler.archer.30,gear-053,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-nightprowler.spellsword.30,sk.falmer.falmer-nightprowler.spellsword.30,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-nightprowler.warrior.30,sk.falmer.falmer-nightprowler.warrior.30,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-nightprowler.warrior.30,sk.falmer.falmer-nightprowler.warrior.30,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-nightprowler.spellsword.35,sk.falmer.falmer-nightprowler.spellsword.35,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-nightprowler.warrior.35,sk.falmer.falmer-nightprowler.warrior.35,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-nightprowler.warrior.35,sk.falmer.falmer-nightprowler.warrior.35,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-shadowmaster.archer.38,sk.falmer.falmer-shadowmaster.archer.38,gear-053,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.falmer-shadowmaster.archer.38,sk.falmer.falmer-shadowmaster.archer.38,gear-053,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-shadowmaster.spellsword.38,sk.falmer.falmer-shadowmaster.spellsword.38,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-shadowmaster.warrior.38,sk.falmer.falmer-shadowmaster.warrior.38,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-shadowmaster.warrior.38,sk.falmer.falmer-shadowmaster.warrior.38,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-shadowmaster.spellsword.44,sk.falmer.falmer-shadowmaster.spellsword.44,gear-054,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-shadowmaster.warrior.44,sk.falmer.falmer-shadowmaster.warrior.44,gear-055,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-shadowmaster.warrior.44,sk.falmer.falmer-shadowmaster.warrior.44,gear-055,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,weapon,Falmer Bow,ka-eq-falmer-bow,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,armor,Falmer Armor,ka-eq-falmer-armor,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,armor,Falmer Boots,ka-eq-falmer-boots,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,armor,Falmer Gauntlets,ka-eq-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.archer.48,sk.falmer.falmer-warmonger.archer.48,gear-056,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,gear-057,armor,Falmer Armor,ka-eq-falmer-armor,exact_name
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,gear-057,armor,Falmer Boots,ka-eq-falmer-boots,exact_name
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,gear-057,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,gear-057,armor,Falmer Gauntlets,ka-eq-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.warrior.48,sk.falmer.falmer-warmonger.warrior.48,gear-058,armor,Falmer Armor,ka-eq-falmer-armor,exact_name
+mob.falmer.falmer-warmonger.warrior.48,sk.falmer.falmer-warmonger.warrior.48,gear-058,armor,Falmer Boots,ka-eq-falmer-boots,exact_name
+mob.falmer.falmer-warmonger.warrior.48,sk.falmer.falmer-warmonger.warrior.48,gear-058,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-warmonger.warrior.48,sk.falmer.falmer-warmonger.warrior.48,gear-058,armor,Falmer Gauntlets,ka-eq-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.warrior.48,sk.falmer.falmer-warmonger.warrior.48,gear-058,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,gear-051,armor,Ancient Falmer Cuirass,ka-eq-ancient-falmer-cuirass,exact_name
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,gear-051,armor,Ancient Falmer Boots,ka-eq-ancient-falmer-boots,exact_name
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,gear-051,armor,Ancient Falmer Gauntlets,ka-eq-ancient-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,gear-057,armor,Falmer Armor,ka-eq-falmer-armor,exact_name
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,gear-057,armor,Falmer Boots,ka-eq-falmer-boots,exact_name
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,gear-057,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,gear-057,armor,Falmer Gauntlets,ka-eq-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,gear-058,armor,Falmer Armor,ka-eq-falmer-armor,exact_name
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,gear-058,armor,Falmer Boots,ka-eq-falmer-boots,exact_name
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,gear-058,armor,Falmer Helmet,ka-eq-falmer-helmet,exact_name
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,gear-058,armor,Falmer Gauntlets,ka-eq-falmer-gauntlets,exact_name
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,gear-058,armor,Falmer Shield,ka-eq-falmer-shield,exact_name
+mob.fire-mage.novice-fire-mage.1,sk.fire-mage.novice-fire-mage.1,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.novice-fire-mage.1,sk.fire-mage.novice-fire-mage.1,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.19,sk.fire-mage.19,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.19,sk.fire-mage.19,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,gear-059,weapon,Staff of Fireballs,ka-eq-staff-of-fireballs,exact_name
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,gear-059,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,gear-059,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,gear-059,weapon,Staff of Fireballs,ka-eq-staff-of-fireballs,exact_name
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,gear-059,armor,Boots,ka-eq-boots,ambiguous_name
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,gear-059,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.forsworn.archer.1,sk.forsworn.archer.1,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.archer.1,sk.forsworn.archer.1,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.archer.1,sk.forsworn.archer.1,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.berserker.1,sk.forsworn.berserker.1,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.berserker.1,sk.forsworn.berserker.1,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.shaman.1,sk.forsworn.shaman.1,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.shaman.1,sk.forsworn.shaman.1,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-forager.archer.6,sk.forsworn.forsworn-forager.archer.6,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.forsworn-forager.archer.6,sk.forsworn.forsworn-forager.archer.6,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-forager.archer.6,sk.forsworn.forsworn-forager.archer.6,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-forager.berserker.6,sk.forsworn.forsworn-forager.berserker.6,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-forager.berserker.6,sk.forsworn.forsworn-forager.berserker.6,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-briarheart.shaman.7,sk.forsworn.forsworn-briarheart.shaman.7,gear-063,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-briarheart.warrior.7,sk.forsworn.forsworn-briarheart.warrior.7,gear-064,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-looter.archer.14,sk.forsworn.forsworn-looter.archer.14,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.forsworn-looter.archer.14,sk.forsworn.forsworn-looter.archer.14,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-looter.archer.14,sk.forsworn.forsworn-looter.archer.14,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-looter.berserker.14,sk.forsworn.forsworn-looter.berserker.14,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-looter.berserker.14,sk.forsworn.forsworn-looter.berserker.14,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,gear-063,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-briarheart.warrior.16,sk.forsworn.forsworn-briarheart.warrior.16,gear-064,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-pillager.archer.24,sk.forsworn.forsworn-pillager.archer.24,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.forsworn-pillager.archer.24,sk.forsworn.forsworn-pillager.archer.24,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-pillager.archer.24,sk.forsworn.forsworn-pillager.archer.24,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-pillager.berserker.24,sk.forsworn.forsworn-pillager.berserker.24,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-pillager.berserker.24,sk.forsworn.forsworn-pillager.berserker.24,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,gear-063,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-briarheart.warrior.27,sk.forsworn.forsworn-briarheart.warrior.27,gear-064,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-ravager.archer.34,sk.forsworn.forsworn-ravager.archer.34,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.forsworn-ravager.archer.34,sk.forsworn.forsworn-ravager.archer.34,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-ravager.archer.34,sk.forsworn.forsworn-ravager.archer.34,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-ravager.berserker.34,sk.forsworn.forsworn-ravager.berserker.34,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-ravager.berserker.34,sk.forsworn.forsworn-ravager.berserker.34,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,gear-063,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-briarheart.warrior.38,sk.forsworn.forsworn-briarheart.warrior.38,gear-064,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-warlord.archer.46,sk.forsworn.forsworn-warlord.archer.46,gear-060,weapon,Forsworn Bow,ka-eq-forsworn-bow,exact_name
+mob.forsworn.forsworn-warlord.archer.46,sk.forsworn.forsworn-warlord.archer.46,gear-060,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-warlord.archer.46,sk.forsworn.forsworn-warlord.archer.46,gear-060,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-warlord.berserker.46,sk.forsworn.forsworn-warlord.berserker.46,gear-061,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-warlord.berserker.46,sk.forsworn.forsworn-warlord.berserker.46,gear-061,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,gear-062,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,gear-062,armor,Forsworn Gauntlets,ka-eq-forsworn-gauntlets,exact_name
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,gear-063,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.forsworn.forsworn-briarheart.warrior.51,sk.forsworn.forsworn-briarheart.warrior.51,gear-064,armor,Forsworn Boots,ka-eq-forsworn-boots,exact_name
+mob.hunters.hunter.5,sk.hunters.hunter.5,gear-066,armor,Gloves,ka-eq-gloves,exact_name
+mob.hunters.hunter.5,sk.hunters.hunter.5,gear-066,armor,Hat,ka-eq-hat,exact_name
+mob.hunters.hunter.5,sk.hunters.hunter.5,gear-066,armor,Clothes,ka-eq-clothes,exact_name
+mob.ice-mage.novice-ice-mage.1,sk.ice-mage.novice-ice-mage.1,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.novice-ice-mage.1,sk.ice-mage.novice-ice-mage.1,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.19,sk.ice-mage.19,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.19,sk.ice-mage.19,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,gear-067,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,gear-067,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,gear-067,armor,Boots,ka-eq-boots,ambiguous_name
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,gear-067,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,gear-068,armor,Morag Tong Armor,ka-eq-morag-tong-armor,exact_name
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,gear-068,armor,Morag Tong Hood,ka-eq-morag-tong-hood,exact_name
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,gear-068,armor,Morag Tong Bracers,ka-eq-morag-tong-bracers,exact_name
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,gear-068,armor,Morag Tong Boots,ka-eq-morag-tong-boots,exact_name
+mob.morag-tong.morag-tong-assassin.sniper.5,sk.morag-tong.morag-tong-assassin.sniper.5,gear-069,armor,Morag Tong Armor,ka-eq-morag-tong-armor,exact_name
+mob.morag-tong.morag-tong-assassin.sniper.5,sk.morag-tong.morag-tong-assassin.sniper.5,gear-069,armor,Morag Tong Hood,ka-eq-morag-tong-hood,exact_name
+mob.morag-tong.morag-tong-assassin.sniper.5,sk.morag-tong.morag-tong-assassin.sniper.5,gear-069,armor,Morag Tong Bracers,ka-eq-morag-tong-bracers,exact_name
+mob.morag-tong.morag-tong-assassin.sniper.5,sk.morag-tong.morag-tong-assassin.sniper.5,gear-069,armor,Morag Tong Boots,ka-eq-morag-tong-boots,exact_name
+mob.necromancer.novice-necromancer.1,sk.necromancer.novice-necromancer.1,gear-070,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.novice-necromancer.1,sk.necromancer.novice-necromancer.1,gear-070,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,gear-071,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,gear-072,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,gear-072,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,gear-072,armor,Necromancer Robes,ka-eq-necromancer-robes,ambiguous_name
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,gear-072,armor,Necromancer Robes,ka-eq-necromancer-robes-2,ambiguous_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23,gear-073,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23,gear-073,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23,gear-073,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23,gear-073,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23,gear-073,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,gear-074,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,gear-074,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,gear-074,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,gear-074,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,gear-075,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,gear-075,armor,Penitus Oculatus Armor,ka-eq-penitus-oculatus-armor,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,gear-075,armor,Penitus Oculatus Boots,ka-eq-penitus-oculatus-boots,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,gear-075,armor,Penitus Oculatus Bracers,ka-eq-penitus-oculatus-bracers,exact_name
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.3,gear-075,armor,Penitus Oculatus Helmet,ka-eq-penitus-oculatus-helmet,exact_name
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,gear-032,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,gear-032,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,gear-032,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,gear-032,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,gear-032,weapon,Iron Dagger,ka-eq-iron-dagger,exact_name
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,gear-032,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,gear-032,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,gear-032,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-lord.spellsword.6,sk.reavers.reaver-lord.spellsword.6,gear-078,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,gear-034,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,gear-034,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,gear-034,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,gear-034,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,gear-078,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,gear-079,weapon,Orcish Dagger,ka-eq-orcish-dagger,exact_name
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,gear-080,weapon,Elven Dagger,ka-eq-elven-dagger,exact_name
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,gear-035,armor,Fur Armor,ka-eq-fur-armor,exact_name
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,gear-035,armor,Boots,ka-eq-boots,ambiguous_name
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,gear-035,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,gear-080,weapon,Elven Dagger,ka-eq-elven-dagger,exact_name
+mob.rieklings.riekling.warrior.6,sk.rieklings.riekling.warrior.6,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-scout.warrior.11,sk.rieklings.riekling-scout.warrior.11,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-hunter.warrior.16,sk.rieklings.riekling-hunter.warrior.16,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-chief.22,sk.rieklings.riekling-chief.22,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-warrior.warrior.23,sk.rieklings.riekling-warrior.warrior.23,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-rider.25,sk.rieklings.riekling-rider.25,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-courser.32,sk.rieklings.riekling-courser.32,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.rieklings.riekling-charger.40,sk.rieklings.riekling-charger.40,gear-082,weapon,Riekling Spear,ka-eq-riekling-spear,exact_name
+mob.sailor.1,sk.sailor.1,gear-083,armor,Clothes,ka-eq-clothes,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,armor,Imperial Light Armor,ka-eq-imperial-light-armor,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,armor,Imperial Light Boots,ka-eq-imperial-light-boots,exact_name
+mob.soldiers-guards.fort-commander.5,sk.soldiers-guards.fort-commander.5,gear-084,armor,Imperial Light Helmet,ka-eq-imperial-light-helmet,exact_name
+mob.soldiers-guards.fort-commander.5.2,sk.soldiers-guards.fort-commander.5.2,gear-085,weapon,Hunting Bow,ka-eq-hunting-bow,exact_name
+mob.soldiers-guards.fort-commander.5.2,sk.soldiers-guards.fort-commander.5.2,gear-085,armor,Fur Boots,ka-eq-fur-boots,exact_name
+mob.soldiers-guards.fort-commander.5.2,sk.soldiers-guards.fort-commander.5.2,gear-085,armor,Fur Gauntlets,ka-eq-fur-gauntlets,exact_name
+mob.soldiers-guards.fort-commander.5.2,sk.soldiers-guards.fort-commander.5.2,gear-085,armor,Stormcloak Helmet,ka-eq-stormcloak-helmet,exact_name
+mob.soldiers-guards.imperial-general.5,sk.soldiers-guards.imperial-general.5,gear-086,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.soldiers-guards.imperial-general.5,sk.soldiers-guards.imperial-general.5,gear-086,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.soldiers-guards.imperial-general.5,sk.soldiers-guards.imperial-general.5,gear-086,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.imperial-general.5,sk.soldiers-guards.imperial-general.5,gear-086,armor,Imperial Light Shield,ka-eq-imperial-light-shield,exact_name
+mob.soldiers-guards.imperial-legate.5,sk.soldiers-guards.imperial-legate.5,gear-087,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.soldiers-guards.imperial-legate.5,sk.soldiers-guards.imperial-legate.5,gear-087,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.soldiers-guards.imperial-legate.5,sk.soldiers-guards.imperial-legate.5,gear-087,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,armor,Imperial Light Armor,ka-eq-imperial-light-armor,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,armor,Imperial Light Boots,ka-eq-imperial-light-boots,exact_name
+mob.soldiers-guards.imperial-soldier.fort-siege.5,sk.soldiers-guards.imperial-soldier.fort-siege.5,gear-084,armor,Imperial Light Helmet,ka-eq-imperial-light-helmet,exact_name
+mob.soldiers-guards.stormcloak-commander.5,sk.soldiers-guards.stormcloak-commander.5,gear-088,weapon,Hunting Bow,ka-eq-hunting-bow,exact_name
+mob.soldiers-guards.stormcloak-commander.5,sk.soldiers-guards.stormcloak-commander.5,gear-088,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.stormcloak-commander.5,sk.soldiers-guards.stormcloak-commander.5,gear-088,armor,Stormcloak Officer Armor,ka-eq-stormcloak-officer-armor,exact_name
+mob.soldiers-guards.stormcloak-commander.5,sk.soldiers-guards.stormcloak-commander.5,gear-088,armor,Stormcloak Officer Boots,ka-eq-stormcloak-officer-boots,exact_name
+mob.soldiers-guards.stormcloak-general.5,sk.soldiers-guards.stormcloak-general.5,gear-089,weapon,Hunting Bow,ka-eq-hunting-bow,exact_name
+mob.soldiers-guards.stormcloak-general.5,sk.soldiers-guards.stormcloak-general.5,gear-089,armor,Stormcloak Officer Armor,ka-eq-stormcloak-officer-armor,exact_name
+mob.soldiers-guards.stormcloak-general.5,sk.soldiers-guards.stormcloak-general.5,gear-089,armor,Stormcloak Officer Boots,ka-eq-stormcloak-officer-boots,exact_name
+mob.soldiers-guards.stormcloak-general.5,sk.soldiers-guards.stormcloak-general.5,gear-089,armor,Stormcloak Officer Helmet,ka-eq-stormcloak-officer-helmet,exact_name
+mob.soldiers-guards.stormcloak-general.5,sk.soldiers-guards.stormcloak-general.5,gear-089,armor,Steel Shield,ka-eq-steel-shield,exact_name
+mob.soldiers-guards.stormcloak-soldier.fort-siege.5,sk.soldiers-guards.stormcloak-soldier.fort-siege.5,gear-085,weapon,Hunting Bow,ka-eq-hunting-bow,exact_name
+mob.soldiers-guards.stormcloak-soldier.fort-siege.5,sk.soldiers-guards.stormcloak-soldier.fort-siege.5,gear-085,armor,Fur Boots,ka-eq-fur-boots,exact_name
+mob.soldiers-guards.stormcloak-soldier.fort-siege.5,sk.soldiers-guards.stormcloak-soldier.fort-siege.5,gear-085,armor,Fur Gauntlets,ka-eq-fur-gauntlets,exact_name
+mob.soldiers-guards.stormcloak-soldier.fort-siege.5,sk.soldiers-guards.stormcloak-soldier.fort-siege.5,gear-085,armor,Stormcloak Helmet,ka-eq-stormcloak-helmet,exact_name
+mob.soldiers-guards.hold-guard.20,sk.soldiers-guards.hold-guard.20,gear-090,armor,Boots,ka-eq-boots,ambiguous_name
+mob.soldiers-guards.hold-guard.20,sk.soldiers-guards.hold-guard.20,gear-090,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,weapon,Imperial Sword,ka-eq-imperial-sword,exact_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,weapon,Imperial Bow,ka-eq-imperial-bow,exact_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,weapon,Steel Dagger,ka-eq-steel-dagger,exact_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,armor,Imperial Light Armor,ka-eq-imperial-light-armor,exact_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,armor,Imperial Light Boots,ka-eq-imperial-light-boots,exact_name
+mob.soldiers-guards.imperial-soldier.guard.20,sk.soldiers-guards.imperial-soldier.guard.20,gear-084,armor,Imperial Light Helmet,ka-eq-imperial-light-helmet,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,weapon,Elven Sword,ka-eq-elven-sword,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,weapon,Elven Bow,ka-eq-elven-bow,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,armor,Bonemold Armor,ka-eq-bonemold-armor,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,armor,Bonemold Gauntlets,ka-eq-bonemold-gauntlets,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,armor,Bonemold Boots,ka-eq-bonemold-boots,exact_name
+mob.soldiers-guards.redoran-guard.20,sk.soldiers-guards.redoran-guard.20,gear-091,armor,Bonemold Shield,ka-eq-bonemold-shield,exact_name
+mob.soldiers-guards.stormcloak-soldier.guard.20,sk.soldiers-guards.stormcloak-soldier.guard.20,gear-085,weapon,Hunting Bow,ka-eq-hunting-bow,exact_name
+mob.soldiers-guards.stormcloak-soldier.guard.20,sk.soldiers-guards.stormcloak-soldier.guard.20,gear-085,armor,Fur Boots,ka-eq-fur-boots,exact_name
+mob.soldiers-guards.stormcloak-soldier.guard.20,sk.soldiers-guards.stormcloak-soldier.guard.20,gear-085,armor,Fur Gauntlets,ka-eq-fur-gauntlets,exact_name
+mob.soldiers-guards.stormcloak-soldier.guard.20,sk.soldiers-guards.stormcloak-soldier.guard.20,gear-085,armor,Stormcloak Helmet,ka-eq-stormcloak-helmet,exact_name
+mob.storm-mage.novice-storm-mage.1,sk.storm-mage.novice-storm-mage.1,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.novice-storm-mage.1,sk.storm-mage.novice-storm-mage.1,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.19,sk.storm-mage.19,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.19,sk.storm-mage.19,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,gear-038,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,gear-038,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,gear-092,weapon,Staff of Chain Lightning,ka-eq-staff-of-chain-lightning,exact_name
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,gear-092,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,gear-092,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,gear-092,weapon,Staff of Chain Lightning,ka-eq-staff-of-chain-lightning,exact_name
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,gear-092,armor,Boots,ka-eq-boots,ambiguous_name
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,gear-092,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.4,sk.thalmor.thalmor-soldier.archer.4,gear-093,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.4,sk.thalmor.thalmor-soldier.archer.4,gear-093,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.4,sk.thalmor.thalmor-soldier.guardian.4,gear-094,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.4,sk.thalmor.thalmor-soldier.guardian.4,gear-094,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.4,sk.thalmor.thalmor-soldier.spellsword.4,gear-095,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.4,sk.thalmor.thalmor-soldier.spellsword.4,gear-095,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.4,sk.thalmor.thalmor-soldier.warrior.4,gear-096,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.4,sk.thalmor.thalmor-soldier.warrior.4,gear-096,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-soldier.archer.12,sk.thalmor.thalmor-soldier.archer.12,gear-093,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.12,sk.thalmor.thalmor-soldier.archer.12,gear-093,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.12,sk.thalmor.thalmor-soldier.guardian.12,gear-094,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.12,sk.thalmor.thalmor-soldier.guardian.12,gear-094,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.12,sk.thalmor.thalmor-soldier.spellsword.12,gear-095,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.12,sk.thalmor.thalmor-soldier.spellsword.12,gear-095,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.12,sk.thalmor.thalmor-soldier.warrior.12,gear-096,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.12,sk.thalmor.thalmor-soldier.warrior.12,gear-096,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-soldier.archer.20,sk.thalmor.thalmor-soldier.archer.20,gear-093,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.20,sk.thalmor.thalmor-soldier.archer.20,gear-093,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.20,sk.thalmor.thalmor-soldier.guardian.20,gear-094,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.20,sk.thalmor.thalmor-soldier.guardian.20,gear-094,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.20,sk.thalmor.thalmor-soldier.spellsword.20,gear-095,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.20,sk.thalmor.thalmor-soldier.spellsword.20,gear-095,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.20,sk.thalmor.thalmor-soldier.warrior.20,gear-096,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.20,sk.thalmor.thalmor-soldier.warrior.20,gear-096,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-soldier.archer.28,sk.thalmor.thalmor-soldier.archer.28,gear-093,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.28,sk.thalmor.thalmor-soldier.archer.28,gear-093,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.28,sk.thalmor.thalmor-soldier.guardian.28,gear-094,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.28,sk.thalmor.thalmor-soldier.guardian.28,gear-094,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.28,sk.thalmor.thalmor-soldier.spellsword.28,gear-095,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.28,sk.thalmor.thalmor-soldier.spellsword.28,gear-095,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.28,sk.thalmor.thalmor-soldier.warrior.28,gear-096,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.28,sk.thalmor.thalmor-soldier.warrior.28,gear-096,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-soldier.archer.36,sk.thalmor.thalmor-soldier.archer.36,gear-093,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.archer.36,sk.thalmor.thalmor-soldier.archer.36,gear-093,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.36,sk.thalmor.thalmor-soldier.guardian.36,gear-094,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.guardian.36,sk.thalmor.thalmor-soldier.guardian.36,gear-094,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.36,sk.thalmor.thalmor-soldier.spellsword.36,gear-095,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.spellsword.36,sk.thalmor.thalmor-soldier.spellsword.36,gear-095,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.36,sk.thalmor.thalmor-soldier.warrior.36,gear-096,armor,Boots,ka-eq-boots,ambiguous_name
+mob.thalmor.thalmor-soldier.warrior.36,sk.thalmor.thalmor-soldier.warrior.36,gear-096,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,gear-097,armor,Thalmor Robes,ka-eq-thalmor-robes,exact_name
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,gear-097,armor,Thalmor Boots,ka-eq-thalmor-boots,exact_name
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,gear-097,armor,Thalmor Gloves,ka-eq-thalmor-gloves,exact_name
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,gear-097,armor,Thalmor Hood,ka-eq-thalmor-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.5,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,gear-098,armor,Mage Hood,ka-eq-mage-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.5,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,gear-098,armor,Amulet of Stendarr,ka-eq-amulet-of-stendarr,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.9,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,gear-098,armor,Mage Hood,ka-eq-mage-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.9,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,gear-098,armor,Amulet of Stendarr,ka-eq-amulet-of-stendarr,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.14,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,gear-098,armor,Mage Hood,ka-eq-mage-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.14,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,gear-098,armor,Amulet of Stendarr,ka-eq-amulet-of-stendarr,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.19,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,gear-098,armor,Mage Hood,ka-eq-mage-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.19,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,gear-098,armor,Amulet of Stendarr,ka-eq-amulet-of-stendarr,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.25,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,gear-098,armor,Mage Hood,ka-eq-mage-hood,exact_name
+mob.vigilants-of-stendarr.vigilant-of-stendarr.25,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,gear-098,armor,Amulet of Stendarr,ka-eq-amulet-of-stendarr,exact_name
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,gear-099,armor,Boots,ka-eq-boots,ambiguous_name
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,gear-099,armor,Boots,ka-eq-boots-2,ambiguous_name
+mob.boneman.1h-warrior.1,sk.boneman.1h-warrior.1,gear-100,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.boneman.archer.1,sk.boneman.archer.1,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.1h-warrior.6,sk.boneman.1h-warrior.6,gear-100,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.boneman.archer-conjured.6,sk.boneman.archer-conjured.6,gear-102,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.archer-conjured.6,sk.boneman.archer-conjured.6,gear-102,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.boneman.archer.6,sk.boneman.archer.6,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.1h-warrior.13,sk.boneman.1h-warrior.13,gear-100,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.boneman.archer.13,sk.boneman.archer.13,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.1h-warrior.21,sk.boneman.1h-warrior.21,gear-100,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.boneman.archer.21,sk.boneman.archer.21,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.1h-warrior.30,sk.boneman.1h-warrior.30,gear-100,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.boneman.archer.30,sk.boneman.archer.30,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.boneman.archer.40,sk.boneman.archer.40,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,weapon,Miraak’s Sword,ka-eq-miraaks-sword,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,weapon,Miraak’s Staff,ka-eq-miraaks-staff,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,armor,Miraak’s Mask,ka-eq-miraaks-mask,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,armor,Miraak’s Robes,ka-eq-miraaks-robes,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,armor,Miraak’s Boots,ka-eq-miraaks-boots,exact_name
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,gear-103,armor,Miraak’s Gloves,ka-eq-miraaks-gloves,exact_name
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,gear-105,armor,Ahzidal,ka-eq-ahzidal,exact_name
+mob.dragon-priest.dukaan.60,sk.dragon-priest.dukaan.60,gear-106,armor,Dukaan,ka-eq-dukaan,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,weapon,Miraak’s Sword,ka-eq-miraaks-sword,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,weapon,Miraak’s Staff,ka-eq-miraaks-staff,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,armor,Miraak’s Mask,ka-eq-miraaks-mask,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,armor,Miraak’s Robes,ka-eq-miraaks-robes,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,armor,Miraak’s Boots,ka-eq-miraaks-boots,exact_name
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,gear-103,armor,Miraak’s Gloves,ka-eq-miraaks-gloves,exact_name
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,gear-107,armor,Zahkriisos,ka-eq-zahkriisos,exact_name
+mob.draugr.1h-warrior.1,sk.draugr.1h-warrior.1,gear-108,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.archer.1,sk.draugr.archer.1,gear-110,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.draugr.archer.1,sk.draugr.archer.1,gear-110,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.restless-draugr.1h-warrior.6,sk.draugr.restless-draugr.1h-warrior.6,gear-108,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.restless-draugr.archer.6,sk.draugr.restless-draugr.archer.6,gear-110,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.draugr.restless-draugr.archer.6,sk.draugr.restless-draugr.archer.6,gear-110,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.draugr-overlord.7,sk.draugr.draugr-overlord.7,gear-112,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-wight.1h-warrior.13,sk.draugr.draugr-wight.1h-warrior.13,gear-108,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-wight.archer.13,sk.draugr.draugr-wight.archer.13,gear-110,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.draugr.draugr-wight.archer.13,sk.draugr.draugr-wight.archer.13,gear-110,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.draugr-wight-overlord.15,sk.draugr.draugr-wight-overlord.15,gear-112,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-scourge.1h-warrior.21,sk.draugr.draugr-scourge.1h-warrior.21,gear-108,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-scourge.archer.21,sk.draugr.draugr-scourge.archer.21,gear-110,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.draugr.draugr-scourge.archer.21,sk.draugr.draugr-scourge.archer.21,gear-110,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.draugr-scourge-lord.24,sk.draugr.draugr-scourge-lord.24,gear-112,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.hulking-draugr.1h-warrior.26,sk.draugr.hulking-draugr.1h-warrior.26,gear-113,armor,Dented Iron Shield,ka-eq-dented-iron-shield,exact_name
+mob.draugr.draugr-deathlord.1h-warrior.30,sk.draugr.draugr-deathlord.1h-warrior.30,gear-114,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-deathlord.1h-warrior.30.2,sk.draugr.draugr-deathlord.1h-warrior.30.2,gear-115,armor,Ebony Shield,ka-eq-ebony-shield,exact_name
+mob.draugr.draugr-deathlord.archer.30,sk.draugr.draugr-deathlord.archer.30,gear-117,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.draugr.draugr-deathlord.archer.30,sk.draugr.draugr-deathlord.archer.30,gear-117,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.draugr-death-overlord.34,sk.draugr.draugr-death-overlord.34,gear-112,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.draugr.draugr-deathlord.archer.40,sk.draugr.draugr-deathlord.archer.40,gear-118,weapon,Ebony Bow,ka-eq-ebony-bow,exact_name
+mob.draugr.draugr-deathlord.archer.40,sk.draugr.draugr-deathlord.archer.40,gear-118,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.draugr.draugr-death-overlord.45,sk.draugr.draugr-death-overlord.45,gear-119,armor,Iron Shield,ka-eq-iron-shield,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,gear-120,weapon,Dragonbone Mace,ka-eq-dragonbone-mace,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,gear-120,armor,Dragonplate Armor,ka-eq-dragonplate-armor,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,gear-120,armor,Dragonplate Gauntlets,ka-eq-dragonplate-gauntlets,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,gear-120,armor,Dragonplate Boots,ka-eq-dragonplate-boots,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,gear-120,armor,Dragonplate Shield,ka-eq-dragonplate-shield,exact_name
+mob.keeper.1h-warrior.10,sk.keeper.1h-warrior.10,loot-089,loot,Dragonbone Mace,ka-eq-dragonbone-mace,exact_name
+mob.keeper.2h-warrior.10,sk.keeper.2h-warrior.10,gear-121,armor,Dragonplate Armor,ka-eq-dragonplate-armor,exact_name
+mob.keeper.2h-warrior.10,sk.keeper.2h-warrior.10,gear-121,armor,Dragonplate Gauntlets,ka-eq-dragonplate-gauntlets,exact_name
+mob.keeper.2h-warrior.10,sk.keeper.2h-warrior.10,gear-121,armor,Dragonplate Boots,ka-eq-dragonplate-boots,exact_name
+mob.keeper.2h-warrior.10,sk.keeper.2h-warrior.10,gear-121,armor,Dragonplate Shield,ka-eq-dragonplate-shield,exact_name
+mob.keeper.2h-warrior.10,sk.keeper.2h-warrior.10,loot-090,loot,Dragonbone Battleaxe,ka-eq-dragonbone-battleaxe,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,gear-122,weapon,Dragonbone Bow,ka-eq-dragonbone-bow,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,gear-122,armor,Dragonplate Armor,ka-eq-dragonplate-armor,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,gear-122,armor,Dragonplate Gauntlets,ka-eq-dragonplate-gauntlets,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,gear-122,armor,Dragonplate Boots,ka-eq-dragonplate-boots,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,gear-122,armor,Dragonplate Shield,ka-eq-dragonplate-shield,exact_name
+mob.keeper.archer.10,sk.keeper.archer.10,loot-091,loot,Dragonbone Bow,ka-eq-dragonbone-bow,exact_name
+mob.skeletons.skeleton.1h-warrior.1,sk.skeletons.skeleton.1h-warrior.1,gear-125,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.archer.1,sk.skeletons.skeleton.archer.1,gear-128,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.archer.1.2,sk.skeletons.skeleton.archer.1.2,gear-101,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.robed.1,sk.skeletons.skeleton.robed.1,gear-129,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.1h-warrior.6,sk.skeletons.skeleton.1h-warrior.6,gear-125,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.archer.6,sk.skeletons.skeleton.archer.6,gear-128,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.warlock.6,sk.skeletons.skeleton.warlock.6,gear-130,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.1h-warrior.13,sk.skeletons.skeleton.1h-warrior.13,gear-125,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.archer.13,sk.skeletons.skeleton.archer.13,gear-128,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.warlock.13,sk.skeletons.skeleton.warlock.13,gear-130,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.1h-warrior.21,sk.skeletons.skeleton.1h-warrior.21,gear-125,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.archer.21,sk.skeletons.skeleton.archer.21,gear-128,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.warlock.21,sk.skeletons.skeleton.warlock.21,gear-130,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.1h-warrior.30,sk.skeletons.skeleton.1h-warrior.30,gear-125,weapon,Ancient Nord Sword,ka-eq-ancient-nord-sword,exact_name
+mob.skeletons.skeleton.archer.30,sk.skeletons.skeleton.archer.30,gear-128,weapon,Ancient Nord Bow,ka-eq-ancient-nord-bow,exact_name
+mob.skeletons.skeleton.archer.40,sk.skeletons.skeleton.archer.40,gear-131,weapon,Ebony Bow,ka-eq-ebony-bow,exact_name
+mob.skeletons.skeleton.archer.40,sk.skeletons.skeleton.archer.40,gear-131,weapon,Ancient Nord War Axe,ka-eq-ancient-nord-war-axe,exact_name
+mob.vampires.vampire-fledgling.1,sk.vampires.vampire-fledgling.1,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.vampire-fledgling.1,sk.vampires.vampire-fledgling.1,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.vampire.1,sk.vampires.vampire.1,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.vampire.1,sk.vampires.vampire.1,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.vampire.6,sk.vampires.vampire.6,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.vampire.6,sk.vampires.vampire.6,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,gear-133,armor,Vampire Armor,ka-eq-vampire-armor,exact_name
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,gear-133,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,gear-133,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.court-vampire.warrior.10,sk.vampires.court-vampire.warrior.10,gear-133,armor,Vampire Armor,ka-eq-vampire-armor,exact_name
+mob.vampires.court-vampire.warrior.10,sk.vampires.court-vampire.warrior.10,gear-133,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.court-vampire.warrior.10,sk.vampires.court-vampire.warrior.10,gear-133,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,gear-134,weapon,Harkon’s Sword,ka-eq-harkons-sword,exact_name
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,gear-134,armor,Vampire Royal Armor,ka-eq-vampire-royal-armor,exact_name
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,gear-134,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,gear-134,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,gear-135,weapon,Harkon’s Sword,ka-eq-harkons-sword,exact_name
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,gear-135,armor,Vampire Royal Armor,ka-eq-vampire-royal-armor,exact_name
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,gear-135,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,gear-135,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,gear-135,weapon,Harkon’s Sword,ka-eq-harkons-sword,exact_name
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,gear-135,armor,Vampire Royal Armor,ka-eq-vampire-royal-armor,exact_name
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,gear-135,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,gear-135,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.blooded-vampire.12,sk.vampires.blooded-vampire.12,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.blooded-vampire.12,sk.vampires.blooded-vampire.12,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.master-vampire.14,sk.vampires.master-vampire.14,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.master-vampire.14,sk.vampires.master-vampire.14,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,gear-135,weapon,Harkon’s Sword,ka-eq-harkons-sword,exact_name
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,gear-135,armor,Vampire Royal Armor,ka-eq-vampire-royal-armor,exact_name
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,gear-135,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,gear-135,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,gear-132,armor,Vampire Boots,ka-eq-vampire-boots,ambiguous_name
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,gear-132,armor,Vampire Boots,ka-eq-vampire-boots-2,ambiguous_name
+mob.ghost.tribunal.x,sk.ghost.tribunal.x,gear-138,armor,Dwarven armor,ka-eq-dwarven-armor,exact_name

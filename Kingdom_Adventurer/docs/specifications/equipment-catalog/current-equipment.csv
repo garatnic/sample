@@ -1,0 +1,17 @@
+current_id,equipment_id,match,current_name,current_slot,current_skill,current_weapon_bonus,current_armor_before_piece_bonus,current_piece_bonus,current_defense_total,current_attack_interval_s,current_range_game_units,current_price,design_base_attack,design_base_armor,design_speed_coefficient,design_reach_coefficient,design_base_value,armor_base_delta,price_delta,alternative_equipment_id,notes
+iron-dagger,ka-eq-iron-dagger,skyrim_analogue,鉄の短剣,weapon,one-handed,2,na,na,na,0.50,22,10,4,na,1.3,0.7,10,na,0,na,weapon bonus compared for context only; different combat model
+iron-sword,ka-eq-iron-sword,skyrim_analogue,鉄の剣,weapon,one-handed,5,na,na,na,0.64,30,20,7,na,1,1,25,na,5,na,weapon bonus compared for context only; different combat model
+iron-mace,ka-eq-iron-mace,skyrim_analogue,鉄のメイス,weapon,one-handed,8,na,na,na,0.76,30,30,9,na,0.8,1,35,na,5,na,weapon bonus compared for context only; different combat model
+iron-hammer,ka-eq-iron-warhammer,skyrim_analogue,鉄の槌,weapon,two-handed,14,na,na,na,0.90,34,40,18,na,unknown,unknown,60,na,20,na,weapon bonus compared for context only; different combat model
+iron-helmet,ka-eq-iron-helmet,skyrim_analogue,鉄の兜,head,na,na,12,25,37,na,na,20,na,15,na,na,60,3,40,na,flat per-piece bonus shown separately
+leather-armor,ka-eq-leather-armor,skyrim_analogue,革の鎧,body,na,na,18,25,43,na,na,20,na,26,na,na,125,8,105,na,flat per-piece bonus shown separately
+iron-armor,ka-eq-iron-armor,skyrim_analogue,鉄の鎧,body,na,na,25,25,50,na,na,40,na,25,na,na,125,0,85,na,flat per-piece bonus shown separately
+leather-right,ka-original-leather-right,original,革の右腕当て,arm-r,na,na,4,25,29,na,na,5,na,4,na,na,5,0,0,ka-eq-leather-bracers,paired Leather Bracers are an analogue; retain separate legacy arms until slot migration is decided
+leather-left,ka-original-leather-left,original,革の左腕当て,arm-l,na,na,4,25,29,na,na,5,na,4,na,na,5,0,0,ka-eq-leather-bracers,paired Leather Bracers are an analogue; retain separate legacy arms until slot migration is decided
+leather-belt,ka-original-leather-belt,original,革のベルト,waist,na,na,0,0,0,na,na,5,na,0,na,na,5,0,0,na,legacy slot retained for original
+leather-leggings,ka-original-leather-leggings,original,革の脚絆,legs,na,na,7,25,32,na,na,10,na,7,na,na,10,0,0,na,flat per-piece bonus shown separately
+leather-boots,ka-eq-leather-boots,skyrim_analogue,革のブーツ,feet,na,na,7,25,32,na,na,10,na,7,na,na,25,0,15,na,flat per-piece bonus shown separately
+iron-shield,ka-eq-iron-shield,skyrim_analogue,鉄の盾,shield,na,na,20,25,45,na,na,25,na,20,na,na,60,0,35,na,flat per-piece bonus shown separately
+travel-cloak,ka-original-travel-cloak,original,旅人のマント,cloak,na,na,0,0,0,na,na,10,na,0,na,na,10,0,0,na,legacy slot retained for original
+bronze-necklace,ka-original-bronze-necklace,original,青銅の首飾り,neck,na,na,0,0,0,na,na,10,na,0,na,na,10,0,0,na,legacy slot retained for original
+bronze-ring,ka-original-bronze-ring,original,青銅の指輪,ring,na,na,0,0,0,na,na,10,na,0,na,na,10,0,0,na,legacy slot retained for original
