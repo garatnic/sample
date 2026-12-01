@@ -304,3 +304,4 @@
 - [x] DEV-120 Skyrim汎用敵データベース初版。依存 DEV-119、関連 EXPLORE-002/003/011、ECO-001/005/007、CUR-COMBAT-001/003〜008。[Skyrim汎用敵DB](skyrim-enemies/README.md)の604行とCC参考7行を作成し、DEV-119の対応表から系統にリンク。公式レコードの完全網羅・未確認値の追加調査は引き継ぎ。
 - [x] DEV-121 [汎用MOB設計案](../specifications/mob-catalog/README.md)。依存 DEV-115/119/120、関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、ECO-001/005/007。MOB定義64件、既存20ダンジョンとの対応、共通戦闘の必要機能と未決事項を検証して登録。設計案の採用判断・ゲームへの実装は後続。
 - [x] DEV-122 [汎用MOBカタログ](../specifications/mob-catalog/README.md)を全面再設計。依存 DEV-115/119/120/121、関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、CUR-GROWTH-003、ECO-001/005/007。全611参照行を登録し対応・参照を検証。実装・配置・攻防の詳細式は後続。
+- [x] DEV-123 [Skyrim汎用装備品DB](skyrim-equipment/README.md)初版。依存 DEV-120/122、関連 CUR-ITEM-001/002、CUR-COMBAT-004/005、CUR-GROWTH-003。装備833行、派生19行、効果282行、レシピ27件、強化6段階、合意事項とフィルタ・参照検証を登録。未確認値・公式レコードの全件照合は後続調査。

@@ -334,3 +334,5 @@ DEV-120で合意済みの条件を[MOB設計方針](MOB_DESIGN_DIRECTION.md)に�
 DEV-121の[汎用MOB設計案](../specifications/mob-catalog/README.md)を参照。既存HPとの差、武器ボーナスと固有物理攻撃の扱い、技能・耐性・技性能・装備抽選、MP回復とスタミナ、隊列や参戦条件、報酬とセーブ形式への影響は実装前に決める。
 
 DEV-122で武器自体の基礎攻撃力を使う方針を[合意済み方針](MOB_DESIGN_DIRECTION.md)に追記。素手値との加算の採否は解決済み。武器別の基礎値・技能補正・適用順、非人型の複合攻撃、発動条件・回復・耐性、参照値未確認15件の能力値案は未決。[汎用MOBカタログ](../specifications/mob-catalog/README.md)を参照。
+
+DEV-123で標準の難易度倍率と適用対象、通常装備優先、武器基礎値方式、後続戦闘機能を[共通戦闘資料](../specifications/mob-catalog/combat.md)に記録。難易度段階の倍率とUI、武器別基礎値、装備ごとの採用・流通、詳細な攻防式、強化・付呪等の仕様は未決。参考値は[Skyrim汎用装備品DB](skyrim-equipment/README.md)を参照。

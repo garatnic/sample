@@ -1,5 +1,10 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — Skyrim汎用装備品データベース（DEV-123）
+
+- 資料コミット [`eb9807f0aa652c7c21cf156a9507534c49715197`](https://github.com/garatnic/sample/commit/eb9807f0aa652c7c21cf156a9507534c49715197)。[Skyrim汎用装備品DB](skyrim-equipment/README.md)の初版、装備・派生・効果・レシピ・強化段階の正本と出典索引を整備。共通戦闘資料に装備・難易度・実装段階の合意を記録。関連 CUR-ITEM-001/002、CUR-COMBAT-004/005、CUR-GROWTH-003。
+- CSV・JSONのスキーマ、ID・出典・参照、複合フィルタ、0と空欄を静的検証。現行仕様書・実装対応表はコードと挙動への影響なし、ROADMAPはPhase変更なし。資料のみのためゲームテスト・静的解析・試遊は省略。ver.76・形式22。監査推奨は差分ver.83、全体ver.112。
+
 ## 2026-12-01 — 汎用MOBデータベース全面再設計（DEV-122）
 
 - 設計コミット [`b9a15e62ab7de7d3d43c82fb448752affb09c8b1`](https://github.com/garatnic/sample/commit/b9a15e62ab7de7d3d43c82fb448752affb09c8b1)。[汎用MOBカタログ](../specifications/mob-catalog/README.md)をDEV-120全611行・92系統から再構成。定義、参照プロファイル、現行IDと配置対応を分け、既存64件の正本を置換。武器自体の基礎値を使う合意を記録。関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、CUR-GROWTH-003、ECO-001/005/007。
