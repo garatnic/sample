@@ -36,3 +36,8 @@ DEV-107 → 108 → 109 → 110は完了。[横断仕様](../specifications/ADVE
 
 ## 開発期間限定のセーブ補完
 DEV-111は完了。DEV-113のver.70では形式16〜19から20へ補完。DEV-112は完成宣言・正式リリース前に補完機能を撤去する。[仕様](../specifications/DEV_SAVE_COMPLETION_SPECIFICATION.md)。
+
+
+## 戦闘拡張の個別計画
+
+[戦闘・MOB・装備品・魔法の総合開発計画](COMBAT_EXPANSION_PLAN.md)を参照。進捗の正本はTODOとする。
