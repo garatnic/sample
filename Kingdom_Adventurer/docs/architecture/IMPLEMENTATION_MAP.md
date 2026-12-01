@@ -1,7 +1,7 @@
 # 仕様・実装対応表 — Kingdom Adventurer
 
 基準: 2026-12-01 / ver.78 / DEV-131 / 実装コミット `bc57cb524d9cfcf77a16b674dee18963b66e843a`。
-正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全59仕様・実装ファイル44件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
+正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全59仕様・実装ファイル45件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
 
 ## 検証の記録
 
@@ -84,6 +84,7 @@
 
 | 実装ファイル | 現行仕様ID |
 |---|---|
+| `package.json` | CUR-SYS-001 |
 | `index.html` | CUR-SYS-001, CUR-SYS-005, CUR-SYS-004, CUR-WORLD-004, CUR-INPUT-001, CUR-INPUT-002, CUR-GROWTH-002, CUR-INN-001, CUR-INN-002, CUR-LIFE-001, CUR-QUEST-001, CUR-QUEST-002, CUR-QUEST-003, CUR-SHOP-001, CUR-SHOP-002, CUR-ITEM-003, CUR-SHOP-003, CUR-ITEM-001, CUR-ITEM-002, CUR-UI-001, CUR-UI-007, CUR-UI-002, CUR-UI-005, CUR-UI-006, CUR-NATION-004 |
 | `src/adventurers.js` | CUR-COMBAT-008, CUR-QUEST-001, CUR-QUEST-003, CUR-ADV-001, CUR-GUARD-001, CUR-NATION-007 |
 | `src/clock.js` | CUR-SYS-003, CUR-SYS-005, CUR-SYS-004, CUR-INN-002, CUR-QUEST-001, CUR-SHOP-004, CUR-NATION-003 |
