@@ -1,5 +1,11 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — 本作向け汎用魔法・共通効果データベース（DEV-127）
+
+- 資料コミット [`23dd8c2d26ee709cc55a06ce156f1a6d0a500c4e`](https://github.com/garatnic/sample/commit/23dd8c2d26ee709cc55a06ce156f1a6d0a500c4e)。[魔法・共通効果DB](../specifications/magic-catalog/README.md)に参考365定義と独自微回復、共通効果311件、効果結合590件、段階81件を収録。装備・MOB・現行回復／道具の照合と工程⑦の判断項目を整備。関連 COMBAT-004/005、GROWTH-006/009、CUR-COMBAT-008、CUR-ITEM-003。
+- PythonとNodeの単発検証で全参考ID、効果条件・単位、分類・抽出、装備／MOB／現行道具参照を確認。ゲーム差分がないためゲームテスト、静的解析、試遊は省略。現行仕様書と実装対応表はゲーム挙動・仕様ID・コード依存に変更がないため更新不要。ロードマップはPhase変更なし。参考DBの正本は入力資料として参照。表示ver.76、セーブ形式22、差分監査推奨ver.83、全体監査推奨ver.112。
+- 工程⑥を完了。次は工程⑦の共通戦闘計算式の仕様確定。未確認効果と装備側の固有条件、重複・解除、AI・習得、DEV-124は関連工程に持ち越す。
+
 ## 2026-12-01 — 本作向け汎用装備品データベース（DEV-126）
 
 - 設計資料コミット [`1dd4d0a3a519a6990129c8b834781a261a5ee3c5`](https://github.com/garatnic/sample/commit/1dd4d0a3a519a6990129c8b834781a261a5ee3c5)。[共通装備品DB](../specifications/equipment-catalog/README.md)に840定義、852参考行の登録・統合状況、19派生、302効果結合、27レシピ、魔法26・MOB840候補と現行16装備の対照を収録。関連 ITEM-001、CUR-ITEM-001/002、CUR-COMBAT-004/005、CUR-GROWTH-003、CUR-SHOP-001/003。

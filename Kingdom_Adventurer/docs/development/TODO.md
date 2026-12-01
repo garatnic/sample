@@ -310,3 +310,5 @@
 - [x] DEV-125 Skyrim汎用魔法DB（Phase 2資料調査、総合開発計画の工程3）。依存 DEV-120/123。関連 COMBAT-004/005、GROWTH-006/009、CUR-COMBAT-008、CUR-GROWTH-003。公式版とCCを区分し、発動定義・効果・出典・既存DB参照を収録。網羅状況、数値の意味、IDと参照、抽出を検証する。 2026-12-01。資料コミット [`7f3f5a6407b06315635fa4e785961c6feaa8dea2`](https://github.com/garatnic/sample/commit/7f3f5a6407b06315635fa4e785961c6feaa8dea2)。[魔法DB](skyrim-magic/README.md)の365定義・320効果・589効果対応・81シャウト段階を検証。工程⑤に引き継ぐ。
 
 - [x] DEV-126 本作向け汎用装備品DB（Phase 2、工程⑤）。依存 DEV-122/123/125。関連 ITEM-001、CUR-ITEM-001/002、CUR-COMBAT-004/005、CUR-GROWTH-003、CUR-SHOP-001/003。参考装備全行と現行装備全件を追跡し、基礎定義・効果・強化・参照を検証する。 2026-12-01。[共通装備品DB](../specifications/equipment-catalog/README.md)に840定義、852参考行、19派生と現行16装備の対応を登録・検証。資料コミット `1dd4d0a3a519a6990129c8b834781a261a5ee3c5`。次は工程⑥。
+
+- [x] DEV-127 本作向け汎用魔法・共通効果DB（Phase 2、工程⑥）。依存 DEV-120/122/123/125/126。関連 COMBAT-004/005、GROWTH-006/009、CUR-COMBAT-008、CUR-ITEM-003。全参考行、効果パラメータ、装備・MOB・現行対応を検証する。 2026-12-01。[魔法・共通効果DB](../specifications/magic-catalog/README.md)の366定義・311効果・590結合と関連表を検証。資料コミット `23dd8c2d26ee709cc55a06ce156f1a6d0a500c4e`。次は工程⑦。

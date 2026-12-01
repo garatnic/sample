@@ -60,3 +60,5 @@
 - [Skyrim汎用装備品DB（DEV-123）](../development/skyrim-equipment/README.md)。基礎装備、付呪、鍛冶強化と生産の参照資料。
 
 - [本作向け汎用装備品DB（DEV-126）](equipment-catalog/README.md)。共通装備定義、参考装備の処理状況、現行装備への対応。
+
+- [本作向け汎用魔法・共通効果DB（DEV-127）](magic-catalog/README.md)。装備・MOBから共通効果への参照と工程⑦への引き継ぎ。
