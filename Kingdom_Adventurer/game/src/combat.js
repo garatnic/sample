@@ -2,11 +2,11 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
 import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=84';
-import { attackInterval, defenseRating, items } from './equipment.js?v=83';
-import { recordDefeat } from './quests.js?v=83';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=85';
+import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=85';
+import { recordDefeat } from './quests.js?v=85';
 import { spellMpCost } from './recovery.js?v=83';
-import { dropLoot } from './loot.js?v=83';
+import { dropLoot } from './loot.js?v=85';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
   const reductionBasisPoints = Math.min(8000, Math.max(0, defense) * 12);
@@ -123,7 +123,10 @@ export function updateCombat(state, dt, hunt = false) {
     return;
   }
   const weapon = items.get(player.weaponId);
-  const nearest = closestTarget(state, encounters, weapon?.range ?? settings.player.range, enemy => {
+  if (weapon?.ammoId && !availableAmmo(player, weapon)) return;
+  const range = weapon?.range ?? settings.player.range;
+  const candidates = outdoors && state.mobWorld && range > config.aggro ? localEncounters(state, range) : encounters;
+  const nearest = closestTarget(state, candidates, range, enemy => {
     const animal = Boolean(animalTypes[enemy.kind]);
     return hunt ? animal : !animal || enemy.hunted;
   });
@@ -251,10 +254,17 @@ function fireSpellDamage(enemy, spell, random) {
 
 export function hitMob(actor, enemy, playerHit = false) {
   const weapon = items.get(actor.weaponId);
+  const ammunition = availableAmmo(actor, weapon);
+  if (weapon?.ammoId && !ammunition) return;
+  if (ammunition) {
+    const count = actor.inventory.get(weapon.ammoId);
+    if (count === 1) actor.inventory.delete(weapon.ammoId);
+    else actor.inventory.set(weapon.ammoId, count - 1);
+  }
   actor.cooldown = attackInterval(weapon);
   const type = mobTypes[enemy.kind];
   const multiplier = playerHit ? settings.difficulty.playerDamageMultiplier : 1;
-  const damage = physicalDamage(playerAttack(actor, weapon), type.defense, multiplier);
+  const damage = physicalDamage(playerAttack(actor, weapon, ammunition), type.defense, multiplier);
   const poison = (actor.pendingPoison ?? 0) * Math.max(0, 1 - (type.poisonResistance ?? 0)) * multiplier;
   const total = damage + poison;
   actor.pendingPoison = 0;

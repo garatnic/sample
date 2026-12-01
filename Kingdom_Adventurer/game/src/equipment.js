@@ -18,6 +18,8 @@ const attackIntervals = {
   mace: 0.76,
   greatsword: 0.84,
   hammer: 0.90,
+  bow: 2,
+  crossbow: 3,
 };
 
 export function attackInterval(weapon) {
@@ -46,6 +48,11 @@ export const items = new Map([
   ['steel-mace', { slot: 'weapon', category: 'mace', skill: 'one-handed', name: '鋼鉄のメイス', price: 65, range: 30, bonus: 10 }],
   ['steel-greatsword', { slot: 'weapon', category: 'greatsword', skill: 'two-handed', name: '鋼鉄の両手剣', price: 90, range: 34, bonus: 17 }],
   ['steel-warhammer', { slot: 'weapon', category: 'hammer', skill: 'two-handed', name: '鋼鉄の槌', price: 110, range: 34, bonus: 20 }],
+  ['long-bow', { slot: 'weapon', category: 'bow', skill: 'archery', name: '長弓', price: 30, range: 256, bonus: 6, ammoId: 'iron-arrow' }],
+  ['hunting-bow', { slot: 'weapon', category: 'bow', skill: 'archery', name: '狩猟弓', price: 50, range: 256, bonus: 7, ammoId: 'iron-arrow' }],
+  ['crossbow', { slot: 'weapon', category: 'crossbow', skill: 'archery', name: 'クロスボウ', price: 120, range: 320, bonus: 19, ammoId: 'steel-bolt' }],
+  ['iron-arrow', { category: 'ammo', name: '鉄の矢', price: 1, bonus: 8 }],
+  ['steel-bolt', { category: 'ammo', name: '鋼鉄のボルト', price: 1, bonus: 10 }],
   ['iron-helmet', { slot: 'head', name: '鉄の兜', price: 20, armorSkill: 'heavy-armor', defense: 15 }],
   ['steel-helmet', { slot: 'head', name: '鋼鉄の兜', price: 125, armorSkill: 'heavy-armor', defense: 17 }],
   ['leather-armor', { slot: 'body', name: '革の鎧', price: 20, armorSkill: 'light-armor', defense: 26 }],
@@ -83,6 +90,11 @@ export const items = new Map([
   ['spider-silk', { category: 'materials', name: 'クモの糸', price: 6, sellOnly: true }],
   ['venom-sac', { category: 'materials', name: 'クモの毒液', price: 4, sellOnly: true }],
 ]);
+
+export function availableAmmo(actor, weapon) {
+  const id = weapon?.ammoId;
+  return id && actor.inventory?.get(id) > 0 ? items.get(id) : undefined;
+}
 
 export function equippedId(player, slot) {
   return slot === 'weapon' ? player.weaponId : player.armor.get(slot);

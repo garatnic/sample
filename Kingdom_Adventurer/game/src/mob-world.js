@@ -1,6 +1,6 @@
 import { dungeons } from './dungeons.js?v=77';
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=84';
+import { physicalDamage } from './combat.js?v=85';
 import { mobSettings as config } from './mob-settings.js?v=51';
 import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';

@@ -1,14 +1,15 @@
 import { nationLayouts } from './nation-layout.js?v=77';
 import { buildings, shopDoors } from './world.js?v=77';
-import { equippedId, items, ringSlots, slots } from './equipment.js?v=83';
+import { equippedId, items, ringSlots, slots } from './equipment.js?v=85';
 
 import { tradePrice } from './trade-settings.js?v=69';
 
-const equipmentTabs = [...slots];
+const ammoTab = ['ammo', '弾薬'];
+const equipmentTabs = [...slots, ammoTab];
 const goodsTabs = [['medicine', '薬'], ['food', '食べ物'], ['materials', '素材'], ['misc', 'その他']];
 
 const tradeTab = ['trade', '交易品'];
-export const inventoryTabs = [...goodsTabs, tradeTab];
+export const inventoryTabs = [...goodsTabs, ammoTab, tradeTab];
 
 const tradeOwners = new Map(nationLayouts.map(layout => [
   layout.facilities.find(b => b.kind === 'trade-post').id, layout.id,
@@ -56,7 +57,7 @@ const defaultCatalogs = Object.fromEntries(Object.keys(shopDoors).map(shopId => 
 ]));
 
 function defaultStock(shopId) {
-  return new Map(defaultCatalogs[shopId].map(id => [id, 1]));
+  return new Map(defaultCatalogs[shopId].map(id => [id, items.get(id).category === 'ammo' ? 20 : 1]));
 }
 
 export function createShopStock() {

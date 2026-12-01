@@ -1,8 +1,8 @@
 import { playerAttack } from './weapon-skill.js?v=77';
 import { maxHealth } from './growth.js?v=77';
-import { armorDefense, attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=83';
-import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=83';
-import { canUseItem, useItem } from './consumables.js?v=83';
+import { availableAmmo, armorDefense, attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=85';
+import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=85';
+import { canUseItem, useItem } from './consumables.js?v=85';
 import { maxMp } from './recovery.js?v=83';
 
 export function setupGearMenus(state, input) {
@@ -68,7 +68,8 @@ export function setupGearMenus(state, input) {
 
   const itemStats = item => item.slot === 'weapon'
     ? `基礎攻撃 ${item.bonus} / 射程${item.range} / 攻撃間隔${attackInterval(item).toFixed(2)}秒`
-    : item.slot ? `実防御 ${Math.round(armorDefense(item))}` : '';
+    : item.slot ? `実防御 ${Math.round(armorDefense(item))}`
+      : item.category === 'ammo' ? `弾薬攻撃 ${item.bonus}` : '';
   const effectText = ({ hp, mp, poison } = {}) => {
     if (poison) return `次の通常攻撃で毒の基礎ダメージ ${poison}`;
     return [hp && `HP+${hp}`, mp && `MP+${mp}`].filter(Boolean).join(' / ');
@@ -147,7 +148,8 @@ export function setupGearMenus(state, input) {
     const weapon = items.get(player.weaponId);
     hp.textContent = `${Math.ceil(player.hp * 10) / 10} / ${maxHealth(player.level)}`;
     mp.textContent = `${Math.ceil(player.mp * 10) / 10} / ${maxMp}`;
-    attack.textContent = Math.round(playerAttack(player, weapon));
+    const ammunition = availableAmmo(player, weapon);
+    attack.textContent = weapon?.ammoId && !ammunition ? '弾薬なし' : Math.round(playerAttack(player, weapon, ammunition));
     defense.textContent = Math.round(defenseRating(player));
     for (const button of slotButtons) {
       const slot = button.dataset.gearSlot;

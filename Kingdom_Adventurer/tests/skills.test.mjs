@@ -1,18 +1,18 @@
-import { useItem } from '../game/src/consumables.js?v=83';
+import { useItem } from '../game/src/consumables.js?v=85';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
 import { advanceRecovery, castOakflesh, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=83';
-import { createMobWorld } from '../game/src/mob-world.js?v=84';
+import { createMobWorld } from '../game/src/mob-world.js?v=85';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { castFireball, castFirebolt, castFlames, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=84';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=84';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=84';
+import { castFireball, castFirebolt, castFlames, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=85';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=85';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=85';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
-import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=83';
+import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=85';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -483,4 +483,42 @@ test('SKILL-12: periodic fire casts once per second and stops when MP runs out',
   assert.equal(wolf.hp, 26);
   assert.equal(player.pendingPoison, 8);
   assert.equal(Object.hasOwn(player, 'flamePulses'), false);
+});
+
+test('SKILL-13: ranged attacks select beyond aggro and consume only compatible ammunition', () => {
+  const player = character();
+  Object.assign(player, start, { weaponId: 'crossbow', pendingPoison: 8 });
+  player.inventory = new Map([['crossbow', 1], ['hunting-bow', 1], ['iron-arrow', 2]]);
+  const wolf = { id: 'field-1', kind: 'wolf', x: player.x + 300, y: player.y, hp: 42, maxHp: 42 };
+  const mobWorld = createMobWorld(0, { individuals: [wolf], nextId: 2 });
+  const state = { area: field, player, mobWorld, lootDrops: [], guilds: new Map() };
+  updateCombat(state, 0);
+  assert.equal(wolf.hp, 42);
+  assert.equal(player.pendingPoison, 8);
+  assert.equal(player.inventory.get('iron-arrow'), 2);
+  player.inventory.set('steel-bolt', 1);
+  updateCombat(state, 0);
+  assert.equal(wolf.hp, 42 - (physicalDamage(29 * 1.075, 15) + 8));
+  assert.equal(player.inventory.has('steel-bolt'), false);
+  assert.equal(player.cooldown, 3);
+  player.cooldown = 0;
+  player.weaponId = 'hunting-bow';
+  updateCombat(state, 0);
+  assert.equal(player.inventory.get('iron-arrow'), 2);
+  wolf.x = player.x + 256;
+  state.dungeonBlocks = () => true;
+  updateCombat(state, 0);
+  assert.equal(player.inventory.get('iron-arrow'), 2);
+  state.dungeonBlocks = null;
+  updateCombat(state, 0);
+  assert.equal(player.inventory.get('iron-arrow'), 1);
+  assert.equal(player.cooldown, 2);
+
+  const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
+  const saved = makeSave({ ...state, mobWorld: createMobWorld(0), gold: 10,
+    shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) }, areaStates, 0);
+  const restored = restoreSave(saved);
+  assert.equal(restored.player.weaponId, 'hunting-bow');
+  assert.equal(restored.player.inventory.get('iron-arrow'), 1);
+  assert.equal(restored.shopStock['weapon-shop'].get('steel-bolt'), 20);
 });

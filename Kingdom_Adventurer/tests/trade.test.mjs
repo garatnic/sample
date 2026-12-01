@@ -4,7 +4,7 @@ import { firstMinuteOfDay, gameDay } from '../game/src/clock.js?v=34';
 import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=77';
 import { captureNations, restoreNations } from '../game/src/nation-save.js?v=77';
 import { settleNationDay } from '../game/src/nation-economy.js?v=77';
-import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=83';
+import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=85';
 import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';
 import { shopDoors } from '../game/src/world.js?v=77';
 
