@@ -1,6 +1,6 @@
-import { addAdventurer } from './adventurers.js?v=83';
-import { addMerchant } from './merchants.js?v=83';
-import { mobsIn, mobGroup } from './mob-world.js?v=83';
+import { addAdventurer } from './adventurers.js?v=84';
+import { addMerchant } from './merchants.js?v=84';
+import { mobsIn, mobGroup } from './mob-world.js?v=84';
 import { removeResident, residentPosition } from './nation-simulation.js?v=77';
 import { mobSettings } from './mob-settings.js?v=51';
 

@@ -8,8 +8,8 @@ import { settings, animalTypes, mobTypes } from './settings.js?v=77';
 import { equipItem, items, defenseRating } from './equipment.js?v=83';
 import { field } from './world.js?v=77';
 import { nationLayouts } from './nation-layout.js?v=77';
-import { mobsIn, removeMob } from './mob-world.js?v=83';
-import { hitMob, physicalDamage } from './combat.js?v=83';
+import { mobsIn, removeMob } from './mob-world.js?v=84';
+import { hitMob, physicalDamage } from './combat.js?v=84';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
   recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=83';
 import { dropLoot, takeDrop } from './loot.js?v=83';

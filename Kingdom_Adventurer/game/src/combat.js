@@ -2,7 +2,7 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
 import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=83';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=84';
 import { attackInterval, defenseRating, items } from './equipment.js?v=83';
 import { recordDefeat } from './quests.js?v=83';
 import { spellMpCost } from './recovery.js?v=83';
@@ -115,6 +115,13 @@ export function updateCombat(state, dt, hunt = false) {
   }
 
   if (player.cooldown > 0) return;
+  if (player.flamePulses > 0) {
+    const remaining = player.flamePulses - 1;
+    delete player.flamePulses;
+    const cast = castFireSpell(state, flames, Math.random);
+    if (cast && remaining > 0) player.flamePulses = remaining;
+    return;
+  }
   const weapon = items.get(player.weaponId);
   const nearest = closestTarget(state, encounters, weapon?.range ?? settings.player.range, enemy => {
     const animal = Boolean(animalTypes[enemy.kind]);
@@ -160,6 +167,15 @@ function finishPlayerDefeat(state, encounter, day) {
 
 const firebolt = { name: '火炎弾', damage: 25, baseMp: 41, interval: 1.5, range: 8 * settings.tile };
 const fireball = { name: '爆裂火球', damage: 40, baseMp: 65, interval: 2.5, range: 8 * settings.tile, radius: 2 * settings.tile };
+
+const flames = { name: '火炎放射', damage: 8, baseMp: 14, interval: 1, range: 3 * settings.tile };
+export const flameFollowups = 2;
+
+export function castFlames(state) {
+  if (state.player.flamePulses > 0 || !castFireSpell(state, flames, Math.random)) return false;
+  state.player.flamePulses = flameFollowups;
+  return true;
+}
 
 export function castFirebolt(state, random = Math.random) {
   return castFireSpell(state, firebolt, random);

@@ -2,15 +2,15 @@ import { useItem } from '../game/src/consumables.js?v=83';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
 import { advanceRecovery, castOakflesh, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=83';
-import { createMobWorld } from '../game/src/mob-world.js?v=83';
+import { createMobWorld } from '../game/src/mob-world.js?v=84';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { castFireball, castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=83';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=83';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=83';
+import { castFireball, castFirebolt, castFlames, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=84';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=84';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=84';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
 import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=83';
 
@@ -451,4 +451,36 @@ test('SKILL-11: timed armor refreshes, expires, and survives format-23 save rest
   assert.equal(Object.hasOwn(restored, 'oakfleshRemaining'), false);
   save.player.oakfleshRemaining = 61;
   assert.throws(() => restoreSave(save), /Invalid save data/);
+});
+
+test('SKILL-12: periodic fire casts once per second and stops when MP runs out', () => {
+  const player = character();
+  Object.assign(player, { x: 3000, y: 3000, pendingPoison: 8 });
+  const wolf = { id: 'field-1', kind: 'wolf', x: 3080, y: 3000, hp: 42, maxHp: 42 };
+  const mobWorld = createMobWorld(0, { individuals: [wolf], nextId: 2 });
+  const state = { area: field, player, mobWorld, lootDrops: [], guilds: new Map() };
+  assert.equal(castFlames(state), true);
+  assert.equal(castFlames(state), false);
+  assert.equal(wolf.hp, 34);
+  assert.equal(player.flamePulses, 2);
+  const firstMp = player.mp;
+  updateCombat(state, 0.5);
+  assert.equal(player.mp, firstMp);
+  updateCombat(state, 0.5);
+  assert.equal(wolf.hp, 26);
+  assert.equal(player.flamePulses, 1);
+  assert.equal(player.mp, firstMp - 14 * (1 - 15 / 400) ** 0.65);
+  const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
+  const saveState = { ...state, mobWorld: createMobWorld(0), gold: 10, harvest: null,
+    shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
+  Object.assign(player, start);
+  const saved = makeSave(saveState, areaStates, 0);
+  assert.equal(restoreSave(saved).player.flamePulses, 1);
+  saved.player.flamePulses = 3;
+  assert.throws(() => restoreSave(saved), /Invalid save data/);
+  Object.assign(player, { x: 3000, y: 3000, mp: 0 });
+  updateCombat(state, 1);
+  assert.equal(wolf.hp, 26);
+  assert.equal(player.pendingPoison, 8);
+  assert.equal(Object.hasOwn(player, 'flamePulses'), false);
 });

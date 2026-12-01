@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=83';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=84';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=77';
-import { hitMob } from '../game/src/combat.js?v=83';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=83';
+import { hitMob } from '../game/src/combat.js?v=84';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=84';
 import { items } from '../game/src/equipment.js?v=83';
 import { createShopStock } from '../game/src/shop.js?v=83';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=77';

@@ -1,10 +1,11 @@
+import { flameFollowups } from './combat.js?v=84';
 import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=77';
-import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=83';
+import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=84';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
 import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=83';
 import { maxMp, oakfleshDuration, recoveryDelay } from './recovery.js?v=83';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=83';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=84';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=77';
 import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=77';
@@ -20,7 +21,7 @@ import { captureNations, restoreNations } from './nation-save.js?v=77';
 import { acceptsItem, createShopStock } from './shop.js?v=83';
 
 import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
-import { createAdventurers, weaponClasses } from './adventurers.js?v=83';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=84';
 
 export const saveFormat = 'kingdom-adventurer';
 export const saveVersion = 23;
@@ -36,6 +37,7 @@ export function makeSave(state, areaStates, clock) {
       level: player.level, experience: player.experience, weaponId: player.weaponId,
       inventory: [...player.inventory], armor: [...player.armor], skills: [...player.skills],
       pendingPoison: player.pendingPoison, cooldown: player.cooldown, recoveryCooldown: player.recoveryCooldown,
+      ...(player.flamePulses > 0 && { flamePulses: player.flamePulses }),
       ...(player.oakfleshRemaining > 0 && { oakfleshRemaining: player.oakfleshRemaining }) },
     adventurers: captureAdventurers(state.adventurers ?? createAdventurers()),
     merchants: captureMerchants(state.merchants ?? createMerchants()),
@@ -99,7 +101,8 @@ function restorePlayer(data, area) {
     && number(data.hp, Number.MIN_VALUE, maxHealth(data.level)) && number(data.mp, 0, maxMp)
     && number(data.pendingPoison) && number(data.cooldown) && number(data.recoveryCooldown, 0, recoveryDelay));
   const { hp, mp, level, experience, weaponId, pendingPoison, cooldown, recoveryCooldown } = data;
-  const { x, y, oakfleshRemaining } = data;
+  const { x, y, oakfleshRemaining, flamePulses } = data;
+  check(!Object.hasOwn(data, 'flamePulses') || integer(flamePulses, 1, flameFollowups));
   check(!Object.hasOwn(data, 'oakfleshRemaining') || number(oakfleshRemaining, Number.MIN_VALUE, oakfleshDuration));
   const bounded = { x, y };
   movePlayer(bounded, 0, 0, 0, area);
@@ -117,6 +120,7 @@ function restorePlayer(data, area) {
   const armor = entries(data.armor);
   const player = { id: 'player', x, y, hp, mp, level, experience, weaponId, pendingPoison, cooldown, recoveryCooldown,
     inventory, armor, skills: restoreSkills(data.skills), flash: 0, moving: false,
+    ...(flamePulses > 0 && { flamePulses }),
     ...(oakfleshRemaining > 0 && { oakfleshRemaining }) };
   check(weaponId === null || canEquipItem(player, weaponId, 'weapon'));
   for (const [slot, id] of armor) check(slot !== 'weapon' && canEquipItem(player, id, slot));
