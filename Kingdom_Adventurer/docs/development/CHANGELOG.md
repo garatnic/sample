@@ -1,5 +1,10 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — 固定ダンジョンのSkyrim参考モデル調査（DEV-119）
+
+- 調査資料コミット [`1f48e90eb0b21f4dc2431f1ef7d98b8c076c96c5`](https://github.com/garatnic/sample/commit/1f48e90eb0b21f4dc2431f1ef7d98b8c076c96c5)。関連 DEV-115、CUR-WORLD-006、CUR-COMBAT-001/003〜008。[Skyrim参考モデル調査](SKYRIM_MOB_RESEARCH.md)に個別資料・JSON20組の照合結果、47対象と参照値、現行仕様との差・未確認値を収録。集団・遠隔・特殊能力の検討事項を引き継ぐ。
+- 静的照合で通常敵27種・552体、ボス20体、40階層を確認。資料のみのため自動テスト・静的解析・ゲーム試遊は省略。現行仕様書・実装対応表・ROADMAPは現行挙動、仕様IDとコード構成、Phaseに変更がないため更新不要。監査推奨は差分ver.83、全体ver.112。現在ver.76。
+
 ## 2026-11-30 — NPC経路探索・遠景MOB索敵の効率化（ver.76 / DEV-118）
 
 - 実装コミット [`6e91f2865df10120e97fd83bf0ff33af05b91e86`](https://github.com/garatnic/sample/commit/6e91f2865df10120e97fd83bf0ff33af05b91e86)。関連 CUR-WORLD-007、CUR-COMBAT-003、CUR-ADV-001、CUR-MER-001、CUR-GUARD-001。[ver.73差分監査](SOURCE_CODE_DELTA_AUDIT_VER73.md)の指摘に対応。
