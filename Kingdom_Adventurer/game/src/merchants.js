@@ -1,15 +1,15 @@
-import { animalTypes, mobTypes, settings } from './settings.js?v=87';
-import { field } from './world.js?v=87';
-import { nationLayouts } from './nation-layout.js?v=87';
-import { settlementBuildings } from './nation-simulation.js?v=87';
-import { shopPrice, buyItem, sellItem } from './shop.js?v=87';
-import { mobsIn } from './mob-world.js?v=87';
-import { mobAttackDamage, mobAttackInterval } from './combat.js?v=87';
-import { maxMp, restoreAtInn, advanceRecovery } from './recovery.js?v=87';
-import { maxHealth } from './growth.js?v=87';
+import { animalTypes, mobTypes, settings } from './settings.js?v=88';
+import { field } from './world.js?v=88';
+import { nationLayouts } from './nation-layout.js?v=88';
+import { settlementBuildings } from './nation-simulation.js?v=88';
+import { shopPrice, buyItem, sellItem } from './shop.js?v=88';
+import { mobsIn } from './mob-world.js?v=88';
+import { mobAttackDamage, mobAttackInterval } from './combat.js?v=88';
+import { maxMp, restoreAtInn, advanceRecovery } from './recovery.js?v=88';
+import { maxHealth } from './growth.js?v=88';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { getAdventurerActivity, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
-import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=87';
+import { distance, visitRoute, walkRoute } from './free-npc-movement.js?v=88';
 
 export const guardReward = 50;
 const recruitmentRange = 520;

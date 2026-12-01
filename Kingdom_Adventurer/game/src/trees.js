@@ -1,4 +1,4 @@
-import { settings } from './settings.js?v=87';
+import { settings } from './settings.js?v=88';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 const contactRadius = settings.player.radius + 8;

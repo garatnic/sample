@@ -1,19 +1,19 @@
-import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=87';
-import { settlementBuildings } from './nation-simulation.js?v=87';
-import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=87';
-import { createSkills } from './skills.js?v=87';
-import { maxHealth } from './growth.js?v=87';
+import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=88';
+import { settlementBuildings } from './nation-simulation.js?v=88';
+import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=88';
+import { createSkills } from './skills.js?v=88';
+import { maxHealth } from './growth.js?v=88';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
-import { settings, animalTypes, mobTypes } from './settings.js?v=87';
-import { equipItem, items, defenseRating } from './equipment.js?v=87';
-import { field } from './world.js?v=87';
-import { nationLayouts } from './nation-layout.js?v=87';
-import { mobsIn, removeMob } from './mob-world.js?v=87';
-import { hitMob, mobAttackDamage, mobAttackInterval } from './combat.js?v=87';
+import { settings, animalTypes, mobTypes } from './settings.js?v=88';
+import { equipItem, items, defenseRating } from './equipment.js?v=88';
+import { field } from './world.js?v=88';
+import { nationLayouts } from './nation-layout.js?v=88';
+import { mobsIn, removeMob } from './mob-world.js?v=88';
+import { hitMob, mobAttackDamage, mobAttackInterval } from './combat.js?v=88';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=87';
-import { dropLoot, takeDrop } from './loot.js?v=87';
-import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=87';
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=88';
+import { dropLoot, takeDrop } from './loot.js?v=88';
+import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=88';
 
 import { adventurerActivities, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
 

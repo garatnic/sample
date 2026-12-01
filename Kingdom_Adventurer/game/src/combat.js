@@ -1,12 +1,12 @@
-import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=87';
-import { animalTypes, mobTypes, settings } from './settings.js?v=87';
-import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=87';
-import { field } from './world.js?v=87';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=87';
-import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=87';
-import { recordDefeat } from './quests.js?v=87';
-import { spellMpCost } from './recovery.js?v=87';
-import { dropLoot } from './loot.js?v=87';
+import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=88';
+import { animalTypes, mobTypes, settings } from './settings.js?v=88';
+import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=88';
+import { field } from './world.js?v=88';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=88';
+import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=88';
+import { recordDefeat } from './quests.js?v=88';
+import { spellMpCost } from './recovery.js?v=88';
+import { dropLoot } from './loot.js?v=88';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
   const reductionBasisPoints = Math.min(8000, Math.max(0, defense) * 12);
@@ -18,13 +18,14 @@ export function mobDefense(type) {
   return type.armor ? defenseRating(type) : type.defense;
 }
 
-export function mobAttackDamage(type, defense, multiplier) {
-  const damage = type.weaponId ? playerAttack(type, items.get(type.weaponId)) : type.damage;
+export function mobAttackDamage(type, defense, multiplier, weaponId = type.weaponId) {
+  const weapon = items.get(weaponId);
+  const damage = weapon ? playerAttack(type, weapon, items.get(weapon.ammoId)) : type.damage;
   return physicalDamage(damage, defense, multiplier);
 }
 
-export function mobAttackInterval(type) {
-  return type.weaponId ? attackInterval(items.get(type.weaponId)) : type.attackDelay;
+export function mobAttackInterval(type, weaponId = type.weaponId) {
+  return weaponId ? attackInterval(items.get(weaponId)) : type.attackDelay;
 }
 
 export function createEncounters(spawns = field.spawns) {
@@ -87,7 +88,8 @@ export function updateCombat(state, dt, hunt = false) {
     if (home && !encounter.enemy && encounter.defeatedDay !== day) {
       const type = mobTypes[home.kind];
       encounter.enemy = { id: `enemy-${home.id}-${++encounter.generation}`,
-        kind: home.kind, x: home.x, y: home.y, hp: type.maxHp, maxHp: type.maxHp, cooldown: 0, flash: 0, flee: 0, hunted: false };
+        kind: home.kind, x: home.x, y: home.y, hp: type.maxHp, maxHp: type.maxHp, cooldown: 0, flash: 0, flee: 0, hunted: false,
+        ...(type.rangedShots && { shotsLeft: type.rangedShots }) };
     }
     const enemy = encounter.enemy;
     if (!enemy || animalTypes[enemy.kind]) continue;
@@ -101,11 +103,14 @@ export function updateCombat(state, dt, hunt = false) {
       ? canChase(player, enemy, home, config)
         && (!state.dungeonBlocks || clearDungeonLine(player, enemy, state.dungeonBlocks))
       : distance < config.aggro;
-    if (chasing && distance <= config.reach + 1e-6) {
+    const rangedWeapon = home && enemy.shotsLeft > 0 ? type.rangedWeaponId : undefined;
+    const reach = rangedWeapon ? type.rangedReach : config.reach;
+    if (chasing && distance <= reach + 1e-6) {
       if (enemy.cooldown === 0) {
-        player.hp = Math.max(0, player.hp - mobAttackDamage(type, defenseRating(player), enemyDamageMultiplier));
+        player.hp = Math.max(0, player.hp - mobAttackDamage(type, defenseRating(player), enemyDamageMultiplier, rangedWeapon));
         player.flash = 0.22;
-        enemy.cooldown = mobAttackInterval(type);
+        enemy.cooldown = mobAttackInterval(type, rangedWeapon);
+        if (rangedWeapon) enemy.shotsLeft--;
         if (player.hp === 0) return;
       }
     } else if (home) {
