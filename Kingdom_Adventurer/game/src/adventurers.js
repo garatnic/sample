@@ -1,19 +1,19 @@
-import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=77';
-import { settlementBuildings } from './nation-simulation.js?v=77';
-import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=83';
-import { createSkills } from './skills.js?v=77';
-import { maxHealth } from './growth.js?v=77';
+import { distance, movementSteps, walkStep, walkRoute, visitRoute } from './free-npc-movement.js?v=86';
+import { settlementBuildings } from './nation-simulation.js?v=86';
+import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=86';
+import { createSkills } from './skills.js?v=86';
+import { maxHealth } from './growth.js?v=86';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
-import { settings, animalTypes, mobTypes } from './settings.js?v=77';
-import { equipItem, items, defenseRating } from './equipment.js?v=85';
-import { field } from './world.js?v=77';
-import { nationLayouts } from './nation-layout.js?v=77';
-import { mobsIn, removeMob } from './mob-world.js?v=85';
-import { hitMob, physicalDamage } from './combat.js?v=85';
+import { settings, animalTypes, mobTypes } from './settings.js?v=86';
+import { equipItem, items, defenseRating } from './equipment.js?v=86';
+import { field } from './world.js?v=86';
+import { nationLayouts } from './nation-layout.js?v=86';
+import { mobsIn, removeMob } from './mob-world.js?v=86';
+import { hitMob, mobAttackDamage, mobAttackInterval } from './combat.js?v=86';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=85';
-import { dropLoot, takeDrop } from './loot.js?v=85';
-import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=85';
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=86';
+import { dropLoot, takeDrop } from './loot.js?v=86';
+import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=86';
 
 import { adventurerActivities, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
 
@@ -238,8 +238,8 @@ export function advanceAdventurers(state, loot, minute, dt, random = Math.random
     for (const enemy of hostiles) {
       if (enemy.cooldown || distance(actor, enemy) > settings.enemy.reach) continue;
       const type = mobTypes[enemy.kind];
-      actor.hp = Math.max(0, actor.hp - physicalDamage(type.damage, defenseRating(actor)));
-      enemy.cooldown = type.attackDelay;
+      actor.hp = Math.max(0, actor.hp - mobAttackDamage(type, defenseRating(actor)));
+      enemy.cooldown = mobAttackInterval(type);
       adventurerActivities.set(actor, 'combat');
       if (!actor.hp) break;
     }

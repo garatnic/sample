@@ -1,17 +1,17 @@
-import { dungeons } from '../game/src/dungeons.js?v=77';
+import { dungeons } from '../game/src/dungeons.js?v=86';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createSkills } from '../game/src/skills.js?v=77';
+import { createSkills } from '../game/src/skills.js?v=86';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=85';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=85';
+import { createEncounters, mobAttackDamage, mobAttackInterval, mobDefense, updateCombat } from '../game/src/combat.js?v=86';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=86';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
-import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=77';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=85';
-import { mobTypes } from '../game/src/settings.js?v=77';
-import { collectLoot, dropLoot } from '../game/src/loot.js?v=85';
-import { items } from '../game/src/equipment.js?v=85';
-import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=77';
+import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=86';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=86';
+import { mobTypes } from '../game/src/settings.js?v=86';
+import { collectLoot, dropLoot } from '../game/src/loot.js?v=86';
+import { items } from '../game/src/equipment.js?v=86';
+import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=86';
 
 const floor = dungeons[0].floors[0];
 
@@ -159,12 +159,20 @@ test('MOB-05: road bandits drop gold and one inexpensive equipment item that sur
   assert.ok(loot.lootDrops.every(drop => drop.gold === 5 && items.get(drop.equipment).slot
     && items.get(drop.equipment).price <= 10 && drop.materials.length === 0));
 
+  assert.equal(mobDefense(mobTypes.bandit), 20 * 1.06 + 25);
+  assert.equal(mobAttackDamage(mobTypes.bandit, 0), 7 * 1.075);
+  assert.equal(mobAttackInterval(mobTypes.bandit), 0.64);
+  assert.equal(mobAttackDamage(mobTypes.wolf, 0), 9);
+  assert.equal(mobDefense(mobTypes.wolf), 15);
+
   const bandit = animalAt(1, 'bandit', 3000, 3000);
   bandit.hp = 1;
   const state = gameState(nations, createMobWorld(0, { individuals: [bandit], nextId: 2 }));
   Object.assign(state, { area: field, lootDrops: [] });
   Object.assign(state.player, { x: 3012, y: 3000 });
   updateCombat(state, 0);
+  assert.equal(state.player.hp, 100 - 7 * 1.075);
+  assert.equal(bandit.cooldown, 0.64);
   assert.equal(state.mobWorld.mobs.size, 0);
   assert.equal(state.lootDrops.length, 1);
   const [drop] = state.lootDrops;

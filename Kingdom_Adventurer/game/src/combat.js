@@ -1,17 +1,30 @@
-import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
-import { animalTypes, mobTypes, settings } from './settings.js?v=77';
-import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
-import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=85';
-import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=85';
-import { recordDefeat } from './quests.js?v=85';
-import { spellMpCost } from './recovery.js?v=83';
-import { dropLoot } from './loot.js?v=85';
+import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=86';
+import { animalTypes, mobTypes, settings } from './settings.js?v=86';
+import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=86';
+import { field } from './world.js?v=86';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=86';
+import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=86';
+import { recordDefeat } from './quests.js?v=86';
+import { spellMpCost } from './recovery.js?v=86';
+import { dropLoot } from './loot.js?v=86';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
   const reductionBasisPoints = Math.min(8000, Math.max(0, defense) * 12);
   const remainingFraction = (10000 - reductionBasisPoints) / 10000;
   return attack * remainingFraction * damageMultiplier;
+}
+
+export function mobDefense(type) {
+  return type.armor ? defenseRating(type) : type.defense;
+}
+
+export function mobAttackDamage(type, defense, multiplier) {
+  const damage = type.weaponId ? playerAttack(type, items.get(type.weaponId)) : type.damage;
+  return physicalDamage(damage, defense, multiplier);
+}
+
+export function mobAttackInterval(type) {
+  return type.weaponId ? attackInterval(items.get(type.weaponId)) : type.attackDelay;
 }
 
 export function createEncounters(spawns = field.spawns) {
@@ -90,9 +103,9 @@ export function updateCombat(state, dt, hunt = false) {
       : distance < config.aggro;
     if (chasing && distance <= config.reach + 1e-6) {
       if (enemy.cooldown === 0) {
-        player.hp = Math.max(0, player.hp - physicalDamage(type.damage, defenseRating(player), enemyDamageMultiplier));
+        player.hp = Math.max(0, player.hp - mobAttackDamage(type, defenseRating(player), enemyDamageMultiplier));
         player.flash = 0.22;
-        enemy.cooldown = type.attackDelay;
+        enemy.cooldown = mobAttackInterval(type);
         if (player.hp === 0) return;
       }
     } else if (home) {
@@ -264,7 +277,7 @@ export function hitMob(actor, enemy, playerHit = false) {
   actor.cooldown = attackInterval(weapon);
   const type = mobTypes[enemy.kind];
   const multiplier = playerHit ? settings.difficulty.playerDamageMultiplier : 1;
-  const damage = physicalDamage(playerAttack(actor, weapon, ammunition), type.defense, multiplier);
+  const damage = physicalDamage(playerAttack(actor, weapon, ammunition), mobDefense(type), multiplier);
   const poison = (actor.pendingPoison ?? 0) * Math.max(0, 1 - (type.poisonResistance ?? 0)) * multiplier;
   const total = damage + poison;
   actor.pendingPoison = 0;

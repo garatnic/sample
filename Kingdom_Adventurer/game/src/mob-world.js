@@ -1,10 +1,10 @@
-import { dungeons } from './dungeons.js?v=77';
+import { dungeons } from './dungeons.js?v=86';
 import { exactGameMinutes } from './clock.js?v=34';
-import { physicalDamage } from './combat.js?v=85';
+import { mobAttackDamage, mobAttackInterval, mobDefense, physicalDamage } from './combat.js?v=86';
 import { mobSettings as config } from './mob-settings.js?v=51';
-import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=77';
-import { animalTypes, mobTypes, settings } from './settings.js?v=77';
-import { buildings, field, terrainAt } from './world.js?v=77';
+import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=86';
+import { animalTypes, mobTypes, settings } from './settings.js?v=86';
+import { buildings, field, terrainAt } from './world.js?v=86';
 
 export const mobGroup = kind => Object.hasOwn(animalTypes, kind) ? 'animal' : 'enemy';
 const groups = ['animal', 'enemy'];
@@ -366,7 +366,7 @@ function residentCombat(world) {
       }
       const type = mobTypes[nearest.kind];
       if (!resident.cooldown) {
-        nearest.hp -= physicalDamage(rule.attack, type.defense, 1);
+        nearest.hp -= physicalDamage(rule.attack, mobDefense(type));
         nearest.flash = 0.18;
         resident.cooldown = rule.interval;
         if (nearest.hp <= 0) {
@@ -375,8 +375,8 @@ function residentCombat(world) {
         }
       }
       if (!nearest.cooldown) {
-        resident.hp = Math.max(0, (resident.hp ?? rule.hp) - physicalDamage(type.damage, rule.defense, 1));
-        nearest.cooldown = type.attackDelay;
+        resident.hp = Math.max(0, (resident.hp ?? rule.hp) - mobAttackDamage(type, rule.defense));
+        nearest.cooldown = mobAttackInterval(type);
         if (!resident.hp) removeResident(nation, city, resident, world.minute);
       }
     }

@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay } from '../game/src/clock.js?v=34';
-import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=77';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=77';
-import { settleNationDay } from '../game/src/nation-economy.js?v=77';
-import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=85';
+import { advanceNations, createNationSimulation, removeResident } from '../game/src/nation-simulation.js?v=86';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=86';
+import { settleNationDay } from '../game/src/nation-economy.js?v=86';
+import { buyItem, sellItem, shopPrice, settleShops, createShopStock } from '../game/src/shop.js?v=86';
 import { processingResidents, stockQuantity } from '../game/src/trade-stock.js?v=69';
-import { shopDoors } from '../game/src/world.js?v=77';
+import { shopDoors } from '../game/src/world.js?v=86';
 
 const door = nation => nation.cities[0].tradePost.id;
 const snapshot = simulation => JSON.parse(JSON.stringify(captureNations(simulation)));
