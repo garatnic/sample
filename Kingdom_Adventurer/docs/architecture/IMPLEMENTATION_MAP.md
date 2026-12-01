@@ -1,11 +1,11 @@
 # 仕様・実装対応表 — Kingdom Adventurer
 
-基準: 2026-12-02 / ver.86 / DEV-140 / 実装コミット `a5c65256eca394025a69813fea0b7d170222a942`。
+基準: 2026-12-02 / ver.87 / DEV-141 / 実装コミット `df0b0120ffe1d56773dde12207de05265173fe83`。
 正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全59仕様・実装ファイル45件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
 
 ## 検証の記録
 
-保存済みテスト65件（DUNGEON-01〜02、SKILL-01〜13、NATION-01〜12、MOB-01〜06、ECON-01〜07、TRADE-01〜04、ADV-01〜15、MER-01〜06）。[テスト索引](../../tests/README.md)、[ダンジョン](../../tests/dungeons.test.mjs)、[技能](../../tests/skills.test.mjs)、[国家](../../tests/nations.test.mjs)、[MOB](../../tests/mobs.test.mjs)、[国家経済](../../tests/economy.test.mjs)、[交易](../../tests/trade.test.mjs)、[冒険者](../../tests/adventurers.test.mjs)、[行商人](../../tests/merchants.test.mjs) を参照。
+保存済みテスト66件（DUNGEON-01〜02、SKILL-01〜13、NATION-01〜12、MOB-01〜07、ECON-01〜07、TRADE-01〜04、ADV-01〜15、MER-01〜06）。[テスト索引](../../tests/README.md)、[ダンジョン](../../tests/dungeons.test.mjs)、[技能](../../tests/skills.test.mjs)、[国家](../../tests/nations.test.mjs)、[MOB](../../tests/mobs.test.mjs)、[国家経済](../../tests/economy.test.mjs)、[交易](../../tests/trade.test.mjs)、[冒険者](../../tests/adventurers.test.mjs)、[行商人](../../tests/merchants.test.mjs) を参照。
 
 - 保存済み自動テスト — 再実行できるテストのIDとファイルを登録する。
 - 単発実行 — Nodeの確認コードやブラウザ自動操作など、実行した方法と結果を記録する。保存済みテストIDは付けない。
@@ -34,7 +34,7 @@
 | `CUR-INPUT-003` | ゲームパッド | src/input.js: createInput().read() の navigator.getGamepads・axes・閾値; src/main.js: update() の入力取得 | CUR-MOVE-001, CUR-INPUT-001, CUR-INPUT-002 | — | 未登録 |
 | `CUR-MOVE-001` | 移動速度 | src/settings.js: player.speed/radius; src/world.js: movePlayer(); src/input.js: read(); src/main.js: update() の moving; src/render.js: actor() | CUR-MOVE-002, CUR-INPUT-001, CUR-INPUT-002, CUR-INPUT-003, CUR-UI-004 | — | 未登録 |
 | `CUR-MOVE-002` | 境界・衝突 | src/world.js: movePlayer(), walkable(), buildings; src/dungeons.js: dungeonWalkable(), blockedDungeonTile(); src/settings.js: mapWidth/mapHeight/player.radius; src/nation-simulation.js: settlementBuildings() の建物配置共有; src/main.js: frame(), update() | CUR-WORLD-001, CUR-WORLD-004, CUR-MOVE-001 | — | 未登録 |
-| `CUR-COMBAT-001` | 敵と動物の発生 | src/mob-world.js: indexSettlement(), populate(), spawn(); src/mob-settings.js: terrain, animal, enemy; src/dungeons.js: dungeonFloors; src/combat.js: createEncounters(), updateCombat(); src/settings.js: mobTypes; src/render.js: render() | CUR-WORLD-007, CUR-COMBAT-003, CUR-COMBAT-006, CUR-SYS-002 | ECO-001, ECO-005, ECO-007 | MOB-01, MOB-04, MOB-05, MOB-06 |
+| `CUR-COMBAT-001` | 敵と動物の発生 | src/mob-world.js: indexSettlement(), populate(), spawn(); src/mob-settings.js: terrain, animal, enemy; src/dungeons.js: dungeonFloors; src/combat.js: createEncounters(), updateCombat(); src/settings.js: mobTypes; src/render.js: render() | CUR-WORLD-007, CUR-COMBAT-003, CUR-COMBAT-006, CUR-SYS-002 | ECO-001, ECO-005, ECO-007 | MOB-01, MOB-04, MOB-05, MOB-06, MOB-07 |
 | `CUR-COMBAT-002` | 市街地と住民戦闘 | src/mob-world.js: residentCombat(), indexResidents(), residentInReach(); src/mob-settings.js: resident; src/combat.js: physicalDamage(); src/nation-simulation.js: removeResident(), assignWork(); src/nation-save.js: captureNations(), restoreNations() | CUR-WORLD-002, CUR-COMBAT-003, CUR-NATION-002, CUR-SYS-004 | — | MOB-02, MOB-03 |
 | `CUR-COMBAT-003` | 敵追跡・自由徘徊 | src/mob-world.js: moveMob(), moveNearbyMobs(), move(), advanceMobWorld(), indexAwakeActors(), findMobFocus(); src/mob-settings.js: wander, tickMinutes, nearDistance; src/combat.js: updateCombat(), canChase(); src/settings.js: enemyTypes.speed / enemy.reach/aggro/leash; src/dungeons.js: clearDungeonLine(), dungeonWalkable() | CUR-COMBAT-002, CUR-COMBAT-004, CUR-WORLD-007 | ECO-007 | SKILL-05, MOB-02 |
 | `CUR-COMBAT-004` | 敵攻撃 | src/combat.js: updateCombat() の敵cooldown/flash・HP減算; src/combat.js: mobAttackDamage(), mobAttackInterval()・早期return; src/equipment.js: defenseRating(); src/settings.js: enemyTypesの装備・固有攻撃設定 / enemy.reach / difficulty.enemyDamageMultiplier; src/main.js: update() の player.flash・死亡判定; src/render.js: actor(); src/mob-world.js: moveMob() | CUR-COMBAT-003, CUR-LIFE-001, CUR-UI-004 | — | 未登録 |

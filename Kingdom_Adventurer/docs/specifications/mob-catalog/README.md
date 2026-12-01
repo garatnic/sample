@@ -143,3 +143,7 @@
 ## DEV-140 既存盗賊
 
 `mob.bandits.bandit.1h-warrior.1` の装備・技能型を既存 `bandit` に適用。鉄の剣・鉄の盾、技能15は最初の暫定設定。HP・移動速度・配置・戦利品は現行ゲームの設定を参照。
+
+## DEV-141 新規近接MOB
+
+`mob.frostbite-spider.large-red.6` → `large-spider`、`mob.skeletons.skeleton.1h-warrior.1` → `skeleton`。DBのHP150/50とスケルトンの毒無効を採用。大クモの未確認攻防と両種の移動速度は暫定。スケルトンは実装済み鉄の剣を暫定使用し、冷気耐性50%は参照値として保持する（冷気攻撃未実装）。正式配置は⑫。
