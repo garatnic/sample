@@ -2,9 +2,10 @@ import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=77';
 import { animalTypes, mobTypes, settings } from './settings.js?v=77';
 import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=77';
 import { field } from './world.js?v=77';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=80';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=81';
 import { attackInterval, defenseRating, items } from './equipment.js?v=80';
 import { recordDefeat } from './quests.js?v=80';
+import { spellMpCost } from './recovery.js?v=81';
 import { dropLoot } from './loot.js?v=80';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
@@ -22,13 +23,12 @@ function canChase(player, enemy, home, config) {
     && Math.hypot(player.x - home.x, player.y - home.y) < config.leash;
 }
 
-function* localEncounters(state) {
+function* localEncounters(state, range = settings.enemy.aggro) {
   if (state.area !== field || !state.mobWorld) {
     yield* state.encounters;
     return;
   }
   const { x, y } = state.player;
-  const range = settings.enemy.aggro;
   for (const enemy of mobsIn(state.mobWorld, x - range, y - range, x + range, y + range)) {
     yield { enemy };
   }
@@ -115,37 +115,84 @@ export function updateCombat(state, dt, hunt = false) {
   }
 
   if (player.cooldown > 0) return;
-  let nearest = null;
   const weapon = items.get(player.weaponId);
-  let range = weapon?.range ?? settings.player.range;
-  for (const encounter of encounters) {
-    if (!encounter.enemy) continue;
-    const animal = Boolean(animalTypes[encounter.enemy.kind]);
-    if (hunt ? !animal : animal && !encounter.enemy.hunted) continue;
-    const distance = Math.hypot(player.x - encounter.enemy.x, player.y - encounter.enemy.y);
-    if (distance > range || (state.dungeonBlocks && !clearDungeonLine(player, encounter.enemy, state.dungeonBlocks))) continue;
-    range = distance;
-    nearest = encounter;
-  }
+  const nearest = closestTarget(state, encounters, weapon?.range ?? settings.player.range, enemy => {
+    const animal = Boolean(animalTypes[enemy.kind]);
+    return hunt ? animal : !animal || enemy.hunted;
+  });
   if (!nearest) return;
   const enemy = nearest.enemy;
   const levelBeforeHit = player.level;
   state.strike = { x: enemy.x, y: enemy.y, remaining: 0.16 };
   hitMob(player, enemy, true);
-  if (enemy.hp <= 0) {
-    if (!animalTypes[enemy.kind]) recordDefeat(state, enemy.kind);
-    if (nearest.home) {
-      nearest.enemy = null;
-      nearest.defeatedDay = day;
-    } else {
-      removeMob(state.mobWorld, enemy);
-    }
-    dropLoot(state, enemy, mobTypes[enemy.kind]);
-    state.notice = { text: `${mobTypes[enemy.kind].name}を撃破`, remaining: 1.7 };
-  }
+  if (enemy.hp <= 0) finishPlayerDefeat(state, nearest, day);
   if (player.level > levelBeforeHit) {
     state.notice = { text: `レベルアップ！ Lv.${player.level}`, remaining: 2.5, leveledUp: true };
   }
+}
+
+function closestTarget(state, encounters, range, accepts) {
+  const { player, dungeonBlocks } = state;
+  let nearest = null;
+  for (const encounter of encounters) {
+    const { enemy } = encounter;
+    if (!enemy || enemy.hp <= 0 || !accepts(enemy)) continue;
+    const distance = Math.hypot(player.x - enemy.x, player.y - enemy.y);
+    if (distance > range || (dungeonBlocks && !clearDungeonLine(player, enemy, dungeonBlocks))) continue;
+    range = distance;
+    nearest = encounter;
+  }
+  return nearest;
+}
+
+function finishPlayerDefeat(state, encounter, day) {
+  const { enemy, home } = encounter;
+  if (!animalTypes[enemy.kind]) recordDefeat(state, enemy.kind);
+  if (home) {
+    encounter.enemy = null;
+    encounter.defeatedDay = day;
+  } else {
+    removeMob(state.mobWorld, enemy);
+  }
+  dropLoot(state, enemy, mobTypes[enemy.kind]);
+  state.notice = { text: `${mobTypes[enemy.kind].name}を撃破`, remaining: 1.7 };
+}
+
+const firebolt = { damage: 25, baseMp: 41, interval: 1.5, range: 8 * settings.tile };
+
+export function castFirebolt(state, random = Math.random) {
+  const { player } = state;
+  if (player.hp <= 0 || player.cooldown > 0) return false;
+  const cost = spellMpCost(player, firebolt.baseMp, 'destruction');
+  if (player.mp < cost) return false;
+  const target = closestTarget(state, localEncounters(state, firebolt.range), firebolt.range,
+    enemy => !animalTypes[enemy.kind]);
+  if (!target) return false;
+
+  const { enemy } = target;
+  const type = mobTypes[enemy.kind];
+  player.mp -= cost;
+  player.cooldown = firebolt.interval;
+  state.strike = { x: enemy.x, y: enemy.y, remaining: 0.16 };
+  const absorption = Math.min(1, type.spellAbsorption ?? 0);
+  if (absorption > 0 && random() < absorption) {
+    if (Number.isFinite(enemy.mp) && Number.isFinite(type.maxMp)) {
+      enemy.mp = Math.min(type.maxMp, enemy.mp + firebolt.baseMp);
+    }
+    state.notice = { text: '火炎弾が吸収された', remaining: 1.5 };
+    return true;
+  }
+  const magic = 1 - Math.min(0.85, type.magicResistance ?? 0);
+  const fire = 1 - Math.min(0.85, type.fireResistance ?? 0);
+  const damage = type.fireImmune ? 0 : firebolt.damage * magic * fire * settings.difficulty.playerDamageMultiplier;
+  if (damage > 0) {
+    enemy.hp = Math.max(0, enemy.hp - damage);
+    enemy.playerClaim = true;
+    enemy.flash = 0.18;
+  }
+  if (enemy.hp <= 0) finishPlayerDefeat(state, target, state.dungeonDay ?? 0);
+  else state.notice = { text: `火炎弾：${damage > 0 && damage < 1 ? '1未満' : Math.round(damage)}ダメージ`, remaining: 1.5 };
+  return true;
 }
 
 export function hitMob(actor, enemy, playerHit = false) {

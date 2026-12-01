@@ -24,9 +24,13 @@ export function restoreAtInn(actor) {
   actor.recoveryCooldown = 0;
 }
 
+export function spellMpCost(actor, base, school) {
+  const skill = actor.skills?.get(school)?.value ?? initialSkill;
+  return base * (1 - skill / 400) ** 0.65;
+}
+
 export function castRecovery(actor) {
-  const skill = actor.skills?.get('restoration')?.value ?? initialSkill;
-  const mpCost = baseMpCost * (1 - skill / 400) ** 0.65;
+  const mpCost = spellMpCost(actor, baseMpCost, 'restoration');
   if (actor.hp <= 0 || actor.mp < mpCost || actor.recoveryCooldown > 0) return 0;
   const restored = restoreResources(actor, healAmount);
   if (restored <= 0) return 0;

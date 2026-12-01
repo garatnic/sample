@@ -1,16 +1,16 @@
-import { useItem } from '../game/src/consumables.js?v=80';
+import { useItem } from '../game/src/consumables.js?v=81';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
-import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=78';
-import { createMobWorld } from '../game/src/mob-world.js?v=80';
+import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=81';
+import { createMobWorld } from '../game/src/mob-world.js?v=81';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=80';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=80';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=80';
+import { castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=81';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=81';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=81';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
 import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=80';
 
@@ -340,5 +340,55 @@ test('SKILL-08: recovery caps, actual healing XP, recast wait, regeneration and 
   } finally {
     settings.difficulty = previousDifficulty;
     delete wolf.poisonResistance;
+  }
+});
+
+test('SKILL-09: Firebolt selects a hostile in range and spends MP only on a cast', () => {
+  const player = character();
+  Object.assign(player, { x: 3000, y: 3000, pendingPoison: 8 });
+  const wolf = { id: 'field-2', kind: 'wolf', x: 3220, y: 3000, hp: 42, maxHp: 42 };
+  const rabbit = { id: 'field-1', kind: 'rabbit', x: 3010, y: 3000, hp: 20, maxHp: 20 };
+  const mobWorld = createMobWorld(0, { individuals: [wolf, rabbit], nextId: 3 });
+  const state = { area: field, player, mobWorld, lootDrops: [], guilds: new Map() };
+  const type = mobTypes.wolf;
+  try {
+    player.mp = 0;
+    assert.equal(castFirebolt(state), false);
+    player.mp = 100;
+    state.dungeonBlocks = () => true;
+    assert.equal(castFirebolt(state), false);
+    assert.equal(player.mp, 100);
+    state.dungeonBlocks = null;
+
+    type.magicResistance = 0.2;
+    type.fireResistance = 0.5;
+    assert.equal(castFirebolt(state), true);
+    assert.equal(wolf.hp, 32);
+    assert.equal(rabbit.hp, 20);
+    assert.equal(player.mp, 100 - 41 * (1 - 15 / 400) ** 0.65);
+    assert.equal(player.pendingPoison, 8);
+    assert.equal(player.cooldown, 1.5);
+    assert.equal(castFirebolt(state), false);
+
+    player.cooldown = 0;
+    type.spellAbsorption = 1;
+    type.maxMp = 50;
+    wolf.mp = 20;
+    assert.equal(castFirebolt(state, () => 0), true);
+    assert.equal(wolf.hp, 32);
+    assert.equal(wolf.mp, 50);
+
+    delete type.spellAbsorption;
+    player.cooldown = 0;
+    player.mp = 100;
+    wolf.hp = 10;
+    assert.equal(castFirebolt(state), true);
+    assert.equal(mobWorld.mobs.has(wolf.id), false);
+    assert.equal(state.lootDrops[0].playerClaim, true);
+  } finally {
+    delete type.magicResistance;
+    delete type.fireResistance;
+    delete type.spellAbsorption;
+    delete type.maxMp;
   }
 });

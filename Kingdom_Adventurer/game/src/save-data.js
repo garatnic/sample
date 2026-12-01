@@ -1,10 +1,10 @@
 import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=77';
-import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=80';
+import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=81';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
 import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=80';
-import { maxMp, recoveryDelay } from './recovery.js?v=78';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=80';
+import { maxMp, recoveryDelay } from './recovery.js?v=81';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=81';
 import { mobSettings } from './mob-settings.js?v=51';
 import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=77';
 import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=77';
@@ -20,7 +20,7 @@ import { captureNations, restoreNations } from './nation-save.js?v=77';
 import { acceptsItem, createShopStock } from './shop.js?v=80';
 
 import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
-import { createAdventurers, weaponClasses } from './adventurers.js?v=80';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=81';
 
 export const saveFormat = 'kingdom-adventurer';
 export const saveVersion = 23;
