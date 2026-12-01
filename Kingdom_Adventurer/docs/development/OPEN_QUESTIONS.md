@@ -332,3 +332,5 @@ DEV-119の[Skyrim参考モデル調査](SKYRIM_MOB_RESEARCH.md)を参照。既�
 DEV-120で合意済みの条件を[MOB設計方針](MOB_DESIGN_DIRECTION.md)に記録した。個別に採用する敵、通常型と等級の配置、敵のスキル・装備抽選、出典の技値と本作の距離・時間の関係は引き続き未決。参考値は[Skyrim汎用敵DB](skyrim-enemies/README.md)を参照。
 
 DEV-121の[汎用MOB設計案](../specifications/mob-catalog/README.md)を参照。既存HPとの差、武器ボーナスと固有物理攻撃の扱い、技能・耐性・技性能・装備抽選、MP回復とスタミナ、隊列や参戦条件、報酬とセーブ形式への影響は実装前に決める。
+
+DEV-122で武器自体の基礎攻撃力を使う方針を[合意済み方針](MOB_DESIGN_DIRECTION.md)に追記。素手値との加算の採否は解決済み。武器別の基礎値・技能補正・適用順、非人型の複合攻撃、発動条件・回復・耐性、参照値未確認15件の能力値案は未決。[汎用MOBカタログ](../specifications/mob-catalog/README.md)を参照。

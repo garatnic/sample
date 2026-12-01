@@ -1,5 +1,10 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — 汎用MOBデータベース全面再設計（DEV-122）
+
+- 設計コミット [`b9a15e62ab7de7d3d43c82fb448752affb09c8b1`](https://github.com/garatnic/sample/commit/b9a15e62ab7de7d3d43c82fb448752affb09c8b1)。[汎用MOBカタログ](../specifications/mob-catalog/README.md)をDEV-120全611行・92系統から再構成。定義、参照プロファイル、現行IDと配置対応を分け、既存64件の正本を置換。武器自体の基礎値を使う合意を記録。関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、CUR-GROWTH-003、ECO-001/005/007。
+- CSV・JSONの構造、611件の一対一対応、出典能力値・区分とプロファイルの保全、全20ダンジョン・通常敵552体と首領20枠、現行ID8件を静的確認。現行仕様書・対応表は現行コードと仕様IDに変更がないため据置。ROADMAPはPhase変更なし。資料のみのためゲームテスト・静的解析・試遊は省略。ver.76・形式22。次回監査推奨は差分ver.83・全体ver.112。
+
 ## 2026-12-01 — 汎用MOBデータベース設計（DEV-121）
 
 - 設計資料コミット [`32ab2a359c68997d9916d0a818e6622cd876fb75`](https://github.com/garatnic/sample/commit/32ab2a359c68997d9916d0a818e6622cd876fb75)。関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、CUR-GROWTH-003、CUR-ITEM-001/002、ECO-001/005/007、EXPLORE-002/003/011。[汎用MOB設計案](../specifications/mob-catalog/README.md)に64件・31系統の候補、現行8種の見直し、出現と定義の分離、共通戦闘の論点を収録。
