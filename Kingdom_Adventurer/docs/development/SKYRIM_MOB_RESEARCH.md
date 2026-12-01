@@ -98,3 +98,5 @@ Lv1の主人公はHP100・MP100。素手攻撃17、鉄の短剣は武器ボー�
 再開地点はUESPと公式ESMのNPC_／RACE／CSTY／WEAP／SPEL／MGEF／PERK／LVLIを、版・DLC・テンプレート継承ごとに照合すること。攻撃速度・移動速度・射程はモーションと測定条件を記録し、内部値と実機計測を区別する。
 
 出典と照合状況は[汎用敵DBの索引](skyrim-enemies/README.md#出典)と[共通戦闘資料](skyrim-enemies/combat-reference.md)を参照。
+
+本作用の定義案への対応は[DEV-121の配置対応表](../specifications/mob-catalog/dungeon-links.md)を参照。

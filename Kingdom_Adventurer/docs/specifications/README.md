@@ -54,3 +54,5 @@
 - [開発専用セーブ補完](DEV_SAVE_COMPLETION_SPECIFICATION.md)：DEV-111実装済み。現行の対応範囲は同仕様を参照。
 
 - [固定ダンジョン仕様](DUNGEON_SPECIFICATION.md)・[作成ルール](DUNGEON_CREATION_RULES.md)・[制作一覧](DUNGEON_CATALOG.md)：2026-11-30追加決定。DEV-060で20個を実装。
+
+- [汎用MOBカタログ設計案（DEV-121）](mob-catalog/README.md)。系統・能力値案・共通戦闘と固定ダンジョンの対応。
