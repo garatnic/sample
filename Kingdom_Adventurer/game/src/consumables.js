@@ -1,4 +1,4 @@
-import { items } from './equipment.js?v=77';
+import { items } from './equipment.js?v=79';
 import { maxHealth } from './growth.js?v=77';
 
 import { maxMp, restoreResources } from './recovery.js?v=78';

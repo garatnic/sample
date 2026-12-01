@@ -5,15 +5,15 @@ import { createSkills } from './skills.js?v=77';
 import { maxHealth } from './growth.js?v=77';
 import { gameDay, nextMorningMinute } from './clock.js?v=34';
 import { settings, animalTypes, mobTypes } from './settings.js?v=77';
-import { equipItem, items, defenseRating } from './equipment.js?v=77';
+import { equipItem, items, defenseRating } from './equipment.js?v=79';
 import { field } from './world.js?v=77';
 import { nationLayouts } from './nation-layout.js?v=77';
-import { mobsIn, removeMob } from './mob-world.js?v=78';
-import { hitMob, physicalDamage } from './combat.js?v=78';
+import { mobsIn, removeMob } from './mob-world.js?v=79';
+import { hitMob, physicalDamage } from './combat.js?v=79';
 import { acceptQuest, activeNpcQuests, canFundQuest, failQuest, questReady,
-  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=77';
-import { dropLoot, takeDrop } from './loot.js?v=77';
-import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=77';
+  recordQuestDefeat, refreshGuild, reportQuest } from './quests.js?v=79';
+import { dropLoot, takeDrop } from './loot.js?v=79';
+import { acceptsItem, buyItem, salePrice, sellItem, sellableQuantity, shopInventory } from './shop.js?v=79';
 
 import { adventurerActivities, guardDuration, merchantThreats, rendezvousDuration } from './escort-state.js?v=71';
 

@@ -15,6 +15,7 @@ const attackIntervals = {
   sword: 0.64,
   axe: 0.70,
   mace: 0.76,
+  greatsword: 0.84,
   hammer: 0.90,
 };
 
@@ -32,12 +33,16 @@ export function armorDefense(item, wearer) {
 
 export const items = new Map([
   ...[...tradeGoods].map(([id, good]) => [id, { category: 'trade', name: good.name, price: tradeSettings.basePrice }]),
-  ['iron-dagger', { slot: 'weapon', category: 'dagger', skill: 'one-handed', name: '鉄の短剣', price: 10, range: 22, bonus: 2 }],
-  ['iron-sword', { slot: 'weapon', category: 'sword', skill: 'one-handed', name: '鉄の剣', price: 20, range: 30, bonus: 5 }],
-  ['iron-mace', { slot: 'weapon', category: 'mace', skill: 'one-handed', name: '鉄のメイス', price: 30, range: 30, bonus: 8 }],
-  ['iron-hammer', { slot: 'weapon', category: 'hammer', skill: 'two-handed', name: '鉄の槌', price: 40, range: 34, bonus: 14 }],
-  ['iron-helmet', { slot: 'head', name: '鉄の兜', price: 20, armorSkill: 'light-armor', defense: 12 }],
-  ['leather-armor', { slot: 'body', name: '革の鎧', price: 20, armorSkill: 'light-armor', defense: 18 }],
+  ['iron-dagger', { slot: 'weapon', category: 'dagger', skill: 'one-handed', name: '鉄の短剣', price: 10, range: 22, bonus: 4 }],
+  ['iron-sword', { slot: 'weapon', category: 'sword', skill: 'one-handed', name: '鉄の剣', price: 20, range: 30, bonus: 7 }],
+  ['iron-mace', { slot: 'weapon', category: 'mace', skill: 'one-handed', name: '鉄のメイス', price: 30, range: 30, bonus: 9 }],
+  ['iron-hammer', { slot: 'weapon', category: 'hammer', skill: 'two-handed', name: '鉄の槌', price: 40, range: 34, bonus: 18 }],
+  ['iron-war-axe', { slot: 'weapon', category: 'axe', skill: 'one-handed', name: '鉄の片手斧', price: 30, range: 30, bonus: 8 }],
+  ['iron-greatsword', { slot: 'weapon', category: 'greatsword', skill: 'two-handed', name: '鉄の両手剣', price: 50, range: 34, bonus: 15 }],
+  ['steel-sword', { slot: 'weapon', category: 'sword', skill: 'one-handed', name: '鋼鉄の剣', price: 45, range: 30, bonus: 8 }],
+  ['iron-helmet', { slot: 'head', name: '鉄の兜', price: 20, armorSkill: 'light-armor', defense: 15 }],
+  ['steel-helmet', { slot: 'head', name: '鋼鉄の兜', price: 125, armorSkill: 'heavy-armor', defense: 17 }],
+  ['leather-armor', { slot: 'body', name: '革の鎧', price: 20, armorSkill: 'light-armor', defense: 26 }],
   ['iron-armor', { slot: 'body', name: '鉄の鎧', price: 40, armorSkill: 'heavy-armor', defense: 25 }],
   ['leather-right', { slot: 'arm-r', name: '革の右腕当て', price: 5, armorSkill: 'light-armor', defense: 4 }],
   ['leather-left', { slot: 'arm-l', name: '革の左腕当て', price: 5, armorSkill: 'light-armor', defense: 4 }],

@@ -1,18 +1,18 @@
-import { useItem } from '../game/src/consumables.js?v=78';
+import { useItem } from '../game/src/consumables.js?v=79';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
 import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=78';
-import { createMobWorld } from '../game/src/mob-world.js?v=78';
+import { createMobWorld } from '../game/src/mob-world.js?v=79';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=78';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=78';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=78';
+import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=79';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=79';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=79';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
-import { armorDefense, defenseRating, items } from '../game/src/equipment.js?v=77';
+import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=79';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -39,16 +39,16 @@ test('SKILL-01: roster, independent progress, thresholds, cap and inert skills',
 test('SKILL-02: base weapon XP, matching damage calculation and level carryover', () => {
   const p = character();
   const sword = items.get('iron-sword');
-  assert.equal(playerAttack(p, sword), 5 * 1.075);
-  assert.equal(playerAttack(p, items.get('iron-hammer')), 14 * 1.075);
+  assert.equal(playerAttack(p, sword), 7 * 1.075);
+  assert.equal(playerAttack(p, items.get('iron-hammer')), 18 * 1.075);
   recordWeaponHit(p, sword, 0);
   recordWeaponHit(p, items.get('iron-hammer'), 31);
   assert.equal(p.skills.get(id).experience, 0);
-  assert.equal(p.skills.get(twoHanded).experience, 84);
+  assert.equal(p.skills.get(twoHanded).experience, 108);
   recordWeaponHit(p, sword, 23);
-  assert.equal(p.skills.get(id).experience, 30);
+  assert.equal(p.skills.get(id).experience, 42);
   p.skills.get(id).value = 100;
-  assert.equal(playerAttack(p, sword), 7.5);
+  assert.equal(playerAttack(p, sword), 10.5);
   p.skills.get('archery').value = 50;
   assert.equal(playerAttack(p, { bonus: 8, skill: 'archery' }, { bonus: 4 }), 15);
   p.skills.get('heavy-armor').value = 50;
@@ -65,7 +65,7 @@ test('SKILL-02: base weapon XP, matching damage calculation and level carryover'
     settings.difficulty = difficultyLevels.legendary;
     hitMob(p, target, true);
     hitMob(p, target);
-    assert.equal(target.hp, 100 - 7.5 * 0.25 - 7.5);
+    assert.equal(target.hp, 100 - 10.5 * 0.25 - 10.5);
   } finally {
     settings.difficulty = previousDifficulty;
   }
@@ -88,7 +88,7 @@ test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewar
   Object.assign(p, { x: enemy.x + 16, y: enemy.y });
   updateCombat(state, 0);
   updateCombat(state, 0);
-  assert.equal(p.skills.get(id).experience, 12);
+  assert.equal(p.skills.get(id).experience, 24);
   assert(enemy.hp > 0);
   p.cooldown = 0;
   p.weaponId = null;
@@ -97,7 +97,7 @@ test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewar
   updateCombat(state, 0);
   assert.equal(encounters[0].enemy, null);
   assert.equal(p.experience, 0);
-  assert.equal(p.skills.get(id).experience, 12);
+  assert.equal(p.skills.get(id).experience, 24);
   assert.equal(state.lootDrops.length, 1);
   assert.equal(quest.progress.rat, 1);
 });
@@ -106,6 +106,15 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   const player = character();
   Object.assign(player, { level: 4, experience: 80, hp: 115, weaponId: 'iron-sword' });
   player.inventory.set('iron-sword', 1);
+  player.inventory.set('steel-helmet', 1);
+  equipItem(player, 'steel-helmet');
+  assert.equal(defenseRating(player), 17 * 1.06 + 25);
+  unequipSlot(player, 'head');
+  assert.equal(defenseRating(player), 0);
+  equipItem(player, 'steel-helmet');
+  const greatsword = items.get('iron-greatsword');
+  assert.equal(attackInterval(greatsword), 0.84);
+  assert.equal(playerAttack(player, greatsword), 15 * 1.075);
   player.skills.set(id, { value: 22, experience: 18 });
   player.skills.set(twoHanded, { value: 16, experience: 84 });
   player.skills.set('restoration', { value: 16, experience: 4.25 });
@@ -116,6 +125,8 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
   assert.equal(data.version, 23);
+  assert.equal(restored.player.armor.get('head'), 'steel-helmet');
+  assert.equal(restored.shopStock['weapon-shop'].get('steel-sword'), 1);
   const shipment = structuredClone(data);
   const merchant = shipment.merchants.individuals[0];
   merchant.gold = 0;
@@ -258,7 +269,7 @@ test('SKILL-07: the iron hammer grants two-handed XP and raises character XP on 
   Object.assign(player, { x: enemy.x + 16, y: enemy.y });
   updateCombat(state, 0);
   updateCombat(state, 0);
-  assert.deepEqual(skill, { value: 16, experience: 4 });
+  assert.deepEqual(skill, { value: 16, experience: 28 });
   assert.equal(player.experience, 16);
   assert.equal(player.skills.get(id).experience, 0);
 });

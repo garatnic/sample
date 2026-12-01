@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { items } from '../game/src/equipment.js?v=77';
+import { items } from '../game/src/equipment.js?v=79';
 import { start, shopDoors } from '../game/src/world.js?v=77';
 import { nationLayouts } from '../game/src/nation-layout.js?v=77';
-import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=77';
+import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=79';
 import { captureNations, restoreNations } from '../game/src/nation-save.js?v=77';
 import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=77';
 import { reserves, settleNationDay, storageRoom, updateNationDemand } from '../game/src/nation-economy.js?v=77';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=78';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=79';
 
 const midnight = firstMinuteOfDay(gameDay(0) + 1);
 const makeShops = () => ({

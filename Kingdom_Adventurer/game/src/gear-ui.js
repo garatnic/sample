@@ -1,8 +1,8 @@
 import { playerAttack } from './weapon-skill.js?v=77';
 import { maxHealth } from './growth.js?v=77';
-import { armorDefense, attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=77';
-import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=77';
-import { canUseItem, useItem } from './consumables.js?v=78';
+import { armorDefense, attackInterval, canEquipItem, defenseRating, equippedId, equipItem, items, ringSlots, slots, unequipSlot } from './equipment.js?v=79';
+import { acceptsItem, buyItem, inventoryTabs, itemGroup, sellableQuantity, sellItem, shops, shopBalance, shopInventory, shopPrice, tradeNation } from './shop.js?v=79';
+import { canUseItem, useItem } from './consumables.js?v=79';
 import { maxMp } from './recovery.js?v=78';
 
 export function setupGearMenus(state, input) {
