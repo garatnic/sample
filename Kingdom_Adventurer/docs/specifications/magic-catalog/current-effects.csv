@@ -1,0 +1,14 @@
+current_source,source_kind,effect_id,magnitude,unit,timing,condition,ability_id,comparison_ability_id,notes
+recovery.castRecovery,spell,ke-recover-hp,10,points,instant,living; missing HP; MP>=10; 2 s cooldown,ka-original-minor-recovery,ka-sm-healing,Healing reference 10 points/s and 12 MP/s; current uses 10 MP/cast and 2 s cooldown
+recovery.advanceRecovery,natural_recovery,ke-recover-hp,0.5,percent_max/s,continuous,living; world time advances,na,na,rate retained as observation only
+recovery.advanceRecovery,natural_recovery,ke-recover-mp,1,percent_max/s,continuous,living; world time advances,na,na,rate retained as observation only
+healing-potion,medicine,ke-recover-hp,25,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+weak-poison,poison,ke-damage-hp-poison,8,points,on_next_successful_normal_hit,no pending poison; no physical defense or difficulty scaling in current code,na,ka-sm-poison-rune,current additive damage; Poison Rune has placement and per_second binding
+apple,food,ke-recover-hp,1,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+tree-nut,food,ke-recover-hp,1,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+bread,food,ke-recover-hp,2,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+bread,food,ke-recover-mp,1,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+water,food,ke-recover-hp,1,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+water,food,ke-recover-mp,1,points,instant,living; inventory; at least one affected resource below maximum,na,na,na
+inn.rest,rest,ke-recover-hp,unknown,to_max,instant_at_completion,successful lodging; resource set to maximum,na,na,na
+inn.rest,rest,ke-recover-mp,unknown,to_max,instant_at_completion,successful lodging; resource set to maximum,na,na,na

@@ -1,0 +1,591 @@
+ability_id,stage,sequence,effect_id,reference_effect_id,magnitude,unit,basis,timing,duration_s,area,area_unit,condition,target,stack_refresh_cancel,resistance_interaction,qualifier
+ka-sm-additional-werewolf-transformations,na,1,ke-ref-additional-werewolf-transformations,me-additional-werewolf-transformations,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-adrenaline-rush,na,1,ke-regen-stamina,me-stamina-regeneration,10,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-agent-of-dibella,na,1,ke-ref-agent-of-dibella,me-agent-of-dibella,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-agent-of-mara,na,1,ke-resistance-magic,me-magic-resistance,15,percent,base,modifier,na,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ahzidal-s-genius,na,1,ke-ref-ahzidal-s-genius,me-ahzidal-s-genius,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-alduin-soul-snare-mist,na,1,ke-ref-soul-snare-mist,me-soul-snare-mist,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ancestor-s-wrath,na,1,ke-damage-hp-fire,me-fire-damage,8,points/s,base,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ancient-knowledge,na,1,ke-ref-ancient-knowledge,me-ancient-knowledge,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-animal-allegiance,1,1,ke-ref-command-animal,me-command-animal,unknown,unknown,unknown,unknown,30,75,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-animal-allegiance,2,1,ke-ref-command-animal,me-command-animal,unknown,unknown,unknown,unknown,45,150,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-animal-allegiance,3,1,ke-ref-command-animal,me-command-animal,unknown,unknown,unknown,unknown,60,250,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-arniel-s-convection,na,1,ke-ref-flames,me-flames,1,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ash-rune,na,1,ke-ref-ash-immobilization,me-ash-immobilization,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,area,unknown,immobilized target is protected from damage,Immobilized targets are protected from damage
+ka-sm-ash-shell,na,1,ke-ref-ash-immobilization,me-ash-immobilization,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,single,unknown,immobilized target is protected from damage,Immobilized targets are protected from damage
+ka-sm-aura-whisper,1,1,ke-ref-detect-life-forces,me-detect-life-forces,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-aura-whisper,2,1,ke-ref-detect-life-forces,me-detect-life-forces,unknown,unknown,unknown,unknown,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-aura-whisper,3,1,ke-ref-detect-life-forces,me-detect-life-forces,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bane-of-the-undead,na,1,ke-ref-stagger-area-attack,me-stagger-area-attack,0.05,reported_points,reported,unknown,unknown,80,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-bane-of-the-undead,na,2,ke-ref-turn-greater-undead,me-turn-greater-undead,30,target_level,base,unknown,30,80,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-bane-of-the-undead,na,3,ke-ref-bane-of-the-undead,me-bane-of-the-undead,50,reported_points,reported,unknown,unknown,80,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-bane-of-the-undead,na,4,ke-damage-hp-sun,me-sun-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions
+ka-sm-banish-daedra,na,1,ke-ref-banish,me-banish,15,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-banish-daedra,na,2,ke-ref-banish-command-daedra-push,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-banish-daedra,na,3,ke-damage-hp-unspecified,me-banish-damage-health,20,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-banish-undead,na,1,ke-ref-banish,me-banish,15,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-banish-undead,na,2,ke-ref-banish-push,me-banish-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-banish-undead,na,3,ke-damage-hp-unspecified,me-banish-damage-health,20,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bardic-knowledge,na,1,ke-ref-bardic-knowledge,me-bardic-knowledge,unknown,unknown,unknown,unknown,300,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-battle-cry,na,1,ke-ref-battle-cry,me-battle-cry,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-battle-fury,1,1,ke-ref-fortify-ally-attack-speed,me-fortify-ally-attack-speed,1.3,multiplier,reported,unknown,60,25,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-battle-fury,2,1,ke-ref-fortify-ally-attack-speed,me-fortify-ally-attack-speed,1.5,multiplier,reported,unknown,120,25,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-battle-fury,3,1,ke-ref-fortify-ally-attack-speed,me-fortify-ally-attack-speed,1.7,multiplier,reported,unknown,180,25,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-beast-form,na,1,ke-ref-beast-form,me-beast-form,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-become-ethereal,1,1,ke-ref-ethereal-form,me-ethereal-form,unknown,unknown,unknown,unknown,8,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-become-ethereal,2,1,ke-ref-ethereal-form,me-ethereal-form,unknown,unknown,unknown,unknown,13,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-become-ethereal,3,1,ke-ref-ethereal-form,me-ethereal-form,unknown,unknown,unknown,unknown,18,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bend-will,1,1,ke-ref-cleanse-all-maker-stone,me-cleanse-all-maker-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bend-will,2,1,ke-ref-control-actors,me-control-actors,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bend-will,3,1,ke-ref-tame-dragon,me-tame-dragon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-berserker-rage,na,1,ke-ref-incoming-damage-multiplier,me-incoming-damage-multiplier,0.5,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-berserker-rage,na,2,ke-ref-outgoing-damage-multiplier,me-outgoing-damage-multiplier,2,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-black-market,na,1,ke-ref-black-market,me-black-market,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-blizzard,na,1,ke-damage-hp-frost,me-frost-damage,20,points/s,base,per_second,10,40,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-blizzard,na,2,ke-ref-on-ice-paralyze,me-on-ice-paralyze,unknown,unknown,unknown,unknown,3,40,source_ft,perk or special condition; see source,area,unknown,unknown,unknown
+ka-sm-boethiah-s-blessing,na,1,ke-ref-boethiah-s-blessing,me-boethiah-s-blessing,5,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bones-of-the-earth,na,1,ke-ref-physical-damage-reduction-resistance-hp-physical,me-physical-damage-reduction-resistance-hp-physical,80,percent,base,modifier,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-bound-battleaxe,na,1,ke-ref-bound-axe,me-bound-axe,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown
+ka-sm-bound-bow,na,1,ke-ref-bound-bow,me-bound-bow,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown
+ka-sm-bound-dagger,na,1,ke-ref-bound-dagger,me-bound-dagger,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown
+ka-sm-bound-quiver,na,1,ke-ref-bound-quiver,me-bound-quiver,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-bound-sword,na,1,ke-ref-bound-sword,me-bound-sword,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown
+ka-sm-breath-of-nchuak,na,1,ke-ref-breath-of-nchuak,me-breath-of-nchuak,15,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-creatures,na,1,ke-ref-command-animal,me-command-animal,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-dragon,1,1,ke-ref-no-effect,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-dragon,2,1,ke-ref-no-effect,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-dragon,3,1,ke-ref-summon-odahviing,me-summon-odahviing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-of-valor,1,1,ke-ref-summon-gormlaith-golden-hilt,me-summon-gormlaith-golden-hilt,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-of-valor,2,1,ke-ref-summon-felldir-the-old,me-summon-felldir-the-old,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-of-valor,3,1,ke-ref-summon-hakon-one-eye,me-summon-hakon-one-eye,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-to-arms,na,1,ke-ref-fortify-marksman,me-fortify-marksman,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-to-arms,na,2,ke-ref-fortify-one-handed,me-fortify-one-handed,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-to-arms,na,3,ke-ref-fortify-two-handed,me-fortify-two-handed,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-to-arms,na,4,ke-fortify-hp,me-fortify-health,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-call-to-arms,na,5,ke-fortify-stamina,me-fortify-stamina,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-calm,na,1,ke-ref-calm,me-calm,9,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-candlelight,na,1,ke-ref-candlelight,me-candlelight,5,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-chain-lightning,na,1,ke-damage-hp-shock,me-shock-damage,40,points,base,instant,na,20,source_ft,unknown,multiple,unknown,unknown,unknown
+ka-sm-chain-lightning,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,20.0,points,reported,instant,na,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-chain-lightning,na,3,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-chain-lightning,na,4,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,20,source_ft,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-champion-of-the-night,na,1,ke-ref-champion-of-the-night,me-champion-of-the-night,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-choking-grasp,na,1,ke-transfer-hp,me-absorb-health,8,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-circle-of-protection,na,1,ke-ref-circle-of-protection,me-circle-of-protection,20,target_level,base,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-clairvoyance,na,1,ke-ref-clairvoyance,me-clairvoyance,unknown,unknown,unknown,unknown,1,unknown,unknown,unknown,quest_objective,unknown,unknown,unknown
+ka-sm-claws,na,1,ke-ref-claws,me-claws,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-clear-skies,1,1,ke-ref-clear-weather,me-clear-weather,unknown,unknown,unknown,unknown,25,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-clear-skies,2,1,ke-ref-clear-weather,me-clear-weather,unknown,unknown,unknown,unknown,40,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-clear-skies,3,1,ke-ref-clear-weather,me-clear-weather,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-close-wounds,na,1,ke-recover-hp,me-restore-health,100,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-close-wounds,na,2,ke-recover-stamina,me-restore-stamina,100,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,unknown,unknown,unknown,unknown
+ka-sm-command-animal,na,1,ke-ref-command-animal,me-command-animal,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-command-daedra,na,1,ke-ref-command,me-command,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-command-daedra,na,2,ke-ref-banish-command-daedra-push,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-companion-s-insight,na,1,ke-ref-companion-s-insight,me-companion-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-conjure-ancient-deathpriest,na,1,ke-ref-ancient-deathpriest,me-ancient-deathpriest,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-ash-guardian,na,1,ke-ref-conjure-ash-guardian,me-conjure-ash-guardian,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-ash-spawn,na,1,ke-ref-conjure-ash-spawn,me-conjure-ash-spawn,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-ayleid-lich,na,1,ke-ref-ayleid-lich,me-ayleid-lich,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-bone-colossus,na,1,ke-ref-bone-colossus,me-bone-colossus,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-boneman,na,1,ke-ref-conjure-boneman,me-conjure-boneman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-cursed-spectre,na,1,ke-ref-cursed-spectre,me-cursed-spectre,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-dark-seducer-archer,na,1,ke-ref-dark-seducer-archer,me-dark-seducer-archer,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-dark-seducer-warrior,na,1,ke-ref-dark-seducer-warrior,me-dark-seducer-warrior,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-dragon-priest,na,1,ke-ref-conjure-dragon-priest,me-conjure-dragon-priest,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-dremora-lord,na,1,ke-ref-conjure-dremora-lord,me-conjure-dremora-lord,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-familiar,na,1,ke-ref-conjure-familiar,me-conjure-familiar,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-flame-atronach,na,1,ke-ref-conjure-flame-atronach,me-conjure-flame-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-foul-zombie,na,1,ke-ref-conjure-foul-zombie,me-conjure-foul-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-frost-atronach,na,1,ke-ref-conjure-frost-atronach,me-conjure-frost-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-golden-saint-archer,na,1,ke-ref-golden-saint-archer,me-golden-saint-archer,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-golden-saint-warrior,na,1,ke-ref-golden-saint-warrior,me-golden-saint-warrior,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-haunting-spirit,na,1,ke-ref-conjure-haunting-spirit,me-conjure-haunting-spirit,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-malignant-zombie,na,1,ke-ref-conjure-malignant-zombie,me-conjure-malignant-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-mistman,na,1,ke-ref-conjure-mistman,me-conjure-mistman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-putrid-zombie,na,1,ke-ref-conjure-putrid-zombie,me-conjure-putrid-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-seeker,na,1,ke-ref-conjure-seeker,me-conjure-seeker,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-skeleton-champion,na,1,ke-ref-skeleton-champion,me-skeleton-champion,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-skeleton-marksman,na,1,ke-ref-skeleton-marksman,me-skeleton-marksman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-skeleton-minion,na,1,ke-ref-skeleton-minion,me-skeleton-minion,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-skeleton-warlock,na,1,ke-ref-skeleton-warlock,me-skeleton-warlock,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-staada,na,1,ke-ref-staada,me-staada,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-storm-atronach,na,1,ke-ref-conjure-storm-atronach,me-conjure-storm-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-tomb-guardian,na,1,ke-ref-tomb-guardian,me-tomb-guardian,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-undying-ghost,na,1,ke-ref-conjure-undying-ghost,me-conjure-undying-ghost,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-werebear,na,1,ke-ref-conjure-werebear,me-conjure-werebear,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-conjure-wrathman,na,1,ke-ref-conjure-wrathman,me-conjure-wrathman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-conjure-zombie,na,1,ke-ref-conjure-zombie,me-conjure-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-corpse-curse,na,1,ke-paralyze,me-paralyze,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-courage,na,1,ke-ref-courage,me-courage,100,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-courage,na,2,ke-fortify-hp,me-fortify-health,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-courage,na,3,ke-fortify-stamina,me-fortify-stamina,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,1,1,ke-damage-hp-unspecified,me-damage-health,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,1,2,ke-ref-cyclone-knockback,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,2,1,ke-damage-hp-unspecified,me-damage-health,75,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,2,2,ke-ref-cyclone-knockback,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,3,1,ke-damage-hp-unspecified,me-damage-health,100,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-cyclone,3,2,ke-ref-cyclone-knockback,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dead-thrall,na,1,ke-ref-reanimate-thrall,me-reanimate-thrall,40,target_level,base,unknown,86313600,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-dead-thrall,na,2,ke-ref-fortified-healing,me-fortified-healing,1,reported_points,reported,unknown,86313600,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-detect-ash-source,na,1,ke-ref-detect-ash-source,me-detect-ash-source,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-detect-dead,na,1,ke-ref-detect-undead,me-detect-undead,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,undead,unknown,unknown,unknown
+ka-sm-detect-dead,na,2,ke-ref-detect-undead,me-detect-undead,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,undead,unknown,unknown,unknown
+ka-sm-detect-dead,na,3,ke-ref-detect-undead,me-detect-undead,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,undead,unknown,unknown,unknown
+ka-sm-detect-dead,na,4,ke-ref-detect-undead,me-detect-undead,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,undead,unknown,unknown,unknown
+ka-sm-detect-life,na,1,ke-ref-detect-life,me-detect-life,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,living,unknown,unknown,unknown
+ka-sm-detect-life,na,2,ke-ref-detect-life,me-detect-life,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,living,unknown,unknown,unknown
+ka-sm-detect-life,na,3,ke-ref-detect-life,me-detect-life,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,living,unknown,unknown,unknown
+ka-sm-detect-life,na,4,ke-ref-detect-life,me-detect-life,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,living,unknown,unknown,unknown
+ka-sm-disarm,1,1,ke-ref-disarm,me-disarm,12,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-disarm,2,1,ke-ref-disarm,me-disarm,20,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-disarm,3,1,ke-ref-disarm,me-disarm,30,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dismay,1,1,ke-ref-fear,me-fear,7,target_level,reported,unknown,30,36,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-dismay,2,1,ke-ref-fear,me-fear,15,target_level,reported,unknown,30,50,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-dismay,3,1,ke-ref-fear,me-fear,24,target_level,reported,unknown,30,93.75,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,1,1,ke-ref-fortify-armor,me-fortify-armor,25,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,1,2,ke-ref-fortify-power-attacks,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,2,1,ke-ref-fortify-armor,me-fortify-armor,100,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,2,2,ke-ref-fortify-power-attacks,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,2,3,ke-resistance-fire,me-fire-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,2,4,ke-resistance-frost,me-frost-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,2,5,ke-ref-summon-ancient-dragonborn,me-summon-ancient-dragonborn,unknown,unknown,unknown,unknown,unknown,unknown,unknown,HP below 50%,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,1,ke-ref-fortify-armor,me-fortify-armor,100,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,2,ke-ref-fortify-power-attacks,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,3,ke-resistance-fire,me-fire-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,4,ke-resistance-frost,me-frost-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,5,ke-ref-summon-ancient-dragonborn,me-summon-ancient-dragonborn,unknown,unknown,unknown,unknown,unknown,unknown,unknown,HP below 50%,unknown,unknown,unknown,unknown
+ka-sm-dragon-aspect,3,6,ke-ref-shout-cooldown-reduction,me-shout-cooldown-reduction,20,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-62,na,1,ke-damage-hp-unspecified,me-drain-hp,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-62,na,2,ke-damage-mp-unspecified,me-drain-mp,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-62,na,3,ke-damage-stamina-unspecified,me-drain-stamina,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-75,na,1,ke-damage-hp-unspecified,me-drain-hp,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-75,na,2,ke-damage-mp-unspecified,me-drain-mp,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-drain-vitality-lv-75,na,3,ke-damage-stamina-unspecified,me-drain-stamina,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-10,na,1,ke-damage-hp-fire,me-fire-damage,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-20,na,1,ke-damage-hp-fire,me-fire-damage,30,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-40,na,1,ke-damage-hp-fire,me-fire-damage,60,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-50,na,1,ke-damage-hp-fire,me-fire-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-58,na,1,ke-damage-hp-fire,me-fire-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-62,na,1,ke-damage-hp-fire,me-fire-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fire-breath-lv-75,na,1,ke-damage-hp-fire,me-fire-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fireball-lv-10,na,1,ke-damage-hp-fire,me-fire-damage,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fireball-lv-20,na,1,ke-damage-hp-fire,me-fire-damage,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fireball-lv-40,na,1,ke-damage-hp-fire,me-fire-damage,75,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fireball-lv-50,na,1,ke-damage-hp-fire,me-fire-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-fireball-lv-58,na,1,ke-damage-hp-fire,me-fire-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-10,na,1,ke-damage-hp-frost,me-frost-damage,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-10,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-20,na,1,ke-damage-hp-frost,me-frost-damage,30,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-20,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-30,na,1,ke-damage-hp-frost,me-frost-damage,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-30,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-40,na,1,ke-damage-hp-frost,me-frost-damage,60,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-40,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-50,na,1,ke-damage-hp-frost,me-frost-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-50,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-58,na,1,ke-damage-hp-frost,me-frost-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-58,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-75,na,1,ke-damage-hp-frost,me-frost-damage,150,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-frost-breath-lv-75,na,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-10,na,1,ke-damage-hp-frost,me-frost-damage,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-20,na,1,ke-damage-hp-frost,me-frost-damage,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-30,na,1,ke-damage-hp-frost,me-frost-damage,55,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-40,na,1,ke-damage-hp-frost,me-frost-damage,75,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-50,na,1,ke-damage-hp-frost,me-frost-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-ice-storm-lv-58,na,1,ke-damage-hp-frost,me-frost-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-infusion,na,1,ke-ref-dragon-infusion,me-dragon-infusion,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-storm-call,na,1,ke-ref-meteor-storm,me-meteor-storm,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-20,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-30,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-40,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-50,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-58,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-62,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragon-unrelenting-force-lv-75,na,1,ke-ref-knockback-stagger-na-na,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonborn-flame,na,1,ke-ref-dragonborn-flame,me-dragonborn-flame,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonborn-force,na,1,ke-ref-dragonborn-force,me-dragonborn-force,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonborn-frost,na,1,ke-ref-dragonborn-frost,me-dragonborn-frost,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonhide,na,1,ke-ref-armor-dragonhide,me-armor-dragonhide,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonhide,na,2,ke-ref-physical-damage-reduction,me-physical-damage-reduction,80,percent,base,unknown,30,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-dragonrend,1,1,ke-ref-force-dragon-to-land,me-force-dragon-to-land,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonrend,2,1,ke-ref-force-dragon-to-land,me-force-dragon-to-land,unknown,unknown,unknown,unknown,18,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonrend,3,1,ke-ref-force-dragon-to-land,me-force-dragon-to-land,unknown,unknown,unknown,unknown,22,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dragonskin,na,1,ke-ref-spell-absorption,me-spell-absorption,50,percent,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-life,na,1,ke-transfer-hp,me-drain-life,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-drain-vitality,1,1,ke-damage-stamina-unspecified,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-vitality,2,1,ke-damage-stamina-unspecified,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-vitality,2,2,ke-damage-mp-unspecified,me-drain-mp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-vitality,3,1,ke-damage-stamina-unspecified,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-vitality,3,2,ke-damage-mp-unspecified,me-drain-mp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-drain-vitality,3,3,ke-damage-hp-unspecified,me-drain-hp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dread-cloak,na,1,ke-ref-dread-cloak,me-dread-cloak,8,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-dread-zombie,na,1,ke-ref-reanimate,me-reanimate,30,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-dread-zombie,na,2,ke-ref-fortified-healing,me-fortified-healing,3,reported_points,reported,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-dread-zombie,na,3,ke-ref-reanimate-secondary-effects,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-ebonyflesh,na,1,ke-ref-armor-ebony,me-armor-ebony,100,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-elemental-blast,na,1,ke-ref-elemental-blast,me-elemental-blast,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-elemental-blast,na,2,ke-damage-hp-fire,me-fire-damage,40,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-blast,na,3,ke-damage-hp-shock,me-shock-damage,40,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-blast,na,4,ke-damage-stamina-shock,me-shock-damage-damage-stamina-shock,20.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-bolt,na,1,ke-ref-elemental-bolt,me-elemental-bolt,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-elemental-bolt,na,2,ke-damage-hp-fire,me-fire-damage,20,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-bolt,na,3,ke-damage-hp-shock,me-shock-damage,20,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-bolt,na,4,ke-damage-stamina-shock,me-shock-damage-damage-stamina-shock,10.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-burst,na,1,ke-ref-elemental-burst,me-elemental-burst,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-elemental-burst,na,2,ke-damage-hp-fire,me-fire-damage,30,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-burst,na,3,ke-damage-hp-shock,me-shock-damage,30,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-burst,na,4,ke-damage-stamina-shock,me-shock-damage-damage-stamina-shock,15.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-flare,na,1,ke-ref-elemental-flare,me-elemental-flare,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-elemental-flare,na,2,ke-damage-hp-fire,me-fire-damage,15,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-flare,na,3,ke-damage-hp-shock,me-shock-damage,15,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-flare,na,4,ke-damage-stamina-shock,me-shock-damage-damage-stamina-shock,7.5,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-fury,1,1,ke-ref-fortify-weapon-speed,me-fortify-weapon-speed,1.3,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-fury,2,1,ke-ref-fortify-weapon-speed,me-fortify-weapon-speed,1.5,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-elemental-fury,3,1,ke-ref-fortify-weapon-speed,me-fortify-weapon-speed,1.7,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-embrace-of-shadows,na,1,ke-ref-embrace-of-shadows,me-embrace-of-shadows,unknown,unknown,unknown,unknown,180,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-equilibrium,na,1,ke-damage-hp-unspecified,me-damage-health,25,points/s,base,per_second,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-equilibrium,na,2,ke-recover-mp,me-restore-magicka,25,points/s,base,per_second,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-eternal-spirit,na,1,ke-ref-eternal-spirit,me-eternal-spirit,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-expel-daedra,na,1,ke-ref-banish,me-banish,20,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-expel-daedra,na,2,ke-ref-banish-command-daedra-push,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-expel-daedra,na,3,ke-damage-hp-unspecified,me-banish-damage-health,40,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fast-healing,na,1,ke-recover-hp,me-restore-health,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fast-healing,na,2,ke-recover-stamina,me-restore-stamina,50,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,unknown,unknown,unknown,unknown
+ka-sm-father-s-love,na,1,ke-ref-healing-received-modifier,me-healing-received-modifier,25,percent,base,modifier,28800,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fear,na,1,ke-ref-fear,me-fear,9,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-fenrik-s-welcome,na,1,ke-ref-fenrik-s-welcome,me-fenrik-s-welcome,unknown,unknown,unknown,unknown,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fire-breath,1,1,ke-damage-hp-fire,me-fire-damage,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fire-breath,2,1,ke-damage-hp-fire,me-fire-damage,70,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fire-breath,3,1,ke-damage-hp-fire,me-fire-damage,90,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fire-explosion,na,1,ke-damage-hp-fire,me-fire-explosion,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-fire-rune,na,1,ke-damage-hp-fire,me-fire-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-fire-spit,na,1,ke-damage-hp-fire,me-fire-spit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-fire-storm,na,1,ke-ref-fire-storm-65,me-fire-storm-65,75,reported_points,reported,unknown,unknown,65,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-fire-storm,na,2,ke-ref-fire-storm-25,me-fire-storm-25,50,reported_points,reported,unknown,unknown,25,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-fire-storm,na,3,ke-ref-it-burns-hysteria,me-it-burns-hysteria,99,reported_points,conditional,unknown,7,100,source_ft,perk or special condition; see source,area,unknown,unknown,unknown
+ka-sm-fire-storm,na,4,ke-damage-hp-fire,me-fire-damage,100,points,reported,instant,na,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions
+ka-sm-fireball,na,1,ke-damage-hp-fire,me-fire-damage,40,points,base,instant,na,15,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-fireball,na,2,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,area,unknown,unknown,unknown
+ka-sm-fireball,na,3,ke-ref-intense-flames-rout,me-intense-flames-rout,99,reported_points,conditional,unknown,15,15,source_ft,perk or special condition; see source,area,unknown,unknown,unknown
+ka-sm-fireball,na,4,ke-damage-hp-fire,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application
+ka-sm-firebolt,na,1,ke-damage-hp-fire,me-fire-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-firebolt,na,2,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-firebolt,na,3,ke-ref-intense-flames-fear,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-firebolt,na,4,ke-damage-hp-fire,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application
+ka-sm-flame-cloak,na,1,ke-damage-hp-fire,me-fire-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-flame-thrall,na,1,ke-ref-conjure-flame-thrall,me-conjure-flame-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-flames,na,1,ke-damage-hp-fire,me-fire-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-flames,na,2,ke-ref-intense-flames-fear,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-flames,na,3,ke-damage-hp-fire,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application
+ka-sm-flaming-familiar,na,1,ke-ref-conjure-flaming-familiar,me-conjure-flaming-familiar,unknown,unknown,unknown,unknown,6,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-force-without-effort,na,1,ke-ref-force-without-effort,me-force-without-effort,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-freeze,na,1,ke-damage-hp-frost,me-frost-damage,20,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-freeze,na,2,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-freeze,na,3,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,15,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-freeze,na,4,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-frenzy,na,1,ke-ref-frenzy,me-frenzy,14,target_level,base,unknown,60,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-frenzy,na,2,ke-ref-rally-secondary,me-rally-secondary,14,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-frenzy-rune,na,1,ke-ref-frenzy-rune,me-frenzy-rune,20,target_level,base,unknown,30,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-frost-breath,1,1,ke-damage-hp-frost,me-frost-damage,10,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-breath,1,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-breath,2,1,ke-damage-hp-frost,me-frost-damage,14,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-breath,2,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-breath,3,1,ke-damage-hp-frost,me-frost-damage,18,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-breath,3,2,ke-ref-slow,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frost-cloak,na,1,ke-damage-hp-frost,me-frost-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-frost-cloak,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,8,points/s,reported,per_second,60,unknown,unknown,unknown,area,unknown,unknown,unknown
+ka-sm-frost-rune,na,1,ke-damage-hp-frost,me-frost-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-frost-rune,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,50,points,reported,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-frost-thrall,na,1,ke-ref-conjure-frost-thrall,me-conjure-frost-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-frostbite,na,1,ke-damage-hp-frost,me-frost-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-frostbite,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,8,points/s,reported,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-frostbite,na,3,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,4,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-frostbite,na,4,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-frostmoon-bloodlust,na,1,ke-ref-frostmoon-bloodlust,me-frostmoon-bloodlust,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frostmoon-howl,na,1,ke-ref-frostmoon-howl,me-frostmoon-howl,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frostmoon-hunt,na,1,ke-ref-frostmoon-hunt,me-frostmoon-hunt,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-frostmoon-instinct,na,1,ke-ref-frostmoon-instinct,me-frostmoon-instinct,unknown,unknown,unknown,unknown,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-fury,na,1,ke-ref-fury,me-fury,6,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-fury,na,2,ke-ref-courage-secondary,me-courage-secondary,6,reported_points,reported,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-grand-healing,na,1,ke-recover-hp,me-restore-health-area,200,points,base,instant,unknown,15,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-grand-healing,na,2,ke-recover-stamina,me-restore-stamina-area,200,reported_points,conditional,unknown,unknown,15,source_ft,Respite perk,area,unknown,unknown,unknown
+ka-sm-grand-healing,na,3,ke-recover-hp,me-restore-health,200,points,base,instant,unknown,unknown,unknown,unknown,area,unknown,unknown,unknown
+ka-sm-grand-healing,na,4,ke-recover-stamina,me-restore-stamina,200,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,area,unknown,unknown,unknown
+ka-sm-greater-ward,na,1,ke-ward,me-ward-greater,80,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown
+ka-sm-greater-ward,na,2,ke-ref-shield-lesser,me-shield-lesser,80,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-guardian-circle,na,1,ke-ref-guardian-circle,me-guardian-circle,35,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-guardian-circle,na,2,ke-recover-hp,me-restore-health,20,points/s,reported,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions
+ka-sm-hangman-s-noose,na,1,ke-transfer-hp,me-absorb-health,26,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-harmony,na,1,ke-ref-harmony,me-harmony,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-heal-other,na,1,ke-recover-hp,me-restore-health,75,points,base,instant,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-heal-other,na,2,ke-recover-stamina,me-restore-stamina,75,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,single,unknown,unknown,unknown
+ka-sm-heal-undead,na,1,ke-ref-restore-health-to-undead,me-restore-health-to-undead,75,points,base,instant,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-heal-undead,na,2,ke-recover-stamina,me-restore-stamina,75,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,undead,unknown,unknown,unknown
+ka-sm-healing,na,1,ke-recover-hp,me-restore-health,10,points/s,base,per_second,1,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-healing,na,2,ke-recover-stamina,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,self,unknown,unknown,unknown
+ka-sm-healing-hands,na,1,ke-recover-stamina,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,single,unknown,unknown,unknown
+ka-sm-healing-hands,na,2,ke-recover-hp,me-restore-health,10,points/s,base,per_second,unknown,unknown,unknown,unknown,living,unknown,unknown,unknown
+ka-sm-highborn,na,1,ke-regen-mp,me-highborn,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-histskin,na,1,ke-ref-histskin,me-histskin,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-howl-of-the-pack,na,1,ke-ref-howl-of-the-pack,me-howl-of-the-pack,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-hysteria,na,1,ke-ref-hysteria,me-hysteria,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-ice-form,1,1,ke-damage-hp-frost,me-frost-damage,2,points/s,base,per_second,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-form,1,2,ke-ref-paralysis-in-ice,me-paralysis-in-ice,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-form,2,1,ke-damage-hp-frost,me-frost-damage,2,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-form,2,2,ke-ref-paralysis-in-ice,me-paralysis-in-ice,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-form,3,1,ke-damage-hp-frost,me-frost-damage,2,points/s,base,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-form,3,2,ke-ref-paralysis-in-ice,me-paralysis-in-ice,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-ice-spike,na,1,ke-damage-hp-frost,me-frost-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-ice-spike,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,25,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-ice-spike,na,3,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-ice-spike,na,4,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,3,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-ice-spike,na,5,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-ice-storm,na,1,ke-damage-hp-frost,me-frost-damage,40,reported_points,reported,unknown,unknown,15,source_ft,unknown,multiple,unknown,unknown,unknown
+ka-sm-ice-storm,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-ice-storm,na,3,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,5,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-ice-storm,na,4,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,15,source_ft,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-ice-storm,na,5,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-icy-spear,na,1,ke-damage-hp-frost,me-frost-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-icy-spear,na,2,ke-damage-stamina-frost,me-frost-damage-damage-stamina-frost,60,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-icy-spear,na,3,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-icy-spear,na,4,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,3,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-icy-spear,na,5,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-ignite,na,1,ke-damage-hp-fire,me-fire-damage,4,points/s,base,per_second,15,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-ignite,na,2,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-ignite,na,3,ke-ref-intense-flames-fear,me-intense-flames-fear,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-imperial-luck,na,1,ke-ref-imperial-luck,me-imperial-luck,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-incinerate,na,1,ke-damage-hp-fire,me-fire-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-incinerate,na,2,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-incinerate,na,3,ke-ref-intense-flames-fear,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-incinerate,na,4,ke-damage-hp-fire,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application
+ka-sm-invisibility,na,1,ke-ref-invisibility,me-invisibility,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,self,ends on attack or interaction,unknown,unknown
+ka-sm-ironflesh,na,1,ke-ref-armor-iron,me-armor-iron,80,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-knowledge-drain,na,1,ke-ref-knowledge-drain,me-knowledge-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-kyne-s-peace,1,1,ke-ref-calm-animals,me-calm-animals,20,target_level,reported,unknown,60,75,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-kyne-s-peace,2,1,ke-ref-calm-animals,me-calm-animals,20,target_level,reported,unknown,120,150,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-kyne-s-peace,3,1,ke-ref-calm-animals,me-calm-animals,20,target_level,reported,unknown,180,225,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-leaf-blast,na,1,ke-damage-hp-unspecified,me-leaf-blast-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-lesser-ward,na,1,ke-ward,me-ward-lesser,40,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown
+ka-sm-lesser-ward,na,2,ke-ref-shield-lesser,me-shield-lesser,40,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-lightning-bolt,na,1,ke-damage-hp-shock,me-shock-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-lightning-bolt,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,12.5,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-lightning-bolt,na,3,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-lightning-bolt,na,4,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-lightning-cloak,na,1,ke-damage-hp-shock,me-shock-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-lightning-cloak,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,4.0,points/s,reported,per_second,60,unknown,unknown,unknown,area,unknown,unknown,unknown
+ka-sm-lightning-rune,na,1,ke-damage-hp-shock,me-shock-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-lightning-rune,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,unknown,points,reported,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-lightning-storm,na,1,ke-damage-hp-shock,me-shock-damage,75,points/s,base,per_second,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-lightning-storm,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,37.5,points/s,reported,per_second,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-lightning-storm,na,3,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-lover-s-comfort,na,1,ke-ref-lover-s-comfort,me-lover-s-comfort,15,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-lover-s-insight,na,1,ke-ref-lover-s-insight,me-lover-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-magelight,na,1,ke-ref-magelight,me-magelight,5,reported_points,reported,unknown,60,unknown,unknown,unknown,point_or_actor,unknown,unknown,unknown
+ka-sm-magic-resistance,na,1,ke-ref-magic-resistance-resistance-na-na,me-magic-resistance-resistance-na-na,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mara-s-wrath,na,1,ke-ref-resist-freezing-water,me-resist-freezing-water,unknown,unknown,unknown,unknown,32,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mara-s-wrath,na,2,ke-damage-hp-fire,me-fire-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions
+ka-sm-marked-for-death,1,1,ke-damage-hp-unspecified,me-drain-hp,1,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-marked-for-death,1,2,ke-ref-drain-armor,me-drain-armor,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-marked-for-death,2,1,ke-damage-hp-unspecified,me-drain-hp,2,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-marked-for-death,2,2,ke-ref-drain-armor,me-drain-armor,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-marked-for-death,3,1,ke-damage-hp-unspecified,me-drain-hp,3,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-marked-for-death,3,2,ke-ref-drain-armor,me-drain-armor,75,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mass-paralysis,na,1,ke-paralyze,me-paralyze,unknown,unknown,unknown,unknown,15,40,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-mass-paralysis,na,2,ke-ref-stagger-area-attack,me-stagger-area-attack,0.05,reported_points,reported,unknown,unknown,40,source_ft,unknown,area,unknown,unknown,unknown
+ka-sm-master-transmute,na,1,ke-ref-master-transmute,me-master-transmute,5,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mayhem,na,1,ke-ref-mayhem,me-mayhem,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-mayhem,na,2,ke-ref-rally-secondary,me-rally-secondary,25,reported_points,reported,unknown,60,250,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-mirror,na,1,ke-ref-mirror,me-mirror,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-mist-form,na,1,ke-ref-mist-transformation,me-mist-transformation,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mora-s-agony,na,1,ke-ref-mora-s-agony,me-mora-s-agony,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mora-s-boon,na,1,ke-ref-mora-s-boon,me-mora-s-boon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mora-s-grasp,na,1,ke-ref-mora-s-grasp,me-mora-s-grasp,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-mother-s-love,na,1,ke-ref-healing-received-modifier,me-healing-received-modifier,25,percent,base,modifier,28800,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-muffle,na,1,ke-ref-muffle,me-muffle,1,reported_points,reported,unknown,180,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-necromancer-s-ritual,na,1,ke-ref-necromancer-s-ritual,me-necromancer-s-ritual,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-necromantic-healing,na,1,ke-ref-restore-health-to-undead,me-restore-health-to-undead,10,points/s,base,per_second,1,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-necromantic-healing,na,2,ke-recover-stamina,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,undead,unknown,unknown,unknown
+ka-sm-neloth-s-health-boost,na,1,ke-ref-neloth-s-health-boost,me-neloth-s-health-boost,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-neloth-s-memory-spell,na,1,ke-ref-neloth-s-memory-spell,me-neloth-s-memory-spell,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-night-cloak,na,1,ke-damage-hp-unspecified,me-night-cloak-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-night-eye,na,1,ke-ref-night-eye,me-night-eye,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-nightingale-armor-full-set,na,1,ke-ref-nightingale-armor-full-set,me-nightingale-armor-full-set,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-nightingale-strife,na,1,ke-ref-nightingale-strife,me-nightingale-strife,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-nightingale-subterfuge,na,1,ke-ref-nightingale-subterfuge,me-nightingale-subterfuge,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-nightstalker-s-footsteps,na,1,ke-ref-nightstalker-s-footsteps,me-nightstalker-s-footsteps,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-north-wind,na,1,ke-ref-north-wind,me-north-wind,20,reported_points,reported,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-oakflesh,na,1,ke-ref-armor-oak,me-armor-oak,40,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-omen-of-warding,na,1,ke-ref-omen-of-warding,me-omen-of-warding,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-orum-s-aquatic-escape,na,1,ke-ref-orum-s-aquatic-escape,me-orum-s-aquatic-escape,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-orum-s-aquatic-escape,na,2,ke-ref-water-breathing,me-water-breathing,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-orum-s-aquatic-escape,na,3,ke-ref-night-eye,me-night-eye,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-pacify,na,1,ke-ref-pacify,me-pacify,20,target_level,base,unknown,60,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-paralysis-rune,na,1,ke-ref-paralysis-rune,me-paralysis-rune,unknown,unknown,unknown,unknown,8,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-paralyze,na,1,ke-paralyze,me-paralyze,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-paralyze,na,2,ke-ref-stagger-push,me-stagger-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-phantom-form,na,1,ke-ref-summon-greybeard-phantom,me-summon-greybeard-phantom,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-poison-rune,na,1,ke-damage-hp-poison,me-poison-rune,3,points/s,base,per_second,30,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-poison-spit,na,1,ke-damage-hp-poison,me-poison-spit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-poison-spit-attack,na,1,ke-damage-hp-poison,me-poison-spit-attack,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-polymorph-skeever,na,1,ke-ref-polymorph-skeever,me-polymorph-skeever,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-pride-of-hirstaang,na,1,ke-ref-pride-of-hirstaang,me-pride-of-hirstaang,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-pride-of-hirstaang,na,2,ke-regen-hp,me-regenerate-health,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-pride-of-hirstaang,na,3,ke-resistance-frost,me-frost-resistance,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-prowler-s-profit,na,1,ke-ref-prowler-s-profit,me-prowler-s-profit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-raise-zombie,na,1,ke-ref-reanimate,me-reanimate,6,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-raise-zombie,na,2,ke-ref-reanimate-secondary-effects,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,61,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-rally,na,1,ke-ref-rally,me-rally,100,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-rally,na,2,ke-fortify-hp,me-fortify-health,25,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-rally,na,3,ke-fortify-stamina,me-fortify-stamina,25,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-reanimate-corpse,na,1,ke-ref-reanimate,me-reanimate,13,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-reanimate-corpse,na,2,ke-ref-dark-souls-reanimate-corpse,me-dark-souls-reanimate-corpse,unknown,unknown,unknown,unknown,unknown,unknown,unknown,perk or special condition; see source,corpse,unknown,unknown,unknown
+ka-sm-reanimate-corpse,na,3,ke-ref-reanimate-secondary-effects,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-repel-lesser-undead,na,1,ke-ref-repel-lesser-undead,me-repel-lesser-undead,8,reported_points,reported,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-repel-lesser-undead,na,2,ke-ref-turn-undead-push,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-repel-undead,na,1,ke-ref-repel-undead,me-repel-undead,16,reported_points,reported,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-repel-undead,na,2,ke-ref-turn-undead-push,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-resist-disease,na,1,ke-ref-resist-disease,me-resist-disease,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-resist-disease-and-poison,na,1,ke-ref-resist-disease-and-poison,me-resist-disease-and-poison,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-resist-fire,na,1,ke-resistance-fire,me-resist-fire,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-resist-frost,na,1,ke-resistance-frost,me-resist-frost,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-resist-poison,na,1,ke-resistance-poison,me-resist-poison,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-rested,na,1,ke-ref-rested,me-rested,5,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-resurrectionshout,na,1,ke-ref-reanimate-dragon,me-reanimate-dragon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-revenant,na,1,ke-ref-reanimate,me-reanimate,21,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-revenant,na,2,ke-ref-reanimate-secondary-effects,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown
+ka-sm-root-of-power,na,1,ke-ref-spell-cost-reduction,me-spell-cost-reduction,75,percent,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-rout,na,1,ke-ref-rout,me-rout,20,target_level,base,unknown,30,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown
+ka-sm-sailor-s-repose,na,1,ke-ref-sailor-s-repose,me-sailor-s-repose,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-scholar-s-insight,na,1,ke-ref-scholar-s-insight,me-scholar-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-secret-of-arcana,na,1,ke-ref-secret-of-arcana,me-secret-of-arcana,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-secret-of-protection,na,1,ke-ref-secret-of-protection,me-secret-of-protection,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-secret-of-strength,na,1,ke-ref-secret-of-strength,me-secret-of-strength,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-secret-servant,na,1,ke-ref-secret-servant,me-secret-servant,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-seeker-drain,na,1,ke-ref-seeker-drain,me-seeker-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-seeker-of-might,na,1,ke-ref-seeker-of-might,me-seeker-of-might,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-seeker-of-shadows,na,1,ke-ref-seeker-of-shadows,me-seeker-of-shadows,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-seeker-of-sorcery,na,1,ke-ref-seeker-of-sorcery,me-seeker-of-sorcery,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-shadow-shield,na,1,ke-ref-shadow-shield,me-shadow-shield,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-shadowcloak-of-nocturnal,na,1,ke-ref-shadowcloak-of-nocturnal,me-shadowcloak-of-nocturnal,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-shrouded-armor-full-set,na,1,ke-ref-shrouded-armor-full-set,me-shrouded-armor-full-set,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-sinderion-s-serendipity,na,1,ke-ref-sinderion-s-serendipity,me-sinderion-s-serendipity,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-slow-time,1,1,ke-ref-slow-time,me-slow-time,30,percent,reported,unknown,8,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-slow-time,2,1,ke-ref-slow-time,me-slow-time,20,percent,reported,unknown,12,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-slow-time,3,1,ke-ref-slow-time,me-slow-time,10,percent,reported,unknown,16,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-cairn-summon,na,1,ke-ref-summon-soul-cairn-undead,me-summon-soul-cairn-undead,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-split,na,1,ke-ref-conjure-sundered-shade,me-conjure-sundered-shade,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-tear,1,1,ke-ref-stagger,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-tear,2,1,ke-ref-stagger,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-tear,3,1,ke-damage-hp-unspecified,me-damage-health,300,points,reported,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-tear,3,2,ke-ref-soul-trap,me-soul-trap,unknown,unknown,unknown,unknown,2,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-soul-tear,3,3,ke-ref-reanimate,me-reanimate,unknown,unknown,unknown,unknown,60,unknown,unknown,target dies,corpse,unknown,unknown,unknown
+ka-sm-soul-trap,na,1,ke-ref-soul-trap,me-soul-trap,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-sparks,na,1,ke-damage-hp-shock,me-shock-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-sparks,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,unknown,points/s,reported,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown
+ka-sm-sparks,na,3,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown
+ka-sm-spectral-arrow,na,1,ke-ref-stagger-push,me-stagger-push,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-spriggan-heal,na,1,ke-recover-hp,me-restore-health,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-steadfast-ward,na,1,ke-ward,me-ward-steadfast,60,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown
+ka-sm-steadfast-ward,na,2,ke-ref-shield-lesser,me-shield-lesser,60,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-steam-breath,na,1,ke-damage-hp-unspecified,me-steam-breath-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-stendarr-s-aura,na,1,ke-ref-stendarr-s-aura,me-stendarr-s-aura,10,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-stendarr-s-aura,na,2,ke-ref-stendarr-s-aura-light,me-stendarr-s-aura-light,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-stoneflesh,na,1,ke-ref-armor-stone,me-armor-stone,60,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-stop-rune,na,1,ke-ref-stop-rune,me-stop-rune,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-storm-call,1,1,ke-damage-hp-shock,me-shock-damage,40,points/hit,base,periodic,60,100,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes
+ka-sm-storm-call,2,1,ke-damage-hp-shock,me-shock-damage,60,points/hit,base,periodic,120,100,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes
+ka-sm-storm-call,3,1,ke-damage-hp-shock,me-shock-damage,80,points/hit,base,periodic,180,150,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes
+ka-sm-storm-thrall,na,1,ke-ref-conjure-storm-thrall,me-conjure-storm-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-strangulation,na,1,ke-transfer-hp,me-absorb-health,16,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-summon-arniel-s-shade,na,1,ke-ref-summon-arniel-s-shade,me-summon-arniel-s-shade,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-summon-arvak,na,1,ke-ref-summon-arvak,me-summon-arvak,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-summon-daedric-horse,na,1,ke-ref-daedric-horse,me-daedric-horse,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-summon-durnehviir,1,1,ke-ref-no-effect,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-durnehviir,2,1,ke-ref-no-effect,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-durnehviir,3,1,ke-ref-summon-durnehviir,me-summon-durnehviir,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-gargoyle,na,1,ke-ref-summon-gargoyle,me-summon-gargoyle,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-karstaag,na,1,ke-ref-summon-karstaag,me-summon-karstaag,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-spectral-assassin,na,1,ke-ref-summon-spectral-assassin,me-summon-spectral-assassin,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-summon-unbound-dremora,na,1,ke-ref-summon-unbound-dremora,me-summon-unbound-dremora,unknown,unknown,unknown,unknown,999,unknown,unknown,unknown,summon_point,unknown,unknown,unknown
+ka-sm-sun-fire,na,1,ke-damage-hp-sun,me-sun-bane,25,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-sun-flare,na,1,ke-ref-sun-flare,me-sun-flare,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-supernatural-reflexes,na,1,ke-ref-slow-time-slow-na-na,me-slow-time-slow-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-surefoot,na,1,ke-ref-surefoot,me-surefoot,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-swarm-of-bats,na,1,ke-ref-swarm-of-bats,me-swarm-of-bats,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-telekinesis,na,1,ke-ref-telekinesis-effect,me-telekinesis-effect,1,reported_points,reported,unknown,unknown,unknown,unknown,unknown,object,unknown,unknown,unknown
+ka-sm-telekinesis-arrows,na,1,ke-ref-telekinesis-arrows,me-telekinesis-arrows,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-teleport-pet-arachnia,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-bone-wolf,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-demented-elytra-nymph,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-dwarven-mudcrab,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-hilda,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-manic-elytra-nymph,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-nix-hound,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-skritch,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-sweet-roll,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-teleport-pet-thistle,na,1,ke-ref-teleport-pet,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-tentacle-burst,na,1,ke-damage-hp-unspecified,me-tentacle-burst,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-tentacle-spray,na,1,ke-damage-hp-unspecified,me-tentacle-spray,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-the-fire-within,na,1,ke-ref-the-fire-within,me-the-fire-within,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-the-ritual-stone,na,1,ke-ref-the-ritual-stone,me-the-ritual-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-the-serpent-stone,na,1,ke-ref-the-serpent-stone,me-the-serpent-stone,25,reported_points,reported,unknown,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-the-shadow-stone,na,1,ke-ref-the-shadow-stone,me-the-shadow-stone,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-the-tower-stone,na,1,ke-ref-the-tower-stone,me-the-tower-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-throw-voice,1,1,ke-ref-distraction,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-throw-voice,2,1,ke-ref-distraction,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-throw-voice,3,1,ke-ref-distraction,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-thunderbolt,na,1,ke-damage-hp-shock,me-shock-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-thunderbolt,na,2,ke-damage-mp-shock,me-shock-damage-damage-mp-shock,30.0,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-thunderbolt,na,3,ke-ref-perk-impact-stagger,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-thunderbolt,na,4,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown
+ka-sm-touch-of-death,na,1,ke-transfer-hp,me-absorb-health,40,points/s,base,per_second,4,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-transmute,na,1,ke-ref-transmute-mineral-ore,me-transmute-mineral-ore,5,reported_points,reported,unknown,1,unknown,unknown,unknown,self,unknown,unknown,unknown
+ka-sm-troll-regenerate-health,na,1,ke-regen-hp,me-regenerate-health,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-tsun-return-to-nirn,na,1,ke-ref-return-from-sovngarde,me-return-from-sovngarde,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-turn-greater-undead,na,1,ke-ref-turn-greater-undead,me-turn-greater-undead,21,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-turn-greater-undead,na,2,ke-ref-turn-undead-push,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-turn-lesser-undead,na,1,ke-ref-turn-lesser-undead,me-turn-lesser-undead,6,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-turn-lesser-undead,na,2,ke-ref-turn-undead-push,me-turn-undead-push,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-turn-of-the-seasons,na,1,ke-ref-turn-of-the-seasons,me-turn-of-the-seasons,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-turn-undead,na,1,ke-ref-turn-undead,me-turn-undead,13,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-turn-undead,na,2,ke-ref-turn-undead-push,me-turn-undead-push,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown
+ka-sm-unbounded-flames,na,1,ke-ref-intense-flames-fear,me-intense-flames-fear,unknown,unknown,unknown,unknown,15,unknown,unknown,perk or special condition; see source,unknown,unknown,unknown,unknown
+ka-sm-unbounded-freezing,na,1,ke-ref-unbounded-freezing,me-unbounded-freezing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-unbounded-freezing,na,2,ke-paralyze,me-paralyze,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions
+ka-sm-unbounded-storms,na,1,ke-ref-unbounded-storms,me-unbounded-storms,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-unrelenting-force,1,1,ke-ref-stagger,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-unrelenting-force,2,1,ke-ref-greater-stagger,me-greater-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-unrelenting-force,3,1,ke-ref-knockback,me-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-drain-life,na,1,ke-transfer-hp,me-vampire-drain-life,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-vampire-lord,na,1,ke-ref-vampire-lord,me-vampire-lord,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-lord-raise-dead,na,1,ke-ref-reanimate,me-reanimate,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-lord-vampiric-drain,na,1,ke-transfer-hp,me-vampiric-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-s-bane,na,1,ke-damage-hp-sun,me-sun-bane,40,points,base,instant,unknown,15,source_ft,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-s-seduction,na,1,ke-ref-vampire-s-seduction,me-vampire-s-seduction,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-s-servant,na,1,ke-ref-vampire-s-servant,me-vampire-s-servant,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampire-s-sight,na,1,ke-ref-vampire-s-sight,me-vampire-s-sight,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampiric-blood-rested,na,1,ke-ref-vampiric-blood-rested,me-vampiric-blood-rested,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vampiric-drain,na,1,ke-transfer-hp,me-drain-health,2,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-vampiric-drain-stage-2,na,1,ke-transfer-hp,me-drain-health,3,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-vampiric-drain-stage-3,na,1,ke-transfer-hp,me-drain-health,4,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-vampiric-drain-stage-4,na,1,ke-transfer-hp,me-drain-health,5,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown
+ka-sm-vampiric-grip,na,1,ke-ref-vampiric-grip,me-vampiric-grip,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-vile-vapor,na,1,ke-damage-hp-poison,me-vile-vapor,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional
+ka-sm-vision-of-the-tenth-eye,na,1,ke-ref-vision-of-the-tenth-eye,me-vision-of-the-tenth-eye,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-voice-of-the-emperor,na,1,ke-ref-voice-of-the-emperor,me-voice-of-the-emperor,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-wall-of-flames,na,1,ke-ref-intense-flames-fear,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown
+ka-sm-wall-of-frost,na,1,ke-ref-frost-barrier,me-frost-barrier,8,reported_points,reported,unknown,1,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-wall-of-frost,na,2,ke-ref-slow,me-slow,50,percent_reported,reported,unknown,5,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-wall-of-frost,na,3,ke-ref-deep-freeze-paralyze,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown
+ka-sm-wall-of-storms,na,1,ke-ref-wall-of-storms,me-wall-of-storms,8,reported_points,reported,unknown,1,unknown,unknown,unknown,point,unknown,unknown,unknown
+ka-sm-wall-of-storms,na,2,ke-ref-disintegrate,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown
+ka-sm-waterbreathing,na,1,ke-ref-waterbreathing,me-waterbreathing,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-waters-of-life,na,1,ke-recover-hp,me-restore-health,200,points,base,instant,na,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-weakened-soul,na,1,ke-ref-weakened-soul,me-weakened-soul,45,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-well-rested,na,1,ke-ref-well-rested,me-well-rested,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ka-sm-whirlwind-cloak,na,1,ke-ref-whirlwind-cloak,me-whirlwind-cloak,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,area,unknown,unknown,unknown
+ka-sm-whirlwind-sprint,1,1,ke-ref-forward-dash,me-forward-dash,50,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius"
+ka-sm-whirlwind-sprint,2,1,ke-ref-forward-dash,me-forward-dash,75,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius"
+ka-sm-whirlwind-sprint,3,1,ke-ref-forward-dash,me-forward-dash,100,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius"
+ka-original-minor-recovery,na,1,ke-recover-hp,na,10,points,current,instant,na,na,na,living and missing HP; MP and cooldown gate,self,na,unknown,limited to missing HP

@@ -1,0 +1,321 @@
+reference_effect_id,effect_id,disposition,reason
+me-absorb-health,ke-transfer-hp,integrated,HP transfer candidate; recipients and conditions retained at source
+me-additional-werewolf-transformations,ke-ref-additional-werewolf-transformations,registered,preserve distinct behavior or ambiguity
+me-afterburn,ke-damage-hp-fire,integrated,same resource damage; timing and constraints in binding
+me-agent-of-dibella,ke-ref-agent-of-dibella,registered,preserve distinct behavior or ambiguity
+me-ahzidal-s-genius,ke-ref-ahzidal-s-genius,registered,preserve distinct behavior or ambiguity
+me-ancient-deathpriest,ke-ref-ancient-deathpriest,registered,preserve distinct behavior or ambiguity
+me-ancient-knowledge,ke-ref-ancient-knowledge,registered,preserve distinct behavior or ambiguity
+me-armor-dragonhide,ke-ref-armor-dragonhide,registered,preserve distinct behavior or ambiguity
+me-armor-ebony,ke-ref-armor-ebony,registered,preserve distinct behavior or ambiguity
+me-armor-iron,ke-ref-armor-iron,registered,preserve distinct behavior or ambiguity
+me-armor-oak,ke-ref-armor-oak,registered,preserve distinct behavior or ambiguity
+me-armor-stone,ke-ref-armor-stone,registered,preserve distinct behavior or ambiguity
+me-ash-immobilization,ke-ref-ash-immobilization,registered,preserve distinct behavior or ambiguity
+me-ayleid-lich,ke-ref-ayleid-lich,registered,preserve distinct behavior or ambiguity
+me-bane-of-the-undead,ke-ref-bane-of-the-undead,registered,preserve distinct behavior or ambiguity
+me-banish,ke-ref-banish,registered,preserve distinct behavior or ambiguity
+me-banish-command-daedra-push,ke-ref-banish-command-daedra-push,registered,preserve distinct behavior or ambiguity
+me-banish-damage-health,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-banish-push,ke-ref-banish-push,registered,preserve distinct behavior or ambiguity
+me-bardic-knowledge,ke-ref-bardic-knowledge,registered,preserve distinct behavior or ambiguity
+me-battle-cry,ke-ref-battle-cry,registered,preserve distinct behavior or ambiguity
+me-beast-form,ke-ref-beast-form,registered,preserve distinct behavior or ambiguity
+me-black-market,ke-ref-black-market,registered,preserve distinct behavior or ambiguity
+me-boethiah-s-blessing,ke-ref-boethiah-s-blessing,registered,preserve distinct behavior or ambiguity
+me-bone-colossus,ke-ref-bone-colossus,registered,preserve distinct behavior or ambiguity
+me-bound-axe,ke-ref-bound-axe,registered,preserve distinct behavior or ambiguity
+me-bound-bow,ke-ref-bound-bow,registered,preserve distinct behavior or ambiguity
+me-bound-dagger,ke-ref-bound-dagger,registered,preserve distinct behavior or ambiguity
+me-bound-quiver,ke-ref-bound-quiver,registered,preserve distinct behavior or ambiguity
+me-bound-sword,ke-ref-bound-sword,registered,preserve distinct behavior or ambiguity
+me-breath-of-nchuak,ke-ref-breath-of-nchuak,registered,preserve distinct behavior or ambiguity
+me-calm,ke-ref-calm,registered,preserve distinct behavior or ambiguity
+me-calm-animals,ke-ref-calm-animals,registered,preserve distinct behavior or ambiguity
+me-candlelight,ke-ref-candlelight,registered,preserve distinct behavior or ambiguity
+me-champion-of-the-night,ke-ref-champion-of-the-night,registered,preserve distinct behavior or ambiguity
+me-circle-of-protection,ke-ref-circle-of-protection,registered,preserve distinct behavior or ambiguity
+me-clairvoyance,ke-ref-clairvoyance,registered,preserve distinct behavior or ambiguity
+me-claws,ke-ref-claws,registered,preserve distinct behavior or ambiguity
+me-cleanse-all-maker-stone,ke-ref-cleanse-all-maker-stone,registered,preserve distinct behavior or ambiguity
+me-clear-weather,ke-ref-clear-weather,registered,preserve distinct behavior or ambiguity
+me-command,ke-ref-command,registered,preserve distinct behavior or ambiguity
+me-command-animal,ke-ref-command-animal,registered,preserve distinct behavior or ambiguity
+me-companion-s-insight,ke-ref-companion-s-insight,registered,preserve distinct behavior or ambiguity
+me-conjure-ash-guardian,ke-ref-conjure-ash-guardian,registered,preserve distinct behavior or ambiguity
+me-conjure-ash-spawn,ke-ref-conjure-ash-spawn,registered,preserve distinct behavior or ambiguity
+me-conjure-boneman,ke-ref-conjure-boneman,registered,preserve distinct behavior or ambiguity
+me-conjure-dragon-priest,ke-ref-conjure-dragon-priest,registered,preserve distinct behavior or ambiguity
+me-conjure-dremora-lord,ke-ref-conjure-dremora-lord,registered,preserve distinct behavior or ambiguity
+me-conjure-familiar,ke-ref-conjure-familiar,registered,preserve distinct behavior or ambiguity
+me-conjure-flame-atronach,ke-ref-conjure-flame-atronach,registered,preserve distinct behavior or ambiguity
+me-conjure-flame-thrall,ke-ref-conjure-flame-thrall,registered,preserve distinct behavior or ambiguity
+me-conjure-flaming-familiar,ke-ref-conjure-flaming-familiar,registered,preserve distinct behavior or ambiguity
+me-conjure-foul-zombie,ke-ref-conjure-foul-zombie,registered,preserve distinct behavior or ambiguity
+me-conjure-frost-atronach,ke-ref-conjure-frost-atronach,registered,preserve distinct behavior or ambiguity
+me-conjure-frost-thrall,ke-ref-conjure-frost-thrall,registered,preserve distinct behavior or ambiguity
+me-conjure-haunting-spirit,ke-ref-conjure-haunting-spirit,registered,preserve distinct behavior or ambiguity
+me-conjure-malignant-zombie,ke-ref-conjure-malignant-zombie,registered,preserve distinct behavior or ambiguity
+me-conjure-mistman,ke-ref-conjure-mistman,registered,preserve distinct behavior or ambiguity
+me-conjure-putrid-zombie,ke-ref-conjure-putrid-zombie,registered,preserve distinct behavior or ambiguity
+me-conjure-seeker,ke-ref-conjure-seeker,registered,preserve distinct behavior or ambiguity
+me-conjure-storm-atronach,ke-ref-conjure-storm-atronach,registered,preserve distinct behavior or ambiguity
+me-conjure-storm-thrall,ke-ref-conjure-storm-thrall,registered,preserve distinct behavior or ambiguity
+me-conjure-sundered-shade,ke-ref-conjure-sundered-shade,registered,preserve distinct behavior or ambiguity
+me-conjure-undying-ghost,ke-ref-conjure-undying-ghost,registered,preserve distinct behavior or ambiguity
+me-conjure-werebear,ke-ref-conjure-werebear,registered,preserve distinct behavior or ambiguity
+me-conjure-wrathman,ke-ref-conjure-wrathman,registered,preserve distinct behavior or ambiguity
+me-conjure-zombie,ke-ref-conjure-zombie,registered,preserve distinct behavior or ambiguity
+me-control-actors,ke-ref-control-actors,registered,preserve distinct behavior or ambiguity
+me-courage,ke-ref-courage,registered,preserve distinct behavior or ambiguity
+me-courage-secondary,ke-ref-courage-secondary,registered,preserve distinct behavior or ambiguity
+me-cursed-spectre,ke-ref-cursed-spectre,registered,preserve distinct behavior or ambiguity
+me-cyclone-knockback,ke-ref-cyclone-knockback,registered,preserve distinct behavior or ambiguity
+me-daedric-horse,ke-ref-daedric-horse,registered,preserve distinct behavior or ambiguity
+me-damage-health,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-dark-seducer-archer,ke-ref-dark-seducer-archer,registered,preserve distinct behavior or ambiguity
+me-dark-seducer-warrior,ke-ref-dark-seducer-warrior,registered,preserve distinct behavior or ambiguity
+me-dark-souls-reanimate-corpse,ke-ref-dark-souls-reanimate-corpse,registered,preserve distinct behavior or ambiguity
+me-deep-freeze-paralyze,ke-ref-deep-freeze-paralyze,registered,preserve distinct behavior or ambiguity
+me-detect-ash-source,ke-ref-detect-ash-source,registered,preserve distinct behavior or ambiguity
+me-detect-life,ke-ref-detect-life,registered,preserve distinct behavior or ambiguity
+me-detect-life-forces,ke-ref-detect-life-forces,registered,preserve distinct behavior or ambiguity
+me-detect-undead,ke-ref-detect-undead,registered,preserve distinct behavior or ambiguity
+me-disarm,ke-ref-disarm,registered,preserve distinct behavior or ambiguity
+me-disintegrate,ke-ref-disintegrate,registered,preserve distinct behavior or ambiguity
+me-distraction,ke-ref-distraction,registered,preserve distinct behavior or ambiguity
+me-dragon-infusion,ke-ref-dragon-infusion,registered,preserve distinct behavior or ambiguity
+me-dragonborn-flame,ke-ref-dragonborn-flame,registered,preserve distinct behavior or ambiguity
+me-dragonborn-force,ke-ref-dragonborn-force,registered,preserve distinct behavior or ambiguity
+me-dragonborn-frost,ke-ref-dragonborn-frost,registered,preserve distinct behavior or ambiguity
+me-drain-armor,ke-ref-drain-armor,registered,preserve distinct behavior or ambiguity
+me-drain-health,ke-transfer-hp,integrated,HP transfer candidate; recipients and conditions retained at source
+me-drain-hp,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-drain-life,ke-transfer-hp,integrated,HP transfer candidate; recipients and conditions retained at source
+me-drain-mp,ke-damage-mp-unspecified,registered,same resource damage; timing and constraints in binding
+me-drain-stamina,ke-damage-stamina-unspecified,registered,same resource damage; timing and constraints in binding
+me-dread-cloak,ke-ref-dread-cloak,registered,preserve distinct behavior or ambiguity
+me-elemental-blast,ke-ref-elemental-blast,registered,preserve distinct behavior or ambiguity
+me-elemental-bolt,ke-ref-elemental-bolt,registered,preserve distinct behavior or ambiguity
+me-elemental-burst,ke-ref-elemental-burst,registered,preserve distinct behavior or ambiguity
+me-elemental-flare,ke-ref-elemental-flare,registered,preserve distinct behavior or ambiguity
+me-embrace-of-shadows,ke-ref-embrace-of-shadows,registered,preserve distinct behavior or ambiguity
+me-eternal-spirit,ke-ref-eternal-spirit,registered,preserve distinct behavior or ambiguity
+me-ethereal-form,ke-ref-ethereal-form,registered,preserve distinct behavior or ambiguity
+me-fear,ke-ref-fear,registered,preserve distinct behavior or ambiguity
+me-fenrik-s-welcome,ke-ref-fenrik-s-welcome,registered,preserve distinct behavior or ambiguity
+me-fire-damage,ke-damage-hp-fire,integrated,same resource damage; timing and constraints in binding
+me-fire-explosion,ke-damage-hp-fire,integrated,same resource damage; timing and constraints in binding
+me-fire-resistance,ke-resistance-fire,integrated,same resistance axis
+me-fire-spit,ke-damage-hp-fire,integrated,same resource damage; timing and constraints in binding
+me-fire-storm-25,ke-ref-fire-storm-25,registered,preserve distinct behavior or ambiguity
+me-fire-storm-65,ke-ref-fire-storm-65,registered,preserve distinct behavior or ambiguity
+me-flames,ke-ref-flames,registered,preserve distinct behavior or ambiguity
+me-force-dragon-to-land,ke-ref-force-dragon-to-land,registered,preserve distinct behavior or ambiguity
+me-force-without-effort,ke-ref-force-without-effort,registered,preserve distinct behavior or ambiguity
+me-fortified-healing,ke-ref-fortified-healing,registered,preserve distinct behavior or ambiguity
+me-fortify-ally-attack-speed,ke-ref-fortify-ally-attack-speed,registered,preserve distinct behavior or ambiguity
+me-fortify-armor,ke-ref-fortify-armor,registered,preserve distinct behavior or ambiguity
+me-fortify-health,ke-fortify-hp,registered,same resource capacity modifier
+me-fortify-marksman,ke-ref-fortify-marksman,registered,preserve distinct behavior or ambiguity
+me-fortify-one-handed,ke-ref-fortify-one-handed,registered,preserve distinct behavior or ambiguity
+me-fortify-power-attacks,ke-ref-fortify-power-attacks,registered,preserve distinct behavior or ambiguity
+me-fortify-stamina,ke-fortify-stamina,registered,same resource capacity modifier
+me-fortify-two-handed,ke-ref-fortify-two-handed,registered,preserve distinct behavior or ambiguity
+me-fortify-weapon-speed,ke-ref-fortify-weapon-speed,registered,preserve distinct behavior or ambiguity
+me-forward-dash,ke-ref-forward-dash,registered,preserve distinct behavior or ambiguity
+me-frenzy,ke-ref-frenzy,registered,preserve distinct behavior or ambiguity
+me-frenzy-rune,ke-ref-frenzy-rune,registered,preserve distinct behavior or ambiguity
+me-frost-barrier,ke-ref-frost-barrier,registered,preserve distinct behavior or ambiguity
+me-frost-damage,ke-damage-hp-frost,registered,same resource damage; timing and constraints in binding
+me-frost-damage-damage-stamina-frost,ke-damage-stamina-frost,registered,same resource damage; timing and constraints in binding
+me-frost-resistance,ke-resistance-frost,integrated,same resistance axis
+me-frostmoon-bloodlust,ke-ref-frostmoon-bloodlust,registered,preserve distinct behavior or ambiguity
+me-frostmoon-howl,ke-ref-frostmoon-howl,registered,preserve distinct behavior or ambiguity
+me-frostmoon-hunt,ke-ref-frostmoon-hunt,registered,preserve distinct behavior or ambiguity
+me-frostmoon-instinct,ke-ref-frostmoon-instinct,registered,preserve distinct behavior or ambiguity
+me-fury,ke-ref-fury,registered,preserve distinct behavior or ambiguity
+me-golden-saint-archer,ke-ref-golden-saint-archer,registered,preserve distinct behavior or ambiguity
+me-golden-saint-warrior,ke-ref-golden-saint-warrior,registered,preserve distinct behavior or ambiguity
+me-greater-stagger,ke-ref-greater-stagger,registered,preserve distinct behavior or ambiguity
+me-guardian-circle,ke-ref-guardian-circle,registered,preserve distinct behavior or ambiguity
+me-harmony,ke-ref-harmony,registered,preserve distinct behavior or ambiguity
+me-healing-received-modifier,ke-ref-healing-received-modifier,registered,preserve distinct behavior or ambiguity
+me-highborn,ke-regen-mp,registered,same regeneration modifier; source conditions retained
+me-histskin,ke-ref-histskin,registered,preserve distinct behavior or ambiguity
+me-howl-of-the-pack,ke-ref-howl-of-the-pack,registered,preserve distinct behavior or ambiguity
+me-hysteria,ke-ref-hysteria,registered,preserve distinct behavior or ambiguity
+me-imperial-luck,ke-ref-imperial-luck,registered,preserve distinct behavior or ambiguity
+me-incoming-damage-multiplier,ke-ref-incoming-damage-multiplier,registered,preserve distinct behavior or ambiguity
+me-intense-flames-fear,ke-ref-intense-flames-fear,registered,preserve distinct behavior or ambiguity
+me-intense-flames-rout,ke-ref-intense-flames-rout,registered,preserve distinct behavior or ambiguity
+me-invisibility,ke-ref-invisibility,registered,preserve distinct behavior or ambiguity
+me-it-burns-hysteria,ke-ref-it-burns-hysteria,registered,preserve distinct behavior or ambiguity
+me-knockback,ke-ref-knockback,registered,preserve distinct behavior or ambiguity
+me-knockback-stagger-na-na,ke-ref-knockback-stagger-na-na,registered,preserve distinct behavior or ambiguity
+me-knowledge-drain,ke-ref-knowledge-drain,registered,preserve distinct behavior or ambiguity
+me-leaf-blast-damage,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-lover-s-comfort,ke-ref-lover-s-comfort,registered,preserve distinct behavior or ambiguity
+me-lover-s-insight,ke-ref-lover-s-insight,registered,preserve distinct behavior or ambiguity
+me-magelight,ke-ref-magelight,registered,preserve distinct behavior or ambiguity
+me-magic-resistance,ke-resistance-magic,registered,same resistance axis
+me-magic-resistance-resistance-na-na,ke-ref-magic-resistance-resistance-na-na,registered,preserve distinct behavior or ambiguity
+me-master-transmute,ke-ref-master-transmute,registered,preserve distinct behavior or ambiguity
+me-mayhem,ke-ref-mayhem,registered,preserve distinct behavior or ambiguity
+me-meteor-storm,ke-ref-meteor-storm,registered,preserve distinct behavior or ambiguity
+me-mirror,ke-ref-mirror,registered,preserve distinct behavior or ambiguity
+me-mist-transformation,ke-ref-mist-transformation,registered,preserve distinct behavior or ambiguity
+me-mora-s-agony,ke-ref-mora-s-agony,registered,preserve distinct behavior or ambiguity
+me-mora-s-boon,ke-ref-mora-s-boon,registered,preserve distinct behavior or ambiguity
+me-mora-s-grasp,ke-ref-mora-s-grasp,registered,preserve distinct behavior or ambiguity
+me-muffle,ke-ref-muffle,registered,preserve distinct behavior or ambiguity
+me-necromancer-s-ritual,ke-ref-necromancer-s-ritual,registered,preserve distinct behavior or ambiguity
+me-neloth-s-health-boost,ke-ref-neloth-s-health-boost,registered,preserve distinct behavior or ambiguity
+me-neloth-s-memory-spell,ke-ref-neloth-s-memory-spell,registered,preserve distinct behavior or ambiguity
+me-night-cloak-damage,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-night-eye,ke-ref-night-eye,registered,preserve distinct behavior or ambiguity
+me-nightingale-armor-full-set,ke-ref-nightingale-armor-full-set,registered,preserve distinct behavior or ambiguity
+me-nightingale-strife,ke-ref-nightingale-strife,registered,preserve distinct behavior or ambiguity
+me-nightingale-subterfuge,ke-ref-nightingale-subterfuge,registered,preserve distinct behavior or ambiguity
+me-nightstalker-s-footsteps,ke-ref-nightstalker-s-footsteps,registered,preserve distinct behavior or ambiguity
+me-no-effect,ke-ref-no-effect,registered,preserve distinct behavior or ambiguity
+me-north-wind,ke-ref-north-wind,registered,preserve distinct behavior or ambiguity
+me-omen-of-warding,ke-ref-omen-of-warding,registered,preserve distinct behavior or ambiguity
+me-on-ice-paralyze,ke-ref-on-ice-paralyze,registered,preserve distinct behavior or ambiguity
+me-orum-s-aquatic-escape,ke-ref-orum-s-aquatic-escape,registered,preserve distinct behavior or ambiguity
+me-outgoing-damage-multiplier,ke-ref-outgoing-damage-multiplier,registered,preserve distinct behavior or ambiguity
+me-pacify,ke-ref-pacify,registered,preserve distinct behavior or ambiguity
+me-paralysis-in-ice,ke-ref-paralysis-in-ice,registered,preserve distinct behavior or ambiguity
+me-paralysis-rune,ke-ref-paralysis-rune,registered,preserve distinct behavior or ambiguity
+me-paralyze,ke-paralyze,registered,generic paralysis
+me-perk-impact-stagger,ke-ref-perk-impact-stagger,registered,preserve distinct behavior or ambiguity
+me-physical-damage-reduction,ke-ref-physical-damage-reduction,registered,preserve distinct behavior or ambiguity
+me-physical-damage-reduction-resistance-hp-physical,ke-ref-physical-damage-reduction-resistance-hp-physical,registered,preserve distinct behavior or ambiguity
+me-poison-rune,ke-damage-hp-poison,integrated,same resource damage; timing and constraints in binding
+me-poison-spit,ke-damage-hp-poison,integrated,same resource damage; timing and constraints in binding
+me-poison-spit-attack,ke-damage-hp-poison,integrated,same resource damage; timing and constraints in binding
+me-polymorph-skeever,ke-ref-polymorph-skeever,registered,preserve distinct behavior or ambiguity
+me-pride-of-hirstaang,ke-ref-pride-of-hirstaang,registered,preserve distinct behavior or ambiguity
+me-prowler-s-profit,ke-ref-prowler-s-profit,registered,preserve distinct behavior or ambiguity
+me-rally,ke-ref-rally,registered,preserve distinct behavior or ambiguity
+me-rally-secondary,ke-ref-rally-secondary,registered,preserve distinct behavior or ambiguity
+me-reanimate,ke-ref-reanimate,registered,preserve distinct behavior or ambiguity
+me-reanimate-dragon,ke-ref-reanimate-dragon,registered,preserve distinct behavior or ambiguity
+me-reanimate-secondary-effects,ke-ref-reanimate-secondary-effects,registered,preserve distinct behavior or ambiguity
+me-reanimate-thrall,ke-ref-reanimate-thrall,registered,preserve distinct behavior or ambiguity
+me-regenerate-health,ke-regen-hp,registered,same regeneration modifier; source conditions retained
+me-repel-lesser-undead,ke-ref-repel-lesser-undead,registered,preserve distinct behavior or ambiguity
+me-repel-undead,ke-ref-repel-undead,registered,preserve distinct behavior or ambiguity
+me-resist-disease,ke-ref-resist-disease,registered,preserve distinct behavior or ambiguity
+me-resist-disease-and-poison,ke-ref-resist-disease-and-poison,registered,preserve distinct behavior or ambiguity
+me-resist-fire,ke-resistance-fire,integrated,same resistance axis
+me-resist-freezing-water,ke-ref-resist-freezing-water,registered,preserve distinct behavior or ambiguity
+me-resist-frost,ke-resistance-frost,integrated,same resistance axis
+me-resist-poison,ke-resistance-poison,registered,same resistance axis
+me-rested,ke-ref-rested,registered,preserve distinct behavior or ambiguity
+me-restore-health,ke-recover-hp,integrated,same resource recovery; scope in binding
+me-restore-health-area,ke-recover-hp,integrated,same resource recovery; scope in binding
+me-restore-health-to-undead,ke-ref-restore-health-to-undead,registered,preserve distinct behavior or ambiguity
+me-restore-magicka,ke-recover-mp,registered,same resource recovery; scope in binding
+me-restore-stamina,ke-recover-stamina,integrated,same resource recovery; scope in binding
+me-restore-stamina-area,ke-recover-stamina,integrated,same resource recovery; scope in binding
+me-return-from-sovngarde,ke-ref-return-from-sovngarde,registered,preserve distinct behavior or ambiguity
+me-rout,ke-ref-rout,registered,preserve distinct behavior or ambiguity
+me-sailor-s-repose,ke-ref-sailor-s-repose,registered,preserve distinct behavior or ambiguity
+me-scholar-s-insight,ke-ref-scholar-s-insight,registered,preserve distinct behavior or ambiguity
+me-secret-of-arcana,ke-ref-secret-of-arcana,registered,preserve distinct behavior or ambiguity
+me-secret-of-protection,ke-ref-secret-of-protection,registered,preserve distinct behavior or ambiguity
+me-secret-of-strength,ke-ref-secret-of-strength,registered,preserve distinct behavior or ambiguity
+me-secret-servant,ke-ref-secret-servant,registered,preserve distinct behavior or ambiguity
+me-seeker-drain,ke-ref-seeker-drain,registered,preserve distinct behavior or ambiguity
+me-seeker-of-might,ke-ref-seeker-of-might,registered,preserve distinct behavior or ambiguity
+me-seeker-of-shadows,ke-ref-seeker-of-shadows,registered,preserve distinct behavior or ambiguity
+me-seeker-of-sorcery,ke-ref-seeker-of-sorcery,registered,preserve distinct behavior or ambiguity
+me-shadow-shield,ke-ref-shadow-shield,registered,preserve distinct behavior or ambiguity
+me-shadowcloak-of-nocturnal,ke-ref-shadowcloak-of-nocturnal,registered,preserve distinct behavior or ambiguity
+me-shield-lesser,ke-ref-shield-lesser,registered,preserve distinct behavior or ambiguity
+me-shock-damage,ke-damage-hp-shock,registered,same resource damage; timing and constraints in binding
+me-shock-damage-damage-mp-shock,ke-damage-mp-shock,registered,same resource damage; timing and constraints in binding
+me-shock-damage-damage-stamina-shock,ke-damage-stamina-shock,registered,same resource damage; timing and constraints in binding
+me-shout-cooldown-reduction,ke-ref-shout-cooldown-reduction,registered,preserve distinct behavior or ambiguity
+me-shrouded-armor-full-set,ke-ref-shrouded-armor-full-set,registered,preserve distinct behavior or ambiguity
+me-sinderion-s-serendipity,ke-ref-sinderion-s-serendipity,registered,preserve distinct behavior or ambiguity
+me-skeleton-champion,ke-ref-skeleton-champion,registered,preserve distinct behavior or ambiguity
+me-skeleton-marksman,ke-ref-skeleton-marksman,registered,preserve distinct behavior or ambiguity
+me-skeleton-minion,ke-ref-skeleton-minion,registered,preserve distinct behavior or ambiguity
+me-skeleton-warlock,ke-ref-skeleton-warlock,registered,preserve distinct behavior or ambiguity
+me-slow,ke-ref-slow,registered,preserve distinct behavior or ambiguity
+me-slow-time,ke-ref-slow-time,registered,preserve distinct behavior or ambiguity
+me-slow-time-slow-na-na,ke-ref-slow-time-slow-na-na,registered,preserve distinct behavior or ambiguity
+me-soul-snare-mist,ke-ref-soul-snare-mist,registered,preserve distinct behavior or ambiguity
+me-soul-trap,ke-ref-soul-trap,registered,preserve distinct behavior or ambiguity
+me-spell-absorption,ke-ref-spell-absorption,registered,preserve distinct behavior or ambiguity
+me-spell-cost-reduction,ke-ref-spell-cost-reduction,registered,preserve distinct behavior or ambiguity
+me-staada,ke-ref-staada,registered,preserve distinct behavior or ambiguity
+me-stagger,ke-ref-stagger,registered,preserve distinct behavior or ambiguity
+me-stagger-area-attack,ke-ref-stagger-area-attack,registered,preserve distinct behavior or ambiguity
+me-stagger-push,ke-ref-stagger-push,registered,preserve distinct behavior or ambiguity
+me-stamina-regeneration,ke-regen-stamina,registered,same regeneration modifier; source conditions retained
+me-steam-breath-damage,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-stendarr-s-aura,ke-ref-stendarr-s-aura,registered,preserve distinct behavior or ambiguity
+me-stendarr-s-aura-light,ke-ref-stendarr-s-aura-light,registered,preserve distinct behavior or ambiguity
+me-stop-rune,ke-ref-stop-rune,registered,preserve distinct behavior or ambiguity
+me-summon-ancient-dragonborn,ke-ref-summon-ancient-dragonborn,registered,preserve distinct behavior or ambiguity
+me-summon-arniel-s-shade,ke-ref-summon-arniel-s-shade,registered,preserve distinct behavior or ambiguity
+me-summon-arvak,ke-ref-summon-arvak,registered,preserve distinct behavior or ambiguity
+me-summon-durnehviir,ke-ref-summon-durnehviir,registered,preserve distinct behavior or ambiguity
+me-summon-felldir-the-old,ke-ref-summon-felldir-the-old,registered,preserve distinct behavior or ambiguity
+me-summon-gargoyle,ke-ref-summon-gargoyle,registered,preserve distinct behavior or ambiguity
+me-summon-gormlaith-golden-hilt,ke-ref-summon-gormlaith-golden-hilt,registered,preserve distinct behavior or ambiguity
+me-summon-greybeard-phantom,ke-ref-summon-greybeard-phantom,registered,preserve distinct behavior or ambiguity
+me-summon-hakon-one-eye,ke-ref-summon-hakon-one-eye,registered,preserve distinct behavior or ambiguity
+me-summon-karstaag,ke-ref-summon-karstaag,registered,preserve distinct behavior or ambiguity
+me-summon-odahviing,ke-ref-summon-odahviing,registered,preserve distinct behavior or ambiguity
+me-summon-soul-cairn-undead,ke-ref-summon-soul-cairn-undead,registered,preserve distinct behavior or ambiguity
+me-summon-spectral-assassin,ke-ref-summon-spectral-assassin,registered,preserve distinct behavior or ambiguity
+me-summon-unbound-dremora,ke-ref-summon-unbound-dremora,registered,preserve distinct behavior or ambiguity
+me-sun-bane,ke-damage-hp-sun,integrated,same resource damage; timing and constraints in binding
+me-sun-damage,ke-damage-hp-sun,integrated,same resource damage; timing and constraints in binding
+me-sun-flare,ke-ref-sun-flare,registered,preserve distinct behavior or ambiguity
+me-surefoot,ke-ref-surefoot,registered,preserve distinct behavior or ambiguity
+me-swarm-of-bats,ke-ref-swarm-of-bats,registered,preserve distinct behavior or ambiguity
+me-tame-dragon,ke-ref-tame-dragon,registered,preserve distinct behavior or ambiguity
+me-telekinesis-arrows,ke-ref-telekinesis-arrows,registered,preserve distinct behavior or ambiguity
+me-telekinesis-effect,ke-ref-telekinesis-effect,registered,preserve distinct behavior or ambiguity
+me-teleport-pet,ke-ref-teleport-pet,registered,preserve distinct behavior or ambiguity
+me-tentacle-burst,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-tentacle-spray,ke-damage-hp-unspecified,integrated,same resource damage; timing and constraints in binding
+me-the-fire-within,ke-ref-the-fire-within,registered,preserve distinct behavior or ambiguity
+me-the-ritual-stone,ke-ref-the-ritual-stone,registered,preserve distinct behavior or ambiguity
+me-the-serpent-stone,ke-ref-the-serpent-stone,registered,preserve distinct behavior or ambiguity
+me-the-shadow-stone,ke-ref-the-shadow-stone,registered,preserve distinct behavior or ambiguity
+me-the-tower-stone,ke-ref-the-tower-stone,registered,preserve distinct behavior or ambiguity
+me-tomb-guardian,ke-ref-tomb-guardian,registered,preserve distinct behavior or ambiguity
+me-transmute-mineral-ore,ke-ref-transmute-mineral-ore,registered,preserve distinct behavior or ambiguity
+me-turn-greater-undead,ke-ref-turn-greater-undead,registered,preserve distinct behavior or ambiguity
+me-turn-lesser-undead,ke-ref-turn-lesser-undead,registered,preserve distinct behavior or ambiguity
+me-turn-of-the-seasons,ke-ref-turn-of-the-seasons,registered,preserve distinct behavior or ambiguity
+me-turn-undead,ke-ref-turn-undead,registered,preserve distinct behavior or ambiguity
+me-turn-undead-push,ke-ref-turn-undead-push,registered,preserve distinct behavior or ambiguity
+me-unbounded-freezing,ke-ref-unbounded-freezing,registered,preserve distinct behavior or ambiguity
+me-unbounded-storms,ke-ref-unbounded-storms,registered,preserve distinct behavior or ambiguity
+me-vampire-drain-life,ke-transfer-hp,integrated,HP transfer candidate; recipients and conditions retained at source
+me-vampire-lord,ke-ref-vampire-lord,registered,preserve distinct behavior or ambiguity
+me-vampire-s-seduction,ke-ref-vampire-s-seduction,registered,preserve distinct behavior or ambiguity
+me-vampire-s-servant,ke-ref-vampire-s-servant,registered,preserve distinct behavior or ambiguity
+me-vampire-s-sight,ke-ref-vampire-s-sight,registered,preserve distinct behavior or ambiguity
+me-vampiric-blood-rested,ke-ref-vampiric-blood-rested,registered,preserve distinct behavior or ambiguity
+me-vampiric-drain,ke-transfer-hp,integrated,HP transfer candidate; recipients and conditions retained at source
+me-vampiric-grip,ke-ref-vampiric-grip,registered,preserve distinct behavior or ambiguity
+me-vile-vapor,ke-damage-hp-poison,integrated,same resource damage; timing and constraints in binding
+me-vision-of-the-tenth-eye,ke-ref-vision-of-the-tenth-eye,registered,preserve distinct behavior or ambiguity
+me-voice-of-the-emperor,ke-ref-voice-of-the-emperor,registered,preserve distinct behavior or ambiguity
+me-wall-of-storms,ke-ref-wall-of-storms,registered,preserve distinct behavior or ambiguity
+me-ward-greater,ke-ward,integrated,same ward concept; threshold in binding
+me-ward-lesser,ke-ward,integrated,same ward concept; threshold in binding
+me-ward-steadfast,ke-ward,integrated,same ward concept; threshold in binding
+me-water-breathing,ke-ref-water-breathing,registered,preserve distinct behavior or ambiguity
+me-waterbreathing,ke-ref-waterbreathing,registered,preserve distinct behavior or ambiguity
+me-weakened-soul,ke-ref-weakened-soul,registered,preserve distinct behavior or ambiguity
+me-well-rested,ke-ref-well-rested,registered,preserve distinct behavior or ambiguity
+me-whirlwind-cloak,ke-ref-whirlwind-cloak,registered,preserve distinct behavior or ambiguity

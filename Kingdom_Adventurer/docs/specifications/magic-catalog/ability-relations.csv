@@ -1,0 +1,92 @@
+ability_id,related_ability_id,relation,evidence
+ka-sm-dragon-fire-breath-lv-10,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-fireball-lv-10,ka-sm-fireball,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-10,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-10,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-20,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-fireball-lv-20,ka-sm-fireball,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-20,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-20,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-20,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-30,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-30,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-30,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-40,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-fireball-lv-40,ka-sm-fireball,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-40,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-40,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-40,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-50,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-fireball-lv-50,ka-sm-fireball,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-50,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-50,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-50,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-58,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-fireball-lv-58,ka-sm-fireball,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-58,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-58,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-dragon-ice-storm-lv-58,ka-sm-ice-storm,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-62,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-drain-vitality-lv-62,ka-sm-drain-vitality,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-62,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-fire-breath-lv-75,ka-sm-fire-breath,npc_variant,DEV-125
+ka-sm-dragon-drain-vitality-lv-75,ka-sm-drain-vitality,npc_variant,DEV-125
+ka-sm-dragon-unrelenting-force-lv-75,ka-sm-unrelenting-force,npc_variant,DEV-125
+ka-sm-dragon-frost-breath-lv-75,ka-sm-frost-breath,npc_variant,DEV-125
+ka-sm-flames,ka-sm-firebolt,delivery_variant,DEV-125
+ka-sm-firebolt,ka-sm-fireball,area_variant,DEV-125
+ka-sm-firebolt,ka-sm-fire-rune,trap_variant,DEV-125
+ka-sm-firebolt,ka-sm-incinerate,higher_tier,DEV-125
+ka-sm-fireball,ka-sm-fire-storm,area_variant,DEV-125
+ka-sm-flames,ka-sm-frostbite,element_variant,DEV-125
+ka-sm-flames,ka-sm-sparks,element_variant,DEV-125
+ka-sm-firebolt,ka-sm-ice-spike,element_variant,DEV-125
+ka-sm-firebolt,ka-sm-lightning-bolt,element_variant,DEV-125
+ka-sm-fire-rune,ka-sm-frost-rune,element_variant,DEV-125
+ka-sm-fire-rune,ka-sm-lightning-rune,element_variant,DEV-125
+ka-sm-flames,ka-sm-flame-cloak,aura_variant,DEV-125
+ka-sm-flames,ka-sm-wall-of-flames,hazard_variant,DEV-125
+ka-sm-firebolt,ka-sm-ignite,equipment_dlc_variant,DEV-125
+ka-sm-ice-spike,ka-sm-freeze,equipment_dlc_variant,DEV-125
+ka-sm-raise-zombie,ka-sm-reanimate-corpse,higher_tier,DEV-125
+ka-sm-reanimate-corpse,ka-sm-revenant,higher_tier,DEV-125
+ka-sm-revenant,ka-sm-dread-zombie,higher_tier,DEV-125
+ka-sm-dread-zombie,ka-sm-dead-thrall,higher_tier,DEV-125
+ka-sm-conjure-flame-atronach,ka-sm-flame-thrall,long_duration_variant,DEV-125
+ka-sm-conjure-frost-atronach,ka-sm-frost-thrall,long_duration_variant,DEV-125
+ka-sm-conjure-storm-atronach,ka-sm-storm-thrall,long_duration_variant,DEV-125
+ka-sm-healing,ka-sm-fast-healing,instant_variant,DEV-125
+ka-sm-fast-healing,ka-sm-close-wounds,higher_tier,DEV-125
+ka-sm-healing,ka-sm-healing-hands,target_variant,DEV-125
+ka-sm-healing-hands,ka-sm-necromantic-healing,target_dlc_variant,DEV-125
+ka-sm-lesser-ward,ka-sm-steadfast-ward,higher_tier,DEV-125
+ka-sm-steadfast-ward,ka-sm-greater-ward,higher_tier,DEV-125
+ka-sm-oakflesh,ka-sm-stoneflesh,higher_tier,DEV-125
+ka-sm-stoneflesh,ka-sm-ironflesh,higher_tier,DEV-125
+ka-sm-ironflesh,ka-sm-ebonyflesh,higher_tier,DEV-125
+ka-sm-vampiric-drain,ka-sm-vampire-lord-vampiric-drain,transformation_variant,DEV-125
+ka-sm-vampiric-drain,ka-sm-vampire-drain-life,npc_variant,DEV-125
+ka-sm-storm-call,ka-sm-dragon-storm-call,npc_variant,DEV-125
+ka-sm-breath-of-nchuak,ka-sm-steam-breath,npc_variant,DEV-125
+ka-sm-conjure-boneman,ka-sm-soul-cairn-summon,npc_variant,DEV-125
+ka-sm-elemental-flare,ka-sm-elemental-bolt,higher_tier,DEV-125
+ka-sm-elemental-bolt,ka-sm-elemental-burst,higher_tier,DEV-125
+ka-sm-elemental-burst,ka-sm-elemental-blast,higher_tier,DEV-125
+ka-sm-choking-grasp,ka-sm-strangulation,higher_tier,DEV-125
+ka-sm-strangulation,ka-sm-hangman-s-noose,higher_tier,DEV-125
+ka-sm-hangman-s-noose,ka-sm-touch-of-death,higher_tier,DEV-125
+ka-sm-vampiric-drain,ka-sm-vampiric-drain-stage-2,vampirism_stage_variant,DEV-125
+ka-sm-vampiric-drain,ka-sm-vampiric-drain-stage-3,vampirism_stage_variant,DEV-125
+ka-sm-vampiric-drain,ka-sm-vampiric-drain-stage-4,vampirism_stage_variant,DEV-125
+ka-sm-beast-form,ka-sm-frostmoon-instinct,transformed_capability_candidate,DEV-125 subtype and catalog label
+ka-sm-beast-form,ka-sm-frostmoon-bloodlust,transformed_capability_candidate,DEV-125 subtype and catalog label
+ka-sm-beast-form,ka-sm-frostmoon-howl,transformed_capability_candidate,DEV-125 subtype and catalog label
+ka-sm-beast-form,ka-sm-frostmoon-hunt,transformed_capability_candidate,DEV-125 subtype and catalog label
+ka-sm-vampire-lord,ka-sm-vampire-lord-raise-dead,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-vampire-lord-vampiric-drain,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-vampiric-grip,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-summon-gargoyle,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-corpse-curse,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-mist-form,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-supernatural-reflexes,transformed_capability_candidate,DEV-125 subtype and kind
+ka-sm-vampire-lord,ka-sm-night-cloak,transformed_capability_candidate,DEV-125 subtype and kind

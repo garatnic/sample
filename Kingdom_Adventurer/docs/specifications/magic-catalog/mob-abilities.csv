@@ -1,0 +1,1229 @@
+mob_id,enemy_reference_id,action_profile_id,ability_id,relation,evidence_type,evidence
+mob.dragons.dragon.brown-fire.10,sk.dragons.dragon.brown-fire.10,action-104,ka-sm-dragon-fire-breath-lv-10,uses,catalog_named,Fire Breath
+mob.dragons.dragon.brown-fire.10,sk.dragons.dragon.brown-fire.10,action-104,ka-sm-dragon-fireball-lv-10,uses,catalog_named,Fireball
+mob.dragons.dragon.brown-frost.10,sk.dragons.dragon.brown-frost.10,action-105,ka-sm-dragon-frost-breath-lv-10,uses,catalog_named,Frost Breath
+mob.dragons.dragon.brown-frost.10,sk.dragons.dragon.brown-frost.10,action-105,ka-sm-dragon-ice-storm-lv-10,uses,catalog_named,Ice Storm
+mob.dragons.blood-dragon.green-fire.20,sk.dragons.blood-dragon.green-fire.20,action-108,ka-sm-dragon-fire-breath-lv-20,uses,catalog_named,Fire Breath
+mob.dragons.blood-dragon.green-fire.20,sk.dragons.blood-dragon.green-fire.20,action-108,ka-sm-dragon-fireball-lv-20,uses,catalog_named,Fireball
+mob.dragons.blood-dragon.green-fire.20,sk.dragons.blood-dragon.green-fire.20,action-108,ka-sm-dragon-unrelenting-force-lv-20,uses,catalog_named,Unrelenting Force
+mob.dragons.blood-dragon.green-frost.20,sk.dragons.blood-dragon.green-frost.20,action-109,ka-sm-dragon-frost-breath-lv-20,uses,catalog_named,Frost Breath
+mob.dragons.blood-dragon.green-frost.20,sk.dragons.blood-dragon.green-frost.20,action-109,ka-sm-dragon-ice-storm-lv-20,uses,catalog_named,Ice Storm
+mob.dragons.blood-dragon.green-frost.20,sk.dragons.blood-dragon.green-frost.20,action-109,ka-sm-dragon-unrelenting-force-lv-20,uses,catalog_named,Unrelenting Force
+mob.dragons.frost-dragon.white-frost.30,sk.dragons.frost-dragon.white-frost.30,action-109,ka-sm-dragon-frost-breath-lv-30,uses,catalog_named,Frost Breath
+mob.dragons.frost-dragon.white-frost.30,sk.dragons.frost-dragon.white-frost.30,action-109,ka-sm-dragon-ice-storm-lv-30,uses,catalog_named,Ice Storm
+mob.dragons.frost-dragon.white-frost.30,sk.dragons.frost-dragon.white-frost.30,action-109,ka-sm-dragon-unrelenting-force-lv-30,uses,catalog_named,Unrelenting Force
+mob.dragons.elder-dragon.bronze-fire.40,sk.dragons.elder-dragon.bronze-fire.40,action-108,ka-sm-dragon-fire-breath-lv-40,uses,catalog_named,Fire Breath
+mob.dragons.elder-dragon.bronze-fire.40,sk.dragons.elder-dragon.bronze-fire.40,action-108,ka-sm-dragon-fireball-lv-40,uses,catalog_named,Fireball
+mob.dragons.elder-dragon.bronze-fire.40,sk.dragons.elder-dragon.bronze-fire.40,action-108,ka-sm-dragon-unrelenting-force-lv-40,uses,catalog_named,Unrelenting Force
+mob.dragons.elder-dragon.bronze-frost.40,sk.dragons.elder-dragon.bronze-frost.40,action-109,ka-sm-dragon-frost-breath-lv-40,uses,catalog_named,Frost Breath
+mob.dragons.elder-dragon.bronze-frost.40,sk.dragons.elder-dragon.bronze-frost.40,action-109,ka-sm-dragon-ice-storm-lv-40,uses,catalog_named,Ice Storm
+mob.dragons.elder-dragon.bronze-frost.40,sk.dragons.elder-dragon.bronze-frost.40,action-109,ka-sm-dragon-unrelenting-force-lv-40,uses,catalog_named,Unrelenting Force
+mob.dragons.ancient-dragon.red-black-fire.50,sk.dragons.ancient-dragon.red-black-fire.50,action-108,ka-sm-dragon-fire-breath-lv-50,uses,catalog_named,Fire Breath
+mob.dragons.ancient-dragon.red-black-fire.50,sk.dragons.ancient-dragon.red-black-fire.50,action-108,ka-sm-dragon-fireball-lv-50,uses,catalog_named,Fireball
+mob.dragons.ancient-dragon.red-black-fire.50,sk.dragons.ancient-dragon.red-black-fire.50,action-108,ka-sm-dragon-unrelenting-force-lv-50,uses,catalog_named,Unrelenting Force
+mob.dragons.ancient-dragon.red-black-frost.50,sk.dragons.ancient-dragon.red-black-frost.50,action-109,ka-sm-dragon-frost-breath-lv-50,uses,catalog_named,Frost Breath
+mob.dragons.ancient-dragon.red-black-frost.50,sk.dragons.ancient-dragon.red-black-frost.50,action-109,ka-sm-dragon-ice-storm-lv-50,uses,catalog_named,Ice Storm
+mob.dragons.ancient-dragon.red-black-frost.50,sk.dragons.ancient-dragon.red-black-frost.50,action-109,ka-sm-dragon-unrelenting-force-lv-50,uses,catalog_named,Unrelenting Force
+mob.dragons.serpentine-dragon.serpentine-fire.58,sk.dragons.serpentine-dragon.serpentine-fire.58,action-108,ka-sm-dragon-fire-breath-lv-58,uses,catalog_named,Fire Breath
+mob.dragons.serpentine-dragon.serpentine-fire.58,sk.dragons.serpentine-dragon.serpentine-fire.58,action-108,ka-sm-dragon-fireball-lv-58,uses,catalog_named,Fireball
+mob.dragons.serpentine-dragon.serpentine-fire.58,sk.dragons.serpentine-dragon.serpentine-fire.58,action-108,ka-sm-dragon-unrelenting-force-lv-58,uses,catalog_named,Unrelenting Force
+mob.dragons.serpentine-dragon.serpentine-frost.58,sk.dragons.serpentine-dragon.serpentine-frost.58,action-109,ka-sm-dragon-frost-breath-lv-58,uses,catalog_named,Frost Breath
+mob.dragons.serpentine-dragon.serpentine-frost.58,sk.dragons.serpentine-dragon.serpentine-frost.58,action-109,ka-sm-dragon-ice-storm-lv-58,uses,catalog_named,Ice Storm
+mob.dragons.serpentine-dragon.serpentine-frost.58,sk.dragons.serpentine-dragon.serpentine-frost.58,action-109,ka-sm-dragon-unrelenting-force-lv-58,uses,catalog_named,Unrelenting Force
+mob.dragons.revered-dragon.orange-fire.62,sk.dragons.revered-dragon.orange-fire.62,action-112,ka-sm-dragon-fire-breath-lv-62,uses,catalog_named,Fire Breath
+mob.dragons.revered-dragon.orange-fire.62,sk.dragons.revered-dragon.orange-fire.62,action-112,ka-sm-dragon-drain-vitality-lv-62,uses,catalog_named,Drain Vitality
+mob.dragons.revered-dragon.orange-fire.62,sk.dragons.revered-dragon.orange-fire.62,action-112,ka-sm-dragon-unrelenting-force-lv-62,uses,catalog_named,Unrelenting Force
+mob.dragons.legendary-dragon.purple-fire.75,sk.dragons.legendary-dragon.purple-fire.75,action-112,ka-sm-dragon-fire-breath-lv-75,uses,catalog_named,Fire Breath
+mob.dragons.legendary-dragon.purple-fire.75,sk.dragons.legendary-dragon.purple-fire.75,action-112,ka-sm-dragon-drain-vitality-lv-75,uses,catalog_named,Drain Vitality
+mob.dragons.legendary-dragon.purple-fire.75,sk.dragons.legendary-dragon.purple-fire.75,action-112,ka-sm-dragon-unrelenting-force-lv-75,uses,catalog_named,Unrelenting Force
+mob.dragons.legendary-dragon.purple-frost.75,sk.dragons.legendary-dragon.purple-frost.75,action-113,ka-sm-dragon-frost-breath-lv-75,uses,catalog_named,Frost Breath
+mob.dragons.legendary-dragon.purple-frost.75,sk.dragons.legendary-dragon.purple-frost.75,action-113,ka-sm-dragon-drain-vitality-lv-75,uses,catalog_named,Drain Vitality
+mob.dragons.legendary-dragon.purple-frost.75,sk.dragons.legendary-dragon.purple-frost.75,action-113,ka-sm-dragon-unrelenting-force-lv-75,uses,catalog_named,Unrelenting Force
+mob.chaurus.12,sk.chaurus.12,action-029,ka-sm-poison-spit-attack,reported_use,name_only,Poison Spit Attack
+mob.chaurus.chaurus-hunter-fledgling.16,sk.chaurus.chaurus-hunter-fledgling.16,action-030,ka-sm-poison-spit-attack,reported_use,name_only,Poison Spit Attack
+mob.chaurus.chaurus-reaper.20,sk.chaurus.chaurus-reaper.20,action-031,ka-sm-poison-spit-attack,reported_use,name_only,Poison Spit Attack
+mob.chaurus.chaurus-hunter.32,sk.chaurus.chaurus-hunter.32,action-032,ka-sm-poison-spit-attack,reported_use,name_only,Poison Spit Attack
+mob.frostbite-spider.small-red.1,sk.frostbite-spider.small-red.1,action-033,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.frostbite-spider.small-white.3,sk.frostbite-spider.small-white.3,action-033,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.frostbite-spider.large-red.6,sk.frostbite-spider.large-red.6,action-034,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.frostbite-spider.large-white.8,sk.frostbite-spider.large-white.8,action-034,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.frostbite-spider.giant-frostbite-spider.giant-red.14,sk.frostbite-spider.giant-frostbite-spider.giant-red.14,action-035,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.frostbite-spider.giant-frostbite-spider.giant-white.17,sk.frostbite-spider.giant-frostbite-spider.giant-white.17,action-035,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.solstheim-spider.flame-cloaked-spider.6,sk.solstheim-spider.flame-cloaked-spider.6,action-037,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.solstheim-spider.frost-cloaked-spider.6,sk.solstheim-spider.frost-cloaked-spider.6,action-038,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.solstheim-spider.shock-cloaked-spider.6,sk.solstheim-spider.shock-cloaked-spider.6,action-041,ka-sm-lightning-cloak,reported_use,name_only,Shock Cloak
+mob.solstheim-spider.jumping-flame-spider.10,sk.solstheim-spider.jumping-flame-spider.10,action-042,ka-sm-fire-spit,reported_use,name_only,Fire Spit
+mob.solstheim-spider.jumping-flame-spider.10,sk.solstheim-spider.jumping-flame-spider.10,action-042,ka-sm-fire-explosion,reported_use,name_only,Fire Explosion
+mob.solstheim-spider.jumping-poisonous-spider.10,sk.solstheim-spider.jumping-poisonous-spider.10,action-044,ka-sm-poison-spit,reported_use,name_only,Poison Spit
+mob.ash-spawn.mage.20,sk.ash-spawn.mage.20,action-046,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.ash-spawn.mage.20,sk.ash-spawn.mage.20,action-046,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.ash-spawn.spellsword.20,sk.ash-spawn.spellsword.20,action-047,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.ash-spawn.spellsword.20.2,sk.ash-spawn.spellsword.20.2,action-048,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.ash-spawn.ash-spawn-skirmisher.mage.30,sk.ash-spawn.ash-spawn-skirmisher.mage.30,action-046,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.ash-spawn.ash-spawn-skirmisher.mage.30,sk.ash-spawn.ash-spawn-skirmisher.mage.30,action-046,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.ash-spawn.ash-spawn-immolator.mage.40,sk.ash-spawn.ash-spawn-immolator.mage.40,action-046,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.ash-spawn.ash-spawn-immolator.mage.40,sk.ash-spawn.ash-spawn-immolator.mage.40,action-046,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dremora.dremora-churl.6,sk.dremora.dremora-churl.6,action-052,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.dremora.dremora-churl.6,sk.dremora.dremora-churl.6,action-052,ka-sm-flames,reported_use,name_only,Flames
+mob.dremora.dremora-churl.6,sk.dremora.dremora-churl.6,action-052,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.dremora.dremora-churl.6,sk.dremora.dremora-churl.6,action-052,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.dremora.dremora-caitiff.12,sk.dremora.dremora-caitiff.12,action-053,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.dremora.dremora-caitiff.12,sk.dremora.dremora-caitiff.12,action-053,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dremora.dremora-caitiff.12,sk.dremora.dremora-caitiff.12,action-053,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.dremora.dremora-caitiff.12,sk.dremora.dremora-caitiff.12,action-053,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.dremora.dremora-kynval.19,sk.dremora.dremora-kynval.19,action-054,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.dremora.25,sk.dremora.25,action-055,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.dremora.25,sk.dremora.25,action-055,ka-sm-fire-storm,reported_use,name_only,Fire Storm
+mob.dremora.25,sk.dremora.25,action-055,ka-sm-wall-of-flames,reported_use,name_only,Wall of Flames
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.dremora.dremora-kynreeve.27,sk.dremora.dremora-kynreeve.27,action-056,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.dremora.dremora-lord.conjured.30,sk.dremora.dremora-lord.conjured.30,action-057,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dremora.dremora-lord.conjured.30,sk.dremora.dremora-lord.conjured.30,action-057,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dremora.dremora-lord.conjured.30,sk.dremora.dremora-lord.conjured.30,action-057,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.dremora.dremora-lord.conjured.30,sk.dremora.dremora-lord.conjured.30,action-057,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.dremora.dremora-lord.conjured.30,sk.dremora.dremora-lord.conjured.30,action-057,ka-sm-conjure-dremora-lord,summons,catalog_variant,Dremora Lord
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.dremora.dremora-markynaz.36,sk.dremora.dremora-markynaz.36,action-058,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.dremora.dremora-valkynaz.46,sk.dremora.dremora-valkynaz.46,action-058,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.flame-atronach.5,sk.flame-atronach.5,action-061,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.flame-atronach.conjured.5,sk.flame-atronach.conjured.5,action-062,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.flame-atronach.conjured.5,sk.flame-atronach.conjured.5,action-062,ka-sm-conjure-flame-atronach,summons,catalog_variant,Flame Atronach
+mob.frost-atronach.conjured.16,sk.frost-atronach.conjured.16,action-064,ka-sm-conjure-frost-atronach,summons,catalog_variant,Frost Atronach
+mob.gargoyles.gargoyle.conjured.13,sk.gargoyles.gargoyle.conjured.13,action-068,ka-sm-summon-gargoyle,summons,catalog_variant,Gargoyle
+mob.giants.karstaag.60,sk.giants.karstaag.60,action-073,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.hagravens.hagraven.20,sk.hagravens.hagraven.20,action-074,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.hagravens.hagraven.20,sk.hagravens.hagraven.20,action-074,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.hagravens.hagraven.20,sk.hagravens.hagraven.20,action-074,ka-sm-fireball,reported_use,name_only,Fireball
+mob.hagravens.hagraven.20,sk.hagravens.hagraven.20,action-074,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.lurker.25,sk.lurker.25,action-076,ka-sm-tentacle-burst,reported_use,name_only,Tentacle Burst
+mob.lurker.25,sk.lurker.25,action-076,ka-sm-tentacle-spray,reported_use,name_only,Tentacle Spray
+mob.lurker.lurker-guardian.35,sk.lurker.lurker-guardian.35,action-077,ka-sm-tentacle-burst,reported_use,name_only,Tentacle Burst
+mob.lurker.lurker-guardian.35,sk.lurker.lurker-guardian.35,action-077,ka-sm-tentacle-spray,reported_use,name_only,Tentacle Spray
+mob.lurker.lurker-sentinel.45,sk.lurker.lurker-sentinel.45,action-078,ka-sm-tentacle-burst,reported_use,name_only,Tentacle Burst
+mob.lurker.lurker-sentinel.45,sk.lurker.lurker-sentinel.45,action-078,ka-sm-tentacle-spray,reported_use,name_only,Tentacle Spray
+mob.lurker.lurker-vindicator.55,sk.lurker.lurker-vindicator.55,action-079,ka-sm-tentacle-burst,reported_use,name_only,Tentacle Burst
+mob.lurker.lurker-vindicator.55,sk.lurker.lurker-vindicator.55,action-079,ka-sm-tentacle-spray,reported_use,name_only,Tentacle Spray
+mob.seeker.21,sk.seeker.21,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.21,sk.seeker.21,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.21,sk.seeker.21,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.21,sk.seeker.21,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.conjured.21,sk.seeker.conjured.21,action-081,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.conjured.21,sk.seeker.conjured.21,action-081,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.conjured.21,sk.seeker.conjured.21,action-081,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.conjured.21,sk.seeker.conjured.21,action-081,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.mirror-image.21,sk.seeker.mirror-image.21,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.mirror-image.21,sk.seeker.mirror-image.21,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.mirror-image.21,sk.seeker.mirror-image.21,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.mirror-image.21,sk.seeker.mirror-image.21,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.seeker-aspirant.32,sk.seeker.seeker-aspirant.32,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.seeker-aspirant.32,sk.seeker.seeker-aspirant.32,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.seeker-aspirant.32,sk.seeker.seeker-aspirant.32,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.seeker-aspirant.32,sk.seeker.seeker-aspirant.32,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.seeker-aspirant.mirror-image.32,sk.seeker.seeker-aspirant.mirror-image.32,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.seeker-aspirant.mirror-image.32,sk.seeker.seeker-aspirant.mirror-image.32,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.seeker-aspirant.mirror-image.32,sk.seeker.seeker-aspirant.mirror-image.32,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.seeker-aspirant.mirror-image.32,sk.seeker.seeker-aspirant.mirror-image.32,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.high-seeker.42,sk.seeker.high-seeker.42,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.high-seeker.42,sk.seeker.high-seeker.42,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.high-seeker.42,sk.seeker.high-seeker.42,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.high-seeker.42,sk.seeker.high-seeker.42,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.seeker.high-seeker.mirror-image.42,sk.seeker.high-seeker.mirror-image.42,action-080,ka-sm-seeker-drain,reported_use,name_only,Seeker Drain
+mob.seeker.high-seeker.mirror-image.42,sk.seeker.high-seeker.mirror-image.42,action-080,ka-sm-knowledge-drain,reported_use,name_only,Knowledge Drain
+mob.seeker.high-seeker.mirror-image.42,sk.seeker.high-seeker.mirror-image.42,action-080,ka-sm-mirror,reported_use,name_only,Mirror
+mob.seeker.high-seeker.mirror-image.42,sk.seeker.high-seeker.mirror-image.42,action-080,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.spriggan.8,sk.spriggan.8,action-082,ka-sm-leaf-blast,reported_use,name_only,Leaf Blast
+mob.spriggan.8,sk.spriggan.8,action-082,ka-sm-call-creatures,reported_use,name_only,Call Creatures
+mob.spriggan.8,sk.spriggan.8,action-082,ka-sm-spriggan-heal,reported_use,name_only,Heal
+mob.spriggan.spriggan-matron.18,sk.spriggan.spriggan-matron.18,action-083,ka-sm-leaf-blast,reported_use,name_only,Leaf Blast
+mob.spriggan.spriggan-matron.18,sk.spriggan.spriggan-matron.18,action-083,ka-sm-call-creatures,reported_use,name_only,Call Creatures
+mob.spriggan.spriggan-matron.18,sk.spriggan.spriggan-matron.18,action-083,ka-sm-spriggan-heal,reported_use,name_only,Heal
+mob.spriggan.burnt-spriggan.30,sk.spriggan.burnt-spriggan.30,action-084,ka-sm-flames,reported_use,name_only,Flames
+mob.spriggan.spriggan-earth-mother.30,sk.spriggan.spriggan-earth-mother.30,action-085,ka-sm-leaf-blast,reported_use,name_only,Leaf Blast
+mob.spriggan.spriggan-earth-mother.30,sk.spriggan.spriggan-earth-mother.30,action-085,ka-sm-call-creatures,reported_use,name_only,Call Creatures
+mob.spriggan.spriggan-earth-mother.30,sk.spriggan.spriggan-earth-mother.30,action-085,ka-sm-spriggan-heal,reported_use,name_only,Heal
+mob.storm-atronach.30,sk.storm-atronach.30,action-086,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-atronach.30,sk.storm-atronach.30,action-086,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-atronach.conjured.30,sk.storm-atronach.conjured.30,action-087,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-atronach.conjured.30,sk.storm-atronach.conjured.30,action-087,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-atronach.conjured.30,sk.storm-atronach.conjured.30,action-087,ka-sm-conjure-storm-atronach,summons,catalog_variant,Storm Atronach
+mob.trolls.armored-troll.14,sk.trolls.armored-troll.14,action-088,ka-sm-troll-regenerate-health,passive,catalog_named,Regenerate Health
+mob.trolls.troll.14,sk.trolls.troll.14,action-089,ka-sm-troll-regenerate-health,passive,catalog_named,Regenerate Health
+mob.trolls.armored-frost-troll.22,sk.trolls.armored-frost-troll.22,action-090,ka-sm-troll-regenerate-health,passive,catalog_named,Regenerate Health
+mob.trolls.frost-troll.22,sk.trolls.frost-troll.22,action-091,ka-sm-troll-regenerate-health,passive,catalog_named,Regenerate Health
+mob.wisps.shade.5,sk.wisps.shade.5,action-102,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.dragons.alduin.alduins-bane.20,sk.dragons.alduin.alduins-bane.20,action-106,ka-sm-dragon-storm-call,reported_use,name_only,Meteor Storm Shout
+mob.dragons.alduin.dragonslayer.20,sk.dragons.alduin.dragonslayer.20,action-107,ka-sm-dragon-storm-call,reported_use,name_only,Meteor Storm Shout
+mob.dragons.naaslaarum.orange-fire.27,sk.dragons.naaslaarum.orange-fire.27,action-108,ka-sm-fire-breath,reported_use,name_only,Fire Breath Shout
+mob.dragons.naaslaarum.orange-fire.27,sk.dragons.naaslaarum.orange-fire.27,action-108,ka-sm-fireball,reported_use,name_only,Fireball Shout
+mob.dragons.naaslaarum.orange-fire.27,sk.dragons.naaslaarum.orange-fire.27,action-108,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.dragons.voslaarum.orange-fire.27,sk.dragons.voslaarum.orange-fire.27,action-108,ka-sm-fire-breath,reported_use,name_only,Fire Breath Shout
+mob.dragons.voslaarum.orange-fire.27,sk.dragons.voslaarum.orange-fire.27,action-108,ka-sm-fireball,reported_use,name_only,Fireball Shout
+mob.dragons.voslaarum.orange-fire.27,sk.dragons.voslaarum.orange-fire.27,action-108,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.dragons.durnehviir.ichor.30,sk.dragons.durnehviir.ichor.30,action-110,ka-sm-drain-vitality,reported_use,name_only,Drain Vitality Shout
+mob.dragons.alduin.dragonslayer.40,sk.dragons.alduin.dragonslayer.40,action-111,ka-sm-dragon-storm-call,reported_use,name_only,Meteor Storm Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-dragon-storm-call,reported_use,name_only,Meteor Storm Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-fire-breath,reported_use,name_only,Fire Breath Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-fireball,reported_use,name_only,Fireball Shout
+mob.dragons.alduin.dragonslayer.60,sk.dragons.alduin.dragonslayer.60,action-111,ka-sm-ice-storm,reported_use,name_only,Ice Storm Shout
+mob.afflicted.archer.1,sk.afflicted.archer.1,action-114,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.1,sk.afflicted.guardian.1,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-flames,reported_use,name_only,Flames
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-sparks,reported_use,name_only,Sparks
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-healing,reported_use,name_only,Healing
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.afflicted.mage.1,sk.afflicted.mage.1,action-116,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.1,sk.afflicted.warrior.1,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.archer.5,sk.afflicted.archer.5,action-117,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.5,sk.afflicted.guardian.5,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-flames,reported_use,name_only,Flames
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-sparks,reported_use,name_only,Sparks
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-healing,reported_use,name_only,Healing
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.afflicted.mage.5,sk.afflicted.mage.5,action-116,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.5,sk.afflicted.warrior.5,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.archer.9,sk.afflicted.archer.9,action-117,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.9,sk.afflicted.guardian.9,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.afflicted.mage.9,sk.afflicted.mage.9,action-118,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.9,sk.afflicted.warrior.9,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.archer.14,sk.afflicted.archer.14,action-117,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.14,sk.afflicted.guardian.14,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.afflicted.mage.14,sk.afflicted.mage.14,action-118,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.14,sk.afflicted.warrior.14,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.archer.19,sk.afflicted.archer.19,action-117,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.19,sk.afflicted.guardian.19,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.afflicted.mage.19,sk.afflicted.mage.19,action-118,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.19,sk.afflicted.warrior.19,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.archer.24,sk.afflicted.archer.24,action-117,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.guardian.24,sk.afflicted.guardian.24,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.afflicted.warrior.24,sk.afflicted.warrior.24,action-115,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,action-121,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,action-121,ka-sm-flames,reported_use,name_only,Flames
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,action-121,ka-sm-healing,reported_use,name_only,Healing
+mob.alikr.alikr-warrior.mage.1,sk.alikr.alikr-warrior.mage.1,action-121,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,action-121,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,action-121,ka-sm-flames,reported_use,name_only,Flames
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,action-121,ka-sm-healing,reported_use,name_only,Healing
+mob.alikr.alikr-warrior.mage.6,sk.alikr.alikr-warrior.mage.6,action-121,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,action-122,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,action-122,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,action-122,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,action-122,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.alikr.alikr-warrior.mage.14,sk.alikr.alikr-warrior.mage.14,action-122,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,action-122,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,action-122,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,action-122,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,action-122,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.alikr.alikr-warrior.mage.24,sk.alikr.alikr-warrior.mage.24,action-122,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,action-122,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,action-122,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,action-122,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,action-122,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.alikr.alikr-warrior.mage.34,sk.alikr.alikr-warrior.mage.34,action-122,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,action-122,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,action-122,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,action-122,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,action-122,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.alikr.alikr-warrior.mage.44,sk.alikr.alikr-warrior.mage.44,action-122,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-healing,reported_use,name_only,Healing
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-flames,reported_use,name_only,Flames
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-sparks,reported_use,name_only,Sparks
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.bandits.bandit.wizard.1,sk.bandits.bandit.wizard.1,action-125,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-healing,reported_use,name_only,Healing
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-flames,reported_use,name_only,Flames
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-sparks,reported_use,name_only,Sparks
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.bandits.bandit-outlaw.wizard.5,sk.bandits.bandit-outlaw.wizard.5,action-125,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.bandits.bandit-thug.wizard.9,sk.bandits.bandit-thug.wizard.9,action-126,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.bandits.bandit-highwayman.wizard.14,sk.bandits.bandit-highwayman.wizard.14,action-126,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-fireball,reported_use,name_only,Fireball
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.bandits.bandit-plunderer.wizard.19,sk.bandits.bandit-plunderer.wizard.19,action-127,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-fireball,reported_use,name_only,Fireball
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.bandits.bandit-marauder.wizard.25,sk.bandits.bandit-marauder.wizard.25,action-128,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,action-129,ka-sm-conjure-familiar,reported_use,name_only,Conjure Familiar
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,action-129,ka-sm-flames,reported_use,name_only,Flames
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,action-129,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.conjurer.novice-conjurer.1,sk.conjurer.novice-conjurer.1,action-129,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,action-130,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,action-130,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,action-130,ka-sm-flames,reported_use,name_only,Flames
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,action-130,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.conjurer.apprentice-conjurer.6,sk.conjurer.apprentice-conjurer.6,action-130,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-flames,reported_use,name_only,Flames
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.conjurer.conjurer-adept.12,sk.conjurer.conjurer-adept.12,action-131,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.conjurer.19,sk.conjurer.19,action-132,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.conjurer.ascendant-conjurer.27,sk.conjurer.ascendant-conjurer.27,action-133,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.conjurer.master-conjurer.36,sk.conjurer.master-conjurer.36,action-134,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.conjurer.arch-conjurer.46,sk.conjurer.arch-conjurer.46,action-134,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-flames,reported_use,name_only,Flames
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.cultists.cultist.12,sk.cultists.cultist.12,action-135,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-sparks,reported_use,name_only,Sparks
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.cultists.cultist-adept.19,sk.cultists.cultist-adept.19,action-136,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.cultists.ascendant-cultist.27,sk.cultists.ascendant-cultist.27,action-137,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.cultists.master-cultist.36,sk.cultists.master-cultist.36,action-138,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.cultists.arch-cultist.46,sk.cultists.arch-cultist.46,action-139,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-flames,reported_use,name_only,Flames
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.dawnguard.mage.10,sk.dawnguard.mage.10,action-141,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.shaman.5,sk.falmer.shaman.5,action-143,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.falmer.falmer-skulker.shaman.8,sk.falmer.falmer-skulker.shaman.8,action-144,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.falmer-skulker.shaman.8,sk.falmer.falmer-skulker.shaman.8,action-144,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.falmer.falmer-skulker.shaman.8,sk.falmer.falmer-skulker.shaman.8,action-144,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.falmer-skulker.shaman.8,sk.falmer.falmer-skulker.shaman.8,action-144,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.falmer.falmer-skulker.shaman.8,sk.falmer.falmer-skulker.shaman.8,action-144,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.falmer.spellsword.9,sk.falmer.spellsword.9,action-147,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.falmer.spellsword.9,sk.falmer.spellsword.9,action-147,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.falmer.falmer-gloomlurker.shaman.14,sk.falmer.falmer-gloomlurker.shaman.14,action-149,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.falmer.arch-curate-vyrthur.15,sk.falmer.arch-curate-vyrthur.15,action-150,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.falmer.falmer-skulker.spellsword.15,sk.falmer.falmer-skulker.spellsword.15,action-152,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-skulker.spellsword.15,sk.falmer.falmer-skulker.spellsword.15,action-152,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-skulker.spellsword.15,sk.falmer.falmer-skulker.spellsword.15,action-152,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.falmer-skulker.spellsword.18,sk.falmer.falmer-skulker.spellsword.18,action-152,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-skulker.spellsword.18,sk.falmer.falmer-skulker.spellsword.18,action-152,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-skulker.spellsword.18,sk.falmer.falmer-skulker.spellsword.18,action-152,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.falmer-skulker.warrior.18,sk.falmer.falmer-skulker.warrior.18,action-154,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.falmer.falmer-nightprowler.shaman.19,sk.falmer.falmer-nightprowler.shaman.19,action-155,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.falmer.falmer-gloomlurker.spellsword.22,sk.falmer.falmer-gloomlurker.spellsword.22,action-157,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.falmer.falmer-gloomlurker.spellsword.22,sk.falmer.falmer-gloomlurker.spellsword.22,action-157,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.falmer-gloomlurker.spellsword.22,sk.falmer.falmer-gloomlurker.spellsword.22,action-157,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-gloomlurker.spellsword.22,sk.falmer.falmer-gloomlurker.spellsword.22,action-157,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.falmer-shadowmaster.shaman.25,sk.falmer.falmer-shadowmaster.shaman.25,action-159,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.falmer.falmer-gloomlurker.spellsword.26,sk.falmer.falmer-gloomlurker.spellsword.26,action-157,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.falmer.falmer-gloomlurker.spellsword.26,sk.falmer.falmer-gloomlurker.spellsword.26,action-157,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.falmer-gloomlurker.spellsword.26,sk.falmer.falmer-gloomlurker.spellsword.26,action-157,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-gloomlurker.spellsword.26,sk.falmer.falmer-gloomlurker.spellsword.26,action-157,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.falmer-gloomlurker.warrior.26,sk.falmer.falmer-gloomlurker.warrior.26,action-160,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-nightprowler.spellsword.30,sk.falmer.falmer-nightprowler.spellsword.30,action-162,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-nightprowler.spellsword.30,sk.falmer.falmer-nightprowler.spellsword.30,action-162,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-nightprowler.spellsword.30,sk.falmer.falmer-nightprowler.spellsword.30,action-162,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-nightprowler.spellsword.30,sk.falmer.falmer-nightprowler.spellsword.30,action-162,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.falmer-nightprowler.spellsword.35,sk.falmer.falmer-nightprowler.spellsword.35,action-162,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-nightprowler.spellsword.35,sk.falmer.falmer-nightprowler.spellsword.35,action-162,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-nightprowler.spellsword.35,sk.falmer.falmer-nightprowler.spellsword.35,action-162,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-nightprowler.spellsword.35,sk.falmer.falmer-nightprowler.spellsword.35,action-162,ka-sm-sparks,reported_use,name_only,Sparks
+mob.falmer.falmer-nightprowler.warrior.35,sk.falmer.falmer-nightprowler.warrior.35,action-164,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.falmer-warmonger.shaman.35,sk.falmer.falmer-warmonger.shaman.35,action-165,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.falmer.falmer-shadowmaster.spellsword.38,sk.falmer.falmer-shadowmaster.spellsword.38,action-167,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-shadowmaster.spellsword.38,sk.falmer.falmer-shadowmaster.spellsword.38,action-167,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-shadowmaster.spellsword.38,sk.falmer.falmer-shadowmaster.spellsword.38,action-167,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-shadowmaster.spellsword.38,sk.falmer.falmer-shadowmaster.spellsword.38,action-167,ka-sm-wall-of-frost,reported_use,name_only,Wall of Frost
+mob.falmer.falmer-shadowmaster.spellsword.44,sk.falmer.falmer-shadowmaster.spellsword.44,action-167,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-shadowmaster.spellsword.44,sk.falmer.falmer-shadowmaster.spellsword.44,action-167,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-shadowmaster.spellsword.44,sk.falmer.falmer-shadowmaster.spellsword.44,action-167,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-shadowmaster.spellsword.44,sk.falmer.falmer-shadowmaster.spellsword.44,action-167,ka-sm-wall-of-frost,reported_use,name_only,Wall of Frost
+mob.falmer.falmer-shadowmaster.warrior.44,sk.falmer.falmer-shadowmaster.warrior.44,action-169,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,action-171,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,action-171,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,action-171,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-warmonger.spellsword.48,sk.falmer.falmer-warmonger.spellsword.48,action-171,ka-sm-wall-of-frost,reported_use,name_only,Wall of Frost
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.falmer.arch-curate-vyrthur.50,sk.falmer.arch-curate-vyrthur.50,action-150,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,action-171,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,action-171,ka-sm-healing,reported_use,name_only,Healing
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,action-171,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.falmer.falmer-warmonger.spellsword.54,sk.falmer.falmer-warmonger.spellsword.54,action-171,ka-sm-wall-of-frost,reported_use,name_only,Wall of Frost
+mob.falmer.falmer-warmonger.warrior.54,sk.falmer.falmer-warmonger.warrior.54,action-173,ka-sm-healing,reported_use,name_only,Healing
+mob.fire-mage.novice-fire-mage.1,sk.fire-mage.novice-fire-mage.1,action-174,ka-sm-flames,reported_use,name_only,Flames
+mob.fire-mage.novice-fire-mage.1,sk.fire-mage.novice-fire-mage.1,action-174,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,action-175,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,action-175,ka-sm-flames,reported_use,name_only,Flames
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,action-175,ka-sm-healing,reported_use,name_only,Healing
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,action-175,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.fire-mage.apprentice-fire-mage.6,sk.fire-mage.apprentice-fire-mage.6,action-175,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,action-176,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,action-176,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,action-176,ka-sm-flames,reported_use,name_only,Flames
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,action-176,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.fire-mage.fire-mage-adept.12,sk.fire-mage.fire-mage-adept.12,action-176,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-fireball,reported_use,name_only,Fireball
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.fire-mage.19,sk.fire-mage.19,action-177,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-fireball,reported_use,name_only,Fireball
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.fire-mage.fire-wizard.27,sk.fire-mage.fire-wizard.27,action-178,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-fireball,reported_use,name_only,Fireball
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.fire-mage.pyromancer.36,sk.fire-mage.pyromancer.36,action-179,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-fireball,reported_use,name_only,Fireball
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.fire-mage.arch-pyromancer.46,sk.fire-mage.arch-pyromancer.46,action-179,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.forsworn.archer.1,sk.forsworn.archer.1,action-180,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.shaman.1,sk.forsworn.shaman.1,action-182,ka-sm-flames,reported_use,name_only,Flames
+mob.forsworn.shaman.1,sk.forsworn.shaman.1,action-182,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.shaman.1,sk.forsworn.shaman.1,action-182,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.forsworn.forsworn-forager.archer.6,sk.forsworn.forsworn-forager.archer.6,action-180,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,action-183,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,action-183,ka-sm-flames,reported_use,name_only,Flames
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,action-183,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.forsworn-forager.shaman.6,sk.forsworn.forsworn-forager.shaman.6,action-183,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.forsworn.forsworn-briarheart.shaman.7,sk.forsworn.forsworn-briarheart.shaman.7,action-183,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.forsworn.forsworn-briarheart.shaman.7,sk.forsworn.forsworn-briarheart.shaman.7,action-183,ka-sm-flames,reported_use,name_only,Flames
+mob.forsworn.forsworn-briarheart.shaman.7,sk.forsworn.forsworn-briarheart.shaman.7,action-183,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.forsworn-briarheart.shaman.7,sk.forsworn.forsworn-briarheart.shaman.7,action-183,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.forsworn.forsworn-looter.archer.14,sk.forsworn.forsworn-looter.archer.14,action-184,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,action-185,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,action-185,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,action-185,ka-sm-flames,reported_use,name_only,Flames
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,action-185,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.forsworn-looter.shaman.14,sk.forsworn.forsworn-looter.shaman.14,action-185,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,action-185,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,action-185,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,action-185,ka-sm-flames,reported_use,name_only,Flames
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,action-185,ka-sm-healing,reported_use,name_only,Healing
+mob.forsworn.forsworn-briarheart.shaman.16,sk.forsworn.forsworn-briarheart.shaman.16,action-185,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.forsworn.forsworn-pillager.archer.24,sk.forsworn.forsworn-pillager.archer.24,action-184,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.forsworn.forsworn-pillager.shaman.24,sk.forsworn.forsworn-pillager.shaman.24,action-186,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.forsworn.forsworn-briarheart.shaman.27,sk.forsworn.forsworn-briarheart.shaman.27,action-186,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.forsworn.forsworn-ravager.archer.34,sk.forsworn.forsworn-ravager.archer.34,action-184,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.forsworn.forsworn-ravager.shaman.34,sk.forsworn.forsworn-ravager.shaman.34,action-187,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.forsworn.forsworn-briarheart.shaman.38,sk.forsworn.forsworn-briarheart.shaman.38,action-187,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.forsworn.forsworn-warlord.archer.46,sk.forsworn.forsworn-warlord.archer.46,action-188,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.forsworn.forsworn-warlord.shaman.46,sk.forsworn.forsworn-warlord.shaman.46,action-189,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.forsworn.forsworn-briarheart.shaman.51,sk.forsworn.forsworn-briarheart.shaman.51,action-189,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.ice-mage.novice-ice-mage.1,sk.ice-mage.novice-ice-mage.1,action-191,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.ice-mage.novice-ice-mage.1,sk.ice-mage.novice-ice-mage.1,action-191,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,action-192,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,action-192,ka-sm-healing,reported_use,name_only,Healing
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,action-192,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,action-192,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.ice-mage.apprentice-ice-mage.6,sk.ice-mage.apprentice-ice-mage.6,action-192,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,action-193,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,action-193,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,action-193,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,action-193,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.ice-mage.ice-mage-adept.12,sk.ice-mage.ice-mage-adept.12,action-193,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.ice-mage.19,sk.ice-mage.19,action-194,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.ice-mage.ice-wizard.27,sk.ice-mage.ice-wizard.27,action-195,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.ice-mage.cryomancer.36,sk.ice-mage.cryomancer.36,action-196,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.ice-mage.arch-cryomancer.46,sk.ice-mage.arch-cryomancer.46,action-196,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,action-197,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.morag-tong.morag-tong-assassin.assassin.5,sk.morag-tong.morag-tong-assassin.assassin.5,action-197,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.morag-tong.morag-tong-assassin.sniper.5,sk.morag-tong.morag-tong-assassin.sniper.5,action-198,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.necromancer.novice-necromancer.1,sk.necromancer.novice-necromancer.1,action-199,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.necromancer.novice-necromancer.1,sk.necromancer.novice-necromancer.1,action-199,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.necromancer.novice-necromancer.1,sk.necromancer.novice-necromancer.1,action-199,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.necromancer.apprentice-necromancer.6,sk.necromancer.apprentice-necromancer.6,action-200,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.necromancer.necromancer-adept.12,sk.necromancer.necromancer-adept.12,action-201,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-revenant,reported_use,name_only,Revenant
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.necromancer.necromage.19,sk.necromancer.necromage.19,action-202,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-dread-zombie,reported_use,name_only,Dread Zombie
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-revenant,reported_use,name_only,Revenant
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.necromancer.ascendant-necromancer.27,sk.necromancer.ascendant-necromancer.27,action-203,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-dread-zombie,reported_use,name_only,Dread Zombie
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-revenant,reported_use,name_only,Revenant
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-turn-greater-undead,reported_use,name_only,Turn Greater Undead
+mob.necromancer.master-necromancer.36,sk.necromancer.master-necromancer.36,action-204,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-dread-zombie,reported_use,name_only,Dread Zombie
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-revenant,reported_use,name_only,Revenant
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-turn-greater-undead,reported_use,name_only,Turn Greater Undead
+mob.necromancer.arch-necromancer.46,sk.necromancer.arch-necromancer.46,action-204,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,action-205,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,action-205,ka-sm-flames,reported_use,name_only,Flames
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,action-205,ka-sm-sparks,reported_use,name_only,Sparks
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,action-205,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,action-206,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,action-206,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,action-206,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,action-206,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,action-206,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,action-206,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,action-206,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,action-206,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,action-206,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,action-206,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,action-206,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,action-206,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,action-207,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,action-207,ka-sm-fireball,reported_use,name_only,Fireball
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,action-207,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,action-207,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,action-207,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,action-207,ka-sm-fireball,reported_use,name_only,Fireball
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,action-207,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,action-207,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-healing,reported_use,name_only,Healing
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-flames,reported_use,name_only,Flames
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-sparks,reported_use,name_only,Sparks
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.reavers.reaver.wizard.1,sk.reavers.reaver.wizard.1,action-125,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-healing,reported_use,name_only,Healing
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-flames,reported_use,name_only,Flames
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-sparks,reported_use,name_only,Sparks
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.reavers.reaver-outlaw.wizard.5,sk.reavers.reaver-outlaw.wizard.5,action-125,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.reavers.reaver-lord.spellsword.6,sk.reavers.reaver-lord.spellsword.6,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.reavers.reaver-lord.spellsword.6,sk.reavers.reaver-lord.spellsword.6,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.reavers.reaver-lord.spellsword.6,sk.reavers.reaver-lord.spellsword.6,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-thug.wizard.9,sk.reavers.reaver-thug.wizard.9,action-126,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-lord.spellsword.10,sk.reavers.reaver-lord.spellsword.10,action-209,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-highwayman.wizard.14,sk.reavers.reaver-highwayman.wizard.14,action-126,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-lord.spellsword.16,sk.reavers.reaver-lord.spellsword.16,action-209,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-fireball,reported_use,name_only,Fireball
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-plunderer.wizard.19,sk.reavers.reaver-plunderer.wizard.19,action-127,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-fireball,reported_use,name_only,Fireball
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-lord.spellsword.21,sk.reavers.reaver-lord.spellsword.21,action-210,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-fireball,reported_use,name_only,Fireball
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.reavers.reaver-marauder.wizard.25,sk.reavers.reaver-marauder.wizard.25,action-128,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-fireball,reported_use,name_only,Fireball
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.reavers.reaver-lord.spellsword.28,sk.reavers.reaver-lord.spellsword.28,action-211,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-mage.novice-storm-mage.1,sk.storm-mage.novice-storm-mage.1,action-216,ka-sm-sparks,reported_use,name_only,Sparks
+mob.storm-mage.novice-storm-mage.1,sk.storm-mage.novice-storm-mage.1,action-216,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,action-217,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,action-217,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,action-217,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,action-217,ka-sm-sparks,reported_use,name_only,Sparks
+mob.storm-mage.apprentice-storm-mage.6,sk.storm-mage.apprentice-storm-mage.6,action-217,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,action-218,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,action-218,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,action-218,ka-sm-sparks,reported_use,name_only,Sparks
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,action-218,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.storm-mage.storm-mage-adept.12,sk.storm-mage.storm-mage-adept.12,action-218,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.storm-mage.19,sk.storm-mage.19,action-219,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.storm-mage.storm-wizard.27,sk.storm-mage.storm-wizard.27,action-220,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.storm-mage.electromancer.36,sk.storm-mage.electromancer.36,action-221,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-grand-healing,reported_use,name_only,Grand Healing
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.storm-mage.arch-electromancer.46,sk.storm-mage.arch-electromancer.46,action-221,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.thalmor.thalmor-soldier.archer.4,sk.thalmor.thalmor-soldier.archer.4,action-222,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-soldier.archer.4,sk.thalmor.thalmor-soldier.archer.4,action-222,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.spellsword.4,sk.thalmor.thalmor-soldier.spellsword.4,action-223,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-soldier.spellsword.4,sk.thalmor.thalmor-soldier.spellsword.4,action-223,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.warrior.4,sk.thalmor.thalmor-soldier.warrior.4,action-224,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-healing,reported_use,name_only,Healing
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-sparks,reported_use,name_only,Sparks
+mob.thalmor.thalmor-wizard.4,sk.thalmor.thalmor-wizard.4,action-225,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.thalmor.thalmor-soldier.archer.12,sk.thalmor.thalmor-soldier.archer.12,action-222,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-soldier.archer.12,sk.thalmor.thalmor-soldier.archer.12,action-222,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.spellsword.12,sk.thalmor.thalmor-soldier.spellsword.12,action-223,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-soldier.spellsword.12,sk.thalmor.thalmor-soldier.spellsword.12,action-223,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.warrior.12,sk.thalmor.thalmor-soldier.warrior.12,action-224,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.thalmor.thalmor-wizard.12,sk.thalmor.thalmor-wizard.12,action-226,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.thalmor.thalmor-wizard.boss.14,sk.thalmor.thalmor-wizard.boss.14,action-226,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.thalmor.thalmor-soldier.archer.20,sk.thalmor.thalmor-soldier.archer.20,action-222,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-soldier.archer.20,sk.thalmor.thalmor-soldier.archer.20,action-222,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.spellsword.20,sk.thalmor.thalmor-soldier.spellsword.20,action-223,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-soldier.spellsword.20,sk.thalmor.thalmor-soldier.spellsword.20,action-223,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.warrior.20,sk.thalmor.thalmor-soldier.warrior.20,action-224,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-fireball,reported_use,name_only,Fireball
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.thalmor.thalmor-wizard.20,sk.thalmor.thalmor-wizard.20,action-227,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-fireball,reported_use,name_only,Fireball
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.thalmor.thalmor-wizard.boss.23,sk.thalmor.thalmor-wizard.boss.23,action-227,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-soldier.archer.28,sk.thalmor.thalmor-soldier.archer.28,action-222,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-soldier.archer.28,sk.thalmor.thalmor-soldier.archer.28,action-222,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.spellsword.28,sk.thalmor.thalmor-soldier.spellsword.28,action-223,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-soldier.spellsword.28,sk.thalmor.thalmor-soldier.spellsword.28,action-223,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.warrior.28,sk.thalmor.thalmor-soldier.warrior.28,action-224,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-turn-lesser-undead,reported_use,name_only,Turn Lesser Undead
+mob.thalmor.thalmor-wizard.28,sk.thalmor.thalmor-wizard.28,action-228,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-turn-lesser-undead,reported_use,name_only,Turn Lesser Undead
+mob.thalmor.thalmor-wizard.boss.32,sk.thalmor.thalmor-wizard.boss.32,action-228,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-soldier.archer.36,sk.thalmor.thalmor-soldier.archer.36,action-222,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-soldier.archer.36,sk.thalmor.thalmor-soldier.archer.36,action-222,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.spellsword.36,sk.thalmor.thalmor-soldier.spellsword.36,action-223,ka-sm-flames,reported_use,name_only,Flames
+mob.thalmor.thalmor-soldier.spellsword.36,sk.thalmor.thalmor-soldier.spellsword.36,action-223,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-soldier.warrior.36,sk.thalmor.thalmor-soldier.warrior.36,action-224,ka-sm-bound-sword,reported_use,name_only,Bound Sword
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.thalmor.thalmor-wizard.36,sk.thalmor.thalmor-wizard.36,action-229,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.thalmor.thalmor-wizard.boss.40,sk.thalmor.thalmor-wizard.boss.40,action-229,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.thalmor.thalmor-wizard.44,sk.thalmor.thalmor-wizard.44,action-230,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-banish-daedra,reported_use,name_only,Banish Daedra
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-close-wounds,reported_use,name_only,Close Wounds
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-expel-daedra,reported_use,name_only,Expel Daedra
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-ironflesh,reported_use,name_only,Ironflesh
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-turn-undead,reported_use,name_only,Turn Undead
+mob.thalmor.thalmor-wizard.boss.50,sk.thalmor.thalmor-wizard.boss.50,action-230,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.vigilants-of-stendarr.vigilant-of-stendarr.5,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.vigilants-of-stendarr.vigilant-of-stendarr.5,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.vigilants-of-stendarr.vigilant-of-stendarr.5,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.vigilants-of-stendarr.vigilant-of-stendarr.9,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.vigilants-of-stendarr.vigilant-of-stendarr.9,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.vigilants-of-stendarr.vigilant-of-stendarr.9,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.vigilants-of-stendarr.vigilant-of-stendarr.14,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.vigilants-of-stendarr.vigilant-of-stendarr.14,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.vigilants-of-stendarr.vigilant-of-stendarr.14,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.vigilants-of-stendarr.vigilant-of-stendarr.19,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.vigilants-of-stendarr.vigilant-of-stendarr.19,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.vigilants-of-stendarr.vigilant-of-stendarr.19,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.vigilants-of-stendarr.vigilant-of-stendarr.25,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,action-208,ka-sm-healing,reported_use,name_only,Healing
+mob.vigilants-of-stendarr.vigilant-of-stendarr.25,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,action-208,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.vigilants-of-stendarr.vigilant-of-stendarr.25,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,action-208,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,action-231,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,action-231,ka-sm-flames,reported_use,name_only,Flames
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,action-231,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.witches.witch.fire.4,sk.witches.witch.fire.4,action-231,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,action-232,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,action-232,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,action-232,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.witches.witch.frost.4,sk.witches.witch.frost.4,action-232,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,action-233,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,action-233,ka-sm-sparks,reported_use,name_only,Sparks
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,action-233,ka-sm-oakflesh,reported_use,name_only,Oakflesh
+mob.witches.witch.shock.4,sk.witches.witch.shock.4,action-233,ka-sm-lesser-ward,reported_use,name_only,Lesser Ward
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,action-234,ka-sm-flames,reported_use,name_only,Flames
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,action-234,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,action-234,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.witches.hag.fire.8,sk.witches.hag.fire.8,action-234,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,action-235,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,action-235,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,action-235,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.witches.hag.frost.8,sk.witches.hag.frost.8,action-235,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,action-236,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,action-236,ka-sm-sparks,reported_use,name_only,Sparks
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,action-236,ka-sm-stoneflesh,reported_use,name_only,Stoneflesh
+mob.witches.hag.shock.8,sk.witches.hag.shock.8,action-236,ka-sm-steadfast-ward,reported_use,name_only,Steadfast Ward
+mob.dwarven-centurion.24,sk.dwarven-centurion.24,action-240,ka-sm-steam-breath,reported_use,name_only,Steam Breath
+mob.dwarven-centurion.the-forgemaster.24,sk.dwarven-centurion.the-forgemaster.24,action-241,ka-sm-fire-breath,reported_use,name_only,Fire Breath
+mob.dwarven-centurion.dwarven-centurion-guardian.30,sk.dwarven-centurion.dwarven-centurion-guardian.30,action-242,ka-sm-steam-breath,reported_use,name_only,Steam Breath
+mob.dwarven-centurion.dwarven-centurion-master.36,sk.dwarven-centurion.dwarven-centurion-master.36,action-243,ka-sm-steam-breath,reported_use,name_only,Steam Breath
+mob.dwarven-centurion.the-forgemaster.50,sk.dwarven-centurion.the-forgemaster.50,action-244,ka-sm-fire-breath,reported_use,name_only,Fire Breath
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-dragon-aspect,reported_use,name_only,Dragon Aspect Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-become-ethereal,reported_use,name_only,Become Ethereal Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-cyclone,reported_use,name_only,Cyclone Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-fire-breath,reported_use,name_only,Fire Breath Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-whirlwind-sprint,reported_use,name_only,Whirlwind Sprint Shout
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.dragon-priest.miraak.35,sk.dragon-priest.miraak.35,action-258,ka-sm-sparks,reported_use,name_only,Sparks
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-conjure-flame-atronach,reported_use,name_only,Conjure Flame Atronach
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-fireball,reported_use,name_only,Fireball
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.dragon-priest.fire.50,sk.dragon-priest.fire.50,action-259,ka-sm-incinerate,reported_use,name_only,Incinerate
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.frost.50,sk.dragon-priest.frost.50,action-260,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-conjure-storm-atronach,reported_use,name_only,Conjure Storm Atronach
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-command-daedra,reported_use,name_only,Command Daedra
+mob.dragon-priest.shock.50,sk.dragon-priest.shock.50,action-261,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,action-262,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,action-262,ka-sm-flame-cloak,reported_use,name_only,Flame Cloak
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,action-262,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,action-262,ka-sm-revenant,reported_use,name_only,Revenant
+mob.dragon-priest.ahzidal.60,sk.dragon-priest.ahzidal.60,action-262,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.dukaan.60,sk.dragon-priest.dukaan.60,action-263,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.dragon-priest.dukaan.60,sk.dragon-priest.dukaan.60,action-263,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.dukaan.60,sk.dragon-priest.dukaan.60,action-263,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.dragon-priest.dukaan.60,sk.dragon-priest.dukaan.60,action-263,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-dragon-aspect,reported_use,name_only,Dragon Aspect Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-become-ethereal,reported_use,name_only,Become Ethereal Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-cyclone,reported_use,name_only,Cyclone Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-fire-breath,reported_use,name_only,Fire Breath Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-whirlwind-sprint,reported_use,name_only,Whirlwind Sprint Shout
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-fast-healing,reported_use,name_only,Fast Healing
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.dragon-priest.miraak.60,sk.dragon-priest.miraak.60,action-258,ka-sm-sparks,reported_use,name_only,Sparks
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-conjure-seeker,reported_use,name_only,Conjure Seeker
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-ebonyflesh,reported_use,name_only,Ebonyflesh
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-lightning-cloak,reported_use,name_only,Lightning Cloak
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-greater-ward,reported_use,name_only,Greater Ward
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.dragon-priest.zahkriisos.60,sk.dragon-priest.zahkriisos.60,action-264,ka-sm-lightning-storm,reported_use,name_only,Lightning Storm
+mob.draugr.restless-draugr.2h-warrior.6,sk.draugr.restless-draugr.2h-warrior.6,action-265,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.draugr.draugr-overlord.7,sk.draugr.draugr-overlord.7,action-266,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-wight.2h-warrior.13,sk.draugr.draugr-wight.2h-warrior.13,action-267,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.draugr.draugr-wight.2h-warrior.13,sk.draugr.draugr-wight.2h-warrior.13,action-267,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.draugr.draugr-wight-overlord.15,sk.draugr.draugr-wight-overlord.15,action-268,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-wight-overlord.15,sk.draugr.draugr-wight-overlord.15,action-268,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-scourge.1h-warrior.21,sk.draugr.draugr-scourge.1h-warrior.21,action-266,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-scourge.2h-warrior.21,sk.draugr.draugr-scourge.2h-warrior.21,action-269,ka-sm-conjure-frost-atronach,reported_use,name_only,Conjure Frost Atronach
+mob.draugr.draugr-scourge.2h-warrior.21,sk.draugr.draugr-scourge.2h-warrior.21,action-269,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.draugr.draugr-scourge.2h-warrior.21,sk.draugr.draugr-scourge.2h-warrior.21,action-269,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.draugr.draugr-scourge.2h-warrior.21.2,sk.draugr.draugr-scourge.2h-warrior.21.2,action-270,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-scourge.archer.21,sk.draugr.draugr-scourge.archer.21,action-271,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-scourge-lord.24,sk.draugr.draugr-scourge-lord.24,action-272,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-scourge-lord.24,sk.draugr.draugr-scourge-lord.24,action-272,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-scourge-lord.24,sk.draugr.draugr-scourge-lord.24,action-272,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.draugr.hulking-draugr.1h-warrior.26,sk.draugr.hulking-draugr.1h-warrior.26,action-266,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-deathlord.1h-warrior.30,sk.draugr.draugr-deathlord.1h-warrior.30,action-273,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.1h-warrior.30,sk.draugr.draugr-deathlord.1h-warrior.30,action-273,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.1h-warrior.30,sk.draugr.draugr-deathlord.1h-warrior.30,action-273,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-deathlord.1h-warrior.30.2,sk.draugr.draugr-deathlord.1h-warrior.30.2,action-273,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.1h-warrior.30.2,sk.draugr.draugr-deathlord.1h-warrior.30.2,action-273,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.1h-warrior.30.2,sk.draugr.draugr-deathlord.1h-warrior.30.2,action-273,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-deathlord.2h-warrior.30,sk.draugr.draugr-deathlord.2h-warrior.30,action-274,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.2h-warrior.30,sk.draugr.draugr-deathlord.2h-warrior.30,action-274,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.2h-warrior.30,sk.draugr.draugr-deathlord.2h-warrior.30,action-274,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-deathlord.2h-warrior.30.2,sk.draugr.draugr-deathlord.2h-warrior.30.2,action-274,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.2h-warrior.30.2,sk.draugr.draugr-deathlord.2h-warrior.30.2,action-274,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.2h-warrior.30.2,sk.draugr.draugr-deathlord.2h-warrior.30.2,action-274,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-deathlord.archer.30,sk.draugr.draugr-deathlord.archer.30,action-275,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.archer.30,sk.draugr.draugr-deathlord.archer.30,action-275,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.archer.30,sk.draugr.draugr-deathlord.archer.30,action-275,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-death-overlord.34,sk.draugr.draugr-death-overlord.34,action-276,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-death-overlord.34,sk.draugr.draugr-death-overlord.34,action-276,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-death-overlord.34,sk.draugr.draugr-death-overlord.34,action-276,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-death-overlord.34,sk.draugr.draugr-death-overlord.34,action-276,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.draugr.draugr-deathlord.archer.40,sk.draugr.draugr-deathlord.archer.40,action-277,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-deathlord.archer.40,sk.draugr.draugr-deathlord.archer.40,action-277,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-deathlord.archer.40,sk.draugr.draugr-deathlord.archer.40,action-277,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-death-overlord.45,sk.draugr.draugr-death-overlord.45,action-276,ka-sm-frost-cloak,reported_use,name_only,Frost Cloak
+mob.draugr.draugr-death-overlord.45,sk.draugr.draugr-death-overlord.45,action-276,ka-sm-disarm,reported_use,name_only,Disarm Shout
+mob.draugr.draugr-death-overlord.45,sk.draugr.draugr-death-overlord.45,action-276,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.draugr.draugr-death-overlord.45,sk.draugr.draugr-death-overlord.45,action-276,ka-sm-frost-breath,reported_use,name_only,Frost Breath Shout
+mob.mistman.warlock.6,sk.mistman.warlock.6,action-280,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.mistman.warlock.6,sk.mistman.warlock.6,action-280,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.mistman.warlock-conjured.13,sk.mistman.warlock-conjured.13,action-281,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.mistman.warlock-conjured.13,sk.mistman.warlock-conjured.13,action-281,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.mistman.warlock.13,sk.mistman.warlock.13,action-280,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.mistman.warlock.13,sk.mistman.warlock.13,action-280,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.mistman.warlock.21,sk.mistman.warlock.21,action-280,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.mistman.warlock.21,sk.mistman.warlock.21,action-280,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.reaper.10,sk.reaper.10,action-282,ka-sm-vile-vapor,reported_use,name_only,Vile Vapor
+mob.reaper.10,sk.reaper.10,action-282,ka-sm-unrelenting-force,reported_use,name_only,Unrelenting Force Shout
+mob.skeletons.skeleton.warlock.6,sk.skeletons.skeleton.warlock.6,action-287,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.skeletons.skeleton.warlock.6,sk.skeletons.skeleton.warlock.6,action-287,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.skeletons.skeleton.warlock.6,sk.skeletons.skeleton.warlock.6,action-287,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.skeletons.skeleton.warlock.13,sk.skeletons.skeleton.warlock.13,action-287,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.skeletons.skeleton.warlock.13,sk.skeletons.skeleton.warlock.13,action-287,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.skeletons.skeleton.warlock.13,sk.skeletons.skeleton.warlock.13,action-287,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.skeletons.skeleton.warlock.21,sk.skeletons.skeleton.warlock.21,action-287,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.skeletons.skeleton.warlock.21,sk.skeletons.skeleton.warlock.21,action-287,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.skeletons.skeleton.warlock.21,sk.skeletons.skeleton.warlock.21,action-287,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.vampire-fledgling.1,sk.vampires.vampire-fledgling.1,action-289,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.vampire-fledgling.1,sk.vampires.vampire-fledgling.1,action-289,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.vampire.1,sk.vampires.vampire.1,action-289,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.vampire.1,sk.vampires.vampire.1,action-289,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.vampire.6,sk.vampires.vampire.6,action-290,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.vampire.6,sk.vampires.vampire.6,action-290,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.vampire.6,sk.vampires.vampire.6,action-290,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-flames,reported_use,name_only,Flames
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-frostbite,reported_use,name_only,Frostbite
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-sparks,reported_use,name_only,Sparks
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-firebolt,reported_use,name_only,Firebolt
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-fireball,reported_use,name_only,Fireball
+mob.vampires.court-vampire.mage.10,sk.vampires.court-vampire.mage.10,action-291,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.vampires.court-vampire.warrior.10,sk.vampires.court-vampire.warrior.10,action-292,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.court-vampire.warrior.10,sk.vampires.court-vampire.warrior.10,action-292,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,action-293,ka-sm-summon-gargoyle,reported_use,name_only,Conjure Gargoyle
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,action-293,ka-sm-drain-life,reported_use,name_only,Drain Life
+mob.vampires.harkon.human-form.10,sk.vampires.harkon.human-form.10,action-293,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-shadow-shield,reported_use,name_only,Shadow Shield
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-swarm-of-bats,reported_use,name_only,Swarm of Bats
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-mist-form,reported_use,name_only,Mistform
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-summon-gargoyle,reported_use,name_only,Conjure Gargoyle
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-vampiric-drain,reported_use,name_only,Vampiric Drain
+mob.vampires.harkon.vampire-lord-boss.10,sk.vampires.harkon.vampire-lord-boss.10,action-294,ka-sm-drain-life,reported_use,name_only,Drain Life
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,action-295,ka-sm-summon-gargoyle,reported_use,name_only,Conjure Gargoyle
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,action-295,ka-sm-drain-life,reported_use,name_only,Drain Life
+mob.vampires.harkon.vampire-lord.10,sk.vampires.harkon.vampire-lord.10,action-295,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.blooded-vampire.12,sk.vampires.blooded-vampire.12,action-290,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.blooded-vampire.12,sk.vampires.blooded-vampire.12,action-290,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.blooded-vampire.12,sk.vampires.blooded-vampire.12,action-290,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.vampires.master-vampire.14,sk.vampires.master-vampire.14,action-290,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.master-vampire.14,sk.vampires.master-vampire.14,action-290,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.master-vampire.14,sk.vampires.master-vampire.14,action-290,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,action-296,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,action-296,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,action-296,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.vampire-mistwalker.20,sk.vampires.vampire-mistwalker.20,action-296,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,action-296,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,action-296,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,action-296,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.master-vampire.23,sk.vampires.master-vampire.23,action-296,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,action-297,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,action-297,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,action-297,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,action-297,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.vampires.vampire-nightstalker.28,sk.vampires.vampire-nightstalker.28,action-297,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,action-297,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,action-297,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,action-297,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,action-297,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.vampires.master-vampire.31,sk.vampires.master-vampire.31,action-297,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,action-298,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,action-298,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,action-298,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,action-298,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.vampires.ancient-vampire.38,sk.vampires.ancient-vampire.38,action-298,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,action-298,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,action-298,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,action-298,ka-sm-ice-spike,reported_use,name_only,Ice Spike
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,action-298,ka-sm-lightning-bolt,reported_use,name_only,Lightning Bolt
+mob.vampires.master-vampire.42,sk.vampires.master-vampire.42,action-298,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,action-299,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,action-299,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,action-299,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,action-299,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.vampires.volkihar-vampire.48,sk.vampires.volkihar-vampire.48,action-299,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-shadow-shield,reported_use,name_only,Shadow Shield
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-swarm-of-bats,reported_use,name_only,Swarm of Bats
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-mist-form,reported_use,name_only,Mistform
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-summon-gargoyle,reported_use,name_only,Conjure Gargoyle
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-reanimate-corpse,reported_use,name_only,Reanimate Corpse
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-raise-zombie,reported_use,name_only,Raise Zombie
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-vampiric-drain,reported_use,name_only,Vampiric Drain
+mob.vampires.harkon.vampire-lord-boss.50,sk.vampires.harkon.vampire-lord-boss.50,action-294,ka-sm-drain-life,reported_use,name_only,Drain Life
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,action-299,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,action-299,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,action-299,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,action-299,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.vampires.volkihar-master-vampire.53,sk.vampires.volkihar-master-vampire.53,action-299,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.vampires.nightlord-vampire.60,sk.vampires.nightlord-vampire.60,action-300,ka-sm-revenant,reported_use,name_only,Revenant
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-vampire-drain-life,reported_use,name_only,Vampire Drain Life
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-invisibility,reported_use,name_only,Invisibility
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-chain-lightning,reported_use,name_only,Chain Lightning
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-thunderbolt,reported_use,name_only,Thunderbolt
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-ice-storm,reported_use,name_only,Ice Storm
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-icy-spear,reported_use,name_only,Icy Spear
+mob.vampires.nightmaster-vampire.65,sk.vampires.nightmaster-vampire.65,action-300,ka-sm-revenant,reported_use,name_only,Revenant

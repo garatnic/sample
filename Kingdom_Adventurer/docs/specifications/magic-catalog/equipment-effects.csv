@@ -1,0 +1,313 @@
+equipment_id,variant_id,reference_effect_id,trigger_relation,effect_id,disposition,trigger,resource,reference_charge,reference_cost,reported_payload
+ka-eq-exploding-steel-bolt-of-fire,na,fx-001,special_effect,ke-damage-hp-fire,effect_concept,unknown,na,unknown,unknown,10points
+ka-eq-exploding-steel-bolt-of-ice,na,fx-002,special_effect,ke-damage-hp-frost,effect_concept,unknown,na,unknown,unknown,10points
+ka-eq-exploding-steel-bolt-of-ice,na,fx-002,special_effect,ke-damage-stamina-frost,effect_concept,unknown,na,unknown,unknown,10points
+ka-eq-exploding-steel-bolt-of-shock,na,fx-003,special_effect,ke-damage-hp-shock,effect_concept,unknown,na,unknown,unknown,10points
+ka-eq-exploding-steel-bolt-of-shock,na,fx-003,special_effect,ke-damage-mp-shock,effect_concept,unknown,na,unknown,unknown,10points
+ka-eq-exploding-dwarven-bolt-of-fire,na,fx-004,special_effect,ke-damage-hp-fire,effect_concept,unknown,na,unknown,unknown,15points
+ka-eq-exploding-dwarven-bolt-of-ice,na,fx-005,special_effect,ke-damage-hp-frost,effect_concept,unknown,na,unknown,unknown,15points
+ka-eq-exploding-dwarven-bolt-of-ice,na,fx-005,special_effect,ke-damage-stamina-frost,effect_concept,unknown,na,unknown,unknown,15points
+ka-eq-exploding-dwarven-bolt-of-shock,na,fx-006,special_effect,ke-damage-hp-shock,effect_concept,unknown,na,unknown,unknown,15points
+ka-eq-exploding-dwarven-bolt-of-shock,na,fx-006,special_effect,ke-damage-mp-shock,effect_concept,unknown,na,unknown,unknown,15points
+ka-eq-enhanced-crossbow,na,fx-007,special_effect,na,needs_effect_review,on-hit,na,unknown,unknown,50%
+ka-eq-enhanced-dwarven-crossbow,na,fx-007,special_effect,na,needs_effect_review,on-hit,na,unknown,unknown,50%
+ka-eq-silver-greatsword,na,fx-008,special_effect,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-silver-sword,na,fx-008,special_effect,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-forsworn-staff,na,fx-009,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-grand-staff-of-charming,na,fx-010,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-grand-staff-of-repulsion,na,fx-011,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-grand-staff-of-turning,na,fx-012,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-minor-staff-of-turning,na,fx-013,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-banishing,na,fx-014,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-chain-lightning,na,fx-015,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-chain-lightning-falmer,na,fx-015,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-calm,na,fx-010,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-courage,na,fx-016,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-daedric-command,na,fx-017,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-dread-zombies,na,fx-018,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-expulsion,na,fx-019,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-fear,na,fx-020,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-fireballs,na,fx-021,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-fireballs-falmer,na,fx-021,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-firebolts,na,fx-022,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-firebolts-falmer,na,fx-022,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-flame-atronach-falmer,na,fx-023,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-flames,na,fx-009,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-frenzy,na,fx-024,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-frostbite,na,fx-025,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-fury,na,fx-026,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-ice-spikes,na,fx-027,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-ice-storms,na,fx-028,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-icy-spear,na,fx-029,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-ice-spikes-falmer,na,fx-027,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-ice-storms-falmer,na,fx-028,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-incineration,na,fx-030,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-inspiration,na,fx-031,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-lightning-bolts,na,fx-032,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-lightning-bolts-falmer,na,fx-032,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-magelight,na,fx-033,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-mending,na,fx-034,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-paralysis,na,fx-035,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-reanimation,na,fx-036,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-repulsion,na,fx-037,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-revenants,na,fx-038,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-soul-trapping,na,fx-039,staff_effect,ke-ref-soul-trap,effect_concept,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-sparks,na,fx-040,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-familiar,na,fx-041,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-flame-atronach,na,fx-023,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-flame-wall,na,fx-042,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-frost-atronach,na,fx-043,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-frost-atronach-falmer,na,fx-043,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-frost-wall,na,fx-044,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-healing-hand,na,fx-045,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-storm-atronach,na,fx-046,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-the-storm-wall,na,fx-047,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-thunderbolts,na,fx-048,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-turning,na,fx-049,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-vanquishment,na,fx-050,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-zombies,na,fx-051,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-aegisbane,na,fx-052,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,5
+ka-eq-bloodthorn,na,fx-053,fixed_enchantment,ke-ref-soul-trap,effect_concept,on-hit,na,unknown,unknown,unknown
+ka-eq-bolars-oathblade,na,fx-054,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,25
+ka-eq-bow-of-the-hunt,na,fx-055,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,+20
+ka-eq-dragon-priest-staff,na,fx-042,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-dragon-priest-staff-2,na,fx-047,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-drainblood-battleaxe,na,fx-056,fixed_enchantment,ke-transfer-hp,effect_concept,on-hit,na,unknown,unknown,15
+ka-eq-drainheart-sword,na,fx-057,fixed_enchantment,ke-transfer-stamina,effect_concept,on-hit,na,unknown,unknown,15
+ka-eq-drainspell-bow,na,fx-058,fixed_enchantment,ke-transfer-mp,effect_concept,on-hit,na,unknown,unknown,15
+ka-eq-eduj,na,fx-059,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,10
+ka-eq-eye-of-melka,na,fx-060,staff_effect,na,needs_effect_review,on-hit,charge,unknown,unknown,unknown
+ka-eq-frokis-bow,na,fx-061,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,10
+ka-eq-gadnors-staff-of-charming,na,fx-026,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-gauldur-blackblade,na,fx-062,fixed_enchantment,ke-transfer-hp,effect_concept,on-hit,na,unknown,unknown,unknown
+ka-eq-gauldur-blackbow,na,fx-063,fixed_enchantment,ke-transfer-mp,effect_concept,on-hit,na,unknown,unknown,unknown
+ka-eq-ghostblade,na,fx-064,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,+3
+ka-eq-halldirs-staff,na,fx-065,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-hevnoraaks-staff,na,fx-047,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-lunar-iron-mace,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-lunar-iron-sword,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-lunar-iron-war-axe,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-lunar-steel-mace,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-lunar-steel-sword,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-lunar-steel-war-axe,na,fx-066,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-notched-pickaxe,na,fx-067,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,5; 5
+ka-eq-okin,na,fx-059,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,10
+ka-eq-poachers-axe,na,fx-068,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,+3
+ka-eq-red-eagles-bane,na,fx-069,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-red-eagles-fury,na,fx-070,fixed_enchantment,ke-damage-hp-fire,effect_concept,on-hit,na,unknown,unknown,5
+ka-eq-spider-control-rod,na,fx-071,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-staff-of-hags-wrath,na,fx-042,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-jyrik-gauldurson,na,fx-032,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-steel-battleaxe-of-fiery-souls,na,fx-072,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,10
+ka-eq-the-longhammer,na,fx-073,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-the-pale-blade,na,fx-074,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-trollsbane,na,fx-075,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,15
+ka-eq-windshear,na,fx-076,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,60%
+ka-eq-aetherial-staff,na,fx-077,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,60seconds
+ka-eq-auriels-bow,na,fx-078,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,20
+ka-eq-bloodcursed-elven-arrow,na,fx-079,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-sunhallowed-elven-arrow,na,fx-080,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-dawnguard-rune-axe,na,fx-081,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-dawnguard-rune-hammer,na,fx-082,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-harkons-sword,na,fx-083,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,15points
+ka-eq-staff-of-ruunvald,na,fx-084,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,8; 30s
+ka-eq-zephyr,na,fx-085,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,30%
+ka-eq-bloodscythe,na,fx-086,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-bloodskal-blade,na,fx-087,special_effect,na,needs_effect_review,unknown,na,unknown,unknown,30
+ka-eq-glass-bow-of-the-stag-prince,na,fx-088,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,+5; 20; +25
+ka-eq-champions-cudgel,na,fx-089,fixed_enchantment,ke-damage-hp-fire,effect_concept,on-hit,na,unknown,unknown,50%; +25; +25; +25
+ka-eq-champions-cudgel,na,fx-089,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,50%; +25; +25; +25
+ka-eq-champions-cudgel,na,fx-089,fixed_enchantment,ke-damage-hp-shock,effect_concept,on-hit,na,unknown,unknown,50%; +25; +25; +25
+ka-eq-dwarven-black-bow-of-fate,na,fx-090,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,50%; 25; 25; 25
+ka-eq-hoarfrost,na,fx-091,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,15; 3%
+ka-eq-hoarfrost,na,fx-091,fixed_enchantment,ke-ref-paralysis-in-ice,effect_concept,on-hit,na,unknown,unknown,15; 3%
+ka-eq-horksbane,na,fx-092,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,+20
+ka-eq-miraaks-staff,na,fx-093,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-miraaks-sword,na,fx-094,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-soulrender,na,fx-095,fixed_enchantment,ke-transfer-mp,effect_concept,on-hit,na,unknown,unknown,15; 25%
+ka-eq-soulrender,na,fx-095,fixed_enchantment,ke-dispel-magic,effect_concept,on-hit,na,unknown,unknown,15; 25%
+ka-eq-stormfang,na,fx-096,fixed_enchantment,ke-damage-hp-shock,effect_concept,on-hit,na,unknown,unknown,30
+ka-eq-grimsever,na,fx-097,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,15
+ka-eq-staff-of-arcane-authority,na,fx-020,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-staff-of-tandil,na,fx-098,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-blade-of-woe,na,fx-099,fixed_enchantment,ke-transfer-hp,effect_concept,on-hit,na,unknown,unknown,10
+ka-eq-chillrend,na,fx-100,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-dragonbane,na,fx-101,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-firiniels-end,na,fx-102,fixed_enchantment,ke-damage-hp-frost,effect_concept,on-hit,na,unknown,unknown,20
+ka-eq-keening,na,fx-103,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,10
+ka-eq-nightingale-blade,na,fx-104,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-nightingale-bow,na,fx-105,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,unknown
+ka-eq-staff-of-magnus,na,fx-106,staff_effect,na,needs_effect_review,on-use,charge,unknown,unknown,unknown
+ka-eq-the-rueful-axe,na,fx-107,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,20
+ka-eq-valdrs-lucky-dagger,na,fx-108,special_effect,na,needs_effect_review,unknown,na,unknown,unknown,25%
+ka-eq-wuuthrad,na,fx-109,fixed_enchantment,na,needs_effect_review,on-hit,na,unknown,unknown,1.2
+ka-eq-dawnguard-helmet,na,fx-110,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-dawnguard-full-helmet,na,fx-111,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-dawnguard-shield,na,fx-112,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+10
+ka-eq-hevnoraak,na,fx-143,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+40
+ka-eq-konahrik,na,fx-144,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-krosis,na,fx-145,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%; 20%; 20%
+ka-eq-morokei,na,fx-146,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+100%
+ka-eq-nahkriin,na,fx-147,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50; 20%; 20%
+ka-eq-otar,na,fx-148,fixed_enchantment,ke-resistance-fire,effect_concept,while-equipped,na,unknown,unknown,30%; 30%; 30%
+ka-eq-otar,na,fx-148,fixed_enchantment,ke-resistance-frost,effect_concept,while-equipped,na,unknown,unknown,30%; 30%; 30%
+ka-eq-otar,na,fx-148,fixed_enchantment,ke-resistance-shock,effect_concept,while-equipped,na,unknown,unknown,30%; 30%; 30%
+ka-eq-rahgot,na,fx-149,fixed_enchantment,ke-fortify-stamina,effect_concept,while-equipped,na,unknown,unknown,+70
+ka-eq-vokun,na,fx-150,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%; 20%; 20%
+ka-eq-volsung,na,fx-151,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+20; 20%
+ka-eq-wooden-mask,na,fx-152,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-ancient-helmet-of-the-unburned,na,fx-153,fixed_enchantment,ke-resistance-fire,effect_concept,while-equipped,na,unknown,unknown,40%
+ka-eq-diadem-of-the-savant,na,fx-154,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,5%
+ka-eq-gloves-of-the-pugilist,na,fx-155,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+10
+ka-eq-helm-of-yngol,na,fx-156,fixed_enchantment,ke-resistance-frost,effect_concept,while-equipped,na,unknown,unknown,30%
+ka-eq-ironhand-gauntlets,na,fx-157,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-movarths-boots,na,fx-159,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15
+ka-eq-predators-grace,na,fx-160,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-targe-of-the-blooded,na,fx-161,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,3; 5s
+ka-eq-the-forgemasters-fingers,na,fx-169,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-ancient-shrouded-armor,na,fx-171,fixed_enchantment,ke-resistance-poison,effect_concept,while-equipped,na,unknown,unknown,100%
+ka-eq-ancient-shrouded-boots,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-ancient-shrouded-cowl,na,fx-173,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,35%
+ka-eq-ancient-shrouded-gloves,na,fx-174,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-armor-of-the-old-gods,na,fx-176,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-boots-of-the-old-gods,na,fx-178,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-gauntlets-of-the-old-gods,na,fx-184,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-guild-masters-armor,na,fx-185,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50
+ka-eq-guild-masters-boots,na,fx-186,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,35%
+ka-eq-guild-masters-gloves,na,fx-187,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,35%
+ka-eq-guild-masters-hood,na,fx-188,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-helmet-of-the-old-gods,na,fx-140,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+30
+ka-eq-linwes-armor,na,fx-191,fixed_enchantment,ke-fortify-stamina,effect_concept,while-equipped,na,unknown,unknown,+15
+ka-eq-linwes-boots,na,fx-192,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-linwes-gloves,na,fx-193,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-linwes-hood,na,fx-194,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-nightingale-armor,na,fx-198,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-nightingale-boots,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-nightingale-gloves,na,fx-199,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-nightingale-hood,na,fx-200,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-shield-of-solitude,na,fx-203,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-shield-of-ysgramor,na,fx-204,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+20; 20%
+ka-eq-shrouded-armor,na,fx-205,fixed_enchantment,ke-resistance-poison,effect_concept,while-equipped,na,unknown,unknown,50%
+ka-eq-shrouded-boots,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-shrouded-cowl,na,fx-206,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-shrouded-cowl-maskless,na,fx-206,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-shrouded-gloves,na,fx-207,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-shrouded-hand-wraps,na,fx-208,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-shrouded-hood,na,fx-209,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%
+ka-eq-shrouded-robes,na,fx-210,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-thieves-guild-armor,na,fx-214,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+20
+ka-eq-thieves-guild-armor-improved,na,fx-215,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+35
+ka-eq-thieves-guild-boots,na,fx-216,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-thieves-guild-boots-improved,na,fx-217,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%
+ka-eq-thieves-guild-gloves,na,fx-218,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-thieves-guild-gloves-improved,na,fx-219,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%
+ka-eq-thieves-guild-hood,na,fx-220,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-thieves-guild-hood-improved,na,fx-221,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-tumblerbane-gloves,na,fx-222,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-worn-shrouded-gloves,na,fx-207,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-aetherial-shield,na,fx-224,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15
+ka-eq-auriels-shield,na,fx-227,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-dawnguard-rune-shield,na,fx-228,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-vampire-royal-armor,na,fx-128,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+125%
+ka-eq-ahzidal,na,fx-233,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,50%; 25%
+ka-eq-dukaan,na,fx-234,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,50%; 25%
+ka-eq-zahkriisos,na,fx-235,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,50%; 25%
+ka-eq-visage-of-mzund,na,fx-236,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+60
+ka-eq-ahzidals-armor-of-retribution,na,fx-237,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,5%
+ka-eq-ahzidals-boots-of-waterwalking,na,fx-238,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-ahzidals-gauntlets-of-warding,na,fx-239,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%; 50%
+ka-eq-ahzidals-helm-of-vision,na,fx-240,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%; +1
+ka-eq-blackguards-armor,na,fx-185,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50
+ka-eq-blackguards-boots,na,fx-243,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,40%
+ka-eq-blackguards-gloves,na,fx-244,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,40%
+ka-eq-blackguards-hood,na,fx-245,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,25%
+ka-eq-deathbrand-armor,na,fx-246,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+15
+ka-eq-deathbrand-boots,na,fx-247,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+10
+ka-eq-deathbrand-gauntlets,na,fx-248,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+10%
+ka-eq-deathbrand-helm,na,fx-249,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+100
+ka-eq-miraaks-gloves,na,fx-251,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-miraaks-mask,na,fx-252,fixed_enchantment,ke-resistance-magic,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-hooded-thalmor-robes,na,fx-113,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,12%
+ka-eq-amulet-of-akatosh,na,fx-130,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+25%
+ka-eq-amulet-of-arkay,na,fx-131,fixed_enchantment,ke-fortify-hp,effect_concept,while-equipped,na,unknown,unknown,+10
+ka-eq-amulet-of-dibella,na,fx-132,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+15
+ka-eq-amulet-of-julianos,na,fx-133,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+10
+ka-eq-amulet-of-kynareth,na,fx-134,fixed_enchantment,ke-fortify-stamina,effect_concept,while-equipped,na,unknown,unknown,+10
+ka-eq-amulet-of-mara,na,fx-135,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-amulet-of-stendarr,na,fx-136,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-amulet-of-talos,na,fx-137,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-amulet-of-zenithar,na,fx-138,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-hooded-necromancer-robes,na,fx-139,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+50%
+ka-eq-novice-hood,na,fx-140,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+30
+ka-eq-apprentice-hood,na,fx-141,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+40
+ka-eq-adept-hood,na,fx-142,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+50
+ka-eq-kynes-token,na,fx-158,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,5%; -10%
+ka-eq-andurs-amulet-of-arkay,na,fx-131,fixed_enchantment,ke-fortify-hp,effect_concept,while-equipped,na,unknown,unknown,+10
+ka-eq-charmed-necklace,na,fx-162,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+25
+ka-eq-cursed-ring-of-hircine,na,fx-163,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-enchanted-ring,na,fx-164,fixed_enchantment,ke-fortify-hp,effect_concept,while-equipped,na,unknown,unknown,+20
+ka-eq-ogmunds-amulet-of-talos,na,fx-165,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-raereks-inscribed-amulet-of-talos,na,fx-165,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-ring-of-pure-mixtures,na,fx-166,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,12%
+ka-eq-saarthal-amulet,na,fx-167,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,3%
+ka-eq-shahvees-amulet-of-zenithar,na,fx-168,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-amulet-of-articulation,na,fx-170,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-archmages-robes,na,fx-175,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-boots,na,fx-177,fixed_enchantment,ke-resistance-shock,effect_concept,while-equipped,na,unknown,unknown,40%
+ka-eq-ciceros-boots,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-ciceros-clothes,na,fx-179,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%; 20%
+ka-eq-ciceros-gloves,na,fx-174,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-ciceros-hat,na,fx-180,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,35%
+ka-eq-gauldur-amulet-fragment-folgunthur,na,fx-181,fixed_enchantment,ke-fortify-hp,effect_concept,while-equipped,na,unknown,unknown,+30
+ka-eq-gauldur-amulet-fragment-geirmunds-hall,na,fx-182,fixed_enchantment,ke-fortify-stamina,effect_concept,while-equipped,na,unknown,unknown,+30
+ka-eq-gauldur-amulet-fragment-saarthal,na,fx-183,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+30
+ka-eq-jesters-boots,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-jesters-clothes,na,fx-189,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,12%; 12%
+ka-eq-jesters-gloves,na,fx-174,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-jesters-hat,na,fx-190,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,30%
+ka-eq-mages-circlet,na,fx-195,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-muiris-ring,na,fx-196,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-necromancer-amulet,na,fx-197,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50; 25%; -75%
+ka-eq-nightweavers-band,na,fx-201,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%; 10%
+ka-eq-savos-arens-amulet,na,fx-202,fixed_enchantment,ke-fortify-mp,effect_concept,while-equipped,na,unknown,unknown,+50
+ka-eq-shrouded-shoes,na,fx-172,fixed_enchantment,ke-ref-muffle,effect_concept,while-equipped,na,unknown,unknown,unknown
+ka-eq-silver-blood-family-ring,na,fx-211,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20%
+ka-eq-the-bond-of-matrimony,na,fx-212,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,10%
+ka-eq-the-gauldur-amulet,na,fx-213,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+30; +30; +30
+ka-eq-aetherial-crown,na,fx-223,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-amulet-of-bats,na,fx-225,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-amulet-of-the-gargoyle,na,fx-226,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,30seconds
+ka-eq-locket-of-saint-jiub,na,fx-229,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50; +50
+ka-eq-ring-of-the-beast,na,fx-230,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+100; 20
+ka-eq-ring-of-the-erudite,na,fx-231,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+100; +2
+ka-eq-taron-dreths-robes,na,fx-232,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+75%; 15%
+ka-eq-ahzidals-ring-of-arcana,na,fx-241,grants_cast,na,spell_permission,while-equipped,na,unknown,unknown,unknown
+ka-eq-ahzidals-ring-of-necromancy,na,fx-242,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,50
+ka-eq-miraaks-boots,na,fx-250,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,15%
+ka-eq-miraaks-robes,na,fx-253,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-ring-of-bloodlust,na,fx-254,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; +50%
+ka-eq-ring-of-instinct,na,fx-255,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,20s
+ka-eq-ring-of-the-hunt,na,fx-256,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,unknown
+ka-eq-ring-of-the-moon,na,fx-257,fixed_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%
+ka-eq-telvanni-robes,na,fx-258,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,75%
+ka-eq-dunmer-outfit,na,fx-126,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+75%
+ka-eq-temple-priest-robes,na,fx-126,fixed_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+75%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-minor-conjuration,fx-114,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 12%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-conjuration,fx-115,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 15%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-major-conjuration,fx-116,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 17%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-eminent-conjuration,fx-117,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 20%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-extreme-conjuration,fx-118,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 22%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-peerless-conjuration,fx-119,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 25%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-minor-destruction,fx-120,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 12%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-destruction,fx-121,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 15%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-major-destruction,fx-122,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 17%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-eminent-destruction,fx-123,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 20%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-extreme-destruction,fx-124,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 22%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-peerless-destruction,fx-125,variant_enchantment,na,needs_effect_review,while-equipped,na,unknown,unknown,+50%; 25%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-quickening,fx-126,variant_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+75%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-recharging,fx-127,variant_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+100%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-replenishing,fx-128,variant_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+125%
+ka-eq-vampire-armor,ka-var-vampire-armor-of-resurgence,fx-129,variant_enchantment,ke-regen-mp,effect_concept,while-equipped,na,unknown,unknown,+150%
+ka-eq-iron-sword,ka-var-iron-sword-of-embers,fx-259,variant_enchantment,ke-damage-hp-fire,effect_concept,on-hit,na,unknown,unknown,5
+ka-eq-iron-sword,ka-var-iron-sword-of-burning,fx-260,variant_enchantment,ke-damage-hp-fire,effect_concept,on-hit,na,unknown,unknown,10
+ka-eq-iron-sword,ka-var-iron-sword-of-scorching,fx-261,variant_enchantment,ke-damage-hp-fire,effect_concept,on-hit,na,unknown,unknown,15
