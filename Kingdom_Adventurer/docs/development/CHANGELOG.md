@@ -1,5 +1,10 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — 汎用MOBデータベース設計（DEV-121）
+
+- 設計資料コミット [`32ab2a359c68997d9916d0a818e6622cd876fb75`](https://github.com/garatnic/sample/commit/32ab2a359c68997d9916d0a818e6622cd876fb75)。関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、CUR-GROWTH-003、CUR-ITEM-001/002、ECO-001/005/007、EXPLORE-002/003/011。[汎用MOB設計案](../specifications/mob-catalog/README.md)に64件・31系統の候補、現行8種の見直し、出現と定義の分離、共通戦闘の論点を収録。
+- CSVの列・ID・攻防入力区分・参考行64件、DEV-115個別JSON全20件の通常敵552体と首領20枠の参照を静的検査。ゲーム変更がないため自動テスト・ゲーム静的解析・試遊は省略。現行仕様書・対応表は現行挙動と仕様ID・実装に変更なし、ROADMAPはPhase変更なしなので更新不要。表示ver.76・セーブ形式22。監査推奨時期は差分ver.83・全体ver.112。
+
 ## 2026-12-01 — Skyrim汎用敵データベース（DEV-120）
 
 - 資料コミット [`97a669d80aad0b948af4f15fbf3e3b8e176b903b`](https://github.com/garatnic/sample/commit/97a669d80aad0b948af4f15fbf3e3b8e176b903b)。関連 DEV-119、EXPLORE-002/003/011、ECO-001/005/007、CUR-COMBAT-001/003〜008。[Skyrim汎用敵DB](skyrim-enemies/README.md)と[MOB設計方針](MOB_DESIGN_DIRECTION.md)を追加。DEV-119のダンジョン対応と汎用値の正本を分けた。

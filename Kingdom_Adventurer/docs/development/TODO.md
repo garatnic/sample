@@ -302,3 +302,4 @@
   - ver.76・形式22。[実装コミット](https://github.com/garatnic/sample/commit/6e91f2865df10120e97fd83bf0ff33af05b91e86)。現行規模と拡大時の計測・一致検証は[変更履歴](CHANGELOG.md)を参照。
 - [x] DEV-119 固定ダンジョンのSkyrim参考モデル調査。依存 DEV-115、関連 CUR-WORLD-006、CUR-COMBAT-001/003〜008。個別資料20組と照合し、27種・20ボスの対応・出典・現行比較を[Skyrim参考モデル調査](SKYRIM_MOB_RESEARCH.md)に登録。UESP・個体別内部値の突合は後続検討。
 - [x] DEV-120 Skyrim汎用敵データベース初版。依存 DEV-119、関連 EXPLORE-002/003/011、ECO-001/005/007、CUR-COMBAT-001/003〜008。[Skyrim汎用敵DB](skyrim-enemies/README.md)の604行とCC参考7行を作成し、DEV-119の対応表から系統にリンク。公式レコードの完全網羅・未確認値の追加調査は引き継ぎ。
+- [x] DEV-121 [汎用MOB設計案](../specifications/mob-catalog/README.md)。依存 DEV-115/119/120、関連 CUR-WORLD-006/007、CUR-COMBAT-001〜008、ECO-001/005/007。MOB定義64件、既存20ダンジョンとの対応、共通戦闘の必要機能と未決事項を検証して登録。設計案の採用判断・ゲームへの実装は後続。
