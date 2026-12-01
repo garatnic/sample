@@ -1,15 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=82';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from '../game/src/adventurers.js?v=83';
 import { nearestInnRoute } from '../game/src/inn-route.js?v=77';
-import { hitMob } from '../game/src/combat.js?v=82';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=82';
-import { items } from '../game/src/equipment.js?v=80';
-import { createShopStock } from '../game/src/shop.js?v=80';
+import { hitMob } from '../game/src/combat.js?v=83';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=83';
+import { items } from '../game/src/equipment.js?v=83';
+import { createShopStock } from '../game/src/shop.js?v=83';
 import { guildDoors, innDoors, shopDoors } from '../game/src/world.js?v=77';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
 import { createNationSimulation, settlementBuildings } from '../game/src/nation-simulation.js?v=77';
-import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=80';
+import { acceptQuest, deliverySlot, expireQuests, questDuration, recordDefeat, refreshGuild, reportQuest } from '../game/src/quests.js?v=83';
 
 function setup(enemies = []) {
   return { adventurers: createAdventurers(), mobWorld: createMobWorld(0, { individuals: enemies }),

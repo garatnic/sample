@@ -1,3 +1,4 @@
+import { oakfleshDefense } from './recovery.js?v=83';
 import { initialSkill } from './skills.js?v=77';
 import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
 
@@ -111,7 +112,7 @@ export function unequipSlot(player, slot) {
 }
 
 export function defenseRating(player) {
-  let rating = 0;
+  let rating = player.oakfleshRemaining > 0 ? oakfleshDefense : 0;
   for (const id of player.armor.values()) rating += armorDefense(items.get(id), player);
   return rating;
 }

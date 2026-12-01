@@ -1,18 +1,18 @@
-import { useItem } from '../game/src/consumables.js?v=81';
+import { useItem } from '../game/src/consumables.js?v=83';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
-import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=81';
-import { createMobWorld } from '../game/src/mob-world.js?v=82';
+import { advanceRecovery, castOakflesh, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=83';
+import { createMobWorld } from '../game/src/mob-world.js?v=83';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { castFireball, castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=82';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=82';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=82';
+import { castFireball, castFirebolt, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=83';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=83';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=83';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
-import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=80';
+import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=83';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -415,4 +415,40 @@ test('SKILL-10: area fire damage hits nearby hostiles once and spends MP once', 
   assert.equal(player.cooldown, 2.5);
   assert.equal(state.lootDrops.length, 1);
   assert.equal(castFireball(state), false);
+});
+
+test('SKILL-11: timed armor refreshes, expires, and survives format-23 save restore', () => {
+  const player = character();
+  const state = { player, area: field, gold: 42, guilds: new Map(), harvest: null,
+    shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
+  const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns), lootDrops: [] }]));
+  const old = makeSave(state, areaStates, 0);
+  assert.equal(defenseRating(restoreSave(old).player), 0);
+
+  player.mp = 0;
+  assert.equal(castOakflesh(player), false);
+  player.mp = 100;
+  assert.equal(castOakflesh(player), true);
+  assert.equal(player.mp, 100 - 55 * (1 - 15 / 400) ** 0.65);
+  assert.equal(defenseRating(player), 40);
+  assert.ok(Math.abs(physicalDamage(100, defenseRating(player)) - 95.2) < 1e-10);
+  assert.equal(castOakflesh(player), false);
+  advanceRecovery(player, 12.5);
+  player.cooldown = 0;
+  player.mp = 100;
+  assert.equal(castOakflesh(player), true);
+  advanceRecovery(player, 12.5);
+  const save = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
+  assert.equal(save.version, 23);
+  const restored = restoreSave(save).player;
+  assert.equal(restored.oakfleshRemaining, 47.5);
+  const lodging = structuredClone(restored);
+  restoreAtInn(lodging);
+  assert.equal(defenseRating(lodging), 0);
+  assert.equal(defenseRating(restored), 40);
+  advanceRecovery(restored, 47.5);
+  assert.equal(defenseRating(restored), 0);
+  assert.equal(Object.hasOwn(restored, 'oakfleshRemaining'), false);
+  save.player.oakfleshRemaining = 61;
+  assert.throws(() => restoreSave(save), /Invalid save data/);
 });

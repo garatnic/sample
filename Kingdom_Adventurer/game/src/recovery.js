@@ -5,6 +5,18 @@ export const maxMp = 100;
 const healAmount = 10;
 const baseMpCost = 10;
 export const recoveryDelay = 2;
+export const oakfleshDuration = 60;
+export const oakfleshDefense = 40;
+
+export function castOakflesh(actor) {
+  if (actor.hp <= 0 || actor.cooldown > 0) return false;
+  const cost = spellMpCost(actor, 55, 'alteration');
+  if (actor.mp < cost) return false;
+  actor.mp -= cost;
+  actor.cooldown = 1.5;
+  actor.oakfleshRemaining = oakfleshDuration;
+  return true;
+}
 
 function recover(current, maximum, amount) {
   return Math.max(0, Math.min(amount, maximum - current));
@@ -22,6 +34,7 @@ export function restoreAtInn(actor) {
   if (actor.hp <= 0) return;
   restoreResources(actor, maxHealth(actor.level), maxMp);
   actor.recoveryCooldown = 0;
+  delete actor.oakfleshRemaining;
 }
 
 export function spellMpCost(actor, base, school) {
@@ -45,4 +58,8 @@ export function advanceRecovery(actor, seconds) {
   const maxHp = maxHealth(actor.level);
   restoreResources(actor, maxHp * 0.005 * seconds, maxMp * 0.01 * seconds);
   actor.recoveryCooldown = Math.max(0, actor.recoveryCooldown - seconds);
+  if (actor.oakfleshRemaining !== undefined) {
+    actor.oakfleshRemaining -= seconds;
+    if (actor.oakfleshRemaining <= 0) delete actor.oakfleshRemaining;
+  }
 }

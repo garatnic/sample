@@ -1,36 +1,36 @@
 import { blockedDungeonTile, bossDefeated, chestGold, portalAt, unlockReturnDoor } from './dungeons.js?v=77';
-import { convertResidents } from './free-population.js?v=82';
-import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=82';
-import { maxMp, restoreAtInn, advanceRecovery, castRecovery } from './recovery.js?v=81';
-import { discoverLocation, setupWorldMap } from './world-map.js?v=82';
+import { convertResidents } from './free-population.js?v=83';
+import { advanceMerchants, createMerchants, moveMerchants } from './merchants.js?v=83';
+import { maxMp, restoreAtInn, advanceRecovery, castOakflesh, castRecovery } from './recovery.js?v=83';
+import { discoverLocation, setupWorldMap } from './world-map.js?v=83';
 import { createSkills } from './skills.js?v=77';
 import { setupSkillMenu } from './skill-menu.js?v=77';
 import { settings } from './settings.js?v=77';
 import { field, guildDoors, innDoors, shopDoors, tradeDoors, movePlayer, start } from './world.js?v=77';
-import { castFireball, castFirebolt, createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=82';
+import { castFireball, castFirebolt, createEncounters, inCombat, markHuntedAnimal, updateCombat } from './combat.js?v=83';
 import { experienceToNextLevel, maxHealth } from './growth.js?v=77';
 import { createInput } from './input.js?v=42';
-import { createRenderer } from './render.js?v=82';
-import { setupGearMenus } from './gear-ui.js?v=81';
+import { createRenderer } from './render.js?v=83';
+import { setupGearMenus } from './gear-ui.js?v=83';
 import { exactGameMinutes, gameDateTime, gameDay, nextMorningMinute } from './clock.js?v=34';
 
-import { expireQuests, setupQuestMenus } from './quests.js?v=80';
+import { expireQuests, setupQuestMenus } from './quests.js?v=83';
 
-import { collectLoot } from './loot.js?v=80';
+import { collectLoot } from './loot.js?v=83';
 
 import { updateTrees } from './trees.js?v=77';
-import { items } from './equipment.js?v=80';
-import { areas, makeSave, restoreSave } from './save-data.js?v=82';
-import { setupSaveMenu } from './save-menu.js?v=82';
+import { items } from './equipment.js?v=83';
+import { areas, makeSave, restoreSave } from './save-data.js?v=83';
+import { setupSaveMenu } from './save-menu.js?v=83';
 
 import { createNationSimulation, settlementBuildings } from './nation-simulation.js?v=77';
-import { advanceMobWorld, createMobWorld } from './mob-world.js?v=82';
+import { advanceMobWorld, createMobWorld } from './mob-world.js?v=83';
 import { inSettlement } from './nation-layout.js?v=77';
 import { setupNationMenu } from './nation-menu.js?v=77';
 
-import { createShopStock, settleShops, startingShopGold } from './shop.js?v=80';
+import { createShopStock, settleShops, startingShopGold } from './shop.js?v=83';
 
-import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=82';
+import { advanceAdventurers, createAdventurers, moveAdventurers } from './adventurers.js?v=83';
 
 // Slot order is shared by keyboard and touch. Unassigned slots have no button.
 const hotkeys = [
@@ -40,7 +40,9 @@ const hotkeys = [
   } },
   { key: 'KeyT', label: '火炎弾', action: castFirebolt },
   { key: 'KeyY', label: '爆裂火球', action: castFireball },
-  null,
+  { key: 'KeyU', label: '樹皮の守り', action: state => {
+    if (castOakflesh(state.player)) saveNotice('樹皮の守りが発動した');
+  } },
   null,
 ];
 const hotkeyBar = document.querySelector('#hotkeys');
