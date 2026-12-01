@@ -74,3 +74,7 @@ Pythonで全参照行の処理状態、IDの一意性、基礎値の一致、素
 ## DEV-134 実装対応（ver.80）
 
 追加9品はDB IDの `ka-eq-` を外したゲームIDで登録。対象は `steel-dagger`、`steel-war-axe`、`steel-mace`、`steel-greatsword`、`steel-warhammer`、`leather-helmet`、`iron-boots`、`steel-armor`、`steel-shield`。鉄の兜は既存IDで重装に修正。鋼鉄の盾は受動防具として重装技能を使う。現行の店頭補充経路で利用でき、正式流通は工程⑫。
+
+## DEV-139 遠隔装備
+
+`ka-eq-long-bow`、`ka-eq-hunting-bow`、`ka-eq-crossbow`、`ka-eq-iron-arrow`、`ka-eq-steel-bolt` をゲームIDの接頭辞なしで実装。基礎値と価格はDBに準拠、射程・間隔と装備品屋の標準在庫は暫定。正式配置は工程⑫。

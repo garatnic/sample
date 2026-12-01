@@ -1,5 +1,5 @@
 id,reference_id,reference_en,reference_ja,display_name,group,category,armor_class,slot,hands,material,style,series,definition_kind,base_attack,base_armor,speed_coefficient,reach_coefficient,weight,base_value,skill,edition,design_status,implementation_status,placement_status
-ka-eq-iron-arrow,eq-iron-arrow,Iron Arrow,unknown,unknown,weapons,arrow,na,ammo,na,iron,unknown,unknown,standard,8,na,na,na,0,1,unknown,BASE,documented,unimplemented,unassigned
+ka-eq-iron-arrow,eq-iron-arrow,Iron Arrow,unknown,unknown,weapons,arrow,na,ammo,na,iron,unknown,unknown,standard,8,na,na,na,0,1,unknown,BASE,documented,implemented,unassigned
 ka-eq-steel-arrow,eq-steel-arrow,Steel Arrow,鋼鉄の矢,unknown,weapons,arrow,na,ammo,na,steel,unknown,unknown,standard,10,na,na,na,0,2,unknown,BASE,documented,unimplemented,unassigned
 ka-eq-orcish-arrow,eq-orcish-arrow,Orcish Arrow,unknown,unknown,weapons,arrow,na,ammo,na,unknown,orcish,orcish,standard,12,na,na,na,0,3,unknown,BASE,documented,unimplemented,unassigned
 ka-eq-nordic-arrow,eq-nordic-arrow,Nordic Arrow,unknown,unknown,weapons,arrow,na,ammo,na,unknown,nordic,nordic,standard,12,na,na,na,0,3,unknown,DB,documented,unimplemented,unassigned
@@ -10,7 +10,7 @@ ka-eq-ebony-arrow,eq-ebony-arrow,Ebony Arrow,unknown,unknown,weapons,arrow,na,am
 ka-eq-stalhrim-arrow,eq-stalhrim-arrow,Stalhrim Arrow,unknown,unknown,weapons,arrow,na,ammo,na,stalhrim,unknown,unknown,standard,20,na,na,na,0,7,unknown,DB,documented,unimplemented,unassigned
 ka-eq-daedric-arrow,eq-daedric-arrow,Daedric Arrow,unknown,unknown,weapons,arrow,na,ammo,na,unknown,daedric,daedric,standard,24,na,na,na,0,8,unknown,BASE,documented,unimplemented,unassigned
 ka-eq-dragonbone-arrow,eq-dragonbone-arrow,Dragonbone Arrow,unknown,unknown,weapons,arrow,na,ammo,na,dragonbone,unknown,unknown,standard,25,na,na,na,0,9,unknown,DG,documented,unimplemented,unassigned
-ka-eq-steel-bolt,eq-steel-bolt,Steel Bolt,unknown,unknown,weapons,bolt,na,ammo,na,steel,unknown,unknown,standard,10,na,na,na,0,1,unknown,DG,documented,unimplemented,unassigned
+ka-eq-steel-bolt,eq-steel-bolt,Steel Bolt,unknown,unknown,weapons,bolt,na,ammo,na,steel,unknown,unknown,standard,10,na,na,na,0,1,unknown,DG,documented,implemented,unassigned
 ka-eq-exploding-steel-bolt-of-fire,eq-exploding-steel-bolt-of-fire,Exploding Steel Bolt of Fire,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,10,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
 ka-eq-exploding-steel-bolt-of-ice,eq-exploding-steel-bolt-of-ice,Exploding Steel Bolt of Ice,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,10,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
 ka-eq-exploding-steel-bolt-of-shock,eq-exploding-steel-bolt-of-shock,Exploding Steel Bolt of Shock,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,10,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
@@ -18,7 +18,7 @@ ka-eq-dwarven-bolt,eq-dwarven-bolt,Dwarven Bolt,unknown,unknown,weapons,bolt,na,
 ka-eq-exploding-dwarven-bolt-of-fire,eq-exploding-dwarven-bolt-of-fire,Exploding Dwarven Bolt of Fire,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,14,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
 ka-eq-exploding-dwarven-bolt-of-ice,eq-exploding-dwarven-bolt-of-ice,Exploding Dwarven Bolt of Ice,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,14,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
 ka-eq-exploding-dwarven-bolt-of-shock,eq-exploding-dwarven-bolt-of-shock,Exploding Dwarven Bolt of Shock,unknown,unknown,weapons,bolt,na,ammo,na,unknown,unknown,unknown,standard,14,na,na,na,0,unknown,unknown,DG,documented,unimplemented,unassigned
-ka-eq-crossbow,eq-crossbow,Crossbow,クロスボウ,unknown,weapons,crossbow,na,both-hands,2,unknown,unknown,unknown,standard,19,na,unknown,unknown,14,120,archery,DG,documented,unimplemented,unassigned
+ka-eq-crossbow,eq-crossbow,Crossbow,クロスボウ,unknown,weapons,crossbow,na,both-hands,2,unknown,unknown,unknown,standard,19,na,unknown,unknown,14,120,archery,DG,documented,implemented,unassigned
 ka-eq-enhanced-crossbow,eq-enhanced-crossbow,Enhanced Crossbow,unknown,unknown,weapons,crossbow,na,both-hands,2,unknown,unknown,unknown,standard,19,na,unknown,unknown,15,unknown,archery,DG,documented,unimplemented,unassigned
 ka-eq-dwarven-crossbow,eq-dwarven-crossbow,Dwarven Crossbow,unknown,unknown,weapons,crossbow,na,both-hands,2,unknown,dwarven,dwarven,standard,22,na,unknown,unknown,20,350,archery,DG,documented,unimplemented,unassigned
 ka-eq-enhanced-dwarven-crossbow,eq-enhanced-dwarven-crossbow,Enhanced Dwarven Crossbow,unknown,unknown,weapons,crossbow,na,both-hands,2,unknown,unknown,unknown,standard,22,na,unknown,unknown,21,550,archery,DG,documented,unimplemented,unassigned
@@ -62,8 +62,8 @@ ka-eq-nord-hero-bow,eq-nord-hero-bow,Nord Hero Bow,unknown,unknown,weapons,bow,n
 ka-eq-nord-hero-greatsword,eq-nord-hero-greatsword,Nord Hero Greatsword,unknown,unknown,weapons,greatsword,na,both-hands,2,unknown,unknown,unknown,standard,17,na,unknown,unknown,18,35,two-handed,BASE,documented,unimplemented,unassigned
 ka-eq-nord-hero-sword,eq-nord-hero-sword,Nord Hero Sword,unknown,unknown,weapons,sword,na,hand,1,unknown,unknown,unknown,standard,8,na,unknown,unknown,12,13,one-handed,BASE,documented,unimplemented,unassigned
 ka-eq-nord-hero-war-axe,eq-nord-hero-war-axe,Nord Hero War Axe,unknown,unknown,weapons,war-axe,na,hand,1,unknown,unknown,unknown,standard,9,na,unknown,unknown,14,15,one-handed,BASE,documented,unimplemented,unassigned
-ka-eq-long-bow,eq-long-bow,Long Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,unknown,unknown,standard,6,na,unknown,unknown,5,30,archery,BASE,documented,unimplemented,unassigned
-ka-eq-hunting-bow,eq-hunting-bow,Hunting Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,unknown,unknown,standard,7,na,unknown,unknown,7,50,archery,BASE,documented,unimplemented,unassigned
+ka-eq-long-bow,eq-long-bow,Long Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,unknown,unknown,standard,6,na,unknown,unknown,5,30,archery,BASE,documented,implemented,unassigned
+ka-eq-hunting-bow,eq-hunting-bow,Hunting Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,unknown,unknown,standard,7,na,unknown,unknown,7,50,archery,BASE,documented,implemented,unassigned
 ka-eq-orcish-bow,eq-orcish-bow,Orcish Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,orcish,orcish,standard,10,na,unknown,unknown,9,150,archery,BASE,documented,unimplemented,unassigned
 ka-eq-dwarven-bow,eq-dwarven-bow,Dwarven Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,dwarven,dwarven,standard,12,na,unknown,unknown,10,270,archery,BASE,documented,unimplemented,unassigned
 ka-eq-elven-bow,eq-elven-bow,Elven Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,elven,elven,standard,13,na,unknown,unknown,12,470,archery,BASE,documented,unimplemented,unassigned
