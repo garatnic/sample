@@ -66,3 +66,7 @@ Pythonで全参照行の処理状態、IDの一意性、基礎値の一致、素
 次は工程⑥。杖の充填起動、装備中の能力付与、付呪、固有効果をDEV-125の魔法・効果参照と突き合わせ、本作の魔法定義と効果の接続口を設計する。工程⑦には、使用者と独立した装備基礎値と現行比較表を渡す。
 
 - [本作向け汎用魔法・共通効果DB（DEV-127）](../magic-catalog/README.md)。装備・MOBから共通効果への参照と工程⑦への引き継ぎ。
+
+## DEV-133 実装対応（ver.79）
+
+上の現行比較はDEV-126作成当時の記録。既存16件の実装IDは対照表の `current_id` を維持し、基礎攻撃・防御を設計値と照合した。追加対応は `ka-eq-iron-war-axe` → `iron-war-axe`、`ka-eq-iron-greatsword` → `iron-greatsword`、`ka-eq-steel-sword` → `steel-sword`、`ka-eq-steel-helmet` → `steel-helmet`。現行の購入・装備・保存経路で利用できる。正式配置・流通は工程⑫。

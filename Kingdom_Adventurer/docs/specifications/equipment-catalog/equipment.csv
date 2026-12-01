@@ -73,13 +73,13 @@ ka-eq-ebony-bow,eq-ebony-bow,Ebony Bow,unknown,unknown,weapons,bow,na,both-hands
 ka-eq-stalhrim-bow,eq-stalhrim-bow,Stalhrim Bow,unknown,unknown,weapons,bow,na,both-hands,2,stalhrim,unknown,unknown,standard,17,na,unknown,unknown,15,1800,archery,DB,documented,unimplemented,unassigned
 ka-eq-daedric-bow,eq-daedric-bow,Daedric Bow,unknown,unknown,weapons,bow,na,both-hands,2,unknown,daedric,daedric,standard,19,na,unknown,unknown,18,2500,archery,BASE,documented,unimplemented,unassigned
 ka-eq-dragonbone-bow,eq-dragonbone-bow,Dragonbone Bow,unknown,unknown,weapons,bow,na,both-hands,2,dragonbone,unknown,unknown,standard,20,na,unknown,unknown,20,2725,archery,DG,documented,unimplemented,unassigned
-ka-eq-iron-dagger,eq-iron-dagger,Iron Dagger,鉄のダガー,unknown,weapons,dagger,na,hand,1,iron,unknown,unknown,standard,4,na,1.3,0.7,2,10,one-handed,BASE,documented,unimplemented,unassigned
-ka-eq-iron-mace,eq-iron-mace,Iron Mace,鉄のメイス,unknown,weapons,mace,na,hand,1,iron,unknown,unknown,standard,9,na,0.8,1,13,35,one-handed,BASE,documented,unimplemented,unassigned
-ka-eq-iron-sword,eq-iron-sword,Iron Sword,鉄の剣,unknown,weapons,sword,na,hand,1,iron,unknown,unknown,standard,7,na,1,1,9,25,one-handed,BASE,documented,unimplemented,unassigned
-ka-eq-iron-war-axe,eq-iron-war-axe,Iron War Axe,鉄の片手斧,unknown,weapons,war-axe,na,hand,1,iron,unknown,unknown,standard,8,na,0.9,1,11,30,one-handed,BASE,documented,unimplemented,unassigned
+ka-eq-iron-dagger,eq-iron-dagger,Iron Dagger,鉄のダガー,unknown,weapons,dagger,na,hand,1,iron,unknown,unknown,standard,4,na,1.3,0.7,2,10,one-handed,BASE,documented,implemented,unassigned
+ka-eq-iron-mace,eq-iron-mace,Iron Mace,鉄のメイス,unknown,weapons,mace,na,hand,1,iron,unknown,unknown,standard,9,na,0.8,1,13,35,one-handed,BASE,documented,implemented,unassigned
+ka-eq-iron-sword,eq-iron-sword,Iron Sword,鉄の剣,unknown,weapons,sword,na,hand,1,iron,unknown,unknown,standard,7,na,1,1,9,25,one-handed,BASE,documented,implemented,unassigned
+ka-eq-iron-war-axe,eq-iron-war-axe,Iron War Axe,鉄の片手斧,unknown,weapons,war-axe,na,hand,1,iron,unknown,unknown,standard,8,na,0.9,1,11,30,one-handed,BASE,documented,implemented,unassigned
 ka-eq-steel-dagger,eq-steel-dagger,Steel Dagger,unknown,unknown,weapons,dagger,na,hand,1,steel,unknown,unknown,standard,5,na,unknown,unknown,2.5,18,one-handed,BASE,documented,unimplemented,unassigned
 ka-eq-steel-mace,eq-steel-mace,Steel Mace,unknown,unknown,weapons,mace,na,hand,1,steel,unknown,unknown,standard,10,na,unknown,unknown,14,65,one-handed,BASE,documented,unimplemented,unassigned
-ka-eq-steel-sword,eq-steel-sword,Steel Sword,鋼鉄の剣,unknown,weapons,sword,na,hand,1,steel,unknown,unknown,standard,8,na,unknown,unknown,10,45,one-handed,BASE,documented,unimplemented,unassigned
+ka-eq-steel-sword,eq-steel-sword,Steel Sword,鋼鉄の剣,unknown,weapons,sword,na,hand,1,steel,unknown,unknown,standard,8,na,unknown,unknown,10,45,one-handed,BASE,documented,implemented,unassigned
 ka-eq-steel-war-axe,eq-steel-war-axe,Steel War Axe,unknown,unknown,weapons,war-axe,na,hand,1,steel,unknown,unknown,standard,9,na,unknown,unknown,12,55,one-handed,BASE,documented,unimplemented,unassigned
 ka-eq-orcish-dagger,eq-orcish-dagger,Orcish Dagger,unknown,unknown,weapons,dagger,na,hand,1,unknown,orcish,orcish,standard,6,na,unknown,unknown,3,30,one-handed,BASE,documented,unimplemented,unassigned
 ka-eq-orcish-mace,eq-orcish-mace,Orcish Mace,unknown,unknown,weapons,mace,na,hand,1,unknown,orcish,orcish,standard,11,na,unknown,unknown,15,105,one-handed,BASE,documented,unimplemented,unassigned
@@ -118,8 +118,8 @@ ka-eq-dragonbone-mace,eq-dragonbone-mace,Dragonbone Mace,unknown,unknown,weapons
 ka-eq-dragonbone-sword,eq-dragonbone-sword,Dragonbone Sword,unknown,unknown,weapons,sword,na,hand,1,dragonbone,unknown,unknown,standard,15,na,unknown,unknown,19,1500,one-handed,DG,documented,unimplemented,unassigned
 ka-eq-dragonbone-war-axe,eq-dragonbone-war-axe,Dragonbone War Axe,unknown,unknown,weapons,war-axe,na,hand,1,dragonbone,unknown,unknown,standard,16,na,unknown,unknown,21,1700,one-handed,DG,documented,unimplemented,unassigned
 ka-eq-iron-battleaxe,eq-iron-battleaxe,Iron Battleaxe,鉄の両手斧,unknown,weapons,battleaxe,na,both-hands,2,iron,unknown,unknown,standard,16,na,unknown,unknown,20,55,two-handed,BASE,documented,unimplemented,unassigned
-ka-eq-iron-greatsword,eq-iron-greatsword,Iron Greatsword,鉄のグレートソード,unknown,weapons,greatsword,na,both-hands,2,iron,unknown,unknown,standard,15,na,unknown,unknown,16,50,two-handed,BASE,documented,unimplemented,unassigned
-ka-eq-iron-warhammer,eq-iron-warhammer,Iron Warhammer,鉄の戦鎚,unknown,weapons,warhammer,na,both-hands,2,iron,unknown,unknown,standard,18,na,unknown,unknown,24,60,two-handed,BASE,documented,unimplemented,unassigned
+ka-eq-iron-greatsword,eq-iron-greatsword,Iron Greatsword,鉄のグレートソード,unknown,weapons,greatsword,na,both-hands,2,iron,unknown,unknown,standard,15,na,unknown,unknown,16,50,two-handed,BASE,documented,implemented,unassigned
+ka-eq-iron-warhammer,eq-iron-warhammer,Iron Warhammer,鉄の戦鎚,unknown,weapons,warhammer,na,both-hands,2,iron,unknown,unknown,standard,18,na,unknown,unknown,24,60,two-handed,BASE,documented,implemented,unassigned
 ka-eq-steel-battleaxe,eq-steel-battleaxe,Steel Battleaxe,unknown,unknown,weapons,battleaxe,na,both-hands,2,steel,unknown,unknown,standard,18,na,unknown,unknown,21,100,two-handed,BASE,documented,unimplemented,unassigned
 ka-eq-steel-greatsword,eq-steel-greatsword,Steel Greatsword,unknown,unknown,weapons,greatsword,na,both-hands,2,steel,unknown,unknown,standard,17,na,unknown,unknown,17,90,two-handed,BASE,documented,unimplemented,unassigned
 ka-eq-steel-warhammer,eq-steel-warhammer,Steel Warhammer,unknown,unknown,weapons,warhammer,na,both-hands,2,steel,unknown,unknown,standard,20,na,unknown,unknown,25,110,two-handed,BASE,documented,unimplemented,unassigned
@@ -311,8 +311,8 @@ ka-eq-hide-boots,eq-hide-boots,Hide Boots,unknown,unknown,armor,light-armor,ligh
 ka-eq-hide-bracers,eq-hide-bracers,Hide Bracers,unknown,unknown,armor,light-armor,light,hands,na,hide,unknown,hide,standard,na,5,na,na,1,10,light-armor,BASE,documented,unimplemented,unassigned
 ka-eq-hide-helmet,eq-hide-helmet,Hide Helmet,unknown,unknown,armor,light-armor,light,head,na,hide,unknown,hide,standard,na,10,na,na,2,25,light-armor,BASE,documented,unimplemented,unassigned
 ka-eq-hide-shield,eq-hide-shield,Hide Shield,unknown,unknown,armor,shield,light,shield,1,hide,unknown,hide,standard,na,15,na,na,4,25,block,BASE,documented,unimplemented,unassigned
-ka-eq-leather-armor,eq-leather-armor,Leather Armor,革の鎧,unknown,armor,light-armor,light,body,na,leather,unknown,leather,standard,na,26,na,na,6,125,light-armor,BASE,documented,unimplemented,unassigned
-ka-eq-leather-boots,eq-leather-boots,Leather Boots,unknown,unknown,armor,light-armor,light,feet,na,leather,unknown,leather,standard,na,7,na,na,2,25,light-armor,BASE,documented,unimplemented,unassigned
+ka-eq-leather-armor,eq-leather-armor,Leather Armor,革の鎧,unknown,armor,light-armor,light,body,na,leather,unknown,leather,standard,na,26,na,na,6,125,light-armor,BASE,documented,implemented,unassigned
+ka-eq-leather-boots,eq-leather-boots,Leather Boots,unknown,unknown,armor,light-armor,light,feet,na,leather,unknown,leather,standard,na,7,na,na,2,25,light-armor,BASE,documented,implemented,unassigned
 ka-eq-leather-bracers,eq-leather-bracers,Leather Bracers,unknown,unknown,armor,light-armor,light,hands,na,leather,unknown,leather,standard,na,7,na,na,2,25,light-armor,BASE,documented,unimplemented,unassigned
 ka-eq-leather-helmet,eq-leather-helmet,Leather Helmet,unknown,unknown,armor,light-armor,light,head,na,leather,unknown,leather,standard,na,12,na,na,2,60,light-armor,BASE,documented,unimplemented,unassigned
 ka-eq-chitin-armor,eq-chitin-armor,Chitin Armor,unknown,unknown,armor,light-armor,light,body,na,chitin,unknown,chitin,standard,na,30,na,na,4,240,light-armor,DB,documented,unimplemented,unassigned
@@ -559,15 +559,15 @@ ka-eq-skaal-gloves,eq-skaal-gloves,Skaal Gloves,unknown,unknown,armor,light-armo
 ka-eq-skaal-hat,eq-skaal-hat,Skaal Hat,unknown,unknown,armor,light-armor,light,head,na,unknown,unknown,unknown,standard,na,6,na,na,1.5,400,light-armor,DB,documented,unimplemented,unassigned
 ka-eq-ulfrics-bracers,eq-ulfrics-bracers,Ulfric's Bracers,unknown,unknown,armor,light-armor,light,hands,na,unknown,unknown,unknown,unique,na,5,na,na,0.5,25,light-armor,BASE,documented,unimplemented,unassigned
 ka-eq-general-tullius-armor,eq-general-tullius-armor,General Tullius' Armor,unknown,unknown,armor,heavy-armor,heavy,body,na,unknown,unknown,unknown,unique,na,31,na,na,18,65,heavy-armor,BASE,documented,unimplemented,unassigned
-ka-eq-iron-armor,eq-iron-armor,Iron Armor,鉄の鎧,unknown,armor,heavy-armor,heavy,body,na,iron,unknown,Iron,standard,na,25,na,na,30,125,heavy-armor,BASE,documented,unimplemented,unassigned
+ka-eq-iron-armor,eq-iron-armor,Iron Armor,鉄の鎧,unknown,armor,heavy-armor,heavy,body,na,iron,unknown,Iron,standard,na,25,na,na,30,125,heavy-armor,BASE,documented,implemented,unassigned
 ka-eq-iron-boots,eq-iron-boots,Iron Boots,鉄のブーツ,unknown,armor,heavy-armor,heavy,feet,na,iron,unknown,Iron,standard,na,10,na,na,6,25,heavy-armor,BASE,documented,unimplemented,unassigned
 ka-eq-iron-gauntlets,eq-iron-gauntlets,Iron Gauntlets,鉄の篭手,unknown,armor,heavy-armor,heavy,hands,na,iron,unknown,Iron,standard,na,10,na,na,5,25,heavy-armor,BASE,documented,unimplemented,unassigned
-ka-eq-iron-helmet,eq-iron-helmet,Iron Helmet,鉄の兜,unknown,armor,heavy-armor,heavy,head,na,iron,unknown,Iron,standard,na,15,na,na,5,60,heavy-armor,BASE,documented,unimplemented,unassigned
-ka-eq-iron-shield,eq-iron-shield,Iron Shield,鉄の盾,unknown,armor,shield,heavy,shield,1,iron,unknown,Iron,standard,na,20,na,na,12,60,block,BASE,documented,unimplemented,unassigned
+ka-eq-iron-helmet,eq-iron-helmet,Iron Helmet,鉄の兜,unknown,armor,heavy-armor,heavy,head,na,iron,unknown,Iron,standard,na,15,na,na,5,60,heavy-armor,BASE,documented,implemented,unassigned
+ka-eq-iron-shield,eq-iron-shield,Iron Shield,鉄の盾,unknown,armor,shield,heavy,shield,1,iron,unknown,Iron,standard,na,20,na,na,12,60,block,BASE,documented,implemented,unassigned
 ka-eq-steel-armor,eq-steel-armor,Steel Armor,unknown,unknown,armor,heavy-armor,heavy,body,na,steel,unknown,Steel,standard,na,31,na,na,35,275,heavy-armor,BASE,documented,unimplemented,unassigned
 ka-eq-steel-cuffed-boots,eq-steel-cuffed-boots,Steel Cuffed Boots,unknown,unknown,armor,heavy-armor,heavy,feet,na,steel,unknown,Steel,standard,na,12,na,na,8,55,heavy-armor,BASE,documented,unimplemented,unassigned
 ka-eq-steel-nordic-gauntlets,eq-steel-nordic-gauntlets,Steel Nordic Gauntlets,unknown,unknown,armor,heavy-armor,heavy,hands,na,steel,unknown,Steel,standard,na,12,na,na,4,55,heavy-armor,BASE,documented,unimplemented,unassigned
-ka-eq-steel-helmet,eq-steel-helmet,Steel Helmet,unknown,unknown,armor,heavy-armor,heavy,head,na,steel,unknown,Steel,standard,na,17,na,na,5,125,heavy-armor,BASE,documented,unimplemented,unassigned
+ka-eq-steel-helmet,eq-steel-helmet,Steel Helmet,unknown,unknown,armor,heavy-armor,heavy,head,na,steel,unknown,Steel,standard,na,17,na,na,5,125,heavy-armor,BASE,documented,implemented,unassigned
 ka-eq-steel-shield,eq-steel-shield,Steel Shield,unknown,unknown,armor,shield,heavy,shield,1,steel,unknown,Steel,standard,na,24,na,na,12,150,block,BASE,documented,unimplemented,unassigned
 ka-eq-steel-armor-2,eq-steel-armor-2,Steel Armor,unknown,unknown,armor,heavy-armor,heavy,body,na,steel,unknown,Steel,standard,na,31,na,na,35,275,heavy-armor,BASE,documented,unimplemented,unassigned
 ka-eq-steel-shin-boots,eq-steel-shin-boots,Steel Shin Boots,unknown,unknown,armor,heavy-armor,heavy,feet,na,steel,unknown,Steel,standard,na,12,na,na,8,55,heavy-armor,BASE,documented,unimplemented,unassigned
@@ -832,10 +832,10 @@ ka-eq-ulfrics-boots,eq-ulfrics-boots,Ulfric's Boots,unknown,unknown,apparel,clot
 ka-eq-wedding-dress,eq-wedding-dress,Wedding Dress,unknown,unknown,apparel,clothing,none,body,na,unknown,unknown,unknown,unique,na,0,na,na,1,50,na,BASE,documented,unimplemented,unassigned
 ka-eq-wedding-sandals,eq-wedding-sandals,Wedding Sandals,unknown,unknown,apparel,clothing,none,feet,na,unknown,unknown,unknown,unique,na,0,na,na,1,20,na,BASE,documented,unimplemented,unassigned
 ka-eq-wedding-wreath,eq-wedding-wreath,Wedding Wreath,unknown,unknown,apparel,clothing,none,unknown,unknown,unknown,unknown,unknown,unique,na,0,na,na,0.5,10,na,BASE,documented,unimplemented,unassigned
-ka-original-leather-right,na,na,na,革の右腕当て,armor,light-armor,light,arm-r,na,leather,unknown,unknown,original,na,4,na,na,unknown,5,light-armor,na,documented,legacy-counterpart,unassigned
-ka-original-leather-left,na,na,na,革の左腕当て,armor,light-armor,light,arm-l,na,leather,unknown,unknown,original,na,4,na,na,unknown,5,light-armor,na,documented,legacy-counterpart,unassigned
-ka-original-leather-belt,na,na,na,革のベルト,apparel,clothing,none,waist,na,leather,unknown,unknown,original,na,0,na,na,unknown,5,na,na,documented,legacy-counterpart,unassigned
-ka-original-leather-leggings,na,na,na,革の脚絆,armor,light-armor,light,legs,na,leather,unknown,unknown,original,na,7,na,na,unknown,10,light-armor,na,documented,legacy-counterpart,unassigned
-ka-original-travel-cloak,na,na,na,旅人のマント,apparel,clothing,none,cloak,na,unknown,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,legacy-counterpart,unassigned
-ka-original-bronze-necklace,na,na,na,青銅の首飾り,apparel,amulet,none,neck,na,bronze,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,legacy-counterpart,unassigned
-ka-original-bronze-ring,na,na,na,青銅の指輪,apparel,ring,none,ring,na,bronze,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,legacy-counterpart,unassigned
+ka-original-leather-right,na,na,na,革の右腕当て,armor,light-armor,light,arm-r,na,leather,unknown,unknown,original,na,4,na,na,unknown,5,light-armor,na,documented,implemented,unassigned
+ka-original-leather-left,na,na,na,革の左腕当て,armor,light-armor,light,arm-l,na,leather,unknown,unknown,original,na,4,na,na,unknown,5,light-armor,na,documented,implemented,unassigned
+ka-original-leather-belt,na,na,na,革のベルト,apparel,clothing,none,waist,na,leather,unknown,unknown,original,na,0,na,na,unknown,5,na,na,documented,implemented,unassigned
+ka-original-leather-leggings,na,na,na,革の脚絆,armor,light-armor,light,legs,na,leather,unknown,unknown,original,na,7,na,na,unknown,10,light-armor,na,documented,implemented,unassigned
+ka-original-travel-cloak,na,na,na,旅人のマント,apparel,clothing,none,cloak,na,unknown,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,implemented,unassigned
+ka-original-bronze-necklace,na,na,na,青銅の首飾り,apparel,amulet,none,neck,na,bronze,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,implemented,unassigned
+ka-original-bronze-ring,na,na,na,青銅の指輪,apparel,ring,none,ring,na,bronze,unknown,unknown,original,na,0,na,na,unknown,10,na,na,documented,implemented,unassigned
