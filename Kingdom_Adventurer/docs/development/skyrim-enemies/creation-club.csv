@@ -1,0 +1,8 @@
+id,en,ja,jaFamily,cat,family,race,edition,cls,sub,role,rank,lv,scaling,hp,mp,st,attackBase,attackReported,arm,weap,gear,magic,traits,loot,habitat,hostility,form,src
+"sk.goblin.reference.x","Goblin",,,"humanoid","goblin",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,,,,,"CCG:Goblins"
+"sk.saints-seducers.saints-seducers-bandits.reference.x","Saints & Seducers bandits",,,"humanoid","saints-seducers",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,,,,,"CCS:Overview"
+"sk.ayleid-lich.reference.x","Ayleid Lich",,,"undead","ayleid-lich",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,,,,,"CCA:Enemies"
+"sk.bone-wolf.reference.x","Bone Wolf",,,"undead","bone-wolf",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,,,,,"CCB:Basic Info"
+"sk.wight.reference.x","Wight",,,"undead","wight",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,,,,,"CCA:Enemies"
+"sk.zombie.reference.x","Zombie",,,"undead","zombie",,"CC","base",,"reference",,,"unknown",,,,,,,,,,,"Mort Flesh",,,,"CCZ:Overview"
+"sk.ghost.tribunal.x","Ghost (Tribunal)",,,"undead","ghost","Dunmer","CC","unique",,"spectral armored fighter",,,,,,,,,,,"Dwarven armor",,,,,,,"CCT:Basic Info"
