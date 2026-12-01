@@ -1,0 +1,1487 @@
+spell_id,dataset,external_id,relation,evidence_type,evidence,source
+sm-dragon-fire-breath-lv-10,enemies,sk.dragons.dragon.brown-fire.10,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-10,enemies,sk.dragons.dragon.brown-fire.10,uses,catalog_named,Fireball,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-10,enemies,sk.dragons.dragon.brown-frost.10,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-10,enemies,sk.dragons.dragon.brown-frost.10,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-20,enemies,sk.dragons.blood-dragon.green-fire.20,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-20,enemies,sk.dragons.blood-dragon.green-fire.20,uses,catalog_named,Fireball,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-20,enemies,sk.dragons.blood-dragon.green-fire.20,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-20,enemies,sk.dragons.blood-dragon.green-frost.20,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-20,enemies,sk.dragons.blood-dragon.green-frost.20,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-20,enemies,sk.dragons.blood-dragon.green-frost.20,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-30,enemies,sk.dragons.frost-dragon.white-frost.30,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-30,enemies,sk.dragons.frost-dragon.white-frost.30,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-30,enemies,sk.dragons.frost-dragon.white-frost.30,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-40,enemies,sk.dragons.elder-dragon.bronze-fire.40,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-40,enemies,sk.dragons.elder-dragon.bronze-fire.40,uses,catalog_named,Fireball,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-40,enemies,sk.dragons.elder-dragon.bronze-fire.40,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-40,enemies,sk.dragons.elder-dragon.bronze-frost.40,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-40,enemies,sk.dragons.elder-dragon.bronze-frost.40,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-40,enemies,sk.dragons.elder-dragon.bronze-frost.40,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-50,enemies,sk.dragons.ancient-dragon.red-black-fire.50,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-50,enemies,sk.dragons.ancient-dragon.red-black-fire.50,uses,catalog_named,Fireball,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-50,enemies,sk.dragons.ancient-dragon.red-black-fire.50,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-50,enemies,sk.dragons.ancient-dragon.red-black-frost.50,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-50,enemies,sk.dragons.ancient-dragon.red-black-frost.50,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-50,enemies,sk.dragons.ancient-dragon.red-black-frost.50,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-fire.58,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-fire.58,uses,catalog_named,Fireball,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-fire.58,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-frost.58,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-frost.58,uses,catalog_named,Ice Storm,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-58,enemies,sk.dragons.serpentine-dragon.serpentine-frost.58,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-62,enemies,sk.dragons.revered-dragon.orange-fire.62,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-62,enemies,sk.dragons.revered-dragon.orange-fire.62,uses,catalog_named,Drain Vitality,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-62,enemies,sk.dragons.revered-dragon.orange-fire.62,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-75,enemies,sk.dragons.legendary-dragon.purple-fire.75,uses,catalog_named,Fire Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-75,enemies,sk.dragons.legendary-dragon.purple-fire.75,uses,catalog_named,Drain Vitality,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-75,enemies,sk.dragons.legendary-dragon.purple-fire.75,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-75,enemies,sk.dragons.legendary-dragon.purple-frost.75,uses,catalog_named,Frost Breath,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-75,enemies,sk.dragons.legendary-dragon.purple-frost.75,uses,catalog_named,Drain Vitality,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-75,enemies,sk.dragons.legendary-dragon.purple-frost.75,uses,catalog_named,Unrelenting Force,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-poison-rune,enemies,sk.ash-hopper.4,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bear.bear-snow.20,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bristleback.7,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.fox.snow-fox.2,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.goat.wild.1,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.goat.3,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.mammoth.38,resistance_reference,category_only,frost resistance 33%,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.netch.netch-calf.25,resistance_reference,category_only,shock resistance 50%,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.netch.bull-netch.36,resistance_reference,category_only,shock resistance 50%,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.netch.betty-netch.40,resistance_reference,category_only,shock resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.sabre-cat.sabre-cat-snowy.11,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.wolf.ice-wolf.6,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-poison-spit-attack,enemies,sk.chaurus.12,reported_use,name_only,Poison Spit Attack,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.chaurus.12,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-poison-spit-attack,enemies,sk.chaurus.chaurus-hunter-fledgling.16,reported_use,name_only,Poison Spit Attack,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.chaurus.chaurus-hunter-fledgling.16,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-poison-spit-attack,enemies,sk.chaurus.chaurus-reaper.20,reported_use,name_only,Poison Spit Attack,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.chaurus.chaurus-reaper.20,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-poison-spit-attack,enemies,sk.chaurus.chaurus-hunter.32,reported_use,name_only,Poison Spit Attack,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.chaurus.chaurus-hunter.32,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.small-red.1,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.small-white.3,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.large-red.6,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.large-white.8,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.giant-frostbite-spider.giant-red.14,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.frostbite-spider.giant-frostbite-spider.giant-white.17,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.solstheim-spider.flame-cloaked-spider.6,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.solstheim-spider.flame-cloaked-spider.6,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.solstheim-spider.frost-cloaked-spider.6,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.solstheim-spider.frost-cloaked-spider.6,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.solstheim-spider.poisonous-cloaked-spider.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.solstheim-spider.shock-cloaked-spider.6,reported_use,name_only,Shock Cloak,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.solstheim-spider.shock-cloaked-spider.6,resistance_reference,category_only,shock immunity,../skyrim-enemies/enemies.csv
+sm-fire-spit,enemies,sk.solstheim-spider.jumping-flame-spider.10,reported_use,name_only,Fire Spit,../skyrim-enemies/enemies.csv
+sm-fire-explosion,enemies,sk.solstheim-spider.jumping-flame-spider.10,reported_use,name_only,Fire Explosion,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.solstheim-spider.jumping-flame-spider.10,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.solstheim-spider.jumping-frost-spider.10,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-poison-spit,enemies,sk.solstheim-spider.jumping-poisonous-spider.10,reported_use,name_only,Poison Spit,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.solstheim-spider.jumping-poisonous-spider.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.solstheim-spider.jumping-shock-spider.10,resistance_reference,category_only,shock immunity,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.ash-spawn.mage.20,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.mage.20,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.mage.20,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.mage.20,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.spellsword.20,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.spellsword.20,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.spellsword.20,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.spellsword.20.2,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.spellsword.20.2,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.spellsword.20.2,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.warrior.20,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.warrior.20,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-guardian.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.ash-spawn.ash-spawn-skirmisher.mage.30,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-skirmisher.mage.30,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-skirmisher.mage.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-skirmisher.mage.30,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-skirmisher.spellsword.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-skirmisher.spellsword.30,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-skirmisher.warrior.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-skirmisher.warrior.30,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.ash-spawn.ash-spawn-immolator.mage.40,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-immolator.mage.40,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-immolator.mage.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-immolator.mage.40,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-immolator.spellsword.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-immolator.spellsword.40,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.ash-spawn.ash-spawn-immolator.warrior.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ash-spawn.ash-spawn-immolator.warrior.40,resistance_reference,category_only,fire resistance 75%,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.dremora.dremora-churl.6,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.dremora.dremora-churl.6,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.dremora.dremora-churl.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.dremora.dremora-churl.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.dremora.dremora-caitiff.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dremora.dremora-caitiff.12,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.dremora.dremora-caitiff.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.dremora.dremora-caitiff.12,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.dremora.dremora-kynval.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.dremora.25,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fire-storm,enemies,sk.dremora.25,reported_use,name_only,Fire Storm,../skyrim-enemies/enemies.csv
+sm-wall-of-flames,enemies,sk.dremora.25,reported_use,name_only,Wall of Flames,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.dremora.dremora-kynreeve.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dremora.dremora-lord.conjured.30,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dremora.dremora-lord.conjured.30,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.dremora.dremora-lord.conjured.30,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.dremora.dremora-lord.conjured.30,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-dremora-lord,enemies,sk.dremora.dremora-lord.conjured.30,summons,catalog_variant,Dremora Lord,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dremora_Lord
+sm-close-wounds,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.dremora.dremora-markynaz.36,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.dremora.dremora-valkynaz.46,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.fire-wyrm.conjured.11,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.fire-wyrm.conjured.11,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.flame-atronach.5,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.flame-atronach.5,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.flame-atronach.5,resistance_reference,category_only,frost weakness 33%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.flame-atronach.conjured.5,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.flame-atronach.conjured.5,summons,catalog_variant,Flame Atronach,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Flame_Atronach
+sm-firebolt,enemies,sk.flame-atronach.conjured.5,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.flame-atronach.conjured.5,resistance_reference,category_only,frost weakness 33%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.frost-atronach.16,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.frost-atronach.16,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.frost-atronach.conjured.16,summons,catalog_variant,Frost Atronach,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Frost_Atronach
+sm-ice-spike,enemies,sk.frost-atronach.conjured.16,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.frost-atronach.conjured.16,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.frost-atronach.ancient-frost-atronach.20,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.frost-atronach.ancient-frost-atronach.20,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.frost-atronach.ancient-frost-atronach.50,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.frost-atronach.ancient-frost-atronach.50,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.gargoyles.gargoyle.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-summon-gargoyle,enemies,sk.gargoyles.gargoyle.conjured.13,summons,catalog_variant,Gargoyle,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-poison-rune,enemies,sk.gargoyles.gargoyle.conjured.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.gargoyles.gargoyle-brute.25,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.gargoyles.gargoyle-sentinel.43,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.giants.giant.32,resistance_reference,category_only,magic resistance 33%,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.giants.frost-giant.50,resistance_reference,category_only,magic resistance 33%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.giants.frost-giant.50,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.giants.frost-giant.50,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.giants.karstaag.60,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.giants.karstaag.60,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.giants.karstaag.60,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.giants.karstaag.60,resistance_reference,category_only,shock resistance 75%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.giants.karstaag.60,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.hagravens.hagraven.20,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.hagravens.hagraven.20,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.hagravens.hagraven.20,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.hagravens.hagraven.20,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.ice-wraith.ice-wraiths.9,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.ice-wraith.ice-wraiths.9,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-tentacle-burst,enemies,sk.lurker.25,reported_use,name_only,Tentacle Burst,../skyrim-enemies/enemies.csv
+sm-tentacle-spray,enemies,sk.lurker.25,reported_use,name_only,Tentacle Spray,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.lurker.25,resistance_reference,category_only,poison resistance 33%,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.lurker.25,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.lurker.25,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-tentacle-burst,enemies,sk.lurker.lurker-guardian.35,reported_use,name_only,Tentacle Burst,../skyrim-enemies/enemies.csv
+sm-tentacle-spray,enemies,sk.lurker.lurker-guardian.35,reported_use,name_only,Tentacle Spray,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.lurker.lurker-guardian.35,resistance_reference,category_only,poison resistance 33%,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.lurker.lurker-guardian.35,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.lurker.lurker-guardian.35,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-tentacle-burst,enemies,sk.lurker.lurker-sentinel.45,reported_use,name_only,Tentacle Burst,../skyrim-enemies/enemies.csv
+sm-tentacle-spray,enemies,sk.lurker.lurker-sentinel.45,reported_use,name_only,Tentacle Spray,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.lurker.lurker-sentinel.45,resistance_reference,category_only,poison resistance 33%,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.lurker.lurker-sentinel.45,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.lurker.lurker-sentinel.45,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-tentacle-burst,enemies,sk.lurker.lurker-vindicator.55,reported_use,name_only,Tentacle Burst,../skyrim-enemies/enemies.csv
+sm-tentacle-spray,enemies,sk.lurker.lurker-vindicator.55,reported_use,name_only,Tentacle Spray,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.lurker.lurker-vindicator.55,resistance_reference,category_only,poison resistance 33%,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.lurker.lurker-vindicator.55,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.lurker.lurker-vindicator.55,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.21,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.21,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.21,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.21,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.21,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.conjured.21,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.conjured.21,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.conjured.21,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.conjured.21,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.conjured.21,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.mirror-image.21,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.mirror-image.21,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.mirror-image.21,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.mirror-image.21,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.mirror-image.21,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.seeker-aspirant.32,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.seeker-aspirant.32,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.seeker-aspirant.32,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.seeker-aspirant.32,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.seeker-aspirant.32,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.seeker-aspirant.mirror-image.32,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.seeker-aspirant.mirror-image.32,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.seeker-aspirant.mirror-image.32,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.seeker-aspirant.mirror-image.32,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.seeker-aspirant.mirror-image.32,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.high-seeker.42,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.high-seeker.42,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.high-seeker.42,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.high-seeker.42,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.high-seeker.42,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-seeker-drain,enemies,sk.seeker.high-seeker.mirror-image.42,reported_use,name_only,Seeker Drain,../skyrim-enemies/enemies.csv
+sm-knowledge-drain,enemies,sk.seeker.high-seeker.mirror-image.42,reported_use,name_only,Knowledge Drain,../skyrim-enemies/enemies.csv
+sm-mirror,enemies,sk.seeker.high-seeker.mirror-image.42,reported_use,name_only,Mirror,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.seeker.high-seeker.mirror-image.42,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.seeker.high-seeker.mirror-image.42,resistance_reference,category_only,shock resistance 33%,../skyrim-enemies/enemies.csv
+sm-leaf-blast,enemies,sk.spriggan.8,reported_use,name_only,Leaf Blast,../skyrim-enemies/enemies.csv
+sm-call-creatures,enemies,sk.spriggan.8,reported_use,name_only,Call Creatures,../skyrim-enemies/enemies.csv
+sm-spriggan-heal,enemies,sk.spriggan.8,reported_use,name_only,Heal,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.spriggan.8,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-leaf-blast,enemies,sk.spriggan.spriggan-matron.18,reported_use,name_only,Leaf Blast,../skyrim-enemies/enemies.csv
+sm-call-creatures,enemies,sk.spriggan.spriggan-matron.18,reported_use,name_only,Call Creatures,../skyrim-enemies/enemies.csv
+sm-spriggan-heal,enemies,sk.spriggan.spriggan-matron.18,reported_use,name_only,Heal,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.spriggan.spriggan-matron.18,resistance_reference,category_only,fire weakness 33%,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.spriggan.burnt-spriggan.30,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.spriggan.burnt-spriggan.30,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-leaf-blast,enemies,sk.spriggan.spriggan-earth-mother.30,reported_use,name_only,Leaf Blast,../skyrim-enemies/enemies.csv
+sm-call-creatures,enemies,sk.spriggan.spriggan-earth-mother.30,reported_use,name_only,Call Creatures,../skyrim-enemies/enemies.csv
+sm-spriggan-heal,enemies,sk.spriggan.spriggan-earth-mother.30,reported_use,name_only,Heal,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.spriggan.spriggan-earth-mother.30,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-atronach.30,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-atronach.30,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-atronach.30,resistance_reference,category_only,shock immunity,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-atronach.conjured.30,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-atronach.conjured.30,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.storm-atronach.conjured.30,summons,catalog_variant,Storm Atronach,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Storm_Atronach
+sm-lightning-bolt,enemies,sk.storm-atronach.conjured.30,resistance_reference,category_only,shock immunity,../skyrim-enemies/enemies.csv
+sm-troll-regenerate-health,enemies,sk.trolls.armored-troll.14,passive,catalog_named,Regenerate Health,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.trolls.armored-troll.14,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-troll-regenerate-health,enemies,sk.trolls.troll.14,passive,catalog_named,Regenerate Health,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.trolls.troll.14,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-troll-regenerate-health,enemies,sk.trolls.armored-frost-troll.22,passive,catalog_named,Regenerate Health,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.trolls.armored-frost-troll.22,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-troll-regenerate-health,enemies,sk.trolls.frost-troll.22,passive,catalog_named,Regenerate Health,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.trolls.frost-troll.22,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.werebears.werebear.beast-form.25,resistance_reference,category_only,frost resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.werebears.werebear.beast-form.25,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.werebears.werebear.conjured.25,resistance_reference,category_only,frost resistance 75%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.werebears.werebear.conjured.25,resistance_reference,category_only,poison resistance 50%,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.wisps.shade.5,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.dragon.brown-fire.10,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.dragon.brown-fire.10,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.dragon.brown-frost.10,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.dragon.brown-frost.10,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-dragon-storm-call,enemies,sk.dragons.alduin.alduins-bane.20,reported_use,name_only,Meteor Storm Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.alduin.alduins-bane.20,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-dragon-storm-call,enemies,sk.dragons.alduin.dragonslayer.20,reported_use,name_only,Meteor Storm Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.alduin.dragonslayer.20,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.blood-dragon.green-fire.20,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.blood-dragon.green-fire.20,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.blood-dragon.green-frost.20,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.blood-dragon.green-frost.20,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dragons.naaslaarum.orange-fire.27,reported_use,name_only,Fire Breath Shout,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dragons.naaslaarum.orange-fire.27,reported_use,name_only,Fireball Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.dragons.naaslaarum.orange-fire.27,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.naaslaarum.orange-fire.27,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.naaslaarum.orange-fire.27,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dragons.voslaarum.orange-fire.27,reported_use,name_only,Fire Breath Shout,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dragons.voslaarum.orange-fire.27,reported_use,name_only,Fireball Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.dragons.voslaarum.orange-fire.27,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.voslaarum.orange-fire.27,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.voslaarum.orange-fire.27,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-drain-vitality,enemies,sk.dragons.durnehviir.ichor.30,reported_use,name_only,Drain Vitality Shout,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.durnehviir.ichor.30,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.durnehviir.ichor.30,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.frost-dragon.white-frost.30,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.frost-dragon.white-frost.30,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-dragon-storm-call,enemies,sk.dragons.alduin.dragonslayer.40,reported_use,name_only,Meteor Storm Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.elder-dragon.bronze-fire.40,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.elder-dragon.bronze-fire.40,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.elder-dragon.bronze-frost.40,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.elder-dragon.bronze-frost.40,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.ancient-dragon.red-black-fire.50,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.ancient-dragon.red-black-fire.50,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.ancient-dragon.red-black-frost.50,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.ancient-dragon.red-black-frost.50,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.serpentine-dragon.serpentine-fire.58,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.serpentine-dragon.serpentine-fire.58,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.serpentine-dragon.serpentine-frost.58,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.serpentine-dragon.serpentine-frost.58,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-dragon-storm-call,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Meteor Storm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Fire Breath Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Fireball Shout,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.dragons.alduin.dragonslayer.60,reported_use,name_only,Ice Storm Shout,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.revered-dragon.orange-fire.62,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.revered-dragon.orange-fire.62,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.legendary-dragon.purple-fire.75,resistance_reference,category_only,fire resistance 50%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.legendary-dragon.purple-fire.75,resistance_reference,category_only,frost weakness 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dragons.legendary-dragon.purple-frost.75,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dragons.legendary-dragon.purple-frost.75,resistance_reference,category_only,fire weakness 25%,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.1,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.1,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.afflicted.mage.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.afflicted.mage.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.afflicted.mage.1,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.afflicted.mage.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.afflicted.mage.1,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.afflicted.mage.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.mage.1,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.1,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.5,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.5,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.afflicted.mage.5,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.afflicted.mage.5,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.afflicted.mage.5,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.afflicted.mage.5,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.afflicted.mage.5,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.afflicted.mage.5,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.mage.5,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.5,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.9,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.9,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.afflicted.mage.9,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.afflicted.mage.9,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.afflicted.mage.9,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.afflicted.mage.9,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.afflicted.mage.9,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.afflicted.mage.9,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.mage.9,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.9,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.14,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.14,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.afflicted.mage.14,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.afflicted.mage.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.afflicted.mage.14,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.afflicted.mage.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.afflicted.mage.14,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.afflicted.mage.14,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.mage.14,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.14,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.19,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.19,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.afflicted.mage.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.afflicted.mage.19,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.afflicted.mage.19,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.afflicted.mage.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.afflicted.mage.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.afflicted.mage.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.mage.19,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.19,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.archer.24,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.guardian.24,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.afflicted.warrior.24,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.alikr.alikr-warrior.mage.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.alikr.alikr-warrior.mage.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.alikr.alikr-warrior.mage.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.alikr.alikr-warrior.mage.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.alikr.alikr-warrior.mage.6,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.alikr.alikr-warrior.mage.6,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.alikr.alikr-warrior.mage.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.alikr.alikr-warrior.mage.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.alikr.alikr-warrior.mage.14,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.alikr.alikr-warrior.mage.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.alikr.alikr-warrior.mage.14,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.alikr.alikr-warrior.mage.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.alikr.alikr-warrior.mage.14,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.alikr.alikr-warrior.mage.24,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.alikr.alikr-warrior.mage.24,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.alikr.alikr-warrior.mage.24,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.alikr.alikr-warrior.mage.24,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.alikr.alikr-warrior.mage.24,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.alikr.alikr-warrior.mage.34,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.alikr.alikr-warrior.mage.34,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.alikr.alikr-warrior.mage.34,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.alikr.alikr-warrior.mage.34,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.alikr.alikr-warrior.mage.34,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.alikr.alikr-warrior.mage.44,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.alikr.alikr-warrior.mage.44,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.alikr.alikr-warrior.mage.44,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.alikr.alikr-warrior.mage.44,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.alikr.alikr-warrior.mage.44,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.bandits.bandit.wizard.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.bandits.bandit-outlaw.wizard.5,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.bandits.bandit-thug.wizard.9,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.bandits.bandit-highwayman.wizard.14,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.bandits.bandit-plunderer.wizard.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.bandits.bandit-marauder.wizard.25,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-familiar,enemies,sk.conjurer.novice-conjurer.1,reported_use,name_only,Conjure Familiar,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.conjurer.novice-conjurer.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.conjurer.novice-conjurer.1,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.conjurer.novice-conjurer.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.conjurer.apprentice-conjurer.6,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.conjurer.apprentice-conjurer.6,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.conjurer.apprentice-conjurer.6,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.conjurer.apprentice-conjurer.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.conjurer.apprentice-conjurer.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.conjurer.conjurer-adept.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.conjurer.19,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.conjurer.19,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.conjurer.19,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.conjurer.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.conjurer.19,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.conjurer.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.conjurer.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.conjurer.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.conjurer.ascendant-conjurer.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.conjurer.master-conjurer.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.conjurer.arch-conjurer.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.cultists.cultist.12,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.cultists.cultist.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.cultists.cultist.12,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.cultists.cultist.12,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.cultists.cultist.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.cultists.cultist.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.cultists.cultist-adept.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.cultists.ascendant-cultist.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.cultists.master-cultist.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.cultists.arch-cultist.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.dawnguard.mage.10,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.dawnguard.mage.10,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dawnguard.mage.10,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dawnguard.mage.10,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.dawnguard.mage.10,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dawnguard.mage.10,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.dawnguard.mage.10,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.dawnguard.mage.10,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.shaman.5,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.falmer.shaman.5,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.shaman.5,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.falmer.shaman.5,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.shaman.5,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.falmer.shaman.5,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.falmer-skulker.shaman.8,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.falmer.falmer-skulker.shaman.8,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.falmer-skulker.shaman.8,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.falmer.falmer-skulker.shaman.8,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.falmer.falmer-skulker.shaman.8,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.falmer.spellsword.9,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.spellsword.9,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.falmer.falmer-gloomlurker.shaman.14,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.falmer.arch-curate-vyrthur.15,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.falmer.arch-curate-vyrthur.15,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-skulker.spellsword.15,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-skulker.spellsword.15,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.falmer-skulker.spellsword.15,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-skulker.spellsword.18,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-skulker.spellsword.18,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.falmer-skulker.spellsword.18,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-skulker.warrior.18,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.falmer.falmer-nightprowler.shaman.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.falmer.falmer-gloomlurker.spellsword.22,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.falmer-gloomlurker.spellsword.22,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-gloomlurker.spellsword.22,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.falmer-gloomlurker.spellsword.22,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.falmer.falmer-shadowmaster.shaman.25,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.falmer.falmer-gloomlurker.spellsword.26,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.falmer-gloomlurker.spellsword.26,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-gloomlurker.spellsword.26,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.falmer-gloomlurker.spellsword.26,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-gloomlurker.warrior.26,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-nightprowler.spellsword.30,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-nightprowler.spellsword.30,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-nightprowler.spellsword.30,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.falmer-nightprowler.spellsword.30,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-nightprowler.spellsword.35,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-nightprowler.spellsword.35,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-nightprowler.spellsword.35,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.falmer.falmer-nightprowler.spellsword.35,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-nightprowler.warrior.35,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.falmer.falmer-warmonger.shaman.35,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-shadowmaster.spellsword.38,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-shadowmaster.spellsword.38,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-shadowmaster.spellsword.38,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-wall-of-frost,enemies,sk.falmer.falmer-shadowmaster.spellsword.38,reported_use,name_only,Wall of Frost,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-shadowmaster.spellsword.44,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-shadowmaster.spellsword.44,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-shadowmaster.spellsword.44,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-wall-of-frost,enemies,sk.falmer.falmer-shadowmaster.spellsword.44,reported_use,name_only,Wall of Frost,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-shadowmaster.warrior.44,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-warmonger.spellsword.48,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-warmonger.spellsword.48,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-warmonger.spellsword.48,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-wall-of-frost,enemies,sk.falmer.falmer-warmonger.spellsword.48,reported_use,name_only,Wall of Frost,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.falmer.arch-curate-vyrthur.50,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.falmer.arch-curate-vyrthur.50,resistance_reference,category_only,fire weakness 50%,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.falmer.falmer-warmonger.spellsword.54,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-warmonger.spellsword.54,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.falmer.falmer-warmonger.spellsword.54,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-wall-of-frost,enemies,sk.falmer.falmer-warmonger.spellsword.54,reported_use,name_only,Wall of Frost,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.falmer.falmer-warmonger.warrior.54,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.fire-mage.novice-fire-mage.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.fire-mage.novice-fire-mage.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.fire-mage.apprentice-fire-mage.6,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.fire-mage.apprentice-fire-mage.6,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.fire-mage.apprentice-fire-mage.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.fire-mage.apprentice-fire-mage.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.fire-mage.apprentice-fire-mage.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.fire-mage.fire-mage-adept.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.fire-mage.fire-mage-adept.12,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.fire-mage.fire-mage-adept.12,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.fire-mage.fire-mage-adept.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.fire-mage.fire-mage-adept.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.fire-mage.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.fire-mage.19,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.fire-mage.19,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.fire-mage.19,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.fire-mage.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.fire-mage.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.fire-mage.fire-wizard.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.fire-mage.pyromancer.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.fire-mage.arch-pyromancer.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.archer.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.forsworn.shaman.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.shaman.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.forsworn.shaman.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.forsworn-forager.archer.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.forsworn.forsworn-forager.shaman.6,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.forsworn.forsworn-forager.shaman.6,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.forsworn-forager.shaman.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.forsworn.forsworn-forager.shaman.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.forsworn.forsworn-briarheart.shaman.7,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.forsworn.forsworn-briarheart.shaman.7,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.forsworn-briarheart.shaman.7,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.forsworn.forsworn-briarheart.shaman.7,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.forsworn.forsworn-looter.archer.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.forsworn.forsworn-looter.shaman.14,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.forsworn.forsworn-looter.shaman.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.forsworn.forsworn-looter.shaman.14,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.forsworn-looter.shaman.14,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.forsworn.forsworn-looter.shaman.14,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.forsworn.forsworn-briarheart.shaman.16,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.forsworn.forsworn-briarheart.shaman.16,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.forsworn.forsworn-briarheart.shaman.16,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.forsworn.forsworn-briarheart.shaman.16,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.forsworn.forsworn-briarheart.shaman.16,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.forsworn.forsworn-pillager.archer.24,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.forsworn.forsworn-pillager.shaman.24,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.forsworn.forsworn-briarheart.shaman.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.forsworn.forsworn-ravager.archer.34,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.forsworn.forsworn-ravager.shaman.34,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.forsworn.forsworn-briarheart.shaman.38,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.forsworn.forsworn-warlord.archer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.forsworn.forsworn-warlord.shaman.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.forsworn.forsworn-briarheart.shaman.51,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.ice-mage.novice-ice-mage.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.ice-mage.novice-ice-mage.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.ice-mage.apprentice-ice-mage.6,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.ice-mage.apprentice-ice-mage.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.ice-mage.apprentice-ice-mage.6,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.ice-mage.apprentice-ice-mage.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.ice-mage.apprentice-ice-mage.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.ice-mage.ice-mage-adept.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.ice-mage.ice-mage-adept.12,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.ice-mage.ice-mage-adept.12,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.ice-mage.ice-mage-adept.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.ice-mage.ice-mage-adept.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.ice-mage.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.ice-mage.19,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.ice-mage.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.ice-mage.19,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.ice-mage.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.ice-mage.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.ice-mage.ice-wizard.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.ice-mage.cryomancer.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.ice-mage.arch-cryomancer.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.morag-tong.morag-tong-assassin.assassin.5,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.morag-tong.morag-tong-assassin.assassin.5,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.morag-tong.morag-tong-assassin.sniper.5,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.necromancer.novice-necromancer.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.necromancer.novice-necromancer.1,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.necromancer.novice-necromancer.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.necromancer.apprentice-necromancer.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.necromancer.necromancer-adept.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.necromancer.necromage.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.necromage.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.necromancer.necromage.19,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.necromancer.necromage.19,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.necromancer.necromage.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.necromancer.necromage.19,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.necromancer.necromage.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-dread-zombie,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Dread Zombie,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.necromancer.ascendant-necromancer.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-dread-zombie,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Dread Zombie,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-turn-greater-undead,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Turn Greater Undead,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.necromancer.master-necromancer.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-dread-zombie,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Dread Zombie,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-turn-greater-undead,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Turn Greater Undead,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.necromancer.arch-necromancer.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.1.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.4.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.8.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.13.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.18.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.penitus-oculatus.penitus-oculatus-agent.battlemage.23.2,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.reavers.reaver.wizard.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.reavers.reaver-outlaw.wizard.5,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.reavers.reaver-lord.spellsword.6,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.reavers.reaver-lord.spellsword.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.reavers.reaver-lord.spellsword.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-thug.wizard.9,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-lord.spellsword.10,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-highwayman.wizard.14,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-lord.spellsword.16,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-plunderer.wizard.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-lord.spellsword.21,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-marauder.wizard.25,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.reavers.reaver-lord.spellsword.28,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling.spear-thrower.6,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling.warrior.6,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-scout.spear-thrower.11,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-scout.warrior.11,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-hunter.spear-thrower.16,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-hunter.warrior.16,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-chief.22,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-warrior.spear-thrower.23,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-warrior.warrior.23,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-rider.25,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-courser.32,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.rieklings.riekling-charger.40,resistance_reference,category_only,frost resistance 25%,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.storm-mage.novice-storm-mage.1,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.storm-mage.novice-storm-mage.1,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.storm-mage.apprentice-storm-mage.6,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-mage.apprentice-storm-mage.6,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.storm-mage.apprentice-storm-mage.6,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.storm-mage.apprentice-storm-mage.6,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.storm-mage.apprentice-storm-mage.6,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.storm-mage.storm-mage-adept.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-mage.storm-mage-adept.12,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.storm-mage.storm-mage-adept.12,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.storm-mage.storm-mage-adept.12,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.storm-mage.storm-mage-adept.12,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-mage.19,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.storm-mage.19,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-mage.19,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.storm-mage.19,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.storm-mage.19,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.storm-mage.19,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.storm-mage.storm-wizard.27,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.storm-mage.electromancer.36,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-grand-healing,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Grand Healing,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.storm-mage.arch-electromancer.46,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.archer.4,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.archer.4,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-soldier.spellsword.4,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.spellsword.4,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.warrior.4,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.thalmor.thalmor-wizard.4,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.archer.12,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.archer.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-soldier.spellsword.12,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.spellsword.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.warrior.12,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.thalmor.thalmor-wizard.12,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.thalmor.thalmor-wizard.boss.14,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.archer.20,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.archer.20,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-soldier.spellsword.20,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.spellsword.20,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.warrior.20,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.20,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.boss.23,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.archer.28,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.archer.28,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-soldier.spellsword.28,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.spellsword.28,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.warrior.28,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-lesser-undead,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Turn Lesser Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.28,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-lesser-undead,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Turn Lesser Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.boss.32,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.archer.36,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.archer.36,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.thalmor.thalmor-soldier.spellsword.36,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-soldier.spellsword.36,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-bound-sword,enemies,sk.thalmor.thalmor-soldier.warrior.36,reported_use,name_only,Bound Sword,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.36,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.boss.40,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.44,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-banish-daedra,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Banish Daedra,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-close-wounds,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Close Wounds,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-expel-daedra,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Expel Daedra,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ironflesh,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Ironflesh,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-turn-undead,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Turn Undead,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.thalmor.thalmor-wizard.boss.50,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.5,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.9,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.14,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.19,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-healing,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,reported_use,name_only,Healing,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.vigilants-of-stendarr.vigilant-of-stendarr.25,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.witches.witch.fire.4,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.witches.witch.fire.4,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.witches.witch.fire.4,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.witches.witch.fire.4,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.witches.witch.frost.4,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.witches.witch.frost.4,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.witches.witch.frost.4,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.witches.witch.frost.4,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.witches.witch.shock.4,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.witches.witch.shock.4,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-oakflesh,enemies,sk.witches.witch.shock.4,reported_use,name_only,Oakflesh,../skyrim-enemies/enemies.csv
+sm-lesser-ward,enemies,sk.witches.witch.shock.4,reported_use,name_only,Lesser Ward,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.witches.hag.fire.8,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.witches.hag.fire.8,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.witches.hag.fire.8,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.witches.hag.fire.8,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.witches.hag.frost.8,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.witches.hag.frost.8,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.witches.hag.frost.8,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.witches.hag.frost.8,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.witches.hag.shock.8,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.witches.hag.shock.8,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-stoneflesh,enemies,sk.witches.hag.shock.8,reported_use,name_only,Stoneflesh,../skyrim-enemies/enemies.csv
+sm-steadfast-ward,enemies,sk.witches.hag.shock.8,reported_use,name_only,Steadfast Ward,../skyrim-enemies/enemies.csv
+sm-steam-breath,enemies,sk.dwarven-centurion.24,reported_use,name_only,Steam Breath,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dwarven-centurion.the-forgemaster.24,reported_use,name_only,Fire Breath,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dwarven-centurion.the-forgemaster.24,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-centurion.the-forgemaster.24,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-centurion.the-forgemaster.24,resistance_reference,category_only,frost weakness 50%,../skyrim-enemies/enemies.csv
+sm-steam-breath,enemies,sk.dwarven-centurion.dwarven-centurion-guardian.30,reported_use,name_only,Steam Breath,../skyrim-enemies/enemies.csv
+sm-steam-breath,enemies,sk.dwarven-centurion.dwarven-centurion-master.36,reported_use,name_only,Steam Breath,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dwarven-centurion.the-forgemaster.50,reported_use,name_only,Fire Breath,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.dwarven-centurion.the-forgemaster.50,resistance_reference,category_only,fire immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-centurion.the-forgemaster.50,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-centurion.the-forgemaster.50,resistance_reference,category_only,frost weakness 50%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.warped-dwarven-sphere.blade-launcher.7,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.warped-dwarven-sphere.blade-launcher.7,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.warped-dwarven-sphere.blade-launcher.7,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.blade-launcher.16,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.blade-launcher.16,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.blade-launcher.16,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.high-reported-damage.16,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.high-reported-damage.16,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.high-reported-damage.16,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.malfunctioning-dwarven-sphere.blade-launcher.16,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.malfunctioning-dwarven-sphere.blade-launcher.16,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.malfunctioning-dwarven-sphere.blade-launcher.16,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.dwarven-sphere-guardian.blade-launcher.24,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.dwarven-sphere-guardian.blade-launcher.24,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.dwarven-sphere-guardian.blade-launcher.24,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dwarven-sphere.dwarven-sphere-master.blade-launcher.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.dwarven-sphere.dwarven-sphere-master.blade-launcher.30,resistance_reference,category_only,frost immunity,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dwarven-sphere.dwarven-sphere-master.blade-launcher.30,resistance_reference,category_only,magic resistance 25%,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.1h-warrior.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.1h-warrior.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer-conjured.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.1h-warrior.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.1h-warrior.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.1h-warrior.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.boneman.archer.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-dragon-aspect,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Dragon Aspect Shout,../skyrim-enemies/enemies.csv
+sm-become-ethereal,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Become Ethereal Shout,../skyrim-enemies/enemies.csv
+sm-cyclone,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Cyclone Shout,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Fire Breath Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-whirlwind-sprint,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Whirlwind Sprint Shout,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.dragon-priest.miraak.35,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-conjure-flame-atronach,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Conjure Flame Atronach,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-incinerate,enemies,sk.dragon-priest.fire.50,reported_use,name_only,Incinerate,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.dragon-priest.frost.50,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-conjure-storm-atronach,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Conjure Storm Atronach,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-command-daedra,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Command Daedra,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.shock.50,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.ahzidal.60,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-flame-cloak,enemies,sk.dragon-priest.ahzidal.60,reported_use,name_only,Flame Cloak,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.dragon-priest.ahzidal.60,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.dragon-priest.ahzidal.60,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.ahzidal.60,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dragon-priest.ahzidal.60,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.dragon-priest.dukaan.60,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.dukaan.60,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.dragon-priest.dukaan.60,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.dukaan.60,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dragon-priest.dukaan.60,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-dragon-aspect,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Dragon Aspect Shout,../skyrim-enemies/enemies.csv
+sm-become-ethereal,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Become Ethereal Shout,../skyrim-enemies/enemies.csv
+sm-cyclone,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Cyclone Shout,../skyrim-enemies/enemies.csv
+sm-fire-breath,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Fire Breath Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-whirlwind-sprint,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Whirlwind Sprint Shout,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-fast-healing,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Fast Healing,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.dragon-priest.miraak.60,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-conjure-seeker,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Conjure Seeker,../skyrim-enemies/enemies.csv
+sm-ebonyflesh,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Ebonyflesh,../skyrim-enemies/enemies.csv
+sm-lightning-cloak,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Lightning Cloak,../skyrim-enemies/enemies.csv
+sm-greater-ward,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Greater Ward,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-lightning-storm,enemies,sk.dragon-priest.zahkriisos.60,reported_use,name_only,Lightning Storm,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.dragon-priest.zahkriisos.60,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.draugr.restless-draugr.2h-warrior.6,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-overlord.7,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.draugr.draugr-wight.2h-warrior.13,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.draugr.draugr-wight.2h-warrior.13,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-wight-overlord.15,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-wight-overlord.15,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-scourge.1h-warrior.21,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-conjure-frost-atronach,enemies,sk.draugr.draugr-scourge.2h-warrior.21,reported_use,name_only,Conjure Frost Atronach,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.draugr.draugr-scourge.2h-warrior.21,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.draugr.draugr-scourge.2h-warrior.21,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-scourge.2h-warrior.21.2,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-scourge.archer.21,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-scourge-lord.24,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-scourge-lord.24,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.draugr.draugr-scourge-lord.24,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.hulking-draugr.1h-warrior.26,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.1h-warrior.30,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.1h-warrior.30,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.1h-warrior.30,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.1h-warrior.30.2,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.1h-warrior.30.2,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.1h-warrior.30.2,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.2h-warrior.30,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.2h-warrior.30,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.2h-warrior.30,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.2h-warrior.30.2,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.2h-warrior.30.2,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.2h-warrior.30.2,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.archer.30,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.archer.30,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.archer.30,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-death-overlord.34,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-death-overlord.34,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-death-overlord.34,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.draugr.draugr-death-overlord.34,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-deathlord.archer.40,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-deathlord.archer.40,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-deathlord.archer.40,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.draugr.draugr-deathlord.archer.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.draugr.draugr-deathlord.archer.40,resistance_reference,category_only,frost resistance 50%,../skyrim-enemies/enemies.csv
+sm-frost-cloak,enemies,sk.draugr.draugr-death-overlord.45,reported_use,name_only,Frost Cloak,../skyrim-enemies/enemies.csv
+sm-disarm,enemies,sk.draugr.draugr-death-overlord.45,reported_use,name_only,Disarm Shout,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.draugr.draugr-death-overlord.45,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-frost-breath,enemies,sk.draugr.draugr-death-overlord.45,reported_use,name_only,Frost Breath Shout,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.keeper.1h-warrior.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.keeper.2h-warrior.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.keeper.archer.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.mistman.warlock.6,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.mistman.warlock.6,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.mistman.warlock.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.mistman.warlock-conjured.13,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.mistman.warlock-conjured.13,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.mistman.warlock-conjured.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.mistman.warlock.13,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.mistman.warlock.13,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.mistman.warlock.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.mistman.warlock.21,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.mistman.warlock.21,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.mistman.warlock.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-vile-vapor,enemies,sk.reaper.10,reported_use,name_only,Vile Vapor,../skyrim-enemies/enemies.csv
+sm-unrelenting-force,enemies,sk.reaper.10,reported_use,name_only,Unrelenting Force Shout,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.reaper.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.1h-warrior.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.2h-warrior.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.1h-warrior.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.2h-warrior.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.skeletons.skeleton.warlock.6,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.skeletons.skeleton.warlock.6,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.skeletons.skeleton.warlock.6,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.warlock.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.1h-warrior.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.2h-warrior.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.skeletons.skeleton.warlock.13,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.skeletons.skeleton.warlock.13,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.skeletons.skeleton.warlock.13,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.warlock.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.1h-warrior.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.2h-warrior.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.skeletons.skeleton.warlock.21,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.skeletons.skeleton.warlock.21,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.skeletons.skeleton.warlock.21,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.warlock.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.1h-warrior.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.2h-warrior.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.skeletons.skeleton.archer.40,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.vampire-fledgling.1,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.vampire-fledgling.1,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.vampire.1,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.vampire.1,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.vampire.6,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.vampire.6,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.vampires.vampire.6,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-flames,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Flames,../skyrim-enemies/enemies.csv
+sm-frostbite,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Frostbite,../skyrim-enemies/enemies.csv
+sm-sparks,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Sparks,../skyrim-enemies/enemies.csv
+sm-firebolt,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Firebolt,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-fireball,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Fireball,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.vampires.court-vampire.mage.10,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.vampires.court-vampire.mage.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.court-vampire.warrior.10,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.court-vampire.warrior.10,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.vampires.court-vampire.warrior.10,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-summon-gargoyle,enemies,sk.vampires.harkon.human-form.10,reported_use,name_only,Conjure Gargoyle,../skyrim-enemies/enemies.csv
+sm-drain-life,enemies,sk.vampires.harkon.human-form.10,reported_use,name_only,Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.harkon.human-form.10,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-shadow-shield,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Shadow Shield,../skyrim-enemies/enemies.csv
+sm-swarm-of-bats,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Swarm of Bats,../skyrim-enemies/enemies.csv
+sm-mist-form,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Mistform,../skyrim-enemies/enemies.csv
+sm-summon-gargoyle,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Conjure Gargoyle,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-vampiric-drain,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Vampiric Drain,../skyrim-enemies/enemies.csv
+sm-drain-life,enemies,sk.vampires.harkon.vampire-lord-boss.10,reported_use,name_only,Drain Life,../skyrim-enemies/enemies.csv
+sm-summon-gargoyle,enemies,sk.vampires.harkon.vampire-lord.10,reported_use,name_only,Conjure Gargoyle,../skyrim-enemies/enemies.csv
+sm-drain-life,enemies,sk.vampires.harkon.vampire-lord.10,reported_use,name_only,Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.harkon.vampire-lord.10,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.blooded-vampire.12,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.blooded-vampire.12,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.vampires.blooded-vampire.12,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.master-vampire.14,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.master-vampire.14,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.vampires.master-vampire.14,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.vampire-mistwalker.20,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.vampire-mistwalker.20,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.vampire-mistwalker.20,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.vampire-mistwalker.20,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.master-vampire.23,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.master-vampire.23,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.master-vampire.23,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.master-vampire.23,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.vampire-nightstalker.28,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.vampire-nightstalker.28,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.vampire-nightstalker.28,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.vampires.vampire-nightstalker.28,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.vampire-nightstalker.28,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.master-vampire.31,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.master-vampire.31,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.master-vampire.31,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.vampires.master-vampire.31,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.master-vampire.31,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.ancient-vampire.38,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.ancient-vampire.38,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.ancient-vampire.38,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.vampires.ancient-vampire.38,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.ancient-vampire.38,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.master-vampire.42,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.master-vampire.42,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-ice-spike,enemies,sk.vampires.master-vampire.42,reported_use,name_only,Ice Spike,../skyrim-enemies/enemies.csv
+sm-lightning-bolt,enemies,sk.vampires.master-vampire.42,reported_use,name_only,Lightning Bolt,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.master-vampire.42,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.volkihar-vampire.48,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.volkihar-vampire.48,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.vampires.volkihar-vampire.48,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.vampires.volkihar-vampire.48,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.volkihar-vampire.48,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-shadow-shield,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Shadow Shield,../skyrim-enemies/enemies.csv
+sm-swarm-of-bats,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Swarm of Bats,../skyrim-enemies/enemies.csv
+sm-mist-form,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Mistform,../skyrim-enemies/enemies.csv
+sm-summon-gargoyle,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Conjure Gargoyle,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-reanimate-corpse,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Reanimate Corpse,../skyrim-enemies/enemies.csv
+sm-raise-zombie,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Raise Zombie,../skyrim-enemies/enemies.csv
+sm-vampiric-drain,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Vampiric Drain,../skyrim-enemies/enemies.csv
+sm-drain-life,enemies,sk.vampires.harkon.vampire-lord-boss.50,reported_use,name_only,Drain Life,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.volkihar-master-vampire.53,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.volkihar-master-vampire.53,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.vampires.volkihar-master-vampire.53,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.vampires.volkihar-master-vampire.53,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.volkihar-master-vampire.53,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.nightlord-vampire.60,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-vampire-drain-life,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Vampire Drain Life,../skyrim-enemies/enemies.csv
+sm-invisibility,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Invisibility,../skyrim-enemies/enemies.csv
+sm-chain-lightning,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Chain Lightning,../skyrim-enemies/enemies.csv
+sm-thunderbolt,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Thunderbolt,../skyrim-enemies/enemies.csv
+sm-ice-storm,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Ice Storm,../skyrim-enemies/enemies.csv
+sm-icy-spear,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Icy Spear,../skyrim-enemies/enemies.csv
+sm-revenant,enemies,sk.vampires.nightmaster-vampire.65,reported_use,name_only,Revenant,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior.1,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior.6,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior.13,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior.21,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior-conjured.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-poison-rune,enemies,sk.wrathman.2h-warrior.30,resistance_reference,category_only,poison immunity,../skyrim-enemies/enemies.csv
+sm-chain-lightning,weapons,eq-staff-of-chain-lightning,staff_analogue,name_only,fx-015,../skyrim-equipment/weapons.csv
+sm-chain-lightning,weapons,eq-staff-of-chain-lightning-falmer,staff_analogue,name_only,fx-015,../skyrim-equipment/weapons.csv
+sm-calm,weapons,eq-staff-of-calm,staff_analogue,name_only,fx-010,../skyrim-equipment/weapons.csv
+sm-courage,weapons,eq-staff-of-courage,staff_analogue,name_only,fx-016,../skyrim-equipment/weapons.csv
+sm-fear,weapons,eq-staff-of-fear,staff_analogue,name_only,fx-020,../skyrim-equipment/weapons.csv
+sm-fireball,weapons,eq-staff-of-fireballs,staff_analogue,name_only,fx-021,../skyrim-equipment/weapons.csv
+sm-fireball,weapons,eq-staff-of-fireballs-falmer,staff_analogue,name_only,fx-021,../skyrim-equipment/weapons.csv
+sm-flames,weapons,eq-staff-of-flames,staff_analogue,name_only,fx-009,../skyrim-equipment/weapons.csv
+sm-frenzy,weapons,eq-staff-of-frenzy,staff_analogue,name_only,fx-024,../skyrim-equipment/weapons.csv
+sm-frostbite,weapons,eq-staff-of-frostbite,staff_analogue,name_only,fx-025,../skyrim-equipment/weapons.csv
+sm-fury,weapons,eq-staff-of-fury,staff_analogue,name_only,fx-026,../skyrim-equipment/weapons.csv
+sm-icy-spear,weapons,eq-staff-of-icy-spear,staff_analogue,name_only,fx-029,../skyrim-equipment/weapons.csv
+sm-magelight,weapons,eq-staff-of-magelight,staff_analogue,name_only,fx-033,../skyrim-equipment/weapons.csv
+sm-sparks,weapons,eq-staff-of-sparks,staff_analogue,name_only,fx-040,../skyrim-equipment/weapons.csv
+sm-ignite,apparel,eq-ahzidals-ring-of-arcana,grants_cast,catalog_effect,fx-241,../skyrim-equipment/apparel.csv
+sm-freeze,apparel,eq-ahzidals-ring-of-arcana,grants_cast,catalog_effect,fx-241,../skyrim-equipment/apparel.csv
+sm-fireball,equipment_effects,fx-021,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-freeze,equipment_effects,fx-241,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-ignite,equipment_effects,fx-241,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-firebolt,equipment_effects,fx-259,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-firebolt,equipment_effects,fx-260,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-firebolt,equipment_effects,fx-261,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-ice-spike,equipment_effects,fx-262,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-ice-form,equipment_effects,fx-091,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-reanimate-corpse,equipment_effects,fx-242,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv
+sm-soul-trap,equipment_effects,fx-072,shared_effect_concept,category_only,mechanism and magnitude remain independent,../skyrim-equipment/effects.csv

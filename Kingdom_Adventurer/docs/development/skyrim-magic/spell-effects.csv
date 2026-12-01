@@ -1,0 +1,590 @@
+spell_id,stage,sequence,effect_id,magnitude,unit,basis,timing,duration_s,area,area_unit,condition,target,stack_refresh_cancel,resistance_interaction,qualifier,source
+sm-additional-werewolf-transformations,na,1,me-additional-werewolf-transformations,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Additional_Werewolf_Transformations
+sm-adrenaline-rush,na,1,me-stamina-regeneration,10,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-agent-of-dibella,na,1,me-agent-of-dibella,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Agent_of_Dibella
+sm-agent-of-mara,na,1,me-magic-resistance,15,percent,base,modifier,na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Agent_of_Mara
+sm-ahzidal-s-genius,na,1,me-ahzidal-s-genius,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Ahzidal.27s_Genius
+sm-alduin-soul-snare-mist,na,1,me-soul-snare-mist,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts
+sm-ancestor-s-wrath,na,1,me-fire-damage,8,points/s,base,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-ancient-knowledge,na,1,me-ancient-knowledge,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Ancient_Knowledge
+sm-animal-allegiance,1,1,me-command-animal,unknown,unknown,unknown,unknown,30,75,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Animal_Allegiance
+sm-animal-allegiance,2,1,me-command-animal,unknown,unknown,unknown,unknown,45,150,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Animal_Allegiance
+sm-animal-allegiance,3,1,me-command-animal,unknown,unknown,unknown,unknown,60,250,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Animal_Allegiance
+sm-arniel-s-convection,na,1,me-flames,1,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Arniel.27s_Convection
+sm-ash-rune,na,1,me-ash-immobilization,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,area,unknown,immobilized target is protected from damage,Immobilized targets are protected from damage,https://en.uesp.net/wiki/Skyrim:Spells#Ash_Rune
+sm-ash-shell,na,1,me-ash-immobilization,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,single,unknown,immobilized target is protected from damage,Immobilized targets are protected from damage,https://en.uesp.net/wiki/Skyrim:Spells#Ash_Shell
+sm-aura-whisper,1,1,me-detect-life-forces,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Aura_Whisper
+sm-aura-whisper,2,1,me-detect-life-forces,unknown,unknown,unknown,unknown,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Aura_Whisper
+sm-aura-whisper,3,1,me-detect-life-forces,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Aura_Whisper
+sm-bane-of-the-undead,na,1,me-stagger-area-attack,0.05,reported_points,reported,unknown,unknown,80,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead
+sm-bane-of-the-undead,na,2,me-turn-greater-undead,30,target_level,base,unknown,30,80,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead
+sm-bane-of-the-undead,na,3,me-bane-of-the-undead,50,reported_points,reported,unknown,unknown,80,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead
+sm-bane-of-the-undead,na,4,me-sun-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead
+sm-banish-daedra,na,1,me-banish,15,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra
+sm-banish-daedra,na,2,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra
+sm-banish-daedra,na,3,me-banish-damage-health,20,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra
+sm-banish-undead,na,1,me-banish,15,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Undead
+sm-banish-undead,na,2,me-banish-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Undead
+sm-banish-undead,na,3,me-banish-damage-health,20,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Undead
+sm-bardic-knowledge,na,1,me-bardic-knowledge,unknown,unknown,unknown,unknown,300,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Bardic_Knowledge
+sm-battle-cry,na,1,me-battle-cry,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-battle-fury,1,1,me-fortify-ally-attack-speed,1.3,multiplier,reported,unknown,60,25,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Battle_Fury
+sm-battle-fury,2,1,me-fortify-ally-attack-speed,1.5,multiplier,reported,unknown,120,25,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Battle_Fury
+sm-battle-fury,3,1,me-fortify-ally-attack-speed,1.7,multiplier,reported,unknown,180,25,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Battle_Fury
+sm-beast-form,na,1,me-beast-form,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-become-ethereal,1,1,me-ethereal-form,unknown,unknown,unknown,unknown,8,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Become_Ethereal
+sm-become-ethereal,2,1,me-ethereal-form,unknown,unknown,unknown,unknown,13,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Become_Ethereal
+sm-become-ethereal,3,1,me-ethereal-form,unknown,unknown,unknown,unknown,18,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Become_Ethereal
+sm-bend-will,1,1,me-cleanse-all-maker-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Bend_Will
+sm-bend-will,2,1,me-control-actors,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Bend_Will
+sm-bend-will,3,1,me-tame-dragon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Bend_Will
+sm-berserker-rage,na,1,me-incoming-damage-multiplier,0.5,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-berserker-rage,na,2,me-outgoing-damage-multiplier,2,multiplier,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-black-market,na,1,me-black-market,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Black_Market
+sm-blizzard,na,1,me-frost-damage,20,points/s,base,per_second,10,40,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Blizzard
+sm-blizzard,na,2,me-on-ice-paralyze,unknown,unknown,unknown,unknown,3,40,source_ft,perk or special condition; see source,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Blizzard
+sm-boethiah-s-blessing,na,1,me-boethiah-s-blessing,5,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Boethiah.27s_Blessing
+sm-bones-of-the-earth,na,1,me-physical-damage-reduction-resistance-hp-physical,80,percent,base,modifier,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Bones_of_the_Earth
+sm-bound-battleaxe,na,1,me-bound-axe,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Battleaxe
+sm-bound-bow,na,1,me-bound-bow,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Bow
+sm-bound-dagger,na,1,me-bound-dagger,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Dagger
+sm-bound-quiver,na,1,me-bound-quiver,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Quiver
+sm-bound-sword,na,1,me-bound-sword,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,self,sheathe summoned weapon,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Sword
+sm-breath-of-nchuak,na,1,me-breath-of-nchuak,15,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Breath_of_Nchuak
+sm-call-creatures,na,1,me-command-animal,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spriggan
+sm-call-dragon,1,1,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_Dragon
+sm-call-dragon,2,1,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_Dragon
+sm-call-dragon,3,1,me-summon-odahviing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_Dragon
+sm-call-of-valor,1,1,me-summon-gormlaith-golden-hilt,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_of_Valor
+sm-call-of-valor,2,1,me-summon-felldir-the-old,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_of_Valor
+sm-call-of-valor,3,1,me-summon-hakon-one-eye,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Call_of_Valor
+sm-call-to-arms,na,1,me-fortify-marksman,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms
+sm-call-to-arms,na,2,me-fortify-one-handed,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms
+sm-call-to-arms,na,3,me-fortify-two-handed,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms
+sm-call-to-arms,na,4,me-fortify-health,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms
+sm-call-to-arms,na,5,me-fortify-stamina,25,reported_points,reported,unknown,600,100,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms
+sm-calm,na,1,me-calm,9,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Calm
+sm-candlelight,na,1,me-candlelight,5,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Candlelight
+sm-chain-lightning,na,1,me-shock-damage,40,points,base,instant,na,20,source_ft,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Chain_Lightning
+sm-chain-lightning,na,2,me-shock-damage-damage-mp-shock,20.0,points,reported,instant,na,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Chain_Lightning
+sm-chain-lightning,na,3,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Chain_Lightning
+sm-chain-lightning,na,4,me-disintegrate,200,reported_points,conditional,unknown,1,20,source_ft,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Chain_Lightning
+sm-champion-of-the-night,na,1,me-champion-of-the-night,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Champion_of_the_Night
+sm-choking-grasp,na,1,me-absorb-health,8,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Choking_Grasp
+sm-circle-of-protection,na,1,me-circle-of-protection,20,target_level,base,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Circle_of_Protection
+sm-clairvoyance,na,1,me-clairvoyance,unknown,unknown,unknown,unknown,1,unknown,unknown,unknown,quest_objective,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Clairvoyance
+sm-claws,na,1,me-claws,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-clear-skies,1,1,me-clear-weather,unknown,unknown,unknown,unknown,25,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Clear_Skies
+sm-clear-skies,2,1,me-clear-weather,unknown,unknown,unknown,unknown,40,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Clear_Skies
+sm-clear-skies,3,1,me-clear-weather,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Clear_Skies
+sm-close-wounds,na,1,me-restore-health,100,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Close_Wounds
+sm-close-wounds,na,2,me-restore-stamina,100,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Close_Wounds
+sm-command-animal,na,1,me-command-animal,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-command-daedra,na,1,me-command,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Command_Daedra
+sm-command-daedra,na,2,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Command_Daedra
+sm-companion-s-insight,na,1,me-companion-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Companion.27s_Insight
+sm-conjure-ancient-deathpriest,na,1,me-ancient-deathpriest,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ancient_Deathpriest
+sm-conjure-ash-guardian,na,1,me-conjure-ash-guardian,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ash_Guardian
+sm-conjure-ash-spawn,na,1,me-conjure-ash-spawn,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ash_Spawn
+sm-conjure-ayleid-lich,na,1,me-ayleid-lich,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ayleid_Lich
+sm-conjure-bone-colossus,na,1,me-bone-colossus,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Bone_Colossus
+sm-conjure-boneman,na,1,me-conjure-boneman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Boneman
+sm-conjure-cursed-spectre,na,1,me-cursed-spectre,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Cursed_Spectre
+sm-conjure-dark-seducer-archer,na,1,me-dark-seducer-archer,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dark_Seducer_Archer
+sm-conjure-dark-seducer-warrior,na,1,me-dark-seducer-warrior,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dark_Seducer_Warrior
+sm-conjure-dragon-priest,na,1,me-conjure-dragon-priest,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dragon_Priest
+sm-conjure-dremora-lord,na,1,me-conjure-dremora-lord,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dremora_Lord
+sm-conjure-familiar,na,1,me-conjure-familiar,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Familiar
+sm-conjure-flame-atronach,na,1,me-conjure-flame-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Flame_Atronach
+sm-conjure-foul-zombie,na,1,me-conjure-foul-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Foul_Zombie
+sm-conjure-frost-atronach,na,1,me-conjure-frost-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Frost_Atronach
+sm-conjure-golden-saint-archer,na,1,me-golden-saint-archer,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Golden_Saint_Archer
+sm-conjure-golden-saint-warrior,na,1,me-golden-saint-warrior,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Golden_Saint_Warrior
+sm-conjure-haunting-spirit,na,1,me-conjure-haunting-spirit,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Haunting_Spirit
+sm-conjure-malignant-zombie,na,1,me-conjure-malignant-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Malignant_Zombie
+sm-conjure-mistman,na,1,me-conjure-mistman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Mistman
+sm-conjure-putrid-zombie,na,1,me-conjure-putrid-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Putrid_Zombie
+sm-conjure-seeker,na,1,me-conjure-seeker,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Seeker
+sm-conjure-skeleton-champion,na,1,me-skeleton-champion,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Champion
+sm-conjure-skeleton-marksman,na,1,me-skeleton-marksman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Marksman
+sm-conjure-skeleton-minion,na,1,me-skeleton-minion,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Minion
+sm-conjure-skeleton-warlock,na,1,me-skeleton-warlock,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Warlock
+sm-conjure-staada,na,1,me-staada,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Staada
+sm-conjure-storm-atronach,na,1,me-conjure-storm-atronach,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Storm_Atronach
+sm-conjure-tomb-guardian,na,1,me-tomb-guardian,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Tomb_Guardian
+sm-conjure-undying-ghost,na,1,me-conjure-undying-ghost,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Undying_Ghost
+sm-conjure-werebear,na,1,me-conjure-werebear,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Conjure_Werebear
+sm-conjure-wrathman,na,1,me-conjure-wrathman,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Wrathman
+sm-conjure-zombie,na,1,me-conjure-zombie,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Zombie
+sm-corpse-curse,na,1,me-paralyze,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-courage,na,1,me-courage,100,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Courage
+sm-courage,na,2,me-fortify-health,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Courage
+sm-courage,na,3,me-fortify-stamina,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Courage
+sm-cyclone,1,1,me-damage-health,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-cyclone,1,2,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-cyclone,2,1,me-damage-health,75,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-cyclone,2,2,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-cyclone,3,1,me-damage-health,100,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-cyclone,3,2,me-cyclone-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Cyclone
+sm-dead-thrall,na,1,me-reanimate-thrall,40,target_level,base,unknown,86313600,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dead_Thrall
+sm-dead-thrall,na,2,me-fortified-healing,1,reported_points,reported,unknown,86313600,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dead_Thrall
+sm-detect-ash-source,na,1,me-detect-ash-source,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Detect_Ash_Source
+sm-detect-dead,na,1,me-detect-undead,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Dead
+sm-detect-dead,na,2,me-detect-undead,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Dead
+sm-detect-dead,na,3,me-detect-undead,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Dead
+sm-detect-dead,na,4,me-detect-undead,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Dead
+sm-detect-life,na,1,me-detect-life,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,living,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Life
+sm-detect-life,na,2,me-detect-life,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,living,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Life
+sm-detect-life,na,3,me-detect-life,unknown,unknown,unknown,unknown,unknown,200,source_ft,unknown,living,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Life
+sm-detect-life,na,4,me-detect-life,unknown,unknown,unknown,unknown,unknown,100,source_ft,unknown,living,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Life
+sm-disarm,1,1,me-disarm,12,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Disarm
+sm-disarm,2,1,me-disarm,20,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Disarm
+sm-disarm,3,1,me-disarm,30,target_level,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Disarm
+sm-dismay,1,1,me-fear,7,target_level,reported,unknown,30,36,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dismay
+sm-dismay,2,1,me-fear,15,target_level,reported,unknown,30,50,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dismay
+sm-dismay,3,1,me-fear,24,target_level,reported,unknown,30,93.75,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dismay
+sm-dragon-aspect,1,1,me-fortify-armor,25,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,1,2,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,2,1,me-fortify-armor,100,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,2,2,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,2,3,me-fire-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,2,4,me-frost-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,2,5,me-summon-ancient-dragonborn,unknown,unknown,unknown,unknown,unknown,unknown,unknown,HP below 50%,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,1,me-fortify-armor,100,armor_points,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,2,me-fortify-power-attacks,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,3,me-fire-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,4,me-frost-resistance,25,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,5,me-summon-ancient-dragonborn,unknown,unknown,unknown,unknown,unknown,unknown,unknown,HP below 50%,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-aspect,3,6,me-shout-cooldown-reduction,20,percent,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect
+sm-dragon-drain-vitality-lv-62,na,1,me-drain-hp,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-62,na,2,me-drain-mp,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-62,na,3,me-drain-stamina,5,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-75,na,1,me-drain-hp,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-75,na,2,me-drain-mp,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-drain-vitality-lv-75,na,3,me-drain-stamina,7,points/s,reported,per_second,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-10,na,1,me-fire-damage,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-20,na,1,me-fire-damage,30,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-40,na,1,me-fire-damage,60,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-50,na,1,me-fire-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-58,na,1,me-fire-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-62,na,1,me-fire-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fire-breath-lv-75,na,1,me-fire-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-10,na,1,me-fire-damage,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-20,na,1,me-fire-damage,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-40,na,1,me-fire-damage,75,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-50,na,1,me-fire-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-fireball-lv-58,na,1,me-fire-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-10,na,1,me-frost-damage,20,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-10,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-20,na,1,me-frost-damage,30,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-20,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-30,na,1,me-frost-damage,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-30,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-40,na,1,me-frost-damage,60,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-40,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-50,na,1,me-frost-damage,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-50,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-58,na,1,me-frost-damage,125,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-58,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-75,na,1,me-frost-damage,150,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-frost-breath-lv-75,na,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-10,na,1,me-frost-damage,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-20,na,1,me-frost-damage,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-30,na,1,me-frost-damage,55,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-40,na,1,me-frost-damage,75,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-50,na,1,me-frost-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-ice-storm-lv-58,na,1,me-frost-damage,200,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-infusion,na,1,me-dragon-infusion,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Dragon_Infusion
+sm-dragon-storm-call,na,1,me-meteor-storm,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Dragon_Storm_Call
+sm-dragon-unrelenting-force-lv-20,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-30,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-40,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-50,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-58,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-62,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragon-unrelenting-force-lv-75,na,1,me-knockback-stagger-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon
+sm-dragonborn-flame,na,1,me-dragonborn-flame,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Flame
+sm-dragonborn-force,na,1,me-dragonborn-force,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Force
+sm-dragonborn-frost,na,1,me-dragonborn-frost,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Frost
+sm-dragonhide,na,1,me-armor-dragonhide,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dragonhide
+sm-dragonhide,na,2,me-physical-damage-reduction,80,percent,base,unknown,30,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dragonhide
+sm-dragonrend,1,1,me-force-dragon-to-land,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragonrend
+sm-dragonrend,2,1,me-force-dragon-to-land,unknown,unknown,unknown,unknown,18,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragonrend
+sm-dragonrend,3,1,me-force-dragon-to-land,unknown,unknown,unknown,unknown,22,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragonrend
+sm-dragonskin,na,1,me-spell-absorption,50,percent,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-drain-life,na,1,me-drain-life,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-drain-vitality,1,1,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-drain-vitality,2,1,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-drain-vitality,2,2,me-drain-mp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-drain-vitality,3,1,me-drain-stamina,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-drain-vitality,3,2,me-drain-mp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-drain-vitality,3,3,me-drain-hp,5,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Drain_Vitality
+sm-dread-cloak,na,1,me-dread-cloak,8,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-dread-zombie,na,1,me-reanimate,30,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dread_Zombie
+sm-dread-zombie,na,2,me-fortified-healing,3,reported_points,reported,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dread_Zombie
+sm-dread-zombie,na,3,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Dread_Zombie
+sm-ebonyflesh,na,1,me-armor-ebony,100,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ebonyflesh
+sm-elemental-blast,na,1,me-elemental-blast,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Blast
+sm-elemental-blast,na,2,me-fire-damage,40,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Blast
+sm-elemental-blast,na,3,me-shock-damage,40,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Blast
+sm-elemental-blast,na,4,me-shock-damage-damage-stamina-shock,20.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Blast
+sm-elemental-bolt,na,1,me-elemental-bolt,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Bolt
+sm-elemental-bolt,na,2,me-fire-damage,20,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Bolt
+sm-elemental-bolt,na,3,me-shock-damage,20,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Bolt
+sm-elemental-bolt,na,4,me-shock-damage-damage-stamina-shock,10.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Bolt
+sm-elemental-burst,na,1,me-elemental-burst,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Burst
+sm-elemental-burst,na,2,me-fire-damage,30,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Burst
+sm-elemental-burst,na,3,me-shock-damage,30,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Burst
+sm-elemental-burst,na,4,me-shock-damage-damage-stamina-shock,15.0,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Burst
+sm-elemental-flare,na,1,me-elemental-flare,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare
+sm-elemental-flare,na,2,me-fire-damage,15,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare
+sm-elemental-flare,na,3,me-shock-damage,15,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare
+sm-elemental-flare,na,4,me-shock-damage-damage-stamina-shock,7.5,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare
+sm-elemental-fury,1,1,me-fortify-weapon-speed,1.3,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Elemental_Fury
+sm-elemental-fury,2,1,me-fortify-weapon-speed,1.5,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Elemental_Fury
+sm-elemental-fury,3,1,me-fortify-weapon-speed,1.7,multiplier,reported,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Elemental_Fury
+sm-embrace-of-shadows,na,1,me-embrace-of-shadows,unknown,unknown,unknown,unknown,180,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-equilibrium,na,1,me-damage-health,25,points/s,base,per_second,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Equilibrium
+sm-equilibrium,na,2,me-restore-magicka,25,points/s,base,per_second,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Equilibrium
+sm-eternal-spirit,na,1,me-eternal-spirit,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Eternal_Spirit
+sm-expel-daedra,na,1,me-banish,20,target_level,base,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Expel_Daedra
+sm-expel-daedra,na,2,me-banish-command-daedra-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Expel_Daedra
+sm-expel-daedra,na,3,me-banish-damage-health,40,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Expel_Daedra
+sm-fast-healing,na,1,me-restore-health,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fast_Healing
+sm-fast-healing,na,2,me-restore-stamina,50,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fast_Healing
+sm-father-s-love,na,1,me-healing-received-modifier,25,percent,base,modifier,28800,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Father.27s_Love
+sm-fear,na,1,me-fear,9,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fear
+sm-fenrik-s-welcome,na,1,me-fenrik-s-welcome,unknown,unknown,unknown,unknown,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fenrik.27s_Welcome
+sm-fire-breath,1,1,me-fire-damage,50,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Fire_Breath
+sm-fire-breath,2,1,me-fire-damage,70,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Fire_Breath
+sm-fire-breath,3,1,me-fire-damage,90,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Fire_Breath
+sm-fire-explosion,na,1,me-fire-explosion,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-fire-rune,na,1,me-fire-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Rune
+sm-fire-spit,na,1,me-fire-spit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-fire-storm,na,1,me-fire-storm-65,75,reported_points,reported,unknown,unknown,65,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm
+sm-fire-storm,na,2,me-fire-storm-25,50,reported_points,reported,unknown,unknown,25,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm
+sm-fire-storm,na,3,me-it-burns-hysteria,99,reported_points,conditional,unknown,7,100,source_ft,perk or special condition; see source,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm
+sm-fire-storm,na,4,me-fire-damage,100,points,reported,instant,na,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm
+sm-fireball,na,1,me-fire-damage,40,points,base,instant,na,15,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fireball
+sm-fireball,na,2,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fireball
+sm-fireball,na,3,me-intense-flames-rout,99,reported_points,conditional,unknown,15,15,source_ft,perk or special condition; see source,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fireball
+sm-fireball,na,4,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application,https://en.uesp.net/wiki/Skyrim:Spells#Fireball
+sm-firebolt,na,1,me-fire-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt
+sm-firebolt,na,2,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt
+sm-firebolt,na,3,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt
+sm-firebolt,na,4,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt
+sm-flame-cloak,na,1,me-fire-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Flame_Cloak
+sm-flame-thrall,na,1,me-conjure-flame-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Flame_Thrall
+sm-flames,na,1,me-fire-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Flames
+sm-flames,na,2,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Flames
+sm-flames,na,3,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application,https://en.uesp.net/wiki/Skyrim:Spells#Flames
+sm-flaming-familiar,na,1,me-conjure-flaming-familiar,unknown,unknown,unknown,unknown,6,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Flaming_Familiar
+sm-force-without-effort,na,1,me-force-without-effort,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Force_Without_Effort
+sm-freeze,na,1,me-frost-damage,20,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Freeze
+sm-freeze,na,2,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Freeze
+sm-freeze,na,3,me-slow,50,percent_reported,reported,unknown,15,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Freeze
+sm-freeze,na,4,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Freeze
+sm-frenzy,na,1,me-frenzy,14,target_level,base,unknown,60,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy
+sm-frenzy,na,2,me-rally-secondary,14,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy
+sm-frenzy-rune,na,1,me-frenzy-rune,20,target_level,base,unknown,30,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy_Rune
+sm-frost-breath,1,1,me-frost-damage,10,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-breath,1,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-breath,2,1,me-frost-damage,14,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-breath,2,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-breath,3,1,me-frost-damage,18,points/s,base,per_second,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-breath,3,2,me-slow,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Frost_Breath
+sm-frost-cloak,na,1,me-frost-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Cloak
+sm-frost-cloak,na,2,me-frost-damage-damage-stamina-frost,8,points/s,reported,per_second,60,unknown,unknown,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Cloak
+sm-frost-rune,na,1,me-frost-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Rune
+sm-frost-rune,na,2,me-frost-damage-damage-stamina-frost,50,points,reported,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Rune
+sm-frost-thrall,na,1,me-conjure-frost-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Thrall
+sm-frostbite,na,1,me-frost-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite
+sm-frostbite,na,2,me-frost-damage-damage-stamina-frost,8,points/s,reported,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite
+sm-frostbite,na,3,me-slow,50,percent_reported,reported,unknown,4,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite
+sm-frostbite,na,4,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite
+sm-frostmoon-bloodlust,na,1,me-frostmoon-bloodlust,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Bloodlust
+sm-frostmoon-howl,na,1,me-frostmoon-howl,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Howl
+sm-frostmoon-hunt,na,1,me-frostmoon-hunt,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Hunt
+sm-frostmoon-instinct,na,1,me-frostmoon-instinct,unknown,unknown,unknown,unknown,20,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Instinct
+sm-fury,na,1,me-fury,6,target_level,base,unknown,30,unknown,unknown,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fury
+sm-fury,na,2,me-courage-secondary,6,reported_points,reported,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Fury
+sm-grand-healing,na,1,me-restore-health-area,200,points,base,instant,unknown,15,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing
+sm-grand-healing,na,2,me-restore-stamina-area,200,reported_points,conditional,unknown,unknown,15,source_ft,Respite perk,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing
+sm-grand-healing,na,3,me-restore-health,200,points,base,instant,unknown,unknown,unknown,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing
+sm-grand-healing,na,4,me-restore-stamina,200,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing
+sm-greater-ward,na,1,me-ward-greater,80,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Greater_Ward
+sm-greater-ward,na,2,me-shield-lesser,80,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Greater_Ward
+sm-guardian-circle,na,1,me-guardian-circle,35,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Guardian_Circle
+sm-guardian-circle,na,2,me-restore-health,20,points/s,reported,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions,https://en.uesp.net/wiki/Skyrim:Spells#Guardian_Circle
+sm-hangman-s-noose,na,1,me-absorb-health,26,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Hangman.27s_Noose
+sm-harmony,na,1,me-harmony,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Harmony
+sm-heal-other,na,1,me-restore-health,75,points,base,instant,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Heal_Other
+sm-heal-other,na,2,me-restore-stamina,75,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Heal_Other
+sm-heal-undead,na,1,me-restore-health-to-undead,75,points,base,instant,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Heal_Undead
+sm-heal-undead,na,2,me-restore-stamina,75,reported_points,conditional,unknown,unknown,unknown,unknown,Respite perk,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Heal_Undead
+sm-healing,na,1,me-restore-health,10,points/s,base,per_second,1,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Healing
+sm-healing,na,2,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Healing
+sm-healing-hands,na,1,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Healing_Hands
+sm-healing-hands,na,2,me-restore-health,10,points/s,base,per_second,unknown,unknown,unknown,unknown,living,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Healing_Hands
+sm-highborn,na,1,me-highborn,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-histskin,na,1,me-histskin,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-howl-of-the-pack,na,1,me-howl-of-the-pack,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Howl_of_the_Pack
+sm-hysteria,na,1,me-hysteria,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Hysteria
+sm-ice-form,1,1,me-frost-damage,2,points/s,base,per_second,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-form,1,2,me-paralysis-in-ice,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-form,2,1,me-frost-damage,2,points/s,base,per_second,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-form,2,2,me-paralysis-in-ice,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-form,3,1,me-frost-damage,2,points/s,base,per_second,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-form,3,2,me-paralysis-in-ice,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Ice_Form
+sm-ice-spike,na,1,me-frost-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Spike
+sm-ice-spike,na,2,me-frost-damage-damage-stamina-frost,25,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Spike
+sm-ice-spike,na,3,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Spike
+sm-ice-spike,na,4,me-slow,50,percent_reported,reported,unknown,3,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Spike
+sm-ice-spike,na,5,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Spike
+sm-ice-storm,na,1,me-frost-damage,40,reported_points,reported,unknown,unknown,15,source_ft,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Storm
+sm-ice-storm,na,2,me-frost-damage-damage-stamina-frost,40,reported_points,reported,unknown,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Storm
+sm-ice-storm,na,3,me-slow,50,percent_reported,reported,unknown,5,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Storm
+sm-ice-storm,na,4,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,15,source_ft,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Storm
+sm-ice-storm,na,5,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ice_Storm
+sm-icy-spear,na,1,me-frost-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Icy_Spear
+sm-icy-spear,na,2,me-frost-damage-damage-stamina-frost,60,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Icy_Spear
+sm-icy-spear,na,3,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Icy_Spear
+sm-icy-spear,na,4,me-slow,50,percent_reported,reported,unknown,3,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Icy_Spear
+sm-icy-spear,na,5,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Icy_Spear
+sm-ignite,na,1,me-fire-damage,4,points/s,base,per_second,15,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ignite
+sm-ignite,na,2,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ignite
+sm-ignite,na,3,me-intense-flames-fear,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ignite
+sm-imperial-luck,na,1,me-imperial-luck,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-incinerate,na,1,me-fire-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Incinerate
+sm-incinerate,na,2,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Incinerate
+sm-incinerate,na,3,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Incinerate
+sm-incinerate,na,4,me-afterburn,unknown,unknown,unknown,taper,unknown,unknown,unknown,unknown,unknown,unknown,unknown,reduced damage after primary application,https://en.uesp.net/wiki/Skyrim:Spells#Incinerate
+sm-invisibility,na,1,me-invisibility,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,self,ends on attack or interaction,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Invisibility
+sm-ironflesh,na,1,me-armor-iron,80,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Ironflesh
+sm-knowledge-drain,na,1,me-knowledge-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-kyne-s-peace,1,1,me-calm-animals,20,target_level,reported,unknown,60,75,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Kyne%27s_Peace
+sm-kyne-s-peace,2,1,me-calm-animals,20,target_level,reported,unknown,120,150,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Kyne%27s_Peace
+sm-kyne-s-peace,3,1,me-calm-animals,20,target_level,reported,unknown,180,225,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Kyne%27s_Peace
+sm-leaf-blast,na,1,me-leaf-blast-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spriggan
+sm-lesser-ward,na,1,me-ward-lesser,40,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lesser_Ward
+sm-lesser-ward,na,2,me-shield-lesser,40,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lesser_Ward
+sm-lightning-bolt,na,1,me-shock-damage,25,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Bolt
+sm-lightning-bolt,na,2,me-shock-damage-damage-mp-shock,12.5,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Bolt
+sm-lightning-bolt,na,3,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Bolt
+sm-lightning-bolt,na,4,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Bolt
+sm-lightning-cloak,na,1,me-shock-damage,8,points/s,base,per_second,60,10,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Cloak
+sm-lightning-cloak,na,2,me-shock-damage-damage-mp-shock,4.0,points/s,reported,per_second,60,unknown,unknown,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Cloak
+sm-lightning-rune,na,1,me-shock-damage,50,points,base,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Rune
+sm-lightning-rune,na,2,me-shock-damage-damage-mp-shock,unknown,points,reported,instant,na,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Rune
+sm-lightning-storm,na,1,me-shock-damage,75,points/s,base,per_second,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Storm
+sm-lightning-storm,na,2,me-shock-damage-damage-mp-shock,37.5,points/s,reported,per_second,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Storm
+sm-lightning-storm,na,3,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Lightning_Storm
+sm-lover-s-comfort,na,1,me-lover-s-comfort,15,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Lover.27s_Comfort
+sm-lover-s-insight,na,1,me-lover-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Lover.27s_Insight
+sm-magelight,na,1,me-magelight,5,reported_points,reported,unknown,60,unknown,unknown,unknown,point_or_actor,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Magelight
+sm-magic-resistance,na,1,me-magic-resistance-resistance-na-na,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-mara-s-wrath,na,1,me-resist-freezing-water,unknown,unknown,unknown,unknown,32,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Mara.27s_Wrath
+sm-mara-s-wrath,na,2,me-fire-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions,https://en.uesp.net/wiki/Skyrim:Spells#Mara.27s_Wrath
+sm-marked-for-death,1,1,me-drain-hp,1,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-marked-for-death,1,2,me-drain-armor,25,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-marked-for-death,2,1,me-drain-hp,2,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-marked-for-death,2,2,me-drain-armor,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-marked-for-death,3,1,me-drain-hp,3,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-marked-for-death,3,2,me-drain-armor,75,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Marked_for_Death
+sm-mass-paralysis,na,1,me-paralyze,unknown,unknown,unknown,unknown,15,40,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Mass_Paralysis
+sm-mass-paralysis,na,2,me-stagger-area-attack,0.05,reported_points,reported,unknown,unknown,40,source_ft,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Mass_Paralysis
+sm-master-transmute,na,1,me-master-transmute,5,reported_points,reported,unknown,1,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Master_Transmute
+sm-mayhem,na,1,me-mayhem,25,target_level,base,unknown,60,250,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Mayhem
+sm-mayhem,na,2,me-rally-secondary,25,reported_points,reported,unknown,60,250,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Mayhem
+sm-mirror,na,1,me-mirror,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-mist-form,na,1,me-mist-transformation,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-mora-s-agony,na,1,me-mora-s-agony,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Agony
+sm-mora-s-boon,na,1,me-mora-s-boon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Boon
+sm-mora-s-grasp,na,1,me-mora-s-grasp,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Grasp
+sm-mother-s-love,na,1,me-healing-received-modifier,25,percent,base,modifier,28800,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Mother.27s_Love
+sm-muffle,na,1,me-muffle,1,reported_points,reported,unknown,180,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Muffle
+sm-necromancer-s-ritual,na,1,me-necromancer-s-ritual,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Necromancer.27s_Ritual
+sm-necromantic-healing,na,1,me-restore-health-to-undead,10,points/s,base,per_second,1,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Necromantic_Healing
+sm-necromantic-healing,na,2,me-restore-stamina,10,reported_points,conditional,unknown,1,unknown,unknown,Respite perk,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Necromantic_Healing
+sm-neloth-s-health-boost,na,1,me-neloth-s-health-boost,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Neloth.27s_Health_Boost
+sm-neloth-s-memory-spell,na,1,me-neloth-s-memory-spell,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Neloth.27s_Memory_Spell
+sm-night-cloak,na,1,me-night-cloak-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-night-eye,na,1,me-night-eye,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Night_Eye
+sm-nightingale-armor-full-set,na,1,me-nightingale-armor-full-set,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Armor_Full_Set
+sm-nightingale-strife,na,1,me-nightingale-strife,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Strife
+sm-nightingale-subterfuge,na,1,me-nightingale-subterfuge,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Subterfuge
+sm-nightstalker-s-footsteps,na,1,me-nightstalker-s-footsteps,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Nightstalker.27s_Footsteps
+sm-north-wind,na,1,me-north-wind,20,reported_points,reported,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#North_Wind
+sm-oakflesh,na,1,me-armor-oak,40,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Oakflesh
+sm-omen-of-warding,na,1,me-omen-of-warding,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Omen_of_Warding
+sm-orum-s-aquatic-escape,na,1,me-orum-s-aquatic-escape,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape
+sm-orum-s-aquatic-escape,na,2,me-water-breathing,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape
+sm-orum-s-aquatic-escape,na,3,me-night-eye,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape
+sm-pacify,na,1,me-pacify,20,target_level,base,unknown,60,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Pacify
+sm-paralysis-rune,na,1,me-paralysis-rune,unknown,unknown,unknown,unknown,8,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Paralysis_Rune
+sm-paralyze,na,1,me-paralyze,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Paralyze
+sm-paralyze,na,2,me-stagger-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Paralyze
+sm-phantom-form,na,1,me-summon-greybeard-phantom,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts
+sm-poison-rune,na,1,me-poison-rune,3,points/s,base,per_second,30,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Poison_Rune
+sm-poison-spit,na,1,me-poison-spit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-poison-spit-attack,na,1,me-poison-spit-attack,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-polymorph-skeever,na,1,me-polymorph-skeever,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Polymorph_Skeever
+sm-pride-of-hirstaang,na,1,me-pride-of-hirstaang,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang
+sm-pride-of-hirstaang,na,2,me-regenerate-health,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang
+sm-pride-of-hirstaang,na,3,me-frost-resistance,50,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang
+sm-prowler-s-profit,na,1,me-prowler-s-profit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Prowler.27s_Profit
+sm-raise-zombie,na,1,me-reanimate,6,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Raise_Zombie
+sm-raise-zombie,na,2,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,61,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Raise_Zombie
+sm-rally,na,1,me-rally,100,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Rally
+sm-rally,na,2,me-fortify-health,25,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Rally
+sm-rally,na,3,me-fortify-stamina,25,reported_points,reported,unknown,60,15,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Rally
+sm-reanimate-corpse,na,1,me-reanimate,13,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Reanimate_Corpse
+sm-reanimate-corpse,na,2,me-dark-souls-reanimate-corpse,unknown,unknown,unknown,unknown,unknown,unknown,unknown,perk or special condition; see source,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Reanimate_Corpse
+sm-reanimate-corpse,na,3,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Reanimate_Corpse
+sm-repel-lesser-undead,na,1,me-repel-lesser-undead,8,reported_points,reported,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Lesser_Undead
+sm-repel-lesser-undead,na,2,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Lesser_Undead
+sm-repel-undead,na,1,me-repel-undead,16,reported_points,reported,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Undead
+sm-repel-undead,na,2,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Undead
+sm-resist-disease,na,1,me-resist-disease,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-resist-disease-and-poison,na,1,me-resist-disease-and-poison,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-resist-fire,na,1,me-resist-fire,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Fire
+sm-resist-frost,na,1,me-resist-frost,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Frost
+sm-resist-poison,na,1,me-resist-poison,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Poison
+sm-rested,na,1,me-rested,5,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Rested
+sm-resurrectionshout,na,1,me-reanimate-dragon,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#ResurrectionShout
+sm-revenant,na,1,me-reanimate,21,target_level,base,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Revenant
+sm-revenant,na,2,me-reanimate-secondary-effects,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Revenant
+sm-root-of-power,na,1,me-spell-cost-reduction,75,percent,base,modifier,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Root_of_Power
+sm-rout,na,1,me-rout,20,target_level,base,unknown,30,15,source_ft,base target level cap; actor type and perks also apply,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Rout
+sm-sailor-s-repose,na,1,me-sailor-s-repose,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Sailor.27s_Repose
+sm-scholar-s-insight,na,1,me-scholar-s-insight,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Scholar.27s_Insight
+sm-secret-of-arcana,na,1,me-secret-of-arcana,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Arcana
+sm-secret-of-protection,na,1,me-secret-of-protection,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Protection
+sm-secret-of-strength,na,1,me-secret-of-strength,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Strength
+sm-secret-servant,na,1,me-secret-servant,unknown,unknown,unknown,unknown,15,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Secret_Servant
+sm-seeker-drain,na,1,me-seeker-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-seeker-of-might,na,1,me-seeker-of-might,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Might
+sm-seeker-of-shadows,na,1,me-seeker-of-shadows,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Shadows
+sm-seeker-of-sorcery,na,1,me-seeker-of-sorcery,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Sorcery
+sm-shadow-shield,na,1,me-shadow-shield,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-shadowcloak-of-nocturnal,na,1,me-shadowcloak-of-nocturnal,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Shadowcloak_of_Nocturnal
+sm-shrouded-armor-full-set,na,1,me-shrouded-armor-full-set,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Shrouded_Armor_Full_Set
+sm-sinderion-s-serendipity,na,1,me-sinderion-s-serendipity,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Sinderion.27s_Serendipity
+sm-slow-time,1,1,me-slow-time,30,percent,reported,unknown,8,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Slow_Time
+sm-slow-time,2,1,me-slow-time,20,percent,reported,unknown,12,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Slow_Time
+sm-slow-time,3,1,me-slow-time,10,percent,reported,unknown,16,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Slow_Time
+sm-soul-cairn-summon,na,1,me-summon-soul-cairn-undead,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts
+sm-soul-split,na,1,me-conjure-sundered-shade,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Soul_Split
+sm-soul-tear,1,1,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Soul_Tear
+sm-soul-tear,2,1,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Soul_Tear
+sm-soul-tear,3,1,me-damage-health,300,points,reported,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Soul_Tear
+sm-soul-tear,3,2,me-soul-trap,unknown,unknown,unknown,unknown,2,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Soul_Tear
+sm-soul-tear,3,3,me-reanimate,unknown,unknown,unknown,unknown,60,unknown,unknown,target dies,corpse,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Soul_Tear
+sm-soul-trap,na,1,me-soul-trap,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Soul_Trap
+sm-sparks,na,1,me-shock-damage,8,points/s,base,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Sparks
+sm-sparks,na,2,me-shock-damage-damage-mp-shock,unknown,points/s,reported,per_second,unknown,unknown,unknown,unknown,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Sparks
+sm-sparks,na,3,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,multiple,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Sparks
+sm-spectral-arrow,na,1,me-stagger-push,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Spectral_Arrow
+sm-spriggan-heal,na,1,me-restore-health,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spriggan
+sm-steadfast-ward,na,1,me-ward-steadfast,60,ward_points,base,unknown,unknown,unknown,unknown,while concentrating; protective ward,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Steadfast_Ward
+sm-steadfast-ward,na,2,me-shield-lesser,60,armor_points,base,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Steadfast_Ward
+sm-steam-breath,na,1,me-steam-breath-damage,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts
+sm-stendarr-s-aura,na,1,me-stendarr-s-aura,10,reported_points,reported,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Stendarr.27s_Aura
+sm-stendarr-s-aura,na,2,me-stendarr-s-aura-light,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Stendarr.27s_Aura
+sm-stoneflesh,na,1,me-armor-stone,60,armor_points,base,unknown,60,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Stoneflesh
+sm-stop-rune,na,1,me-stop-rune,unknown,unknown,unknown,unknown,10,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Stop_Rune
+sm-storm-call,1,1,me-shock-damage,40,points/hit,base,periodic,60,100,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes,https://en.uesp.net/wiki/Skyrim:Storm_Call
+sm-storm-call,2,1,me-shock-damage,60,points/hit,base,periodic,120,100,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes,https://en.uesp.net/wiki/Skyrim:Storm_Call
+sm-storm-call,3,1,me-shock-damage,80,points/hit,base,periodic,180,150,source_ft,unknown,unknown,unknown,unknown,3–6 s between lightning strikes,https://en.uesp.net/wiki/Skyrim:Storm_Call
+sm-storm-thrall,na,1,me-conjure-storm-thrall,unknown,unknown,unknown,unknown,86313600,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Storm_Thrall
+sm-strangulation,na,1,me-absorb-health,16,points/s,base,per_second,3,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Strangulation
+sm-summon-arniel-s-shade,na,1,me-summon-arniel-s-shade,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Arniel.27s_Shade
+sm-summon-arvak,na,1,me-summon-arvak,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Arvak
+sm-summon-daedric-horse,na,1,me-daedric-horse,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Daedric_Horse
+sm-summon-durnehviir,1,1,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Summon_Durnehviir
+sm-summon-durnehviir,2,1,me-no-effect,na,na,na,na,na,na,na,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Summon_Durnehviir
+sm-summon-durnehviir,3,1,me-summon-durnehviir,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Summon_Durnehviir
+sm-summon-gargoyle,na,1,me-summon-gargoyle,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-summon-karstaag,na,1,me-summon-karstaag,unknown,unknown,unknown,unknown,120,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Summon_Karstaag
+sm-summon-spectral-assassin,na,1,me-summon-spectral-assassin,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Summon_Spectral_Assassin
+sm-summon-unbound-dremora,na,1,me-summon-unbound-dremora,unknown,unknown,unknown,unknown,999,unknown,unknown,unknown,summon_point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Unbound_Dremora
+sm-sun-fire,na,1,me-sun-bane,25,points,base,instant,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Sun_Fire
+sm-sun-flare,na,1,me-sun-flare,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Sun_Flare
+sm-supernatural-reflexes,na,1,me-slow-time-slow-na-na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-surefoot,na,1,me-surefoot,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Surefoot
+sm-swarm-of-bats,na,1,me-swarm-of-bats,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-telekinesis,na,1,me-telekinesis-effect,1,reported_points,reported,unknown,unknown,unknown,unknown,unknown,object,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Telekinesis
+sm-telekinesis-arrows,na,1,me-telekinesis-arrows,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Telekinesis_Arrows
+sm-teleport-pet-arachnia,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Arachnia
+sm-teleport-pet-bone-wolf,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Bone_Wolf
+sm-teleport-pet-demented-elytra-nymph,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Demented_Elytra_Nymph
+sm-teleport-pet-dwarven-mudcrab,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Dwarven_Mudcrab
+sm-teleport-pet-hilda,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Hilda
+sm-teleport-pet-manic-elytra-nymph,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Manic_Elytra_Nymph
+sm-teleport-pet-nix-hound,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Nix-Hound
+sm-teleport-pet-skritch,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Skritch
+sm-teleport-pet-sweet-roll,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Sweet_Roll
+sm-teleport-pet-thistle,na,1,me-teleport-pet,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Thistle
+sm-tentacle-burst,na,1,me-tentacle-burst,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-tentacle-spray,na,1,me-tentacle-spray,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-the-fire-within,na,1,me-the-fire-within,25,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#The_Fire_Within
+sm-the-ritual-stone,na,1,me-the-ritual-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#The_Ritual_Stone
+sm-the-serpent-stone,na,1,me-the-serpent-stone,25,reported_points,reported,unknown,5,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-the-shadow-stone,na,1,me-the-shadow-stone,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-the-tower-stone,na,1,me-the-tower-stone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-throw-voice,1,1,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Throw_Voice
+sm-throw-voice,2,1,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Throw_Voice
+sm-throw-voice,3,1,me-distraction,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Throw_Voice
+sm-thunderbolt,na,1,me-shock-damage,60,points,base,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Thunderbolt
+sm-thunderbolt,na,2,me-shock-damage-damage-mp-shock,30.0,points,reported,instant,na,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Thunderbolt
+sm-thunderbolt,na,3,me-perk-impact-stagger,0.25,reported_points,conditional,unknown,unknown,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Thunderbolt
+sm-thunderbolt,na,4,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Thunderbolt
+sm-touch-of-death,na,1,me-absorb-health,40,points/s,base,per_second,4,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Touch_of_Death
+sm-transmute,na,1,me-transmute-mineral-ore,5,reported_points,reported,unknown,1,unknown,unknown,unknown,self,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Transmute
+sm-troll-regenerate-health,na,1,me-regenerate-health,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Troll
+sm-tsun-return-to-nirn,na,1,me-return-from-sovngarde,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts
+sm-turn-greater-undead,na,1,me-turn-greater-undead,21,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Greater_Undead
+sm-turn-greater-undead,na,2,me-turn-undead-push,100,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Greater_Undead
+sm-turn-lesser-undead,na,1,me-turn-lesser-undead,6,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Lesser_Undead
+sm-turn-lesser-undead,na,2,me-turn-undead-push,50,reported_points,reported,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Lesser_Undead
+sm-turn-of-the-seasons,na,1,me-turn-of-the-seasons,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Turn_of_the_Seasons
+sm-turn-undead,na,1,me-turn-undead,13,target_level,base,unknown,30,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Undead
+sm-turn-undead,na,2,me-turn-undead-push,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,undead,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Undead
+sm-unbounded-flames,na,1,me-intense-flames-fear,unknown,unknown,unknown,unknown,15,unknown,unknown,perk or special condition; see source,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Flames
+sm-unbounded-freezing,na,1,me-unbounded-freezing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Freezing
+sm-unbounded-freezing,na,2,me-paralyze,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,see source for area or activation conditions,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Freezing
+sm-unbounded-storms,na,1,me-unbounded-storms,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Storms
+sm-unrelenting-force,1,1,me-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Unrelenting_Force
+sm-unrelenting-force,2,1,me-greater-stagger,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Unrelenting_Force
+sm-unrelenting-force,3,1,me-knockback,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Unrelenting_Force
+sm-vampire-drain-life,na,1,me-vampire-drain-life,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-vampire-lord,na,1,me-vampire-lord,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Vampire_Lord
+sm-vampire-lord-raise-dead,na,1,me-reanimate,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-vampire-lord-vampiric-drain,na,1,me-vampiric-drain,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-vampire-s-bane,na,1,me-sun-bane,40,points,base,instant,unknown,15,source_ft,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vampire.27s_Bane
+sm-vampire-s-seduction,na,1,me-vampire-s-seduction,unknown,unknown,unknown,unknown,30,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-vampire-s-servant,na,1,me-vampire-s-servant,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Vampire.27s_Servant
+sm-vampire-s-sight,na,1,me-vampire-s-sight,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Vampire.27s_Sight
+sm-vampiric-blood-rested,na,1,me-vampiric-blood-rested,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Vampiric_Blood_Rested
+sm-vampiric-drain,na,1,me-drain-health,2,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vampiric_Drain
+sm-vampiric-drain-stage-2,na,1,me-drain-health,3,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vampiric_Drain
+sm-vampiric-drain-stage-3,na,1,me-drain-health,4,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vampiric_Drain
+sm-vampiric-drain-stage-4,na,1,me-drain-health,5,points/s,base,per_second,1,unknown,unknown,unknown,single,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vampiric_Drain
+sm-vampiric-grip,na,1,me-vampiric-grip,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Vampire_Lord
+sm-vile-vapor,na,1,me-vile-vapor,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,catalog name; effect classification provisional,../skyrim-enemies/enemies.csv
+sm-vision-of-the-tenth-eye,na,1,me-vision-of-the-tenth-eye,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Vision_of_the_Tenth_Eye
+sm-voice-of-the-emperor,na,1,me-voice-of-the-emperor,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers
+sm-wall-of-flames,na,1,me-intense-flames-fear,99,reported_points,conditional,unknown,15,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Flames
+sm-wall-of-frost,na,1,me-frost-barrier,8,reported_points,reported,unknown,1,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Frost
+sm-wall-of-frost,na,2,me-slow,50,percent_reported,reported,unknown,5,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Frost
+sm-wall-of-frost,na,3,me-deep-freeze-paralyze,unknown,unknown,unknown,unknown,3,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Frost
+sm-wall-of-storms,na,1,me-wall-of-storms,8,reported_points,reported,unknown,1,unknown,unknown,unknown,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Storms
+sm-wall-of-storms,na,2,me-disintegrate,200,reported_points,conditional,unknown,1,unknown,unknown,perk or special condition; see source,point,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Storms
+sm-waterbreathing,na,1,me-waterbreathing,unknown,unknown,unknown,unknown,60,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Waterbreathing
+sm-waters-of-life,na,1,me-restore-health,200,points,base,instant,na,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Waters_of_Life
+sm-weakened-soul,na,1,me-weakened-soul,45,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Weakened_Soul
+sm-well-rested,na,1,me-well-rested,10,reported_points,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Powers#Well_Rested
+sm-whirlwind-cloak,na,1,me-whirlwind-cloak,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,area,unknown,unknown,unknown,https://en.uesp.net/wiki/Skyrim:Spells#Whirlwind_Cloak
+sm-whirlwind-sprint,1,1,me-forward-dash,50,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius",https://en.uesp.net/wiki/Skyrim:Whirlwind_Sprint
+sm-whirlwind-sprint,2,1,me-forward-dash,75,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius",https://en.uesp.net/wiki/Skyrim:Whirlwind_Sprint
+sm-whirlwind-sprint,3,1,me-forward-dash,100,source_ft,reported,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"approximate distance, not radius",https://en.uesp.net/wiki/Skyrim:Whirlwind_Sprint

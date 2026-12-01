@@ -1,0 +1,321 @@
+id,label,category,stat,element,source,skyrim_effect_form_id
+me-absorb-health,Absorb Health,absorb_resource,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Choking_Grasp,unknown
+me-additional-werewolf-transformations,Additional Werewolf Transformations,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Additional_Werewolf_Transformations,unknown
+me-afterburn,Afterburn,damage,HP,fire,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt,unknown
+me-agent-of-dibella,Agent of Dibella,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Agent_of_Dibella,unknown
+me-ahzidal-s-genius,Ahzidal's Genius,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Ahzidal.27s_Genius,unknown
+me-ancient-deathpriest,Ancient Deathpriest,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ancient_Deathpriest,unknown
+me-ancient-knowledge,Ancient Knowledge,other,armor,na,https://en.uesp.net/wiki/Skyrim:Powers#Ancient_Knowledge,unknown
+me-armor-dragonhide,Armor - Dragonhide,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Dragonhide,unknown
+me-armor-ebony,Armor - Ebony,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Ebonyflesh,unknown
+me-armor-iron,Armor - Iron,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Ironflesh,unknown
+me-armor-oak,Armor - Oak,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Oakflesh,unknown
+me-armor-stone,Armor - Stone,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Stoneflesh,unknown
+me-ash-immobilization,Ash immobilization,paralyze,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Ash_Shell,unknown
+me-ayleid-lich,Ayleid Lich,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ayleid_Lich,unknown
+me-bane-of-the-undead,Bane of the Undead,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead,unknown
+me-banish,Banish,banish,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra,unknown
+me-banish-command-daedra-push,Banish/Command Daedra Push,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra,unknown
+me-banish-damage-health,Banish - Damage Health,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Daedra,unknown
+me-banish-push,Banish Push,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Banish_Undead,unknown
+me-bardic-knowledge,Bardic Knowledge,summon,stamina,na,https://en.uesp.net/wiki/Skyrim:Powers#Bardic_Knowledge,unknown
+me-battle-cry,Battle Cry,fear,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-beast-form,Beast Form,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-black-market,Black Market,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Black_Market,unknown
+me-boethiah-s-blessing,Boethiah's Blessing,damage,na,poison,https://en.uesp.net/wiki/Skyrim:Powers#Boethiah.27s_Blessing,unknown
+me-bone-colossus,Bone Colossus,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Bone_Colossus,unknown
+me-bound-axe,Bound Axe,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Battleaxe,unknown
+me-bound-bow,Bound Bow,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Bow,unknown
+me-bound-dagger,Bound Dagger,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Dagger,unknown
+me-bound-quiver,Bound Quiver,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Quiver,unknown
+me-bound-sword,Bound Sword,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Bound_Sword,unknown
+me-breath-of-nchuak,Breath of Nchuak,damage,stamina,na,https://en.uesp.net/wiki/Skyrim:Powers#Breath_of_Nchuak,unknown
+me-calm,Calm,calm,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Calm,unknown
+me-calm-animals,Calm Animals,calm,na,na,https://en.uesp.net/wiki/Skyrim:Kyne%27s_Peace,unknown
+me-candlelight,Candlelight,light,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Candlelight,unknown
+me-champion-of-the-night,Champion of the Night,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Champion_of_the_Night,unknown
+me-circle-of-protection,Circle of Protection,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Circle_of_Protection,unknown
+me-clairvoyance,Clairvoyance,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Clairvoyance,unknown
+me-claws,Claws,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-cleanse-all-maker-stone,Cleanse All-Maker Stone,other,na,na,https://en.uesp.net/wiki/Skyrim:Bend_Will,unknown
+me-clear-weather,Clear Weather,other,na,na,https://en.uesp.net/wiki/Skyrim:Clear_Skies,unknown
+me-command,Command,control,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Command_Daedra,unknown
+me-command-animal,Command Animal,control,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-companion-s-insight,Companion's Insight,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Companion.27s_Insight,unknown
+me-conjure-ash-guardian,Conjure Ash Guardian,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ash_Guardian,unknown
+me-conjure-ash-spawn,Conjure Ash Spawn,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Ash_Spawn,unknown
+me-conjure-boneman,Conjure Boneman,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Boneman,unknown
+me-conjure-dragon-priest,Conjure Dragon Priest,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dragon_Priest,unknown
+me-conjure-dremora-lord,Conjure Dremora Lord,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dremora_Lord,unknown
+me-conjure-familiar,Conjure Familiar,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Familiar,unknown
+me-conjure-flame-atronach,Conjure Flame Atronach,summon,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Flame_Atronach,unknown
+me-conjure-flame-thrall,Conjure Flame Thrall,summon,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Flame_Thrall,unknown
+me-conjure-flaming-familiar,Conjure Flaming Familiar,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Flaming_Familiar,unknown
+me-conjure-foul-zombie,Conjure Foul Zombie,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Foul_Zombie,unknown
+me-conjure-frost-atronach,Conjure Frost Atronach,summon,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Frost_Atronach,unknown
+me-conjure-frost-thrall,Conjure Frost Thrall,summon,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Frost_Thrall,unknown
+me-conjure-haunting-spirit,Conjure Haunting Spirit,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Haunting_Spirit,unknown
+me-conjure-malignant-zombie,Conjure Malignant Zombie,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Malignant_Zombie,unknown
+me-conjure-mistman,Conjure Mistman,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Mistman,unknown
+me-conjure-putrid-zombie,Conjure Putrid Zombie,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Putrid_Zombie,unknown
+me-conjure-seeker,Conjure Seeker,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Seeker,unknown
+me-conjure-storm-atronach,Conjure Storm Atronach,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Storm_Atronach,unknown
+me-conjure-storm-thrall,Conjure Storm Thrall,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Storm_Thrall,unknown
+me-conjure-sundered-shade,Conjure Sundered Shade,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Soul_Split,unknown
+me-conjure-undying-ghost,Conjure Undying Ghost,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Undying_Ghost,unknown
+me-conjure-werebear,Conjure Werebear,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Conjure_Werebear,unknown
+me-conjure-wrathman,Conjure Wrathman,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Wrathman,unknown
+me-conjure-zombie,Conjure Zombie,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Zombie,unknown
+me-control-actors,Control Actors,other,na,na,https://en.uesp.net/wiki/Skyrim:Bend_Will,unknown
+me-courage,Courage,control,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Courage,unknown
+me-courage-secondary,Courage Secondary,control,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Fury,unknown
+me-cursed-spectre,Cursed Spectre,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Cursed_Spectre,unknown
+me-cyclone-knockback,Cyclone Knockback,other,na,na,https://en.uesp.net/wiki/Skyrim:Cyclone,unknown
+me-daedric-horse,Daedric Horse,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Daedric_Horse,unknown
+me-damage-health,Damage Health,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Equilibrium,unknown
+me-dark-seducer-archer,Dark Seducer Archer,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dark_Seducer_Archer,unknown
+me-dark-seducer-warrior,Dark Seducer Warrior,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Dark_Seducer_Warrior,unknown
+me-dark-souls-reanimate-corpse,Dark Souls Reanimate Corpse,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Reanimate_Corpse,unknown
+me-deep-freeze-paralyze,Deep Freeze Paralyze,paralyze,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite,unknown
+me-detect-ash-source,Detect Ash Source,detect,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Detect_Ash_Source,unknown
+me-detect-life,Detect Life,detect,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Life,unknown
+me-detect-life-forces,Detect Life Forces,detect,na,na,https://en.uesp.net/wiki/Skyrim:Aura_Whisper,unknown
+me-detect-undead,Detect Undead,detect,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Detect_Dead,unknown
+me-disarm,Disarm,other,na,na,https://en.uesp.net/wiki/Skyrim:Disarm,unknown
+me-disintegrate,Disintegrate,other,na,shock,https://en.uesp.net/wiki/Skyrim:Spells#Sparks,unknown
+me-distraction,Distraction,other,na,na,https://en.uesp.net/wiki/Skyrim:Throw_Voice,unknown
+me-dragon-infusion,Dragon Infusion,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Dragon_Infusion,unknown
+me-dragonborn-flame,Dragonborn Flame,other,na,fire,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Flame,unknown
+me-dragonborn-force,Dragonborn Force,damage,na,shock,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Force,unknown
+me-dragonborn-frost,Dragonborn Frost,other,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Dragonborn_Frost,unknown
+me-drain-armor,Drain armor,damage_modifier,armor,na,https://en.uesp.net/wiki/Skyrim:Marked_for_Death,unknown
+me-drain-health,Drain Health,absorb_resource,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Vampiric_Drain,unknown
+me-drain-hp,Drain HP,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Drain_Vitality,unknown
+me-drain-life,Drain Life,absorb_resource,HP,na,../skyrim-enemies/enemies.csv,unknown
+me-drain-mp,Drain MP,damage,MP,na,https://en.uesp.net/wiki/Skyrim:Drain_Vitality,unknown
+me-drain-stamina,Drain stamina,damage,stamina,na,https://en.uesp.net/wiki/Skyrim:Drain_Vitality,unknown
+me-dread-cloak,Dread Cloak,damage,stamina,frost,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-elemental-blast,Elemental Blast,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Blast,unknown
+me-elemental-bolt,Elemental Bolt,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Bolt,unknown
+me-elemental-burst,Elemental Burst,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Burst,unknown
+me-elemental-flare,Elemental Flare,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare,unknown
+me-embrace-of-shadows,Embrace of Shadows,invisibility,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-eternal-spirit,Eternal Spirit,other,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Eternal_Spirit,unknown
+me-ethereal-form,Ethereal Form,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Become_Ethereal,unknown
+me-fear,Fear,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Fear,unknown
+me-fenrik-s-welcome,Fenrik's Welcome,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Fenrik.27s_Welcome,unknown
+me-fire-damage,Fire Damage,damage,HP,fire,https://en.uesp.net/wiki/Skyrim:Spells#Flames,unknown
+me-fire-explosion,Fire Explosion,damage,HP,fire,../skyrim-enemies/enemies.csv,unknown
+me-fire-resistance,Fire Resistance,resistance,na,fire,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect,unknown
+me-fire-spit,Fire Spit,damage,HP,fire,../skyrim-enemies/enemies.csv,unknown
+me-fire-storm-25,Fire Storm 25,other,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm,unknown
+me-fire-storm-65,Fire Storm 65,other,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm,unknown
+me-flames,Flames,other,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Arniel.27s_Convection,unknown
+me-force-dragon-to-land,Force Dragon to Land,other,na,na,https://en.uesp.net/wiki/Skyrim:Dragonrend,unknown
+me-force-without-effort,Force Without Effort,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Force_Without_Effort,unknown
+me-fortified-healing,Fortified Healing,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Dread_Zombie,unknown
+me-fortify-ally-attack-speed,Fortify Ally Attack Speed,speed_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Battle_Fury,unknown
+me-fortify-armor,Fortify Armor,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect,unknown
+me-fortify-health,Fortify Health,fortify,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Courage,unknown
+me-fortify-marksman,Fortify Marksman,fortify,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms,unknown
+me-fortify-one-handed,Fortify One-handed,fortify,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms,unknown
+me-fortify-power-attacks,Fortify Power Attacks,damage_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect,unknown
+me-fortify-stamina,Fortify Stamina,fortify,stamina,na,https://en.uesp.net/wiki/Skyrim:Spells#Courage,unknown
+me-fortify-two-handed,Fortify Two-handed,fortify,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Call_to_Arms,unknown
+me-fortify-weapon-speed,Fortify Weapon Speed,speed_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Elemental_Fury,unknown
+me-forward-dash,Forward Dash,movement,na,na,https://en.uesp.net/wiki/Skyrim:Whirlwind_Sprint,unknown
+me-frenzy,Frenzy,frenzy,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy,unknown
+me-frenzy-rune,Frenzy Rune,frenzy,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy_Rune,unknown
+me-frost-barrier,Frost Barrier,other,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Frost,unknown
+me-frost-damage,Frost Damage,damage,HP,frost,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite,unknown
+me-frost-damage-damage-stamina-frost,Frost Damage,damage,stamina,frost,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite,unknown
+me-frost-resistance,Frost Resistance,resistance,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang,unknown
+me-frostmoon-bloodlust,Frostmoon Bloodlust,damage,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Bloodlust,unknown
+me-frostmoon-howl,Frostmoon Howl,other,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Howl,unknown
+me-frostmoon-hunt,Frostmoon Hunt,regen,HP,frost,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Hunt,unknown
+me-frostmoon-instinct,Frostmoon Instinct,slow,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Frostmoon_Instinct,unknown
+me-fury,Fury,frenzy,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Fury,unknown
+me-golden-saint-archer,Golden Saint Archer,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Golden_Saint_Archer,unknown
+me-golden-saint-warrior,Golden Saint Warrior,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Golden_Saint_Warrior,unknown
+me-greater-stagger,Greater Stagger,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Unrelenting_Force,unknown
+me-guardian-circle,Guardian Circle,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Guardian_Circle,unknown
+me-harmony,Harmony,calm,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Harmony,unknown
+me-healing-received-modifier,Healing Received Modifier,heal_modifier,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Father.27s_Love,unknown
+me-highborn,Highborn,regen,MP,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-histskin,Histskin,other,HP,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-howl-of-the-pack,Howl of the Pack,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Howl_of_the_Pack,unknown
+me-hysteria,Hysteria,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Hysteria,unknown
+me-imperial-luck,Imperial Luck,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-incoming-damage-multiplier,Incoming Damage Multiplier,damage_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-intense-flames-fear,Intense Flames Fear,fear,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Flames,unknown
+me-intense-flames-rout,Intense Flames Rout,fear,na,fire,https://en.uesp.net/wiki/Skyrim:Spells#Fireball,unknown
+me-invisibility,Invisibility,invisibility,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Invisibility,unknown
+me-it-burns-hysteria,It Burns Hysteria,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Fire_Storm,unknown
+me-knockback,Knockback,other,na,na,https://en.uesp.net/wiki/Skyrim:Unrelenting_Force,unknown
+me-knockback-stagger-na-na,Knockback,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Dragon,unknown
+me-knowledge-drain,Knowledge Drain,damage,na,na,../skyrim-enemies/enemies.csv,unknown
+me-leaf-blast-damage,Leaf Blast Damage,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Spriggan,unknown
+me-lover-s-comfort,Lover's Comfort,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Lover.27s_Comfort,unknown
+me-lover-s-insight,Lover's Insight,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Lover.27s_Insight,unknown
+me-magelight,Magelight,light,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Magelight,unknown
+me-magic-resistance,Magic Resistance,resistance,na,magic,https://en.uesp.net/wiki/Skyrim:Powers#Agent_of_Mara,unknown
+me-magic-resistance-resistance-na-na,Magic Resistance,resistance,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-master-transmute,Master Transmute,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Master_Transmute,unknown
+me-mayhem,Mayhem,frenzy,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Mayhem,unknown
+me-meteor-storm,Meteor Storm,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Dragon_Storm_Call,unknown
+me-mirror,Mirror,summon,na,na,../skyrim-enemies/enemies.csv,unknown
+me-mist-transformation,Mist Transformation,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-mora-s-agony,Mora's Agony,summon,na,poison,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Agony,unknown
+me-mora-s-boon,Mora's Boon,other,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Boon,unknown
+me-mora-s-grasp,Mora's Grasp,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Mora.27s_Grasp,unknown
+me-muffle,Muffle,muffle,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Muffle,unknown
+me-necromancer-s-ritual,Necromancer's Ritual,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Necromancer.27s_Ritual,unknown
+me-neloth-s-health-boost,Neloth's Health Boost,fear,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Neloth.27s_Health_Boost,unknown
+me-neloth-s-memory-spell,Neloth's Memory Spell,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Neloth.27s_Memory_Spell,unknown
+me-night-cloak-damage,Night Cloak Damage,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-night-eye,Night Eye,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape,unknown
+me-nightingale-armor-full-set,Nightingale Armor Full Set,other,armor,na,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Armor_Full_Set,unknown
+me-nightingale-strife,Nightingale Strife,other,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Strife,unknown
+me-nightingale-subterfuge,Nightingale Subterfuge,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Nightingale_Subterfuge,unknown
+me-nightstalker-s-footsteps,Nightstalker's Footsteps,detect,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Nightstalker.27s_Footsteps,unknown
+me-no-effect,No effect,none,na,na,https://en.uesp.net/wiki/Skyrim:Call_Dragon,unknown
+me-north-wind,North Wind,damage,stamina,frost,https://en.uesp.net/wiki/Skyrim:Powers#North_Wind,unknown
+me-omen-of-warding,Omen of Warding,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Omen_of_Warding,unknown
+me-on-ice-paralyze,On Ice Paralyze,paralyze,na,frost,https://en.uesp.net/wiki/Skyrim:Spells#Blizzard,unknown
+me-orum-s-aquatic-escape,Orum's Aquatic Escape,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape,unknown
+me-outgoing-damage-multiplier,Outgoing Damage Multiplier,damage_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-pacify,Pacify,calm,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Pacify,unknown
+me-paralysis-in-ice,Paralysis in Ice,paralyze,na,na,https://en.uesp.net/wiki/Skyrim:Ice_Form,unknown
+me-paralysis-rune,Paralysis Rune,paralyze,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Paralysis_Rune,unknown
+me-paralyze,Paralyze,paralyze,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Paralyze,unknown
+me-perk-impact-stagger,Perk Impact Stagger,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Firebolt,unknown
+me-physical-damage-reduction,Physical damage reduction,resistance,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Dragonhide,unknown
+me-physical-damage-reduction-resistance-hp-physical,Physical Damage Reduction,resistance,HP,physical,https://en.uesp.net/wiki/Skyrim:Powers#Bones_of_the_Earth,unknown
+me-poison-rune,Poison Rune,damage,HP,poison,https://en.uesp.net/wiki/Skyrim:Spells#Poison_Rune,unknown
+me-poison-spit,Poison Spit,damage,HP,poison,../skyrim-enemies/enemies.csv,unknown
+me-poison-spit-attack,Poison Spit Attack,damage,HP,poison,../skyrim-enemies/enemies.csv,unknown
+me-polymorph-skeever,Polymorph Skeever,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Polymorph_Skeever,unknown
+me-pride-of-hirstaang,Pride of Hirstaang,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang,unknown
+me-prowler-s-profit,Prowler's Profit,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Prowler.27s_Profit,unknown
+me-rally,Rally,control,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Rally,unknown
+me-rally-secondary,Rally Secondary,control,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Frenzy,unknown
+me-reanimate,Reanimate,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Raise_Zombie,unknown
+me-reanimate-dragon,Reanimate Dragon,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#ResurrectionShout,unknown
+me-reanimate-secondary-effects,Reanimate Secondary Effects,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Raise_Zombie,unknown
+me-reanimate-thrall,Reanimate Thrall,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Dead_Thrall,unknown
+me-regenerate-health,Regenerate Health,regen,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Pride_of_Hirstaang,unknown
+me-repel-lesser-undead,Repel Lesser Undead,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Lesser_Undead,unknown
+me-repel-undead,Repel Undead,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Repel_Undead,unknown
+me-resist-disease,Resist Disease,resistance,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-resist-disease-and-poison,Resist Disease and Poison,resistance,na,poison,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-resist-fire,Resist Fire,resistance,na,fire,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Fire,unknown
+me-resist-freezing-water,Resist Freezing Water,resistance,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Mara.27s_Wrath,unknown
+me-resist-frost,Resist Frost,resistance,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Frost,unknown
+me-resist-poison,Resist Poison,resistance,na,poison,https://en.uesp.net/wiki/Skyrim:Powers#Resist_Poison,unknown
+me-rested,Rested,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Rested,unknown
+me-restore-health,Restore Health,recover,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Healing,unknown
+me-restore-health-area,Restore Health Area,recover,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing,unknown
+me-restore-health-to-undead,Restore Health to Undead,recover,HP,na,https://en.uesp.net/wiki/Skyrim:Spells#Necromantic_Healing,unknown
+me-restore-magicka,Restore Magicka,recover,MP,na,https://en.uesp.net/wiki/Skyrim:Spells#Equilibrium,unknown
+me-restore-stamina,Restore Stamina,recover,stamina,na,https://en.uesp.net/wiki/Skyrim:Spells#Healing,unknown
+me-restore-stamina-area,Restore Stamina Area,recover,stamina,na,https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing,unknown
+me-return-from-sovngarde,Return from Sovngarde,teleport,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts,unknown
+me-rout,Rout,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Rout,unknown
+me-sailor-s-repose,Sailor's Repose,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Sailor.27s_Repose,unknown
+me-scholar-s-insight,Scholar's Insight,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Scholar.27s_Insight,unknown
+me-secret-of-arcana,Secret of Arcana,other,MP,na,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Arcana,unknown
+me-secret-of-protection,Secret of Protection,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Protection,unknown
+me-secret-of-strength,Secret of Strength,other,stamina,na,https://en.uesp.net/wiki/Skyrim:Powers#Secret_of_Strength,unknown
+me-secret-servant,Secret Servant,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Secret_Servant,unknown
+me-seeker-drain,Seeker Drain,damage,na,na,../skyrim-enemies/enemies.csv,unknown
+me-seeker-of-might,Seeker of Might,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Might,unknown
+me-seeker-of-shadows,Seeker of Shadows,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Shadows,unknown
+me-seeker-of-sorcery,Seeker of Sorcery,other,MP,na,https://en.uesp.net/wiki/Skyrim:Powers#Seeker_of_Sorcery,unknown
+me-shadow-shield,Shadow Shield,ward,na,na,../skyrim-enemies/enemies.csv,unknown
+me-shadowcloak-of-nocturnal,Shadowcloak of Nocturnal,invisibility,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Shadowcloak_of_Nocturnal,unknown
+me-shield-lesser,Shield - Lesser,fortify,armor,na,https://en.uesp.net/wiki/Skyrim:Spells#Lesser_Ward,unknown
+me-shock-damage,Shock Damage,damage,HP,shock,https://en.uesp.net/wiki/Skyrim:Spells#Sparks,unknown
+me-shock-damage-damage-mp-shock,Shock Damage,damage,MP,shock,https://en.uesp.net/wiki/Skyrim:Spells#Sparks,unknown
+me-shock-damage-damage-stamina-shock,Shock Damage,damage,stamina,shock,https://en.uesp.net/wiki/Skyrim:Spells#Elemental_Flare,unknown
+me-shout-cooldown-reduction,Shout Cooldown Reduction,cooldown_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect,unknown
+me-shrouded-armor-full-set,Shrouded Armor Full Set,other,armor,na,https://en.uesp.net/wiki/Skyrim:Powers#Shrouded_Armor_Full_Set,unknown
+me-sinderion-s-serendipity,Sinderion's Serendipity,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Sinderion.27s_Serendipity,unknown
+me-skeleton-champion,Skeleton Champion,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Champion,unknown
+me-skeleton-marksman,Skeleton Marksman,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Marksman,unknown
+me-skeleton-minion,Skeleton Minion,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Minion,unknown
+me-skeleton-warlock,Skeleton Warlock,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Skeleton_Warlock,unknown
+me-slow,Slow,slow,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Frostbite,unknown
+me-slow-time,Slow Time,speed_modifier,na,na,https://en.uesp.net/wiki/Skyrim:Slow_Time,unknown
+me-slow-time-slow-na-na,Slow Time,slow,na,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-soul-snare-mist,Soul-Snare Mist,other,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts,unknown
+me-soul-trap,Soul Trap,soul_trap,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Soul_Trap,unknown
+me-spell-absorption,Spell Absorption,spell_absorption,MP,na,https://en.uesp.net/wiki/Skyrim:Spell_Absorption,000E40C6
+me-spell-cost-reduction,Spell Cost Reduction,cost_modifier,MP,na,https://en.uesp.net/wiki/Skyrim:Powers#Root_of_Power,unknown
+me-staada,Staada,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Staada,unknown
+me-stagger,Stagger,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Soul_Tear,unknown
+me-stagger-area-attack,Stagger Area Attack,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Mass_Paralysis,unknown
+me-stagger-push,Stagger Push,stagger,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Paralyze,unknown
+me-stamina-regeneration,Stamina Regeneration,regen,stamina,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-steam-breath-damage,Steam Breath Damage,damage,HP,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts,unknown
+me-stendarr-s-aura,Stendarr's Aura,other,na,sun,https://en.uesp.net/wiki/Skyrim:Spells#Stendarr.27s_Aura,unknown
+me-stendarr-s-aura-light,Stendarr's Aura Light,light,na,sun,https://en.uesp.net/wiki/Skyrim:Spells#Stendarr.27s_Aura,unknown
+me-stop-rune,Stop Rune,other,na,frost,https://en.uesp.net/wiki/Skyrim:Powers#Stop_Rune,unknown
+me-summon-ancient-dragonborn,Summon Ancient Dragonborn,summon,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Aspect,unknown
+me-summon-arniel-s-shade,Summon Arniel's Shade,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Arniel.27s_Shade,unknown
+me-summon-arvak,Summon Arvak,summon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Arvak,unknown
+me-summon-durnehviir,Summon Durnehviir,summon,na,na,https://en.uesp.net/wiki/Skyrim:Summon_Durnehviir,unknown
+me-summon-felldir-the-old,Summon Felldir the Old,summon,na,na,https://en.uesp.net/wiki/Skyrim:Call_of_Valor,unknown
+me-summon-gargoyle,Summon Gargoyle,summon,na,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-summon-gormlaith-golden-hilt,Summon Gormlaith Golden-Hilt,summon,na,na,https://en.uesp.net/wiki/Skyrim:Call_of_Valor,unknown
+me-summon-greybeard-phantom,Summon Greybeard Phantom,summon,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts,unknown
+me-summon-hakon-one-eye,Summon Hakon One-Eye,summon,na,na,https://en.uesp.net/wiki/Skyrim:Call_of_Valor,unknown
+me-summon-karstaag,Summon Karstaag,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Summon_Karstaag,unknown
+me-summon-odahviing,Summon Odahviing,summon,na,na,https://en.uesp.net/wiki/Skyrim:Call_Dragon,unknown
+me-summon-soul-cairn-undead,Summon Soul Cairn Undead,summon,na,na,https://en.uesp.net/wiki/Skyrim:Dragon_Shouts#Unavailable_Dragon_Shouts,unknown
+me-summon-spectral-assassin,Summon Spectral Assassin,summon,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Summon_Spectral_Assassin,unknown
+me-summon-unbound-dremora,Summon Unbound Dremora,summon_weapon,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Summon_Unbound_Dremora,unknown
+me-sun-bane,Sun Bane,damage,HP,sun,https://en.uesp.net/wiki/Skyrim:Spells#Sun_Fire,unknown
+me-sun-damage,Sun Damage,damage,HP,sun,https://en.uesp.net/wiki/Skyrim:Spells#Bane_of_the_Undead,unknown
+me-sun-flare,Sun Flare,damage,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Sun_Flare,unknown
+me-surefoot,Surefoot,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Surefoot,unknown
+me-swarm-of-bats,Swarm of Bats,other,na,na,../skyrim-enemies/enemies.csv,unknown
+me-tame-dragon,Tame Dragon,other,na,na,https://en.uesp.net/wiki/Skyrim:Bend_Will,unknown
+me-telekinesis-arrows,Telekinesis Arrows,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Telekinesis_Arrows,unknown
+me-telekinesis-effect,Telekinesis Effect,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Telekinesis,unknown
+me-teleport-pet,Teleport Pet,teleport,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Teleport_Pet:_Arachnia,unknown
+me-tentacle-burst,Tentacle Burst,damage,HP,na,../skyrim-enemies/enemies.csv,unknown
+me-tentacle-spray,Tentacle Spray,damage,HP,na,../skyrim-enemies/enemies.csv,unknown
+me-the-fire-within,The Fire Within,damage,na,fire,https://en.uesp.net/wiki/Skyrim:Powers#The_Fire_Within,unknown
+me-the-ritual-stone,The Ritual Stone,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Powers#The_Ritual_Stone,unknown
+me-the-serpent-stone,The Serpent Stone,paralyze,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-the-shadow-stone,The Shadow Stone,invisibility,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-the-tower-stone,The Tower Stone,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-tomb-guardian,Tomb Guardian,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Conjure_Tomb_Guardian,unknown
+me-transmute-mineral-ore,Transmute Mineral Ore,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Transmute,unknown
+me-turn-greater-undead,Turn Greater Undead,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Greater_Undead,unknown
+me-turn-lesser-undead,Turn Lesser Undead,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Lesser_Undead,unknown
+me-turn-of-the-seasons,Turn of the Seasons,regen,stamina,na,https://en.uesp.net/wiki/Skyrim:Powers#Turn_of_the_Seasons,unknown
+me-turn-undead,Turn Undead,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Undead,unknown
+me-turn-undead-push,Turn Undead Push,fear,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Turn_Lesser_Undead,unknown
+me-unbounded-freezing,Unbounded Freezing,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Freezing,unknown
+me-unbounded-storms,Unbounded Storms,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Unbounded_Storms,unknown
+me-vampire-drain-life,Vampire Drain Life,absorb_resource,HP,na,../skyrim-enemies/enemies.csv,unknown
+me-vampire-lord,Vampire Lord,transformation,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Vampire_Lord,unknown
+me-vampire-s-seduction,Vampire's Seduction,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-vampire-s-servant,Vampire's Servant,reanimate,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Vampire.27s_Servant,unknown
+me-vampire-s-sight,Vampire's Sight,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Vampire.27s_Sight,unknown
+me-vampiric-blood-rested,Vampiric Blood Rested,resistance,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Vampiric_Blood_Rested,unknown
+me-vampiric-drain,Vampiric Drain,absorb_resource,HP,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-vampiric-grip,Vampiric Grip,control,na,na,https://en.uesp.net/wiki/Skyrim:Vampire_Lord,unknown
+me-vile-vapor,Vile Vapor,damage,HP,poison,../skyrim-enemies/enemies.csv,unknown
+me-vision-of-the-tenth-eye,Vision of the Tenth Eye,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Vision_of_the_Tenth_Eye,unknown
+me-voice-of-the-emperor,Voice of the Emperor,calm,na,frost,https://en.uesp.net/wiki/Skyrim:Powers,unknown
+me-wall-of-storms,Wall of Storms,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Wall_of_Storms,unknown
+me-ward-greater,Ward - Greater,ward,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Greater_Ward,unknown
+me-ward-lesser,Ward - Lesser,ward,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Lesser_Ward,unknown
+me-ward-steadfast,Ward - Steadfast,ward,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Steadfast_Ward,unknown
+me-water-breathing,Water Breathing,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Orum.27s_Aquatic_Escape,unknown
+me-waterbreathing,Waterbreathing,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Waterbreathing,unknown
+me-weakened-soul,Weakened Soul,slow,HP,na,https://en.uesp.net/wiki/Skyrim:Powers#Weakened_Soul,unknown
+me-well-rested,Well Rested,other,na,na,https://en.uesp.net/wiki/Skyrim:Powers#Well_Rested,unknown
+me-whirlwind-cloak,Whirlwind Cloak,other,na,na,https://en.uesp.net/wiki/Skyrim:Spells#Whirlwind_Cloak,unknown
