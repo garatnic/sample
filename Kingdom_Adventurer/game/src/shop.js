@@ -1,6 +1,6 @@
 import { nationLayouts } from './nation-layout.js?v=77';
 import { buildings, shopDoors } from './world.js?v=77';
-import { equippedId, items, ringSlots, slots } from './equipment.js?v=79';
+import { equippedId, items, ringSlots, slots } from './equipment.js?v=80';
 
 import { tradePrice } from './trade-settings.js?v=69';
 

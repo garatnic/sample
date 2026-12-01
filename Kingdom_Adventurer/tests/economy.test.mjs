@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { items } from '../game/src/equipment.js?v=79';
+import { items } from '../game/src/equipment.js?v=80';
 import { start, shopDoors } from '../game/src/world.js?v=77';
 import { nationLayouts } from '../game/src/nation-layout.js?v=77';
-import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=79';
+import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=80';
 import { captureNations, restoreNations } from '../game/src/nation-save.js?v=77';
 import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=77';
 import { reserves, settleNationDay, storageRoom, updateNationDemand } from '../game/src/nation-economy.js?v=77';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=79';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=80';
 
 const midnight = firstMinuteOfDay(gameDay(0) + 1);
 const makeShops = () => ({
@@ -140,7 +140,7 @@ test('ECON-04: midnight hooks, multi-day advancement, lodging time and current s
 
 test('ECON-05: bulk trades conserve player, shop and treasury gold during partial settlement', () => {
   const [nation] = createNationSimulation().nations;
-  const state = { ...makeShops(), gold: 1000, player: { inventory: new Map([['apple', 1000]]) } };
+  const state = { ...makeShops(), gold: 2000, player: { inventory: new Map([['apple', 1000]]) } };
   nation.treasury = 4;
   const total = () => state.gold + Object.values(state.shopGold).reduce((a, b) => a + b, 0) + nation.treasury;
   const before = total();

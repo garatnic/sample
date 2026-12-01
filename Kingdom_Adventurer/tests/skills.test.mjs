@@ -1,18 +1,18 @@
-import { useItem } from '../game/src/consumables.js?v=79';
+import { useItem } from '../game/src/consumables.js?v=80';
 import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=77';
 import { dungeons } from '../game/src/dungeons.js?v=77';
 import { advanceRecovery, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=78';
-import { createMobWorld } from '../game/src/mob-world.js?v=79';
+import { createMobWorld } from '../game/src/mob-world.js?v=80';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=77';
 import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=77';
 import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=77';
-import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=79';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=79';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=79';
+import { createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=80';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=80';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=80';
 import { field, shopDoors, start } from '../game/src/world.js?v=77';
-import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=79';
+import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=80';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -55,6 +55,10 @@ test('SKILL-02: base weapon XP, matching damage calculation and level carryover'
   p.armor.set('shield', 'iron-shield');
   p.armor.set('arm-l', 'leather-left');
   assert.equal(armorDefense(items.get('iron-shield'), p), 49);
+  assert.equal(armorDefense(items.get('steel-shield'), p), 24 * 1.2 + 25);
+  assert.equal(armorDefense(items.get('iron-helmet'), p), 15 * 1.2 + 25);
+  assert.equal(armorDefense(items.get('leather-helmet'), p), 12 * 1.06 + 25);
+  assert.equal(playerAttack(p, items.get('steel-warhammer')), 20 * 1.075);
   assert.equal(defenseRating(p), 49 + 4 * 1.06 + 12.5);
   assert.equal(physicalDamage(100, 100, 0.25), 22);
   assert.equal(physicalDamage(100, 1000), 20);
@@ -126,6 +130,8 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   const restored = restoreSave(data);
   assert.equal(data.version, 23);
   assert.equal(restored.player.armor.get('head'), 'steel-helmet');
+  assert.equal(restored.shopStock['weapon-shop'].get('steel-warhammer'), 1);
+  assert.equal(restored.shopStock['weapon-shop'].get('leather-helmet'), 1);
   assert.equal(restored.shopStock['weapon-shop'].get('steel-sword'), 1);
   const shipment = structuredClone(data);
   const merchant = shipment.merchants.individuals[0];
