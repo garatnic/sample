@@ -30,6 +30,11 @@ export const enemyTypes = {
   rat: { materials: ['rat-meat', 'small-bone'], name: '大ネズミ', defense: 0, maxHp: 26, speed: 98, damage: 5, attackDelay: 0.72 },
   crab: { materials: ['crab-shell'], name: '泥ガニ', defense: 60, maxHp: 46, speed: 62, damage: 8, attackDelay: 1.05 },
   spider: { materials: ['spider-silk', 'venom-sac'], name: '小型クモ', defense: 25, maxHp: 34, speed: 86, damage: 7, attackDelay: 0.9 },
+  'large-spider': { materials: ['spider-silk', 'venom-sac'], name: '大クモ',
+    defense: 35, maxHp: 150, speed: 76, damage: 14, attackDelay: 1.1 },
+  skeleton: { materials: ['small-bone'], name: 'スケルトン', humanoid: true, maxHp: 50, speed: 82,
+    weaponId: 'iron-sword', skills: new Map([['one-handed', { value: 15 }]]),
+    defense: 0, poisonResistance: 1, frostResistance: 0.5 },
 };
 
 export const animalTypes = {

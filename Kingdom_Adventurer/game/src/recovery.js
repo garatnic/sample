@@ -1,5 +1,5 @@
-import { maxHealth } from './growth.js?v=86';
-import { initialSkill, gainSkillExperience } from './skills.js?v=86';
+import { maxHealth } from './growth.js?v=87';
+import { initialSkill, gainSkillExperience } from './skills.js?v=87';
 
 export const maxMp = 100;
 const healAmount = 10;

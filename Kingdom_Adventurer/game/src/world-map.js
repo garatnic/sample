@@ -1,7 +1,7 @@
-import { dungeons } from './dungeons.js?v=86';
-import { settings } from './settings.js?v=86';
-import { chunkAt } from './mob-world.js?v=86';
-import { field } from './world.js?v=86';
+import { dungeons } from './dungeons.js?v=87';
+import { settings } from './settings.js?v=87';
+import { chunkAt } from './mob-world.js?v=87';
+import { field } from './world.js?v=87';
 
 const colors = { grass: '#658753', forest: '#41664a', road: '#b7a276', town: '#999365' };
 

@@ -1,8 +1,8 @@
-import { createEncounters } from './combat.js?v=86';
-import { createMerchants } from './merchants.js?v=86';
-import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=86';
-import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=86';
-import { field, guildDoors } from './world.js?v=86';
+import { createEncounters } from './combat.js?v=87';
+import { createMerchants } from './merchants.js?v=87';
+import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=87';
+import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=87';
+import { field, guildDoors } from './world.js?v=87';
 
 const steps = new Map([
   [16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants],

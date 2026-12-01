@@ -1,17 +1,17 @@
-import { dungeons } from '../game/src/dungeons.js?v=86';
+import { dungeons } from '../game/src/dungeons.js?v=87';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createSkills } from '../game/src/skills.js?v=86';
+import { createSkills } from '../game/src/skills.js?v=87';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, mobAttackDamage, mobAttackInterval, mobDefense, updateCombat } from '../game/src/combat.js?v=86';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=86';
+import { createEncounters, hitMob, mobAttackDamage, mobAttackInterval, mobDefense, updateCombat } from '../game/src/combat.js?v=87';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=87';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
-import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=86';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=86';
-import { mobTypes } from '../game/src/settings.js?v=86';
-import { collectLoot, dropLoot } from '../game/src/loot.js?v=86';
-import { items } from '../game/src/equipment.js?v=86';
-import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=86';
+import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=87';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=87';
+import { mobTypes } from '../game/src/settings.js?v=87';
+import { collectLoot, dropLoot } from '../game/src/loot.js?v=87';
+import { items } from '../game/src/equipment.js?v=87';
+import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=87';
 
 const floor = dungeons[0].floors[0];
 
@@ -222,4 +222,28 @@ test('MOB-06: fractional regional density, bounded respawns and current save rou
     assert.equal(replacements.filter(mob => mobGroup(mob.kind) === 'enemy').length, 5);
   }
   assert.ok(protectedEnemies > 0 && protectedEnemies <= 6);
+});
+
+test('MOB-07: initial catalog additions use existing combat, loot and save paths', () => {
+  const spider = animalAt(1, 'large-spider', 3000, 3000);
+  const skeleton = animalAt(2, 'skeleton', 3010, 3000);
+  const individuals = [spider, skeleton];
+  const world = createMobWorld(0, { individuals, nextId: 3 });
+  const nations = createNationSimulation();
+  const state = gameState(nations, world);
+  Object.assign(state, { area: field, lootDrops: [] });
+  Object.assign(state.player, start, { pendingPoison: 8 });
+  hitMob(state.player, skeleton, true);
+  assert.equal(skeleton.hp, 33);
+  assert.equal(state.player.pendingPoison, 0);
+  assert.equal(mobAttackDamage(mobTypes.skeleton, 0), 7 * 1.075);
+  assert.equal(mobAttackDamage(mobTypes['large-spider'], 0), 14);
+  assert.equal(mobDefense(mobTypes['large-spider']), 35);
+  for (const enemy of individuals) dropLoot(state, enemy, mobTypes[enemy.kind]);
+  assert.deepEqual(state.lootDrops.map(drop => drop.materials), [['spider-silk', 'venom-sac'], ['small-bone']]);
+  const areaStates = new Map(areas.map(area => [area, { encounters: createEncounters(area.spawns),
+    lootDrops: area === field ? state.lootDrops : [] }]));
+  const restored = restoreSave(makeSave(state, areaStates, 0));
+  assert.equal(restored.mobWorld.mobs.get(spider.id).maxHp, 150);
+  assert.equal(restored.mobWorld.mobs.get(skeleton.id).hp, 33);
 });

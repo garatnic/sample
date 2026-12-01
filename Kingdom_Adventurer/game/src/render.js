@@ -1,11 +1,11 @@
-import { dungeons } from './dungeons.js?v=86';
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=86';
-import { animalTypes, settings } from './settings.js?v=86';
-import { buildings, field } from './world.js?v=86';
+import { dungeons } from './dungeons.js?v=87';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=87';
+import { animalTypes, settings } from './settings.js?v=87';
+import { buildings, field } from './world.js?v=87';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=86';
+import { modeFor, residentPosition } from './nation-simulation.js?v=87';
 
-import { harvestSeconds, sourceQuantity } from './trees.js?v=86';
+import { harvestSeconds, sourceQuantity } from './trees.js?v=87';
 
 const fruitOffsets = [[-11, -24], [6, -27], [-4, -34], [10, -17], [-9, -15], [1, -21], [11, -32], [-15, -21]];
 
@@ -42,6 +42,19 @@ const enemySprites = {
     [-15, -8, 6, 5, '#e29a56'], [9, -8, 6, 5, '#e29a56'],
     [-14, -11, 3, 4, '#e29a56'], [11, -11, 3, 4, '#e29a56'],
     [-5, -9, 2, 2, '#382c32'], [3, -9, 2, 2, '#382c32'],
+  ],
+  'large-spider': [
+    [-20, -12, 40, 3, '#b96a62'], [-22, -6, 44, 3, '#b96a62'],
+    [-20, 1, 40, 3, '#b96a62'], [-17, 6, 34, 3, '#b96a62'],
+    [-10, -18, 20, 16, '#713a43'], [-7, -8, 14, 12, '#993e44'],
+    [-4, -5, 3, 2, '#ffcf78'], [1, -5, 3, 2, '#ffcf78'],
+  ],
+  skeleton: [
+    [-5, -5, 3, 7, '#c0b396'], [2, -5, 3, 7, '#c0b396'],
+    [-7, -17, 14, 11, '#c0b396'], [-4, -14, 8, 2, '#5d5148'],
+    [-4, -10, 8, 2, '#5d5148'], [-5, -25, 10, 8, '#ded5b4'],
+    [-3, -22, 2, 2, '#4b413c'], [1, -22, 2, 2, '#4b413c'],
+    [7, -17, 3, 12, '#a2abb5'],
   ],
   spider: [
     [-15, -10, 30, 2, '#ae8eb5'], [-15, -5, 30, 2, '#ae8eb5'],

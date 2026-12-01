@@ -1,5 +1,5 @@
-import { oakfleshDefense } from './recovery.js?v=86';
-import { initialSkill } from './skills.js?v=86';
+import { oakfleshDefense } from './recovery.js?v=87';
+import { initialSkill } from './skills.js?v=87';
 import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';
 
 export const slots = new Map([

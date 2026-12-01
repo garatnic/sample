@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { firstMinuteOfDay, gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { items } from '../game/src/equipment.js?v=86';
-import { start, shopDoors } from '../game/src/world.js?v=86';
-import { nationLayouts } from '../game/src/nation-layout.js?v=86';
-import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=86';
-import { captureNations, restoreNations } from '../game/src/nation-save.js?v=86';
-import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=86';
-import { reserves, settleNationDay, storageRoom, updateNationDemand } from '../game/src/nation-economy.js?v=86';
-import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=86';
+import { items } from '../game/src/equipment.js?v=87';
+import { start, shopDoors } from '../game/src/world.js?v=87';
+import { nationLayouts } from '../game/src/nation-layout.js?v=87';
+import { createShopStock, salePrice, settleShops, sellItem, buyItem } from '../game/src/shop.js?v=87';
+import { captureNations, restoreNations } from '../game/src/nation-save.js?v=87';
+import { advanceNations, createNationSimulation, refreshNationDemand, removeResident, residentPosition } from '../game/src/nation-simulation.js?v=87';
+import { reserves, settleNationDay, storageRoom, updateNationDemand } from '../game/src/nation-economy.js?v=87';
+import { advanceMobWorld, createMobWorld } from '../game/src/mob-world.js?v=87';
 
 const midnight = firstMinuteOfDay(gameDay(0) + 1);
 const makeShops = () => ({
