@@ -58,3 +58,5 @@
 - [汎用MOBカタログ（DEV-122）](mob-catalog/README.md)。全611参照行の本作向け定義案と既存配置への対応。
 
 - [Skyrim汎用装備品DB（DEV-123）](../development/skyrim-equipment/README.md)。基礎装備、付呪、鍛冶強化と生産の参照資料。
+
+- [本作向け汎用装備品DB（DEV-126）](equipment-catalog/README.md)。共通装備定義、参考装備の処理状況、現行装備への対応。

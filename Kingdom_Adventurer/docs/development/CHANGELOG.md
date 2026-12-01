@@ -1,5 +1,11 @@
 # 変更履歴 — Kingdom Adventurer
 
+## 2026-12-01 — 本作向け汎用装備品データベース（DEV-126）
+
+- 設計資料コミット [`1dd4d0a3a519a6990129c8b834781a261a5ee3c5`](https://github.com/garatnic/sample/commit/1dd4d0a3a519a6990129c8b834781a261a5ee3c5)。[共通装備品DB](../specifications/equipment-catalog/README.md)に840定義、852参考行の登録・統合状況、19派生、302効果結合、27レシピ、魔法26・MOB840候補と現行16装備の対照を収録。関連 ITEM-001、CUR-ITEM-001/002、CUR-COMBAT-004/005、CUR-GROWTH-003、CUR-SHOP-001/003。
+- Python・Nodeの単発検証で、ID・参照・数値・分類・素材と様式・検索・現行実装との対応を確認。ゲーム差分なしのためゲームの自動テスト・静的解析・試遊は省略。現行仕様書と実装対応表は現行挙動や仕様ID・実装の依存に影響がないため更新不要。ロードマップはPhase変更なし。表示版ver.76、セーブ形式22。監査推奨は差分ver.83、全体ver.112。
+- 工程⑤を完了し、次は工程⑥の本作向け汎用魔法DB設計。部位の競合・単位換算・共有効果の実行・保存は後工程。DEV-124は関連機能設計時まで保留。
+
 ## 2026-12-01 — Skyrim汎用魔法データベース（DEV-125）
 
 - 資料コミット [`7f3f5a6407b06315635fa4e785961c6feaa8dea2`](https://github.com/garatnic/sample/commit/7f3f5a6407b06315635fa4e785961c6feaa8dea2)。[魔法DB](skyrim-magic/README.md)に本編・DLC311件、CC54件、効果320件、効果対応589件、シャウト81段階、派生79件、既存DB対応1,486件と参考計算・出典を登録。関連 COMBAT-004/005、GROWTH-006/009、CUR-COMBAT-008、CUR-GROWTH-003。
