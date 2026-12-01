@@ -1,0 +1,4793 @@
+{
+  "gear-001": {
+    "武器候補": "",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-001": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison resistance 50%",
+    "参照攻撃表記": "30 damage"
+  },
+  "resist-001": {
+    "poison": {
+      "resistance": 50
+    }
+  },
+  "loot-001": {
+    "候補": "Ash Hopper Jelly, Ash Hopper Meat, Chitin Plate, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-002": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "35 damage"
+  },
+  "loot-002": {
+    "候補": "Bear Pelt, Bear Claws, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-003": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "30 damage"
+  },
+  "action-004": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 50%",
+    "参照攻撃表記": "45 damage"
+  },
+  "resist-002": {
+    "frost": {
+      "resistance": 50
+    }
+  },
+  "action-005": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 25%",
+    "参照攻撃表記": "50 damage"
+  },
+  "resist-003": {
+    "frost": {
+      "resistance": 25
+    }
+  },
+  "loot-003": {
+    "候補": "Boar Loot",
+    "抽選率": "未決"
+  },
+  "action-006": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "2 damage"
+  },
+  "loot-004": {
+    "候補": "Chicken Breast",
+    "抽選率": "未決"
+  },
+  "action-007": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "10 damage"
+  },
+  "loot-005": {
+    "候補": "Raw Beef, Cow Hide, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-008": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "5 damage"
+  },
+  "loot-006": {
+    "候補": "Venison, Deer Hide, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-009": {
+    "行動": [
+      "natural-melee-candidate"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-007": {
+    "候補": "Vale Deer Hide, Venison, (Large Antlers), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-010": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "8 damage"
+  },
+  "loot-008": {
+    "候補": "Dog Meat (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-011": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "13 damage"
+  },
+  "action-012": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "20 damage"
+  },
+  "loot-009": {
+    "候補": "Fox Pelt",
+    "抽選率": "未決"
+  },
+  "action-013": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 50%",
+    "参照攻撃表記": "5 damage"
+  },
+  "loot-010": {
+    "候補": "Snow Fox Pelt",
+    "抽選率": "未決"
+  },
+  "action-014": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 50%",
+    "参照攻撃表記": "7 damage"
+  },
+  "loot-011": {
+    "候補": "Goat Hide, Leg of Goat, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "loot-012": {
+    "候補": "Raw Rabbit Leg",
+    "抽選率": "未決"
+  },
+  "action-015": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "15 damage"
+  },
+  "loot-013": {
+    "候補": "Horker Meat, Horker Tusk, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-016": {
+    "行動": [
+      "flee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-017": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-014": {
+    "候補": "Horse Meat, Horse Hide, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-018": {
+    "行動": [
+      "flee",
+      "regenerate"
+    ],
+    "参照魔法": "",
+    "参照特性": "Regenerates Health; Aggressive",
+    "参照攻撃表記": ""
+  },
+  "action-019": {
+    "行動": [
+      "flee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 33%",
+    "参照攻撃表記": "65 damage"
+  },
+  "resist-004": {
+    "frost": {
+      "resistance": 33
+    }
+  },
+  "loot-015": {
+    "候補": "Mammoth Meat, Mammoth Tusk, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-020": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing",
+    "参照攻撃表記": "5 damage"
+  },
+  "loot-016": {
+    "候補": "Mudcrab Chitin, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-021": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing",
+    "参照攻撃表記": "20 damage"
+  },
+  "action-022": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing",
+    "参照攻撃表記": "25 damage"
+  },
+  "loot-017": {
+    "候補": "2 Mudcrab Chitin, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-023": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterwalking; shock resistance 50%; Shock Attacks",
+    "参照攻撃表記": "27 damage + 25 Shock"
+  },
+  "resist-005": {
+    "shock": {
+      "resistance": 50
+    }
+  },
+  "loot-018": {
+    "候補": "Netch Jelly",
+    "抽選率": "未決"
+  },
+  "action-024": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterwalking; shock resistance 50%; Shock Attacks",
+    "参照攻撃表記": "45 damage + 70 Shock"
+  },
+  "loot-019": {
+    "候補": "Netch Jelly, Netch Leather, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "loot-020": {
+    "候補": "Sabre Cat Pelt, (Sabre Cat Eyeball / Sabre Cat Tooth), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-025": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "52 damage"
+  },
+  "loot-021": {
+    "候補": "Vale Sabre Cat Hide, (Sabre Cat Eyeball/Sabre Cat Tooth), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "loot-022": {
+    "候補": "Sabre Cat Snow Pelt, (Sabre Cat Eyeball / Sabre Cat Tooth), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-026": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "5 damage"
+  },
+  "loot-023": {
+    "候補": "Skeever Tail, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-027": {
+    "行動": [
+      "natural-melee",
+      "swim"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing",
+    "参照攻撃表記": "5 damage"
+  },
+  "loot-024": {
+    "候補": "Slaughterfish Scales, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "loot-025": {
+    "候補": "Wolf Pelt, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-028": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 50%",
+    "参照攻撃表記": "20 damage"
+  },
+  "loot-026": {
+    "候補": "Ice Wolf Pelt, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-029": {
+    "行動": [
+      "natural-melee",
+      "poison",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit Attack",
+    "参照特性": "poison resistance 50%",
+    "参照攻撃表記": "20 damage + Poison 5/s for 5s"
+  },
+  "loot-027": {
+    "候補": "Chaurus Chitin, (Chaurus Eggs), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-030": {
+    "行動": [
+      "flight",
+      "natural-melee",
+      "poison",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit Attack",
+    "参照特性": "poison resistance 50%; 100 Armor",
+    "参照攻撃表記": "32 + Poison 10/s for 5s"
+  },
+  "loot-028": {
+    "候補": "Chaurus Chitin, Chaurus Hunter Antennae, (Chaurus Eggs), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-031": {
+    "行動": [
+      "natural-melee",
+      "poison",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit Attack",
+    "参照特性": "poison resistance 50%",
+    "参照攻撃表記": "55 damage + Poison 7/s for 7s"
+  },
+  "action-032": {
+    "行動": [
+      "flight",
+      "natural-melee",
+      "poison",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit Attack",
+    "参照特性": "poison resistance 50%; 100 Armor",
+    "参照攻撃表記": "96 + Poison 10/s for 5s"
+  },
+  "action-033": {
+    "行動": [
+      "frost",
+      "natural-melee",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit",
+    "参照特性": "",
+    "参照攻撃表記": "6 + 3/s for 3s"
+  },
+  "loot-029": {
+    "候補": "Frostbite Venom, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-034": {
+    "行動": [
+      "frost",
+      "natural-melee",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit",
+    "参照特性": "",
+    "参照攻撃表記": "45 + 5/s for 3s"
+  },
+  "action-035": {
+    "行動": [
+      "frost",
+      "natural-melee",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit",
+    "参照特性": "",
+    "参照攻撃表記": "135 + 10/s for 3s"
+  },
+  "loot-030": {
+    "候補": "2x Frostbite Venom, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-036": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "loot-031": {
+    "候補": "Albino Spider Pod, Damaged Albino Spider Pod",
+    "抽選率": "未決"
+  },
+  "action-037": {
+    "行動": [
+      "fire",
+      "natural-melee"
+    ],
+    "参照魔法": "Flame Cloak",
+    "参照特性": "fire immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "resist-006": {
+    "fire": {
+      "immune": true
+    }
+  },
+  "action-038": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Frost Cloak",
+    "参照特性": "frost immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "resist-007": {
+    "frost": {
+      "immune": true
+    }
+  },
+  "gear-002": {
+    "武器候補": "None",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-039": {
+    "行動": [
+      "natural-melee-candidate"
+    ],
+    "参照魔法": "Excrete Oil",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-040": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Poison Cloak",
+    "参照特性": "poison immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "resist-008": {
+    "poison": {
+      "immune": true
+    }
+  },
+  "action-041": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Shock Cloak",
+    "参照特性": "shock immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "resist-009": {
+    "shock": {
+      "immune": true
+    }
+  },
+  "action-042": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Fire Spit, Fire Explosion",
+    "参照特性": "fire immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "action-043": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Frost Spit, Frost Explosion",
+    "参照特性": "frost immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "action-044": {
+    "行動": [
+      "natural-melee",
+      "poison-projectile"
+    ],
+    "参照魔法": "Poison Spit, Poison Explosion",
+    "参照特性": "poison immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "action-045": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Shock Spit, Shock Explosion",
+    "参照特性": "shock immunity",
+    "参照攻撃表記": "2 damage + 3/s for 3s"
+  },
+  "action-046": {
+    "行動": [
+      "fire"
+    ],
+    "参照魔法": "Flame Cloak, Firebolt",
+    "参照特性": "Waterbreathing; poison immunity; fire resistance 75%",
+    "参照攻撃表記": ""
+  },
+  "resist-010": {
+    "poison": {
+      "immune": true
+    },
+    "fire": {
+      "resistance": 75
+    }
+  },
+  "loot-032": {
+    "候補": "(Ore), (Gems), Spawn Ash",
+    "抽選率": "未決"
+  },
+  "gear-003": {
+    "武器候補": "[Ashen War Axe]",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-047": {
+    "行動": [
+      "fire",
+      "natural-melee"
+    ],
+    "参照魔法": "Firebolt",
+    "参照特性": "Waterbreathing; poison immunity; fire resistance 75%",
+    "参照攻撃表記": ""
+  },
+  "action-048": {
+    "行動": [
+      "fire",
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "Firebolt",
+    "参照特性": "Waterbreathing; poison immunity; fire resistance 75%",
+    "参照攻撃表記": ""
+  },
+  "gear-004": {
+    "武器候補": "[Ashen Battleaxe]",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-049": {
+    "行動": [
+      "heavy-strike"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing; poison immunity; fire resistance 75%",
+    "参照攻撃表記": ""
+  },
+  "action-050": {
+    "行動": [
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "Searing Embers",
+    "参照特性": "Waterwalking; poison immunity; paralysis immunity",
+    "参照攻撃表記": "50 damage"
+  },
+  "resist-011": {
+    "poison": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    }
+  },
+  "action-051": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Waterbreathing; poison immunity; fire resistance 75%",
+    "参照攻撃表記": ""
+  },
+  "gear-005": {
+    "武器候補": "(1H/2H Weapon), Iron Dagger",
+    "防具候補": "[Dremora Robes]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-001": {
+    "候補": [
+      "両手武器",
+      "攻撃術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-052": {
+    "行動": [
+      "fire",
+      "heal",
+      "heavy-strike",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Flames, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-033": {
+    "候補": "Daedra Heart",
+    "抽選率": "未決"
+  },
+  "action-053": {
+    "行動": [
+      "fire",
+      "heal",
+      "heavy-strike",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Firebolt, Stoneflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-054": {
+    "行動": [
+      "fire",
+      "heal",
+      "heavy-strike",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fireball, Firebolt, Flame Cloak, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-006": {
+    "武器候補": "Sword, Iron Dagger",
+    "防具候補": "[Dremora Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-002": {
+    "候補": [
+      "片手武器",
+      "攻撃術",
+      "召喚術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-055": {
+    "行動": [
+      "fire",
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Fire Storm, Wall of Flames",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-056": {
+    "行動": [
+      "fire",
+      "heal",
+      "heavy-strike",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fireball, Firebolt, Flame Cloak, Ironflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-007": {
+    "武器候補": "[Daedric Greatsword of the Inferno]",
+    "防具候補": "[Dremora Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-003": {
+    "候補": [
+      "両手武器",
+      "攻撃術",
+      "召喚術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-057": {
+    "行動": [
+      "fire",
+      "heavy-strike",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Firebolt, Flame Cloak, Incinerate, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-058": {
+    "行動": [
+      "fire",
+      "heal",
+      "heavy-strike",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fireball, Flame Cloak, Incinerate, Ironflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-059": {
+    "行動": [
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": "5 damage"
+  },
+  "action-060": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "fire immunity; frost weakness 25%; Waterwalking; Death Explosion (Fire)",
+    "参照攻撃表記": "15 damage + 20 Fire"
+  },
+  "resist-012": {
+    "fire": {
+      "immune": true
+    },
+    "frost": {
+      "weakness": 25
+    }
+  },
+  "action-061": {
+    "行動": [
+      "death-burst",
+      "fire",
+      "natural-melee"
+    ],
+    "参照魔法": "Firebolt",
+    "参照特性": "fire immunity; frost weakness 33%; Flame Cloak; Waterwalking; Death Explosion (Flame)",
+    "参照攻撃表記": "5 damage + 10 Fire"
+  },
+  "resist-013": {
+    "fire": {
+      "immune": true
+    },
+    "frost": {
+      "weakness": 33
+    }
+  },
+  "loot-034": {
+    "候補": "Flame Salts",
+    "抽選率": "未決"
+  },
+  "action-062": {
+    "行動": [
+      "death-burst",
+      "fire",
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "Firebolt",
+    "参照特性": "fire immunity; frost weakness 33%; Flame Cloak; Waterwalking; Death Explosion (Flame)",
+    "参照攻撃表記": "5 damage + 10 Fire"
+  },
+  "action-063": {
+    "行動": [
+      "death-burst",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost immunity; fire weakness 33%; Frost Cloak; Waterbreathing; Death Explosion (Frost)",
+    "参照攻撃表記": "20 damage + 25 Frost"
+  },
+  "resist-014": {
+    "frost": {
+      "immune": true
+    },
+    "fire": {
+      "weakness": 33
+    }
+  },
+  "loot-035": {
+    "候補": "Frost Salts",
+    "抽選率": "未決"
+  },
+  "action-064": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost immunity; fire weakness 33%; Frost Cloak; Waterbreathing; Death Explosion (Frost)",
+    "参照攻撃表記": "20 damage + 25 Frost"
+  },
+  "action-065": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost immunity; paralysis immunity; fire weakness 33%; Frost Cloak",
+    "参照攻撃表記": "30 damage"
+  },
+  "resist-015": {
+    "frost": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    },
+    "fire": {
+      "weakness": 33
+    }
+  },
+  "action-066": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost immunity; paralysis immunity; fire weakness 33%; Frost Cloak",
+    "参照攻撃表記": "50 damage"
+  },
+  "action-067": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; paralysis immunity; 250 Armor",
+    "参照攻撃表記": "25 damage + 5 Drain Health"
+  },
+  "loot-036": {
+    "候補": "Ore, Gems",
+    "抽選率": "未決"
+  },
+  "action-068": {
+    "行動": [
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; paralysis immunity; 250 Armor",
+    "参照攻撃表記": "25 damage + 5 Drain Health"
+  },
+  "action-069": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; paralysis immunity; 250 Armor",
+    "参照攻撃表記": "35 damage + 12 Drain Health"
+  },
+  "action-070": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; paralysis immunity; 250 Armor",
+    "参照攻撃表記": "55 damage + 16 Drain Health"
+  },
+  "gear-008": {
+    "武器候補": "[Giant Club]",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-071": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Giant Stomp",
+    "参照特性": "magic resistance 33%",
+    "参照攻撃表記": ""
+  },
+  "resist-016": {
+    "magic": {
+      "resistance": 33
+    }
+  },
+  "loot-037": {
+    "候補": "Giant Toe, (Giant Loot)",
+    "抽選率": "未決"
+  },
+  "action-072": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "Giant Stomp",
+    "参照特性": "magic resistance 33%; frost immunity; fire weakness 50%",
+    "参照攻撃表記": ""
+  },
+  "resist-017": {
+    "magic": {
+      "resistance": 33
+    },
+    "frost": {
+      "immune": true
+    },
+    "fire": {
+      "weakness": 50
+    }
+  },
+  "action-073": {
+    "行動": [
+      "frost",
+      "natural-melee",
+      "regenerate",
+      "summon"
+    ],
+    "参照魔法": "Conjure Ice Wraiths, Blizzard Stomp, Frost Cloak",
+    "参照特性": "frost immunity; poison immunity; disease immunity; fear immunity; shock resistance 75%; fire weakness 25%; Regenerates Health; Frost Attacks",
+    "参照攻撃表記": ""
+  },
+  "resist-018": {
+    "frost": {
+      "immune": true
+    },
+    "poison": {
+      "immune": true
+    },
+    "disease": {
+      "immune": true
+    },
+    "fear": {
+      "immune": true
+    },
+    "shock": {
+      "resistance": 75
+    },
+    "fire": {
+      "weakness": 25
+    }
+  },
+  "loot-038": {
+    "候補": "Grand Soul Gem, Ectoplasm",
+    "抽選率": "未決"
+  },
+  "gear-009": {
+    "武器候補": "",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-004": {
+    "候補": [
+      "攻撃術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-074": {
+    "行動": [
+      "fire",
+      "heal"
+    ],
+    "参照魔法": "Close Wounds, Fast Healing, Fireball, Firebolt",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-039": {
+    "候補": "Hagraven Feathers",
+    "抽選率": "未決"
+  },
+  "action-075": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost immunity; fire weakness 25%; Waterwalking",
+    "参照攻撃表記": "40 damage + Frost 7/s for 3s"
+  },
+  "resist-019": {
+    "frost": {
+      "immune": true
+    },
+    "fire": {
+      "weakness": 25
+    }
+  },
+  "loot-040": {
+    "候補": "Ice Wraith Teeth, Ice Wraith Essence",
+    "抽選率": "未決"
+  },
+  "action-076": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "Giant Stomp, Tentacle Burst, Tentacle Spray",
+    "参照特性": "Regenerates Health; poison resistance 33%; magic resistance 25%; frost resistance 25%",
+    "参照攻撃表記": "60 damage"
+  },
+  "resist-020": {
+    "poison": {
+      "resistance": 33
+    },
+    "magic": {
+      "resistance": 25
+    },
+    "frost": {
+      "resistance": 25
+    }
+  },
+  "loot-041": {
+    "候補": "Gold, (Ingredients), (Jewelry), (Soul Gems)",
+    "抽選率": "未決"
+  },
+  "action-077": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "Giant Stomp, Tentacle Burst, Tentacle Spray",
+    "参照特性": "Regenerates Health; poison resistance 33%; magic resistance 25%; frost resistance 25%",
+    "参照攻撃表記": "90 damage"
+  },
+  "action-078": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "Giant Stomp, Tentacle Burst, Tentacle Spray",
+    "参照特性": "Regenerates Health; poison resistance 33%; magic resistance 25%; frost resistance 25%",
+    "参照攻撃表記": "120 damage"
+  },
+  "action-079": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "Giant Stomp, Tentacle Burst, Tentacle Spray",
+    "参照特性": "Regenerates Health; poison resistance 33%; magic resistance 25%; frost resistance 25%",
+    "参照攻撃表記": "140 damage"
+  },
+  "action-080": {
+    "行動": [
+      "invisible",
+      "regenerate"
+    ],
+    "参照魔法": "Seeker Drain, Knowledge Drain, Mirror, Invisibility",
+    "参照特性": "Waterwalking; Regenerates Health; paralysis immunity; shock resistance 33%",
+    "参照攻撃表記": ""
+  },
+  "resist-021": {
+    "paralysis": {
+      "immune": true
+    },
+    "shock": {
+      "resistance": 33
+    }
+  },
+  "loot-042": {
+    "候補": "(Books), (Spellbook), Scroll",
+    "抽選率": "未決"
+  },
+  "action-081": {
+    "行動": [
+      "invisible",
+      "regenerate",
+      "summon"
+    ],
+    "参照魔法": "Seeker Drain, Knowledge Drain, Mirror, Invisibility",
+    "参照特性": "Waterwalking; Regenerates Health; paralysis immunity; shock resistance 33%",
+    "参照攻撃表記": ""
+  },
+  "action-082": {
+    "行動": [
+      "call-fauna",
+      "heal",
+      "natural-melee",
+      "poison"
+    ],
+    "参照魔法": "Leaf Blast, Call Creatures, Heal",
+    "参照特性": "fire weakness 33%",
+    "参照攻撃表記": "25 damage + Poison 2/s for 10s"
+  },
+  "resist-022": {
+    "fire": {
+      "weakness": 33
+    }
+  },
+  "loot-043": {
+    "候補": "Taproot",
+    "抽選率": "未決"
+  },
+  "action-083": {
+    "行動": [
+      "call-fauna",
+      "heal",
+      "natural-melee",
+      "poison"
+    ],
+    "参照魔法": "Leaf Blast, Call Creatures, Heal",
+    "参照特性": "fire weakness 33%",
+    "参照攻撃表記": "30 damage + Poison 2/s for 10s"
+  },
+  "action-084": {
+    "行動": [
+      "fire",
+      "natural-melee",
+      "poison"
+    ],
+    "参照魔法": "Flames",
+    "参照特性": "fire immunity",
+    "参照攻撃表記": "51 damage + Poison 2/s for 10s"
+  },
+  "loot-044": {
+    "候補": "Burnt Spriggan Wood",
+    "抽選率": "未決"
+  },
+  "action-085": {
+    "行動": [
+      "call-fauna",
+      "heal",
+      "natural-melee",
+      "poison"
+    ],
+    "参照魔法": "Leaf Blast, Call Creatures, Heal",
+    "参照特性": "fire weakness 25%",
+    "参照攻撃表記": "30 damage + Poison 2/s for 10s"
+  },
+  "resist-023": {
+    "fire": {
+      "weakness": 25
+    }
+  },
+  "action-086": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "shock"
+    ],
+    "参照魔法": "Chain Lightning, Lightning Bolt",
+    "参照特性": "shock immunity; Shock Cloak; Waterwalking; Death Explosion (Shock)",
+    "参照攻撃表記": "30 damage + 20 Shock"
+  },
+  "loot-045": {
+    "候補": "Void Salts",
+    "抽選率": "未決"
+  },
+  "action-087": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "shock",
+      "summon"
+    ],
+    "参照魔法": "Chain Lightning, Lightning Bolt",
+    "参照特性": "shock immunity; Shock Cloak; Waterwalking; Death Explosion (Shock)",
+    "参照攻撃表記": "30 damage + 20 Shock"
+  },
+  "action-088": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "",
+    "参照特性": "Regenerate Health; fire weakness 50%; 200 Armor",
+    "参照攻撃表記": "35 damage"
+  },
+  "resist-024": {
+    "fire": {
+      "weakness": 50
+    }
+  },
+  "loot-046": {
+    "候補": "Troll Fat, (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-089": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "",
+    "参照特性": "Regenerate Health; fire weakness 50%",
+    "参照攻撃表記": "35 damage"
+  },
+  "action-090": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "",
+    "参照特性": "Regenerate Health; fire weakness 50%; 200 Armor",
+    "参照攻撃表記": "65 damage"
+  },
+  "action-091": {
+    "行動": [
+      "natural-melee",
+      "regenerate"
+    ],
+    "参照魔法": "",
+    "参照特性": "Regenerate Health; fire weakness 50%",
+    "参照攻撃表記": "65 damage"
+  },
+  "gear-010": {
+    "武器候補": "",
+    "防具候補": "Ragged Trousers",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "loot-047": {
+    "候補": "Food, Ingredients",
+    "抽選率": "未決"
+  },
+  "action-092": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "paralysis immunity; disease immunity; frost resistance 75%; poison resistance 50%",
+    "参照攻撃表記": "42 damage"
+  },
+  "resist-025": {
+    "paralysis": {
+      "immune": true
+    },
+    "disease": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 75
+    },
+    "poison": {
+      "resistance": 50
+    }
+  },
+  "loot-048": {
+    "候補": "Bear Pelt, Bear Claws, (Werebear Loot)",
+    "抽選率": "未決"
+  },
+  "action-093": {
+    "行動": [
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "paralysis immunity; disease immunity; frost resistance 75%; poison resistance 50%",
+    "参照攻撃表記": "42 damage"
+  },
+  "action-094": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "20 damage"
+  },
+  "resist-026": {
+    "disease": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    }
+  },
+  "loot-049": {
+    "候補": "Wolf Pelt, Human Flesh, (Clothes), (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "action-095": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "25 damage"
+  },
+  "action-096": {
+    "行動": [
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "30 damage"
+  },
+  "action-097": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "30 damage"
+  },
+  "action-098": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "35 damage"
+  },
+  "action-099": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "40 damage"
+  },
+  "action-100": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "disease immunity; paralysis immunity; No Health Regen",
+    "参照攻撃表記": "45 damage"
+  },
+  "action-101": {
+    "行動": [
+      "drain"
+    ],
+    "参照魔法": "Energy Sap",
+    "参照特性": "Waterwalking",
+    "参照攻撃表記": ""
+  },
+  "action-102": {
+    "行動": [
+      "frost"
+    ],
+    "参照魔法": "Frostbite",
+    "参照特性": "Waterwalking",
+    "参照攻撃表記": ""
+  },
+  "action-103": {
+    "行動": [
+      "frost",
+      "summon"
+    ],
+    "参照魔法": "Ice Volley, Conjure Shades",
+    "参照特性": "Speed Burst; Regeneration; Waterwalking",
+    "参照攻撃表記": ""
+  },
+  "loot-050": {
+    "候補": "Glowdust, Wisp Wrappings",
+    "抽選率": "未決"
+  },
+  "action-104": {
+    "行動": [
+      "fire",
+      "flight",
+      "shout"
+    ],
+    "参照魔法": "Fire Breath Shout, Fireball Shout",
+    "参照特性": "fire resistance 50%; frost weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "resist-027": {
+    "fire": {
+      "resistance": 50
+    },
+    "frost": {
+      "weakness": 25
+    }
+  },
+  "loot-051": {
+    "候補": "(Dragon Loot), Dragon Bone, Dragon Scales",
+    "抽選率": "未決"
+  },
+  "action-105": {
+    "行動": [
+      "flight",
+      "frost",
+      "shout"
+    ],
+    "参照魔法": "Frost Breath Shout, Ice Storm Shout",
+    "参照特性": "frost resistance 50%; fire weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "resist-028": {
+    "frost": {
+      "resistance": 50
+    },
+    "fire": {
+      "weakness": 25
+    }
+  },
+  "action-106": {
+    "行動": [
+      "fire",
+      "flight",
+      "frost",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Meteor Storm Shout, Unrelenting Force Shout, Fire Breath Shout, Frost Breath Shout, Fireball Shout, Ice Storm Shout",
+    "参照特性": "fire resistance 50%; frost weakness 25%. This is Alduin as he appears during Main Quest: Alduin’s Bane. Alduin is invulnerable unless weakened by the Dragonrend Shout.",
+    "参照攻撃表記": ""
+  },
+  "action-107": {
+    "行動": [
+      "fire",
+      "flight",
+      "frost",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Meteor Storm Shout, Unrelenting Force Shout, Fire Breath Shout, Frost Breath Shout, Fireball Shout, Ice Storm Shout",
+    "参照特性": "fire resistance 50%; frost weakness 25%. This is Alduin as he appears during Main Quest: Dragonslayer. Alduin is invulnerable unless weakened by the Dragonrend Shout.",
+    "参照攻撃表記": ""
+  },
+  "action-108": {
+    "行動": [
+      "fire",
+      "flight",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Fire Breath Shout, Fireball Shout, Unrelenting Force Shout",
+    "参照特性": "fire resistance 50%; frost weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "action-109": {
+    "行動": [
+      "flight",
+      "frost",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Frost Breath Shout, Ice Storm Shout, Unrelenting Force Shout",
+    "参照特性": "frost resistance 50%; fire weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "action-110": {
+    "行動": [
+      "flight",
+      "frost",
+      "shout"
+    ],
+    "参照魔法": "Frost Breath Shout, Raise Dead Shout, Drain Vitality Shout",
+    "参照特性": "frost resistance 50%; fire weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "loot-052": {
+    "候補": "Dragon Bones",
+    "抽選率": "未決"
+  },
+  "action-111": {
+    "行動": [
+      "fire",
+      "flight",
+      "frost",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Meteor Storm Shout, Unrelenting Force Shout, Fire Breath Shout, Frost Breath Shout, Fireball Shout, Ice Storm Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-112": {
+    "行動": [
+      "fire",
+      "flight",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Fire Breath Shout, Drain Vitality Shout, Unrelenting Force Shout",
+    "参照特性": "fire resistance 50%; frost weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "loot-053": {
+    "候補": "(Dragon Loot), (Daedric Weapons/Armor), Dragon Bone, Dragon Scales",
+    "抽選率": "未決"
+  },
+  "action-113": {
+    "行動": [
+      "flight",
+      "frost",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Frost Breath Shout, Drain Vitality Shout, Unrelenting Force Shout",
+    "参照特性": "frost resistance 50%; fire weakness 25%",
+    "参照攻撃表記": ""
+  },
+  "gear-011": {
+    "武器候補": "Bow, Arrows",
+    "防具候補": "Clothes, Gloves, Hat, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-005": {
+    "候補": [
+      "弓術",
+      "攻撃術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-114": {
+    "行動": [
+      "bow",
+      "poison-projectile"
+    ],
+    "参照魔法": "Vile Vapor",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-054": {
+    "候補": "(Lockpick), (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-012": {
+    "武器候補": "1H Weapon",
+    "防具候補": "(Heavy Cuirass / Light Cuirass / Clothes), Heavy Gauntlets, Heavy Boots, Heavy Helmet, Heavy Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-006": {
+    "候補": [
+      "防御",
+      "片手武器",
+      "攻撃術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-115": {
+    "行動": [
+      "block",
+      "poison-projectile",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vile Vapor",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-013": {
+    "武器候補": "Iron Dagger",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-007": {
+    "候補": [
+      "片手武器",
+      "攻撃術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-116": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "poison-projectile",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Frostbite / Flames / Sparks), Healing, Oakflesh, Lesser Ward, Vile Vapor",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-014": {
+    "武器候補": "1H Weapon",
+    "防具候補": "(Light Cuirass / Heavy Cuirass / Clothes), Light Boots, Light Gauntlets, (Light Helmet), (Light Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-015": {
+    "武器候補": "Bow, Arrows, Iron Dagger",
+    "防具候補": "Clothes, Gloves, Hat, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-008": {
+    "候補": [
+      "弓術",
+      "片手武器",
+      "攻撃術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-117": {
+    "行動": [
+      "bow",
+      "poison-projectile",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vile Vapor",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-016": {
+    "武器候補": "Bow, Arrows, Steel Dagger",
+    "防具候補": "Clothes, Gloves, Hat, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-017": {
+    "武器候補": "Steel Dagger",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-118": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "poison-projectile",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Ice Spike / Firebolt / Lightning Bolt), Fast Healing, Stoneflesh, Steadfast Ward, Vile Vapor",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-018": {
+    "武器候補": "Dwarven Dagger, Iron Dagger",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-019": {
+    "武器候補": "1H Weapon, Orcish Dagger",
+    "防具候補": "(Light Cuirass / Heavy Cuirass / Clothes), Light Boots, Light Gauntlets, (Light Helmet), (Light Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-020": {
+    "武器候補": "Bow, Arrows, Iron Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-009": {
+    "候補": [
+      "弓術",
+      "片手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-119": {
+    "行動": [
+      "bow",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-055": {
+    "候補": "Gold, (Lockpick)",
+    "抽選率": "未決"
+  },
+  "gear-021": {
+    "武器候補": "Iron Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-010": {
+    "候補": [
+      "片手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-120": {
+    "行動": [
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-121": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Frostbite, Flames, Shock), Healing, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-022": {
+    "武器候補": "Scimitar, Iron Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-023": {
+    "武器候補": "Bow, Arrows, Steel Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-024": {
+    "武器候補": "Steel Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-122": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Ice Spike / Firebolt / Lightning Bolt), Fast Healing, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-025": {
+    "武器候補": "Scimitar, Steel Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-026": {
+    "武器候補": "Orcish Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-027": {
+    "武器候補": "Scimitar, Orcish Dagger",
+    "防具候補": "Hammerfell Garb, Redguard Hood, Redguard Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-028": {
+    "武器候補": "1H Weapon",
+    "防具候補": "Light Cuirass, Light Boots, (Light Gauntlets), (Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-011": {
+    "候補": [
+      "防御",
+      "片手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-123": {
+    "行動": [
+      "block",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-056": {
+    "候補": "(Gold)",
+    "抽選率": "未決"
+  },
+  "gear-029": {
+    "武器候補": "2H Weapon",
+    "防具候補": "Light Cuirass, Light Boots, (Light Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-012": {
+    "候補": [
+      "両手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-124": {
+    "行動": [
+      "heavy-strike",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-057": {
+    "候補": "(Gold), (Lockpick)",
+    "抽選率": "未決"
+  },
+  "gear-030": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Light Cuirass, Light Boots, (Light Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-031": {
+    "武器候補": "1H Weapon",
+    "防具候補": "Heavy Cuirass, Heavy Boots, (Heavy Gauntlets), Heavy Helmet, Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-032": {
+    "武器候補": "Iron Dagger",
+    "防具候補": "Fur Armor, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-125": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing, (Frostbite / Flames / Sparks), Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-033": {
+    "武器候補": "Warhammer / battleaxe / greatsword / one-handed weapons; dagger",
+    "防具候補": "Heavy armor",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-058": {
+    "候補": "Gold",
+    "抽選率": "未決"
+  },
+  "gear-034": {
+    "武器候補": "Steel Dagger",
+    "防具候補": "Fur Armor, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-126": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Stoneflesh, (Ice Spike, Firebolt, Lightning Bolt), Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-035": {
+    "武器候補": "Dagger",
+    "防具候補": "Fur Armor, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-036": {
+    "武器候補": "2H Weapon, Orcish Dagger",
+    "防具候補": "Light Cuirass, Light Boots, (Light Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-037": {
+    "武器候補": "1H Weapon, Orcish Dagger",
+    "防具候補": "Heavy Cuirass, Heavy Boots, (Heavy Gauntlets), Heavy Helmet, Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-127": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Stoneflesh, (Ice Storm / Fireball / Chain Lightning), (Ice Spike, Firebolt, Lightning Bolt), Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-128": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fast Healing, Ironflesh, (Ice Storm / Fireball / Chain Lightning), (Ice Spike, Firebolt, Lightning Bolt), Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-038": {
+    "武器候補": "Dagger, (Staff)",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-013": {
+    "候補": [
+      "片手武器",
+      "攻撃術",
+      "召喚術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-129": {
+    "行動": [
+      "fire",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Familiar, Flames, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-059": {
+    "候補": "(Warlock Loot)",
+    "抽選率": "未決"
+  },
+  "action-130": {
+    "行動": [
+      "fire",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Fast Healing, Flames, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-131": {
+    "行動": [
+      "fire",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Fast Healing, Firebolt, Flames, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-132": {
+    "行動": [
+      "frost",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Banish Daedra, Close Wounds, Conjure Frost Atronach, Fast Healing, Frostbite, Ice Spike, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-133": {
+    "行動": [
+      "frost",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Command Daedra, Conjure Storm Atronach, Expel Daedra, Fast Healing, Ice Spike, Ice Storm, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-134": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Close Wounds, Command Daedra, Conjure Storm Atronach, Expel Daedra, Ironflesh, Thunderbolt, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-039": {
+    "武器候補": "Dagger, (Staff)",
+    "防具候補": "Cultist Robes, Cultist Mask, Cultist Boots, Cultist Gloves",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-135": {
+    "行動": [
+      "fire",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Conjure Flame Atronach), Fast Healing, Firebolt, Flames, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-060": {
+    "候補": "(Cultist Loot)",
+    "抽選率": "未決"
+  },
+  "action-136": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Conjure Seeker), Banish Daedra, Close Wounds, Fast Healing, Lightning Bolt, Sparks, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-137": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Conjure Seeker), Chain Lightning, Close Wounds, Command Daedra, Expel Daedra, Fast Healing, Lightning Bolt, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-138": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Conjure Seeker), Chain Lightning, Close Wounds, Command Daedra, Expel Daedra, Ironflesh, Lightning Bolt, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-139": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Conjure Seeker), Chain Lightning, Close Wounds, Command Daedra, Expel Daedra, Ironflesh, Thunderbolt, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-040": {
+    "武器候補": "Crossbow, Steel Bolts, Dawnguard Axe",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gloves, (Dawnguard Helmet)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-140": {
+    "行動": [
+      "bolt",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-041": {
+    "武器候補": "(Dawnguard Axe/Dawnguard Hammer)",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gloves (Dawnguard Helmet)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-061": {
+    "候補": "Dawnguard Loot, (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-042": {
+    "武器候補": "(Dawnguard Axe/Dawnguard Hammer)",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gloves, (Dawnguard Helmet)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-062": {
+    "候補": "Dawnguard Loot (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-043": {
+    "武器候補": "Dawnguard Axe, Crossbow, Steel Bolts",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gloves (Dawnguard Helmet)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-044": {
+    "武器候補": "Dawnguard Axe",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-014": {
+    "候補": [
+      "片手武器",
+      "攻撃術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-141": {
+    "行動": [
+      "fire",
+      "frost",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "(Flames/Frostbite/Shock), (Firebolt/Ice Spike/Lightning Bolt), (Fireball/Ice Storm/Chain Lightning)",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-045": {
+    "武器候補": "Dawnguard Axe",
+    "防具候補": "Dawnguard Armor, Dawnguard Boots, Dawnguard Gloves (Dawnguard Helmet)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-046": {
+    "武器候補": "Ebony Sword of the Vampire, Ebony Bow of Storms, Ebony Arrows, Iron Arrows",
+    "防具候補": "Ebony Armor of Regeneration, Ebony Boots of Frost Suppression, Ebony Helmet of Waterbreathing, Ebony Gauntlets of Extreme Wielding, Ebony Shield of Fire Suppression",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-015": {
+    "候補": [
+      "弓術",
+      "防御",
+      "片手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-142": {
+    "行動": [
+      "block",
+      "bow",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-063": {
+    "候補": "Potion of Vigorous Healing, Gold Necklace of Shock Suppression, Ring of Peerless Wielding, Gems x6, Black Soul Gem, Daedra Heart, Human Heart",
+    "抽選率": "未決"
+  },
+  "gear-047": {
+    "武器候補": "(Staff)",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-143": {
+    "行動": [
+      "frost",
+      "heal",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Fast Healing, Ice Spike, Oakflesh, Sparks, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-064": {
+    "候補": "Falmer Loot, Gold",
+    "抽選率": "未決"
+  },
+  "action-144": {
+    "行動": [
+      "frost",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Frostbite, Lightning Bolt, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-048": {
+    "武器候補": "Falmer Bow, Falmer Sword, Falmer Arrows (Arrows)",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-145": {
+    "行動": [
+      "bow",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "5 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-146": {
+    "行動": [
+      "natural-melee",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "5 Poison Damage/3s on hit.",
+    "参照攻撃表記": "2 damage"
+  },
+  "gear-049": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-147": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Healing",
+    "参照特性": "5 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-050": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "Falmer Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-148": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "5 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-149": {
+    "行動": [
+      "frost",
+      "heal",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Fast Healing, Frostbite, Ice Spike, Lightning Cloak, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-051": {
+    "武器候補": "Elven Dagger of Blizzards",
+    "防具候補": "Ancient Falmer Cuirass, Ancient Falmer Boots, Ancient Falmer Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-150": {
+    "行動": [
+      "frost",
+      "invisible",
+      "shock",
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "Drain Health, Conjure Frost Atronach, Invisibility, Lightning Bolt, Ice Storm, Icy Spear, Frost Cloak, Banish Daedra, Command Daedra",
+    "参照特性": "50% Resist Frost; 20% Resist Magic; fire weakness 50%; Undead",
+    "参照攻撃表記": ""
+  },
+  "resist-029": {
+    "fire": {
+      "weakness": 50
+    },
+    "frost": {
+      "resistance": 50
+    },
+    "magic": {
+      "resistance": 20
+    }
+  },
+  "loot-065": {
+    "候補": "Gems, Potions",
+    "抽選率": "未決"
+  },
+  "gear-052": {
+    "武器候補": "Falmer Bow, Falmer Arrows (Arrows)",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-016": {
+    "候補": [
+      "弓術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-151": {
+    "行動": [
+      "bow",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "6 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-152": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing, Ice Spike, Sparks",
+    "参照特性": "6 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-153": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "6 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "loot-066": {
+    "候補": "Falmer Loot, (Restore Health Potion), Gold",
+    "抽選率": "未決"
+  },
+  "skills-017": {
+    "候補": [
+      "防御",
+      "片手武器",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-154": {
+    "行動": [
+      "block",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "6 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-155": {
+    "行動": [
+      "frost",
+      "heal",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Fast Healing, Ice Spike, Sparks, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-053": {
+    "武器候補": "Falmer Bow, Falmer Arrows (Arrows)",
+    "防具候補": "Falmer Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-156": {
+    "行動": [
+      "bow",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "7 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-054": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "Falmer Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-157": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Frost Cloak, Healing, Lightning Bolt",
+    "参照特性": "7 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-055": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "Falmer Helmet, Falmer Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-158": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "7 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-159": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Fast Healing, Frost Cloak, Ironflesh, Lightning Bolt, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-160": {
+    "行動": [
+      "block",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "7 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-161": {
+    "行動": [
+      "bow",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "9 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-162": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Healing, Ice Spike, Sparks",
+    "参照特性": "9 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-163": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "9 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-164": {
+    "行動": [
+      "block",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "9 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-165": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward"
+    ],
+    "参照魔法": "Bound Sword, Chain Lightning, Fast Healing, Frost Cloak, Ironflesh, Lightning Bolt, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-166": {
+    "行動": [
+      "bow",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "12 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-167": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Healing, Ice Spike, Wall of Frost",
+    "参照特性": "12 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-168": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "12 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "loot-067": {
+    "候補": "Falmer Loot, Restore Health Potion, Gold",
+    "抽選率": "未決"
+  },
+  "action-169": {
+    "行動": [
+      "block",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "12 Poison Damage/3s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-056": {
+    "武器候補": "Falmer Bow, Falmer Arrows (Arrows)",
+    "防具候補": "(Falmer Armor), (Falmer Boots), (Falmer Helmet), (Falmer Gauntlets), Falmer Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-018": {
+    "候補": [
+      "弓術",
+      "防御"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-170": {
+    "行動": [
+      "block",
+      "bow",
+      "poison"
+    ],
+    "参照魔法": "",
+    "参照特性": "12 Poison Damage/4s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-057": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "(Falmer Armor), (Falmer Boots), (Falmer Helmet), (Falmer Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-171": {
+    "行動": [
+      "frost",
+      "heal",
+      "poison",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Healing, Ice Spike, Wall of Frost",
+    "参照特性": "12 Poison Damage/4s on hit.",
+    "参照攻撃表記": ""
+  },
+  "gear-058": {
+    "武器候補": "1H Falmer Weapon",
+    "防具候補": "(Falmer Armor), (Falmer Boots), (Falmer Helmet), (Falmer Gauntlets), Falmer Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-172": {
+    "行動": [
+      "block",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "12 Poison Damage/4s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-173": {
+    "行動": [
+      "block",
+      "heal",
+      "poison",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "12 Poison Damage/4s on hit.",
+    "参照攻撃表記": ""
+  },
+  "action-174": {
+    "行動": [
+      "fire",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Flames, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-175": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Firebolt, Flames, Healing, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-176": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Firebolt, Flames, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-177": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Fireball, Firebolt, Flame Cloak, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-178": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fast Healing, Fireball, Firebolt, Flame Cloak, Ironflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-059": {
+    "武器候補": "Dagger, (Staff of Fireballs)",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-179": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fireball, Flame Cloak, Grand Healing, Incinerate, Ironflesh, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-060": {
+    "武器候補": "Forsworn Bow, Forsworn Arrows, Dagger",
+    "防具候補": "Forsworn Cuirass, Forsworn Boots, (Forsworn Helmet), (Forsworn Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-019": {
+    "候補": [
+      "弓術",
+      "片手武器",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-180": {
+    "行動": [
+      "bow",
+      "heal",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-061": {
+    "武器候補": "2x (Forsworn Axe / Forsworn Sword)",
+    "防具候補": "Forsworn Cuirass, Forsworn Boots, (Forsworn Helmet), (Forsworn Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-181": {
+    "行動": [
+      "dual-strike",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-062": {
+    "武器候補": "Dagger",
+    "防具候補": "Forsworn Cuirass, Forsworn Boots, (Forsworn Helmet), (Forsworn Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-182": {
+    "行動": [
+      "fire",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Flames, Healing, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-068": {
+    "候補": "Forsworn Wizard Loot",
+    "抽選率": "未決"
+  },
+  "action-183": {
+    "行動": [
+      "fire",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Flames, Healing, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-063": {
+    "武器候補": "Dagger",
+    "防具候補": "[Briarheart Armor], Forsworn Boots, Forsworn Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-069": {
+    "候補": "Forsworn Wizard Loot, Briarheart",
+    "抽選率": "未決"
+  },
+  "gear-064": {
+    "武器候補": "2x 1H Forsworn Weapon",
+    "防具候補": "[Briarheart Armor], Forsworn Boots, Forsworn Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-070": {
+    "候補": "(Gold), Briarheart",
+    "抽選率": "未決"
+  },
+  "action-184": {
+    "行動": [
+      "bow",
+      "heal",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-185": {
+    "行動": [
+      "fire",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Firebolt, Flames, Healing, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-186": {
+    "行動": [
+      "frost",
+      "heal",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Frost Atronach, Fast Healing, Ice Spike, Ice Storm, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-187": {
+    "行動": [
+      "frost",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Frost Atronach, Frost Cloak, Ice Spike, Ice Storm, Icy Spear, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-188": {
+    "行動": [
+      "bow",
+      "heal",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-189": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Close Wounds, Conjure Storm Atronach, Expel Daedra, Ironflesh, Lightning Bolt, Lightning Cloak, Thunderbolt, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "skills-020": {
+    "候補": [],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-190": {
+    "行動": [
+      "unresolved-actions"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-065": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Light Cuirass, Light Boots, (Gauntlets)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-071": {
+    "候補": "(Lockpick), (Meat), (Animal Parts), (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-066": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Hide Cuirass, Gloves, (Hat), Clothes",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-072": {
+    "候補": "(Meat), (Animal Parts), (Gold)",
+    "抽選率": "未決"
+  },
+  "action-191": {
+    "行動": [
+      "frost",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-192": {
+    "行動": [
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Healing, Ice Spike, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-193": {
+    "行動": [
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Frostbite, Ice Spike, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-194": {
+    "行動": [
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Frost Cloak, Ice Spike, Ice Storm, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-195": {
+    "行動": [
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Fast Healing, Frost Cloak, Ice Spike, Ice Storm, Ironflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-067": {
+    "武器候補": "Dagger, (Staff of Ice Storm)",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-196": {
+    "行動": [
+      "frost",
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Frost Cloak, Grand Healing, Ice Storm, Icy Spear, Ironflesh, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-068": {
+    "武器候補": "1H Weapon",
+    "防具候補": "Morag Tong Armor, Morag Tong Hood, Morag Tong Bracers, Morag Tong Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-021": {
+    "候補": [
+      "片手武器",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-197": {
+    "行動": [
+      "heal",
+      "invisible",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Invisibility",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-069": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Morag Tong Armor, Morag Tong Hood, Morag Tong Bracers, Morag Tong Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-198": {
+    "行動": [
+      "bow",
+      "invisible",
+      "weapon-melee"
+    ],
+    "参照魔法": "Invisibility",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-073": {
+    "候補": "Gold, (Morag Tong Loot)",
+    "抽選率": "未決"
+  },
+  "gear-070": {
+    "武器候補": "Dagger",
+    "防具候補": "Necromancer Robes, Necromancer Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-199": {
+    "行動": [
+      "frost",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Raise Zombie, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-071": {
+    "武器候補": "Dagger, (Soul Gems)",
+    "防具候補": "Necromancer Robes, Necromancer Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-200": {
+    "行動": [
+      "frost",
+      "heal",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Frostbite, Ice Spike, Oakflesh, Raise Zombie, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-201": {
+    "行動": [
+      "frost",
+      "heal",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Frostbite, Ice Spike, Reanimate Corpse, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-202": {
+    "行動": [
+      "frost",
+      "heal",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Ice Spike, Reanimate Corpse, Revenant, Stoneflesh, Turn Undead, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-203": {
+    "行動": [
+      "frost",
+      "heal",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Dread Zombie, Fast Healing, Ice Spike, Ice Storm, Ironflesh, Revenant, Turn Undead, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-072": {
+    "武器候補": "Dagger, (Staff), (Soul Gems)",
+    "防具候補": "Necromancer Robes, Necromancer Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-204": {
+    "行動": [
+      "frost",
+      "heal",
+      "raise",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Dread Zombie, Grand Healing, Ice Spike, Ice Storm, Ironflesh, Revenant, Turn Greater Undead, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-073": {
+    "武器候補": "Imperial Bow, Arrows, Iron Dagger",
+    "防具候補": "Penitus Oculatus Armor, Penitus Oculatus Boots, Penitus Oculatus Bracers",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-074": {
+    "武器候補": "2x Imperial Sword",
+    "防具候補": "Penitus Oculatus Armor, Penitus Oculatus Boots, Penitus Oculatus Bracers, Penitus Oculatus Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-205": {
+    "行動": [
+      "fire",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, (Flames/Sparks), Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-075": {
+    "武器候補": "Imperial Sword, Imperial Shield",
+    "防具候補": "Penitus Oculatus Armor, Penitus Oculatus Boots, Penitus Oculatus Bracers, Penitus Oculatus Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-206": {
+    "行動": [
+      "fire",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, (Firebolt/Lightning Bolt), Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-207": {
+    "行動": [
+      "fire",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, (Fireball/Chain Lightning), Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-076": {
+    "武器候補": "1H Weapon",
+    "防具候補": "Light Armor, Light Boots, (Light Gauntlets), (Light Helmet), (Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-074": {
+    "候補": "Reaver Loot, (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-077": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Light Armor, Light Boots, (Light Gauntlets), (Light Helmet), (Light Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-075": {
+    "候補": "Reaver Wizard Loot, (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-078": {
+    "武器候補": "1H Weapon, Steel Dagger",
+    "防具候補": "Heavy Armor, Heavy Boots, Heavy Gauntlets, Heavy Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-208": {
+    "行動": [
+      "heal",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Healing, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-076": {
+    "候補": "Reaver Loot, Gold",
+    "抽選率": "未決"
+  },
+  "action-209": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Stoneflesh, Steadfast Ward, Fast Healing, (Ice Spike / Firebolt / Lightning Bolt)",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-079": {
+    "武器候補": "1H Weapon, Orcish Dagger",
+    "防具候補": "Heavy Armor, Heavy Boots, Heavy Gauntlets, Heavy Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-080": {
+    "武器候補": "1H Weapon, Elven Dagger",
+    "防具候補": "Heavy Armor, Heavy Boots, Heavy Gauntlets, Heavy Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-210": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Stoneflesh, Steadfast Ward, Fast Healing, (Ice Storm / Fireball / Chain Lightning), (Ice Spike / Firebolt / Lightning Bolt)",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-211": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Close Wounds, Ironflesh, Steadfast Ward, Fast Healing, (Ice Storm / Fireball / Chain Lightning), (Ice Spike / Firebolt / Lightning Bolt)",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-081": {
+    "武器候補": "Riekling Spears",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-212": {
+    "行動": [
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "frost resistance 25%",
+    "参照攻撃表記": ""
+  },
+  "loot-077": {
+    "候補": "Riekling Loot",
+    "抽選率": "未決"
+  },
+  "gear-082": {
+    "武器候補": "[Riekling Spear]",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-078": {
+    "候補": "Boar Loot, Riekling Loot",
+    "抽選率": "未決"
+  },
+  "gear-083": {
+    "武器候補": "Dagger",
+    "防具候補": "Clothes",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-084": {
+    "武器候補": "Imperial Sword, Imperial Bow, Steel Arrows, Steel Dagger",
+    "防具候補": "Imperial Light Armor, Imperial Light Boots, Imperial Light Gauntlets, Imperial Light Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-079": {
+    "候補": "(Torch), (Food), (Drink), (Amulet), (Gold)",
+    "抽選率": "未決"
+  },
+  "gear-085": {
+    "武器候補": "(1H Weapon & Shield / 2H Weapon), Hunting Bow, Arrows",
+    "防具候補": "Stormcloak Armor, Fur Boots, Fur Gauntlets, Stormcloak Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-022": {
+    "候補": [
+      "弓術",
+      "防御",
+      "両手武器"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-213": {
+    "行動": [
+      "block",
+      "bow",
+      "heavy-strike",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-086": {
+    "武器候補": "Imperial Sword, Imperial Bow, Steel Arrows, Steel Dagger",
+    "防具候補": "Imperial Heavy Armor, Imperial Heavy Boots, Imperial Heavy Gauntlets, Imperial Light Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-087": {
+    "武器候補": "Imperial Sword, Imperial Bow, Steel Arrows, Steel Dagger",
+    "防具候補": "Imperial Heavy Armor, Imperial Heavy Boots, Imperial Heavy Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-088": {
+    "武器候補": "(1H Weapon & Shield / 2H Weapon), Hunting Bow, Steel Arrows, Steel Dagger",
+    "防具候補": "Stormcloak Officer Armor, Stormcloak Officer Boots, Stormcloak Officer Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-089": {
+    "武器候補": "(1H Weapon & Shield / 2H Weapon), Hunting Bow, Arrows",
+    "防具候補": "Stormcloak Officer Armor, Stormcloak Officer Boots, Stormcloak Officer Gauntlets, Stormcloak Officer Helmet, Steel Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-090": {
+    "武器候補": "(Imperial/Stormcloak Weapon)",
+    "防具候補": "[Hold] Armor, [Hold] Shield, Boots, Helmet",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-214": {
+    "行動": [
+      "block",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Guards use the weapons of the faction their Hold is loyal to.",
+    "参照攻撃表記": ""
+  },
+  "gear-091": {
+    "武器候補": "Elven Sword, Elven Bow, Elven Arrows",
+    "防具候補": "Bonemold Armor, Bonemold Helm, Bonemold Gauntlets, Bonemold Boots, Bonemold Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-215": {
+    "行動": [
+      "block",
+      "bow",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Guards use the weapons of the faction their Hold is loyal to.",
+    "参照攻撃表記": ""
+  },
+  "action-216": {
+    "行動": [
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Sparks, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-217": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Lightning Bolt, Oakflesh, Sparks, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-218": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Fast Healing, Lightning Bolt, Sparks, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-219": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Fast Healing, Lightning Bolt, Lightning Cloak, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-220": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Close Wounds, Fast Healing, Ironflesh, Lightning Bolt, Lightning Cloak, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-092": {
+    "武器候補": "Dagger, (Staff of Chain Lightning)",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-221": {
+    "行動": [
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Close Wounds, Grand Healing, Ironflesh, Lightning Cloak, Thunderbolt, Greater Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-093": {
+    "武器候補": "Bow, Arrows, Dagger",
+    "防具候補": "Cuirass, Boots, Helmet, Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-222": {
+    "行動": [
+      "bow",
+      "heal",
+      "weapon-melee"
+    ],
+    "参照魔法": "Bound Sword, Fast Healing",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-080": {
+    "候補": "Thalmor Loot",
+    "抽選率": "未決"
+  },
+  "gear-094": {
+    "武器候補": "1H Weapon, Dagger",
+    "防具候補": "Cuirass, Boots, Helmet, Gauntlets, Shield",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-095": {
+    "武器候補": "1H Weapon, Dagger",
+    "防具候補": "Cuirass, Boots, Helmet, Gauntlets",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-223": {
+    "行動": [
+      "fire",
+      "heal",
+      "weapon-melee"
+    ],
+    "参照魔法": "Flames, Fast Healing",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-096": {
+    "武器候補": "1H Weapon",
+    "防具候補": "Cuirass, Boots, Helmet, Gauntlets, (Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-224": {
+    "行動": [
+      "block",
+      "weapon-melee"
+    ],
+    "参照魔法": "Bound Sword",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-097": {
+    "武器候補": "Dagger",
+    "防具候補": "Thalmor Robes, Thalmor Boots, Thalmor Gloves, Thalmor Hood",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-225": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Flames, Frostbite, Healing, Oakflesh, Sparks, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-081": {
+    "候補": "Thalmor Wizard Loot",
+    "抽選率": "未決"
+  },
+  "action-226": {
+    "行動": [
+      "fire",
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Flame Atronach, Fast Healing, Firebolt, Lightning Bolt, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-227": {
+    "行動": [
+      "fire",
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Banish Daedra, Chain Lightning, Conjure Flame Atronach, Fast Healing, Fireball, Lightning Bolt, Oakflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-228": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Chain Lightning, Conjure Storm Atronach, Fast Healing, Incinerate, Stoneflesh, Thunderbolt, Turn Lesser Undead, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-229": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Banish Daedra, Chain Lightning, Close Wounds, Conjure Storm Atronach, Expel Daedra, Fast Healing, Incinerate, Stoneflesh, Thunderbolt, Turn Undead, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-230": {
+    "行動": [
+      "heal",
+      "shock",
+      "summon",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Banish Daedra, Chain Lightning, Close Wounds, Conjure Storm Atronach, Expel Daedra, Fast Healing, Incinerate, Ironflesh, Thunderbolt, Turn Undead, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-098": {
+    "武器候補": "Mace, Torch",
+    "防具候補": "Steel Boots, Steel Gauntlets, Mage Robes, Mage Hood, Amulet of Stendarr",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-082": {
+    "候補": "Potions, Books",
+    "抽選率": "未決"
+  },
+  "gear-099": {
+    "武器候補": "Dagger",
+    "防具候補": "Mage Robes, Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-231": {
+    "行動": [
+      "fire",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Firebolt, Flames, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-232": {
+    "行動": [
+      "frost",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Ice Spike, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-233": {
+    "行動": [
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Lightning Bolt, Sparks, Oakflesh, Lesser Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-234": {
+    "行動": [
+      "fire",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Flames, Firebolt, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-235": {
+    "行動": [
+      "frost",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Ice Spike, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-236": {
+    "行動": [
+      "shock",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Lightning Bolt, Sparks, Stoneflesh, Steadfast Ward",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-237": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Automaton Resistances; Armor-Piercing Bolts",
+    "参照攻撃表記": "45 damage"
+  },
+  "loot-083": {
+    "候補": "Dwarven Loot",
+    "抽選率": "未決"
+  },
+  "action-238": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Automaton Resistances; Armor-Piercing Bolts",
+    "参照攻撃表記": "90 damage"
+  },
+  "action-239": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Automaton Resistances; Armor-Piercing Bolts",
+    "参照攻撃表記": "135 damage"
+  },
+  "action-240": {
+    "行動": [
+      "natural-melee",
+      "steam"
+    ],
+    "参照魔法": "Steam Breath",
+    "参照特性": "Automaton Resistances",
+    "参照攻撃表記": "75 damage"
+  },
+  "action-241": {
+    "行動": [
+      "fire",
+      "natural-melee"
+    ],
+    "参照魔法": "Fire Breath, Fireball Breath",
+    "参照特性": "Flame Cloak; fire immunity; poison immunity; illusion immunity; soul immunity Trap; 25% Resist Magic; 25% Resist Shock; frost weakness 50%",
+    "参照攻撃表記": "100 damage"
+  },
+  "resist-030": {
+    "fire": {
+      "immune": true
+    },
+    "poison": {
+      "immune": true
+    },
+    "illusion": {
+      "immune": true
+    },
+    "frost": {
+      "weakness": 50
+    },
+    "magic": {
+      "resistance": 25
+    },
+    "shock": {
+      "resistance": 25
+    }
+  },
+  "action-242": {
+    "行動": [
+      "natural-melee",
+      "steam"
+    ],
+    "参照魔法": "Steam Breath",
+    "参照特性": "Automaton Resistances",
+    "参照攻撃表記": "100 damage"
+  },
+  "action-243": {
+    "行動": [
+      "natural-melee",
+      "steam"
+    ],
+    "参照魔法": "Steam Breath",
+    "参照特性": "Automaton Resistances",
+    "参照攻撃表記": "112 damage"
+  },
+  "action-244": {
+    "行動": [
+      "fire",
+      "natural-melee"
+    ],
+    "参照魔法": "Fire Breath, Fireball Breath",
+    "参照特性": "Flame Cloak; fire immunity; poison immunity; illusion immunity; soul immunity Trap; 25% Resist Magic; 25% Resist Shock; frost weakness 50%",
+    "参照攻撃表記": "112 damage"
+  },
+  "action-245": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; frost immunity; magic resistance 25%",
+    "参照攻撃表記": "19.25–28.875"
+  },
+  "resist-031": {
+    "poison": {
+      "immune": true
+    },
+    "frost": {
+      "immune": true
+    },
+    "magic": {
+      "resistance": 25
+    }
+  },
+  "loot-084": {
+    "候補": "Dwemer parts; oil; soul gems; optional core; bolts with Dawnguard",
+    "抽選率": "未決"
+  },
+  "action-246": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; frost immunity; magic resistance 25%",
+    "参照攻撃表記": "27.5–41.25"
+  },
+  "action-247": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; frost immunity; magic resistance 25%",
+    "参照攻撃表記": "55–82.5"
+  },
+  "action-248": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; frost immunity; magic resistance 25%",
+    "参照攻撃表記": "55–82.5"
+  },
+  "action-249": {
+    "行動": [
+      "bolt",
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "poison immunity; frost immunity; magic resistance 25%",
+    "参照攻撃表記": "61.6–92.4"
+  },
+  "action-250": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Automaton Resistances",
+    "参照攻撃表記": "8 damage"
+  },
+  "action-251": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "Automaton Resistances",
+    "参照攻撃表記": "11 damage"
+  },
+  "action-252": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "shock"
+    ],
+    "参照魔法": "Electrical Shock",
+    "参照特性": "Automaton Resistances; Explode on death (shock damage)",
+    "参照攻撃表記": "15 damage"
+  },
+  "action-253": {
+    "行動": [
+      "death-burst",
+      "natural-melee",
+      "shock"
+    ],
+    "参照魔法": "Electrical Shock",
+    "参照特性": "Automaton Resistances; Explode on death (shock damage)",
+    "参照攻撃表記": "22 damage"
+  },
+  "gear-100": {
+    "武器候補": "1H Ancient Nord Weapon",
+    "防具候補": "(Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-254": {
+    "行動": [
+      "block",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "resist-032": {
+    "poison": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 25
+    }
+  },
+  "loot-085": {
+    "候補": "Soul Guard Loot",
+    "抽選率": "未決"
+  },
+  "gear-101": {
+    "武器候補": "Ancient Nord Bow, Ancient Nord Arrows",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-255": {
+    "行動": [
+      "bow"
+    ],
+    "参照魔法": "",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-102": {
+    "武器候補": "[Ancient Nord Bow], [Ancient Nord Arrows], [Ancient Nord War Axe]",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-023": {
+    "候補": [
+      "弓術",
+      "片手武器",
+      "攻撃術",
+      "召喚術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-256": {
+    "行動": [
+      "bow",
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "action-257": {
+    "行動": [
+      "natural-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "33% Resist Frost; Frost Cloak",
+    "参照攻撃表記": "13 damage"
+  },
+  "loot-086": {
+    "候補": "Death Hound Collar, Dog Meat (Minor Treasure)",
+    "抽選率": "未決"
+  },
+  "gear-103": {
+    "武器候補": "Miraak’s Sword, Miraak’s Staff",
+    "防具候補": "Miraak’s Mask, Miraak’s Robes, Miraak’s Boots, Miraak’s Gloves",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-258": {
+    "行動": [
+      "fire",
+      "frost",
+      "heal",
+      "shock",
+      "shout",
+      "stagger",
+      "ward",
+      "weapon-melee"
+    ],
+    "参照魔法": "Dragon Aspect Shout, Become Ethereal Shout, Cyclone Shout, Fire Breath Shout, Frost Breath Shout, Souleater Shout, Unrelenting Force Shout, Whirlwind Sprint Shout, Chain Lightning, Fast Healing, Greater Ward, Lightning Bolt, Lightning Cloak, Sparks",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-104": {
+    "武器候補": "",
+    "防具候補": "[Dragon Priest Robes]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "skills-024": {
+    "候補": [
+      "攻撃術",
+      "召喚術",
+      "回復・防護術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-259": {
+    "行動": [
+      "fire",
+      "summon",
+      "ward"
+    ],
+    "参照魔法": "Greater Ward, Conjure Flame Atronach, Fireball, Ebonyflesh, Command Daedra, Incinerate",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-087": {
+    "候補": "Bone Meal, Gold",
+    "抽選率": "未決"
+  },
+  "action-260": {
+    "行動": [
+      "frost",
+      "summon",
+      "ward"
+    ],
+    "参照魔法": "Ice Storm, Greater Ward, Conjure Frost Atronach, Command Daedra, Ebonyflesh, Icy Spear",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-261": {
+    "行動": [
+      "shock",
+      "summon",
+      "ward"
+    ],
+    "参照魔法": "Greater Ward, Conjure Storm Atronach, Chain Lightning, Thunderbolt, Command Daedra, Ebonyflesh",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-105": {
+    "武器候補": "",
+    "防具候補": "Ahzidal, [Acolyte Robes]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-262": {
+    "行動": [
+      "fire",
+      "raise",
+      "ward"
+    ],
+    "参照魔法": "Fire Stream, Ebonyflesh, Flame Cloak, Raise Zombie, Revenant, Greater Ward",
+    "参照特性": "Waterwalking; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-106": {
+    "武器候補": "",
+    "防具候補": "Dukaan, [Acolyte Robes]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-263": {
+    "行動": [
+      "summon",
+      "ward"
+    ],
+    "参照魔法": "Conjure Seeker, Frost Stream, Ebonyflesh, Frost Cloak, Greater Ward",
+    "参照特性": "Waterwalking; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-107": {
+    "武器候補": "",
+    "防具候補": "Zahkriisos, [Acolyte Robes]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-264": {
+    "行動": [
+      "shock",
+      "summon",
+      "ward"
+    ],
+    "参照魔法": "Conjure Seeker, Ebonyflesh, Lightning Cloak, Greater Ward, (Thunderbolt/Lightning Storm)",
+    "参照特性": "Waterwalking; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-108": {
+    "武器候補": "1H Ancient Nord Weapon",
+    "防具候補": "[Draugr Armor], (Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-088": {
+    "候補": "Draugr Loot",
+    "抽選率": "未決"
+  },
+  "gear-109": {
+    "武器候補": "2H Ancient Nord Weapon",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-110": {
+    "武器候補": "Ancient Nord Bow, Ancient Nord Arrows, Ancient Nord War Axe",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-111": {
+    "武器候補": "1H Ancient Nord Weapon",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-265": {
+    "行動": [
+      "frost",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-112": {
+    "武器候補": "1H/2H Enchanted Ancient Nord Weapon",
+    "防具候補": "[Draugr Armor], (Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-266": {
+    "行動": [
+      "block",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-267": {
+    "行動": [
+      "frost",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frostbite, Ice Spike",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-268": {
+    "行動": [
+      "block",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Disarm Shout, Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-269": {
+    "行動": [
+      "frost",
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Frost Atronach, Frostbite, Ice Spike",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-270": {
+    "行動": [
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-271": {
+    "行動": [
+      "bow",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-272": {
+    "行動": [
+      "block",
+      "frost",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Disarm Shout, Unrelenting Force Shout, Frost Breath Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-113": {
+    "武器候補": "1H Ancient Nord Weapon",
+    "防具候補": "[Draugr Armor], (Dented Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-114": {
+    "武器候補": "1H Ebony Weapon",
+    "防具候補": "[Draugr Armor], (Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-273": {
+    "行動": [
+      "block",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frost Cloak, Disarm Shout, Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-115": {
+    "武器候補": "1H Ebony Weapon",
+    "防具候補": "[Draugr Armor], (Ebony Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-274": {
+    "行動": [
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frost Cloak, Disarm Shout, Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-116": {
+    "武器候補": "2H Ebony Weapon",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-117": {
+    "武器候補": "Ancient Nord Bow, Orcish Arrows, Ancient Nord War Axe",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-275": {
+    "行動": [
+      "bow",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frost Cloak, Disarm Shout, Unrelenting Force Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "action-276": {
+    "行動": [
+      "block",
+      "frost",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frost Cloak, Disarm Shout, Unrelenting Force Shout, Frost Breath Shout",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-118": {
+    "武器候補": "Ebony Bow, Ebony Arrows, Ancient Nord War Axe",
+    "防具候補": "[Draugr Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-277": {
+    "行動": [
+      "bow",
+      "shout",
+      "stagger",
+      "weapon-melee"
+    ],
+    "参照魔法": "Frost Cloak, Disarm Shout, Unrelenting Force Shout",
+    "参照特性": "poison immunity; frost resistance 50%",
+    "参照攻撃表記": ""
+  },
+  "resist-033": {
+    "poison": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 50
+    }
+  },
+  "gear-119": {
+    "武器候補": "1H/2H Ebony Weapon",
+    "防具候補": "[Draugr Armor], (Iron Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-120": {
+    "武器候補": "(Dragonbone Mace)",
+    "防具候補": "(Dragonplate Armor), (Dragonplate Gauntlets), (Dragonplate Boots), (Dragonplate Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-278": {
+    "行動": [
+      "block",
+      "bow",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "25% Resist Frost; 10% Resist Magic; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "resist-034": {
+    "poison": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 25
+    },
+    "magic": {
+      "resistance": 10
+    }
+  },
+  "loot-089": {
+    "候補": "(Dragonbone Mace), Black Soul Gem",
+    "抽選率": "未決"
+  },
+  "gear-121": {
+    "武器候補": "(Dragonbone Battle-axe)",
+    "防具候補": "(Dragonplate Armor), (Dragonplate Gauntlets), (Dragonplate Boots), (Dragonplate Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-090": {
+    "候補": "(Dragonbone Battleaxe), Black Soul Gem",
+    "抽選率": "未決"
+  },
+  "gear-122": {
+    "武器候補": "(Dragonbone Bow, Dragonbone Arrows)",
+    "防具候補": "(Dragonplate Armor), (Dragonplate Gauntlets), (Dragonplate Boots), (Dragonplate Shield)",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-279": {
+    "行動": [
+      "block",
+      "bow"
+    ],
+    "参照魔法": "",
+    "参照特性": "25% Resist Frost; 10% Resist Magic; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "loot-091": {
+    "候補": "(Dragonbone Bow), (Dragonbone Arrows), Black Soul Gem",
+    "抽選率": "未決"
+  },
+  "skills-025": {
+    "候補": [
+      "攻撃術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-280": {
+    "行動": [
+      "frost"
+    ],
+    "参照魔法": "Frostbite, Ice Spike",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "skills-026": {
+    "候補": [
+      "攻撃術",
+      "召喚術"
+    ],
+    "技能値": "未決",
+    "Perk": "未決"
+  },
+  "action-281": {
+    "行動": [
+      "frost",
+      "summon"
+    ],
+    "参照魔法": "Frostbite, Ice Spike",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-123": {
+    "武器候補": "Executioner’s Axe",
+    "防具候補": "(Reaper Robe), (Reaper Hood), (Reaper Bracers)",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-282": {
+    "行動": [
+      "bow",
+      "natural-melee",
+      "poison-projectile",
+      "shout",
+      "stagger"
+    ],
+    "参照魔法": "Vile Vapor, Unrelenting Force Shout",
+    "参照特性": "25% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "loot-092": {
+    "候補": "Daedra Heart, Black Soul Gem",
+    "抽選率": "未決"
+  },
+  "gear-124": {
+    "武器候補": "1H Ancient Nord Weapon, (Shield)",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-093": {
+    "候補": "Bone Meal",
+    "抽選率": "未決"
+  },
+  "gear-125": {
+    "武器候補": "Ancient Nord Sword",
+    "防具候補": "[Skeleton Warrior Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-283": {
+    "行動": [
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity",
+    "参照攻撃表記": ""
+  },
+  "loot-094": {
+    "候補": "Bone Meal, (Skeleton Loot)",
+    "抽選率": "未決"
+  },
+  "gear-126": {
+    "武器候補": "(Ancient Nord Greatsword / Battleaxe / Warhammer)",
+    "防具候補": "[Skeleton Warlord Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-284": {
+    "行動": [
+      "heavy-strike",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-127": {
+    "武器候補": "2H Ancient Nord Weapon",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "gear-128": {
+    "武器候補": "Ancient Nord Bow, Ancient Nord Arrows",
+    "防具候補": "[Skeleton Archer Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-285": {
+    "行動": [
+      "bow"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity",
+    "参照攻撃表記": ""
+  },
+  "action-286": {
+    "行動": [
+      "bow"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "gear-129": {
+    "武器候補": "Ancient Nord Sword",
+    "防具候補": "[Warlock Hood]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "loot-095": {
+    "候補": "Bone Meal, (Skeleton Loot), (Spellbook)",
+    "抽選率": "未決"
+  },
+  "gear-130": {
+    "武器候補": "Ancient Nord Sword",
+    "防具候補": "[Skeleton Warlock Armor], [Warlock Hood]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-287": {
+    "行動": [
+      "frost",
+      "raise",
+      "weapon-melee"
+    ],
+    "参照魔法": "Ice Spike, Ice Storm, Reanimate Corpse",
+    "参照特性": "50% Resist Frost; poison immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-131": {
+    "武器候補": "Ebony Bow, Ebony Arrows, Ancient Nord War Axe",
+    "防具候補": "[Skeleton Archer Armor]",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-288": {
+    "行動": [
+      "bow",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-132": {
+    "武器候補": "(1H Sword/1H Axe)",
+    "防具候補": "(Vampire Armor/Vampire Robes), Vampire Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-289": {
+    "行動": [
+      "drain",
+      "invisible",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "loot-096": {
+    "候補": "Vampire Loot, (Gold)",
+    "抽選率": "未決"
+  },
+  "action-290": {
+    "行動": [
+      "drain",
+      "invisible",
+      "raise",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, (Raise Zombie)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "gear-133": {
+    "武器候補": "(1H Sword/1H Axe/1H Mace)",
+    "防具候補": "Vampire Armor, Vampire Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-291": {
+    "行動": [
+      "drain",
+      "fire",
+      "frost",
+      "invisible",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, (Flames/Frostbite/Sparks), (Firebolt/Ice Spike/Lightning Bolt), (Ice Storm/Fireball/Chain Lightning)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; poison immunity; No Regen in Sunlight; Increased Unarmed Damage",
+    "参照攻撃表記": ""
+  },
+  "action-292": {
+    "行動": [
+      "drain",
+      "invisible",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; poison immunity; No Regen in Sunlight; Increased Unarmed Damage",
+    "参照攻撃表記": ""
+  },
+  "gear-134": {
+    "武器候補": "Harkon’s Sword",
+    "防具候補": "Vampire Royal Armor, Vampire Boots",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-293": {
+    "行動": [
+      "drain",
+      "invisible",
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "Conjure Gargoyle, Drain Life, Invisibility, [Level-Dependent Spells]",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "loot-097": {
+    "候補": "Necklace of Magic Suppression, Ring of Eminent Destruction, Vampire Dust, Potions, Jewelry, Black Soul Gem",
+    "抽選率": "未決"
+  },
+  "gear-135": {
+    "武器候補": "Harkon’s Sword",
+    "防具候補": "Vampire Royal Armor, Vampire Boots, (Vampire Lord Cape)",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "action-294": {
+    "行動": [
+      "block",
+      "drain",
+      "natural-melee",
+      "raise",
+      "summon"
+    ],
+    "参照魔法": "Shadow Shield, Swarm of Bats, Mistform, Conjure Gargoyle, Revenant, Reanimate Corpse, Raise Zombie, Vampiric Drain, Drain Life",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "resist-035": {
+    "paralysis": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 50
+    }
+  },
+  "action-295": {
+    "行動": [
+      "drain",
+      "invisible",
+      "natural-melee",
+      "summon"
+    ],
+    "参照魔法": "Conjure Gargoyle, Drain Life, Invisibility, [Level-Dependent Spells]",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "action-296": {
+    "行動": [
+      "drain",
+      "frost",
+      "invisible",
+      "raise",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, Ice Spike, (Reanimate Corpse)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "action-297": {
+    "行動": [
+      "drain",
+      "frost",
+      "invisible",
+      "raise",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, Ice Spike, Lightning Bolt, (Reanimate Corpse)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "action-298": {
+    "行動": [
+      "drain",
+      "frost",
+      "invisible",
+      "raise",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, Ice Spike, Lightning Bolt, (Revenant)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "action-299": {
+    "行動": [
+      "drain",
+      "frost",
+      "invisible",
+      "raise",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, Chain Lightning, Ice Storm, (Revenant)",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "action-300": {
+    "行動": [
+      "drain",
+      "frost",
+      "invisible",
+      "raise",
+      "shock",
+      "weapon-melee"
+    ],
+    "参照魔法": "Vampire Drain Life, Invisibility, Chain Lightning, Thunderbolt, Ice Storm, Icy Spear, Revenant",
+    "参照特性": "50% Resist Frost; 50% Weak to Fire; No Regen in Sunlight",
+    "参照攻撃表記": ""
+  },
+  "action-301": {
+    "行動": [
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "resist-036": {
+    "poison": {
+      "immune": true
+    },
+    "paralysis": {
+      "immune": true
+    },
+    "frost": {
+      "resistance": 50
+    }
+  },
+  "gear-136": {
+    "武器候補": "[2H Ancient Nord Weapon]",
+    "防具候補": "",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  },
+  "action-302": {
+    "行動": [
+      "summon",
+      "weapon-melee"
+    ],
+    "参照魔法": "",
+    "参照特性": "50% Resist Frost; poison immunity; paralysis immunity",
+    "参照攻撃表記": ""
+  },
+  "gear-137": {
+    "武器候補": "leaping bite",
+    "防具候補": "",
+    "攻防": "固有。装着品がある場合は記載を維持",
+    "装備抽選": "未決"
+  },
+  "loot-098": {
+    "候補": "Skeever Tail",
+    "抽選率": "未決"
+  },
+  "action-303": {
+    "行動": [
+      "flee",
+      "flight"
+    ],
+    "参照魔法": "",
+    "参照特性": "",
+    "参照攻撃表記": ""
+  },
+  "loot-099": {
+    "候補": "Mort Flesh",
+    "抽選率": "未決"
+  },
+  "gear-138": {
+    "武器候補": "",
+    "防具候補": "Dwarven armor",
+    "攻防": "装備・技能",
+    "装備抽選": "未決"
+  }
+}

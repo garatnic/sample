@@ -55,4 +55,4 @@
 
 - [固定ダンジョン仕様](DUNGEON_SPECIFICATION.md)・[作成ルール](DUNGEON_CREATION_RULES.md)・[制作一覧](DUNGEON_CATALOG.md)：2026-11-30追加決定。DEV-060で20個を実装。
 
-- [汎用MOBカタログ設計案（DEV-121）](mob-catalog/README.md)。系統・能力値案・共通戦闘と固定ダンジョンの対応。
+- [汎用MOBカタログ（DEV-122）](mob-catalog/README.md)。全611参照行の本作向け定義案と既存配置への対応。
