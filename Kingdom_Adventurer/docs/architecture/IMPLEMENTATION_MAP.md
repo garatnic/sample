@@ -1,6 +1,6 @@
 # 仕様・実装対応表 — Kingdom Adventurer
 
-基準: 2026-12-02 / ver.79 / DEV-133 / 実装コミット `81e35ccdc3e810d3c4e4d4967442500ad61d4804`。
+基準: 2026-12-02 / ver.80 / DEV-134 / 実装コミット `db4d6cffab0911e8248bbf241cd562fe885a06f3`。
 正本: [現行仕様書](../specifications/current/CURRENT_SPECIFICATIONS.md)。全59仕様・実装ファイル45件。パスは `Kingdom_Adventurer/game/` 相対。主な処理・設定・呼出箇所・DOM/CSSの目印を示す。目標仕様IDの定義は[分野別統合仕様](../specifications/README.md)を参照。
 
 ## 検証の記録

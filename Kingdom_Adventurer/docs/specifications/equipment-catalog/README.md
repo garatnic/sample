@@ -70,3 +70,7 @@ Pythonで全参照行の処理状態、IDの一意性、基礎値の一致、素
 ## DEV-133 実装対応（ver.79）
 
 上の現行比較はDEV-126作成当時の記録。既存16件の実装IDは対照表の `current_id` を維持し、基礎攻撃・防御を設計値と照合した。追加対応は `ka-eq-iron-war-axe` → `iron-war-axe`、`ka-eq-iron-greatsword` → `iron-greatsword`、`ka-eq-steel-sword` → `steel-sword`、`ka-eq-steel-helmet` → `steel-helmet`。現行の購入・装備・保存経路で利用できる。正式配置・流通は工程⑫。
+
+## DEV-134 実装対応（ver.80）
+
+追加9品はDB IDの `ka-eq-` を外したゲームIDで登録。対象は `steel-dagger`、`steel-war-axe`、`steel-mace`、`steel-greatsword`、`steel-warhammer`、`leather-helmet`、`iron-boots`、`steel-armor`、`steel-shield`。鉄の兜は既存IDで重装に修正。鋼鉄の盾は受動防具として重装技能を使う。現行の店頭補充経路で利用でき、正式流通は工程⑫。
