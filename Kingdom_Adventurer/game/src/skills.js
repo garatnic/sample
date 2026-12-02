@@ -1,4 +1,4 @@
-import { gainExperience } from './growth.js?v=88';
+import { gainExperience } from './growth.js?v=89';
 
 export const initialSkill = 15;
 export const maxSkill = 100;

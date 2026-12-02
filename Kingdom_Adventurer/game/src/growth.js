@@ -1,4 +1,4 @@
-import { settings } from './settings.js?v=88';
+import { settings } from './settings.js?v=89';
 
 const growth = {
   hpPerLevel: 10,

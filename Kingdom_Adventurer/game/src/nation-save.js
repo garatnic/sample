@@ -1,7 +1,7 @@
 import { mobSettings } from './mob-settings.js?v=51';
 import { firstMinuteOfDay, gameDay } from './clock.js?v=34';
-import { nationLayouts } from './nation-layout.js?v=88';
-import { actionNames, assignRoles, capacity, createNationSimulation, gatherAction, nextPick, refreshNationDemand, taskSchedule, wanderPoints } from './nation-simulation.js?v=88';
+import { nationLayouts } from './nation-layout.js?v=89';
+import { actionNames, assignRoles, capacity, createNationSimulation, gatherAction, nextPick, refreshNationDemand, taskSchedule, wanderPoints } from './nation-simulation.js?v=89';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';

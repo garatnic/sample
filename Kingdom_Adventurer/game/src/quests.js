@@ -1,7 +1,7 @@
-import { guildDoors } from './world.js?v=88';
-import { nationLayouts } from './nation-layout.js?v=88';
-import { enemyTypes } from './settings.js?v=88';
-import { items } from './equipment.js?v=88';
+import { guildDoors } from './world.js?v=89';
+import { nationLayouts } from './nation-layout.js?v=89';
+import { enemyTypes } from './settings.js?v=89';
+import { items } from './equipment.js?v=89';
 
 const templates = [
   { id: 'rats', title: '大ネズミの討伐', targets: { rat: 2 }, reward: 14 },

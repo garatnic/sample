@@ -1,17 +1,17 @@
-import { dungeons } from '../game/src/dungeons.js?v=88';
+import { dungeons } from '../game/src/dungeons.js?v=89';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createSkills } from '../game/src/skills.js?v=88';
+import { createSkills } from '../game/src/skills.js?v=89';
 import { gameDay, nextMorningMinute } from '../game/src/clock.js?v=34';
-import { createEncounters, hitMob, mobAttackDamage, mobAttackInterval, mobDefense, updateCombat } from '../game/src/combat.js?v=88';
-import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=88';
+import { createEncounters, hitMob, mobAttackDamage, mobAttackInterval, mobDefense, updateCombat } from '../game/src/combat.js?v=89';
+import { chunkAt, advanceMobWorld, createMobWorld, mobGroup, removeMob } from '../game/src/mob-world.js?v=89';
 import { mobSettings } from '../game/src/mob-settings.js?v=51';
-import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=88';
-import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=88';
-import { mobTypes } from '../game/src/settings.js?v=88';
-import { collectLoot, dropLoot } from '../game/src/loot.js?v=88';
-import { items } from '../game/src/equipment.js?v=88';
-import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=88';
+import { advanceNations, createNationSimulation, residentPosition } from '../game/src/nation-simulation.js?v=89';
+import { areas, makeSave, restoreSave } from '../game/src/save-data.js?v=89';
+import { mobTypes } from '../game/src/settings.js?v=89';
+import { collectLoot, dropLoot } from '../game/src/loot.js?v=89';
+import { items } from '../game/src/equipment.js?v=89';
+import { field, inTown, shopDoors, start, terrainAt } from '../game/src/world.js?v=89';
 
 const floor = dungeons[0].floors[0];
 
@@ -280,6 +280,52 @@ test('MOB-08: dungeon archers respect cover, persist arrows and switch to melee'
     updateCombat(state, 0);
     assert.equal(state.player.hp, hp - 4 * 1.075);
     assert.equal(enemy.cooldown, 0.5);
+  } finally {
+    home.kind = originalKind;
+  }
+});
+
+test('MOB-09: dungeon fire mages spend and restore MP, respect cover and fall back to melee', () => {
+  const home = floor.spawns[0];
+  const originalKind = home.kind;
+  home.kind = 'novice-fire-mage';
+  try {
+    const state = gameState(createNationSimulation(), createMobWorld(0));
+    const areaStates = new Map(areas.map(area => [area, {
+      encounters: createEncounters(area.spawns), lootDrops: [],
+    }]));
+    Object.assign(state, areaStates.get(floor));
+    Object.assign(state.player, { x: home.x + 80, y: home.y, cooldown: 10, fireResistance: 0.5 });
+    state.dungeonBlocks = () => true;
+    updateCombat(state, 0);
+    const enemy = state.encounters[0].enemy;
+    assert.equal(enemy.mp, 100);
+    assert.equal(state.player.hp, 100);
+
+    state.dungeonBlocks = null;
+    updateCombat(state, 0);
+    const mpAfterCast = 100 - 14 * (1 - 15 / 400) ** 0.65;
+    assert.equal(enemy.mp, mpAfterCast);
+    assert.equal(enemy.cooldown, 1);
+    assert.equal(state.player.hp, 96);
+    updateCombat(state, 0.25);
+    assert.equal(enemy.mp, mpAfterCast + 0.25);
+    assert.equal(state.player.hp, 96);
+
+    Object.assign(state.player, { x: home.x, y: home.y });
+    const data = makeSave(state, areaStates, 0);
+    const restored = restoreSave(data).areaStates.get(floor).encounters[0].enemy;
+    assert.equal(restored.mp, mpAfterCast + 0.25);
+    assert.equal(restored.cooldown, 0.75);
+    data.areas.find(area => area.id === floor.id).encounters[0].enemy.mp = 101;
+    assert.throws(() => restoreSave(data), /Invalid save data/);
+
+    Object.assign(enemy, { mp: 0, cooldown: 0 });
+    const hp = state.player.hp;
+    updateCombat(state, 0);
+    assert.equal(enemy.mp, 0);
+    assert.equal(enemy.cooldown, 0.5);
+    assert.equal(state.player.hp, hp - 4 * 1.075);
   } finally {
     home.kind = originalKind;
   }

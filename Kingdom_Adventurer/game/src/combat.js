@@ -1,12 +1,12 @@
-import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=88';
-import { animalTypes, mobTypes, settings } from './settings.js?v=88';
-import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=88';
-import { field } from './world.js?v=88';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=88';
-import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=88';
-import { recordDefeat } from './quests.js?v=88';
-import { spellMpCost } from './recovery.js?v=88';
-import { dropLoot } from './loot.js?v=88';
+import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=89';
+import { animalTypes, mobTypes, settings } from './settings.js?v=89';
+import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=89';
+import { field } from './world.js?v=89';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=89';
+import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=89';
+import { recordDefeat } from './quests.js?v=89';
+import { maxMp, spellMpCost } from './recovery.js?v=89';
+import { dropLoot } from './loot.js?v=89';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
   const reductionBasisPoints = Math.min(8000, Math.max(0, defense) * 12);
@@ -89,7 +89,8 @@ export function updateCombat(state, dt, hunt = false) {
       const type = mobTypes[home.kind];
       encounter.enemy = { id: `enemy-${home.id}-${++encounter.generation}`,
         kind: home.kind, x: home.x, y: home.y, hp: type.maxHp, maxHp: type.maxHp, cooldown: 0, flash: 0, flee: 0, hunted: false,
-        ...(type.rangedShots && { shotsLeft: type.rangedShots }) };
+        ...(type.rangedShots && { shotsLeft: type.rangedShots }),
+        ...(type.castsFlames && { mp: type.maxMp }) };
     }
     const enemy = encounter.enemy;
     if (!enemy || animalTypes[enemy.kind]) continue;
@@ -97,6 +98,7 @@ export function updateCombat(state, dt, hunt = false) {
     if (home) {
       enemy.flash = Math.max(0, enemy.flash - dt);
       enemy.cooldown = Math.max(0, enemy.cooldown - dt);
+      if (type.castsFlames) enemy.mp = Math.min(type.maxMp, enemy.mp + type.maxMp * 0.01 * dt);
     }
     const distance = Math.hypot(player.x - enemy.x, player.y - enemy.y);
     const chasing = home
@@ -104,13 +106,23 @@ export function updateCombat(state, dt, hunt = false) {
         && (!state.dungeonBlocks || clearDungeonLine(player, enemy, state.dungeonBlocks))
       : distance < config.aggro;
     const rangedWeapon = home && enemy.shotsLeft > 0 ? type.rangedWeaponId : undefined;
-    const reach = rangedWeapon ? type.rangedReach : config.reach;
+    const spellCost = home && type.castsFlames ? spellMpCost(type, flames.baseMp, 'destruction') : Infinity;
+    const casting = enemy.mp >= spellCost;
+    const reach = casting ? flames.range : rangedWeapon ? type.rangedReach : config.reach;
     if (chasing && distance <= reach + 1e-6) {
       if (enemy.cooldown === 0) {
-        player.hp = Math.max(0, player.hp - mobAttackDamage(type, defenseRating(player), enemyDamageMultiplier, rangedWeapon));
-        player.flash = 0.22;
-        enemy.cooldown = mobAttackInterval(type, rangedWeapon);
-        if (rangedWeapon) enemy.shotsLeft--;
+        let damage;
+        if (casting) {
+          enemy.mp -= spellCost;
+          enemy.cooldown = flames.interval;
+          damage = fireSpellDamage(player, maxMp, flames, enemyDamageMultiplier, Math.random);
+        } else {
+          damage = mobAttackDamage(type, defenseRating(player), enemyDamageMultiplier, rangedWeapon);
+          enemy.cooldown = mobAttackInterval(type, rangedWeapon);
+          if (rangedWeapon) enemy.shotsLeft--;
+        }
+        player.hp = Math.max(0, player.hp - (damage ?? 0));
+        if (damage > 0) player.flash = 0.22;
         if (player.hp === 0) return;
       }
     } else if (home) {
@@ -231,7 +243,8 @@ function castFireSpell(state, spell, random) {
   let defeated = 0;
   for (const encounter of targets) {
     const { enemy } = encounter;
-    const damage = fireSpellDamage(enemy, spell, random);
+    const profile = mobTypes[enemy.kind];
+    const damage = fireSpellDamage(enemy, profile.maxMp, spell, settings.difficulty.playerDamageMultiplier, random, profile);
     if (damage === null) {
       absorbed++;
       continue;
@@ -255,19 +268,18 @@ function castFireSpell(state, spell, random) {
   return true;
 }
 
-function fireSpellDamage(enemy, spell, random) {
-  const type = mobTypes[enemy.kind];
+function fireSpellDamage(target, targetMaxMp, spell, multiplier, random, type = target) {
   const absorption = Math.min(1, type.spellAbsorption ?? 0);
   if (absorption > 0 && random() < absorption) {
-    if (Number.isFinite(enemy.mp) && Number.isFinite(type.maxMp)) {
-      enemy.mp = Math.min(type.maxMp, enemy.mp + spell.baseMp);
+    if (Number.isFinite(target.mp) && Number.isFinite(targetMaxMp)) {
+      target.mp = Math.min(targetMaxMp, target.mp + spell.baseMp);
     }
     return null;
   }
   if (type.fireImmune) return 0;
   const magic = 1 - Math.min(0.85, type.magicResistance ?? 0);
   const fire = 1 - Math.min(0.85, type.fireResistance ?? 0);
-  return spell.damage * magic * fire * settings.difficulty.playerDamageMultiplier;
+  return spell.damage * magic * fire * multiplier;
 }
 
 export function hitMob(actor, enemy, playerHit = false) {

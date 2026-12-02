@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { dungeonData } from '../game/src/dungeon-data.js?v=73';
-import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=88';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=88';
-import { createSkills } from '../game/src/skills.js?v=88';
-import { enemyTypes, settings } from '../game/src/settings.js?v=88';
-import { field, inTown, movePlayer } from '../game/src/world.js?v=88';
+import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=89';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=89';
+import { createSkills } from '../game/src/skills.js?v=89';
+import { enemyTypes, settings } from '../game/src/settings.js?v=89';
+import { field, inTown, movePlayer } from '../game/src/world.js?v=89';
 
 const { tile } = settings;
 const roomFor = area => ({ encounters: createEncounters(area.spawns) });

@@ -1,11 +1,11 @@
-import { dungeons } from './dungeons.js?v=88';
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=88';
-import { animalTypes, settings } from './settings.js?v=88';
-import { buildings, field } from './world.js?v=88';
+import { dungeons } from './dungeons.js?v=89';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=89';
+import { animalTypes, settings } from './settings.js?v=89';
+import { buildings, field } from './world.js?v=89';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=88';
+import { modeFor, residentPosition } from './nation-simulation.js?v=89';
 
-import { harvestSeconds, sourceQuantity } from './trees.js?v=88';
+import { harvestSeconds, sourceQuantity } from './trees.js?v=89';
 
 const fruitOffsets = [[-11, -24], [6, -27], [-4, -34], [10, -17], [-9, -15], [1, -21], [11, -32], [-15, -21]];
 
@@ -17,6 +17,11 @@ const enemySprites = {
     [-8, -17, 16, 13, '#6e5636'], [-6, -25, 12, 9, '#4b462e'],
     [-4, -22, 8, 6, '#c18b67'], [9, -18, 3, 15, '#b58c54'],
     [7, -20, 3, 3, '#b58c54'], [7, -4, 3, 3, '#b58c54'],
+  ],
+  'novice-fire-mage': [
+    [-6, -5, 5, 6, '#352c2a'], [1, -5, 5, 6, '#352c2a'],
+    [-8, -18, 16, 15, '#a54434'], [-6, -25, 12, 9, '#642d38'],
+    [-4, -22, 8, 6, '#c18b67'], [8, -15, 4, 5, '#ffd386'],
   ],
   bandit: [
     [-6, -5, 5, 6, '#352c2a'], [1, -5, 5, 6, '#352c2a'],

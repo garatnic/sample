@@ -1,5 +1,5 @@
-import { buildings, field } from './world.js?v=88';
-import { settings } from './settings.js?v=88';
+import { buildings, field } from './world.js?v=89';
+import { settings } from './settings.js?v=89';
 
 function interior(point, box) {
   return point.x > box.left && point.x < box.right && point.y > box.top && point.y < box.bottom;

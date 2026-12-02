@@ -1,27 +1,27 @@
-import { flameFollowups } from './combat.js?v=88';
-import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=88';
-import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=88';
+import { flameFollowups } from './combat.js?v=89';
+import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=89';
+import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=89';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
-import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=88';
-import { maxMp, oakfleshDuration, recoveryDelay } from './recovery.js?v=88';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=88';
+import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=89';
+import { maxMp, oakfleshDuration, recoveryDelay } from './recovery.js?v=89';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=89';
 import { mobSettings } from './mob-settings.js?v=51';
-import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=88';
-import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=88';
-import { enemyTypes, mobTypes, settings } from './settings.js?v=88';
-import { canEquipItem, items } from './equipment.js?v=88';
-import { experienceToNextLevel, maxHealth } from './growth.js?v=88';
+import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=89';
+import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=89';
+import { enemyTypes, mobTypes, settings } from './settings.js?v=89';
+import { canEquipItem, items } from './equipment.js?v=89';
+import { experienceToNextLevel, maxHealth } from './growth.js?v=89';
 import { gameDay } from './clock.js?v=34';
-import { findSource, harvestSeconds } from './trees.js?v=88';
+import { findSource, harvestSeconds } from './trees.js?v=89';
 
-import { createNationSimulation } from './nation-simulation.js?v=88';
-import { captureNations, restoreNations } from './nation-save.js?v=88';
+import { createNationSimulation } from './nation-simulation.js?v=89';
+import { captureNations, restoreNations } from './nation-save.js?v=89';
 
-import { acceptsItem, createShopStock } from './shop.js?v=88';
+import { acceptsItem, createShopStock } from './shop.js?v=89';
 
 import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
-import { createAdventurers, weaponClasses } from './adventurers.js?v=88';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=89';
 
 export const saveFormat = 'kingdom-adventurer';
 export const saveVersion = 23;
@@ -61,7 +61,8 @@ export function captureArea(area, { encounters, lootDrops, unlockedDay, chestOpe
     encounters: encounters.map(({ home, enemy, generation, defeatedDay }) => ({
       id: home.id, generation, defeatedDay,
       enemy: enemy && { x: enemy.x, y: enemy.y, hp: enemy.hp, cooldown: enemy.cooldown, flee: enemy.flee ?? 0, hunted: enemy.hunted ?? false,
-        ...(enemy.shotsLeft !== undefined && { shotsLeft: enemy.shotsLeft }) },
+        ...(enemy.shotsLeft !== undefined && { shotsLeft: enemy.shotsLeft }),
+        ...(enemy.mp !== undefined && { mp: enemy.mp }) },
     })),
   };
 }
@@ -199,15 +200,17 @@ function restoreArea(data, area, day) {
     check(id === home.id && integer(generation)
       && (defeatedDay === null || (integer(defeatedDay, gameDay(0), day) && generation > 0
         && (defeatedDay < day || enemy === null))));
-    const { maxHp, rangedShots } = mobTypes[home.kind];
+    const { maxHp, rangedShots, castsFlames, maxMp: enemyMaxMp } = mobTypes[home.kind];
     check(enemy === null || (generation > 0 && position(enemy, area) && !isDungeonWall(area, enemy.x, enemy.y)
       && number(enemy.hp, Number.MIN_VALUE, maxHp) && number(enemy.cooldown)
       && number(enemy.flee, 0, 3) && typeof enemy.hunted === 'boolean'
-      && (rangedShots ? integer(enemy.shotsLeft, 0, rangedShots) : !Object.hasOwn(enemy, 'shotsLeft'))));
+      && (rangedShots ? integer(enemy.shotsLeft, 0, rangedShots) : !Object.hasOwn(enemy, 'shotsLeft'))
+      && (castsFlames ? number(enemy.mp, 0, enemyMaxMp) : !Object.hasOwn(enemy, 'mp'))));
     return { home, generation, defeatedDay, enemy: enemy && {
       id: `enemy-${home.id}-${generation}`, kind: home.kind, x: enemy.x, y: enemy.y,
       hp: enemy.hp, maxHp, cooldown: enemy.cooldown, flash: 0, flee: enemy.flee, hunted: enemy.hunted,
       ...(rangedShots && { shotsLeft: enemy.shotsLeft }),
+      ...(castsFlames && { mp: enemy.mp }),
     } };
   });
   const lootDrops = data.lootDrops.map(drop => {

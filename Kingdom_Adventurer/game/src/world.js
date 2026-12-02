@@ -1,7 +1,7 @@
-import { dungeonWalkable, isDungeonWall } from './dungeons.js?v=88';
-import { settings } from './settings.js?v=88';
+import { dungeonWalkable, isDungeonWall } from './dungeons.js?v=89';
+import { settings } from './settings.js?v=89';
 
-import { inSettlement, nationLayouts, nationTerrainAt } from './nation-layout.js?v=88';
+import { inSettlement, nationLayouts, nationTerrainAt } from './nation-layout.js?v=89';
 
 export const start = { ...nationLayouts[0].arrival };
 export const buildings = nationLayouts.flatMap(city => city.facilities);

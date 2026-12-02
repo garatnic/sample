@@ -1,5 +1,5 @@
-import { settings } from './settings.js?v=88';
-import { gainSkillExperience, initialSkill } from './skills.js?v=88';
+import { settings } from './settings.js?v=89';
+import { gainSkillExperience, initialSkill } from './skills.js?v=89';
 
 export function playerAttack(player, weapon, ammunition) {
   if (!weapon) return settings.player.damage;

@@ -1,4 +1,4 @@
-import { settings } from './settings.js?v=88';
+import { settings } from './settings.js?v=89';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 const names = [['楡の国', '楡の宿場町'], ['紫峰の国', '紫峰の開拓町'], ['杉谷の国', '杉谷の市場町']];

@@ -1,10 +1,10 @@
-import { dungeons } from './dungeons.js?v=88';
+import { dungeons } from './dungeons.js?v=89';
 import { exactGameMinutes } from './clock.js?v=34';
-import { mobAttackDamage, mobAttackInterval, mobDefense, physicalDamage } from './combat.js?v=88';
+import { mobAttackDamage, mobAttackInterval, mobDefense, physicalDamage } from './combat.js?v=89';
 import { mobSettings as config } from './mob-settings.js?v=51';
-import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=88';
-import { animalTypes, mobTypes, settings } from './settings.js?v=88';
-import { buildings, field, terrainAt } from './world.js?v=88';
+import { advanceNations, removeResident, residentPosition } from './nation-simulation.js?v=89';
+import { animalTypes, mobTypes, settings } from './settings.js?v=89';
+import { buildings, field, terrainAt } from './world.js?v=89';
 
 export const mobGroup = kind => Object.hasOwn(animalTypes, kind) ? 'animal' : 'enemy';
 const groups = ['animal', 'enemy'];
