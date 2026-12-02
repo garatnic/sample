@@ -151,3 +151,7 @@
 ## DEV-142 盗賊弓兵
 
 `mob.bandits.bandit.archer.1` → `bandit-archer`。DBのHP35を採用し、長弓、鉄の矢12本、鉄の短剣、技能15、射程5マスを暫定設定。固定ダンジョンで遠隔戦闘を使う。正式配置は⑫。
+
+## DEV-143 火術師見習い
+
+`mob.fire-mage.novice-fire-mage.1` → `novice-fire-mage`。DBのHP50・MP100と火炎放射・短剣を採用。射程、間隔、技能、近接代替は暫定。防護魔法は後続。正式配置は⑫。
