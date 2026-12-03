@@ -26,3 +26,11 @@ Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.c
 | 大型MOD候補 | Legacy of the Dragonborn。Tuxbornの導入元アーカイブ名は 6.10.1、プロファイルで有効。同版の日本語化配布を確認、ZIP/XML本体および利用条件は未確認 |
 
 配布元は [Legacy of the Dragonborn SSE 日本語化 Version 6.10.1（#483）](https://skyrimspecialedition.2game.info/detail.php?id=11802#c11802_483)。
+
+## 工程1の再確認（2026-12-03 JST）
+
+- 今回の管理プロファイルでは `D:\Wabbajack` が書き込み許可範囲に入っている。PowerShellで直接指定した `D:\Wabbajack`、`Downloads`、`Japanese` の読み取り、`D:\Wabbajack` での一時ファイル作成とACL照会はいずれもアクセス拒否。D:のドライブ認識は確認できたが、空き容量と拒否元は未確認。恒久保存先は `D:\Wabbajack\Japanese`。
+- Tuxbornの実行ファイル（1.6.1170.0）とxTranslatorの実行ファイル（1.6.0.13）は実際に読み取り可能。MO2選択プロファイルの `skyrim.ini` は `sLanguage=ENGLISH`。MO2自体の表示言語は日本語設定。
+- xTranslatorの `UserDictionaries\SkyrimSE` にある英日SST 9件は全件読み取り可能。TuxbornおよびSteamの標準Dataで日本語名の展開済み文字列ファイルは見つからず、SSTの公式データとの対応・出典ビルドは未検証。
+- 選択プロファイルの `plugins.txt` で `LegacyoftheDragonborn.esm` の有効状態を再確認。公開ページと投稿者コメントで6.10.1用の日本語化配布を確認したが、ダウンロードの取得に失敗したためアーカイブ内のXMLと利用条件は未確認。取得先は上記リンクの Version 6.10.1 の DOWNLOAD。保存予定先は `D:\Wabbajack\Japanese\Sources`。
+- 前回の調査記録を引き継いだ。前回の一時フォルダは今回の検索範囲で特定できず、再利用できる生成済み辞書・メモリも確認できなかった。今回の生成は辞書0件、翻訳メモリ0件。構文・競合・出典の検証は未着手。
