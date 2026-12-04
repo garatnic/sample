@@ -66,7 +66,7 @@ WORKが選定済み。すべての取得リンクへの自動アクセスはHTTP
 - 版違いは、受領後に英語原文・識別子・対象フィールドの一致が確かめられた行だけ参照に使う。Sa’chilは第1回のXMLに日本語原文が多かったため別の配布を選定。Lucienは本体用を指定済み（第1回はAE追加パッチのみ）。
 - 500〜999件でも、長文クエスト、頻出用語、取得済み大型MODとの関連、配布版一致による削減効果を考慮した。候補数は埋込フィールドの予備調査値。重複プラグインと未計測形式を含む確定分母は工程3で算定する。
 
-## 第3回（13件）
+## 第3回（13件・受領分の検証済み）
 
 WORKが導入版、翻訳負荷、既存資産の不足と照合可能性から選定した。全件で自動アクセスはHTTP 403のため、ブラウザで指定項目を取得し、元のファイル名のまま展開せず `D:\Wabbajack\Japanese\Sources` に保存する。
 
@@ -89,3 +89,19 @@ WORKが導入版、翻訳負荷、既存資産の不足と照合可能性から�
 - Sa’chilは第2回に指定した #2 が未確認。受領した追加の `12792 (1).7z` は第1回の #6 と同じ内容だった。表の346 KBを指定する。
 - 版違いはWORKが原文・対象プラグイン・識別子・フィールドを照合する。未確認項目は取り込みを保留する。Lucien本体は翻訳済みESPの1.6.2を受領したが、導入版1.7.2の原文と直接照合できる素材がなく保留。今回の再ダウンロード対象からは外した。
 - GLENMORIL、VIGILANT、UNSLAAD、DAC0DAは導入済み日本語原版を優先して確認する。原版のあるMODに、別途ダウンロードする翻訳は指定していない。
+
+## 第4回（7件）
+
+翻訳負荷と取得済み資産の不足からWORKが選定した。ブラウザで指定ファイルを取得し、そのまま `D:\Wabbajack\Japanese\Sources` に保存する。自動取得では6件がHTTP 403で、Brumaは配布ページの表示まで確認した。
+
+| 順位 | MOD | 導入版 | 指定ファイル | 取得先 |
+|---:|---|---|---|---|
+| 1 | Beyond Skyrim – Bruma | 1.6.4 | 日本語化 1.6.3(CS) #353（2023-09-19、1 MB。「続きを見る」から該当版） | [配布ページ](https://skyrimspecialedition.2game.info/detail.php?id=10917) |
+| 2 | INIGO | 2.4C | XML (xTranslator) 2.4C-fixed1（file ID 129819） | [取得先](https://www.nexusmods.com/skyrimspecialedition/mods/33800?tab=files&file_id=129819) |
+| 3 | Sa’chil | 1.0.3 | 日本語化 1.0.3 #2（346 KB、配布ID 10931） | [取得先](https://skyrimspecialedition.2game.info/jp_download.php?file_id=10931&id=106892) |
+| 4 | Carved Brink | 1.1 / ESM Flag Edition | Carved Brink SE - Japanese 1.1-r2（file ID 88512、形式・原文確認用） | [取得先](https://www.nexusmods.com/skyrimspecialedition/mods/24905?tab=files&file_id=88512) |
+| 5 | The Wheels of Lull | 6.0.0.3 | 日本語化 5.2.2 #54（配布ID 11970、原文一致分） | [取得先](https://skyrimspecialedition.2game.info/jp_download.php?file_id=11970&id=748) |
+| 6 | Artificer | 1.0.11 | 日本語化 1.0.11 通常版（37 KB、配布ID 12878） | [取得先](https://skyrimspecialedition.2game.info/jp_download.php?file_id=12878&id=99619) |
+| 7 | The Rot Below | 1.1.8 | 日本語化 1.1.4 #3（配布ID 13340、原文一致分） | [取得先](https://skyrimspecialedition.2game.info/jp_download.php?file_id=13340&id=169298) |
+
+Brumaでは前回取得された「Japanese translation AE update 1.3.7」に対象データが見つからなかったため、Bruma単体の旧版翻訳を指定した。Sa’chilは #6 と区別できるように #2・346 KB・配布ID 10931を指定。版が異なる配布はWORKが原文・識別子・フィールドを照合する。
