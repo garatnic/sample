@@ -2,7 +2,7 @@
 予定の保存先と、実機で確認した結果を記録する。
 | パス | 用途 |
 |---|---|
-| C:\tool\_xTranslator | 既存ツール |
+| D:\tool\_xTranslator | 使用するxTranslator |
 | C:\Modlists\Tuxborn | Tuxborn |
 | D:\Wabbajack\Downloads | 共通原本（実在要確認） |
 | D:\Wabbajack\Japanese | 共通翻訳資産（実機確認済み） |
@@ -53,3 +53,8 @@ Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.c
 - `D:\Wabbajack\Japanese` の資産格納先、TuxbornのMedium-Handheldプロファイル、`C:\tool\_xTranslator\xTranslator.exe` の存在を確認した。
 - 公式SST由来90,399行のうち、導入済みプラグインのFormID・フィールド・文字列IDが一致したものは90,397行。FishingとSurvival Modeの参照差異2行、Skyrimの公式日本語とSSTの差異1行を特定し、該当3行を hold とした。詳細はローカルの `Sources/official-record-verification.json`。
 - 翻訳メモリ384,066行、用語辞書57,375行を検査し、UTF-8・構文・出典・完全重複の異常なし。検証結果は `Management/step01-final-verification.json`。
+
+## xTranslatorの配置変更（2026-12-04 JST）
+
+- 今後は `D:\tool\_xTranslator\xTranslator.exe` を使用する。過去のC:の記録は当時の作業記録。
+- 新配置の実行ファイルと英日SST 9件を読み取り確認。新配置から起動し、SkyrimSEモードのウィンドウ（表示版 v1.7.4、Windowsファイル版 1.6.0.13）を取得した。UI操作経路は `Managed execution requires a usable CODEX_CLI_PATH` で接続できなかった。
