@@ -28,7 +28,7 @@
 - GLENMORILとVIGILANTは日本語原版と英語上書きを二重計上しない。原版の再利用可能範囲を確認する。Tuxborn生成パッチ類の件数は独立した配布翻訳の取得候補に使わない。
 - Katanaの該当配布は一部AI訳を含む。受領後に原文・識別子・口調を確認する。全項目で取得後に利用条件、形式、原文対応を検証する。翻訳データはローカルで保管する。
 
-## 第2回（28件）
+## 第2回（28件・受領分の検証済み）
 
 WORKが選定済み。すべての取得リンクへの自動アクセスはHTTP 403で停止した。ブラウザで表の配布項目を取得し、元のファイル名のまま展開せず `D:\Wabbajack\Japanese\Sources` に保存する。配布IDは実ファイル名が応答前に確認できない配布の識別に使う。
 
@@ -65,3 +65,27 @@ WORKが選定済み。すべての取得リンクへの自動アクセスはHTTP
 
 - 版違いは、受領後に英語原文・識別子・対象フィールドの一致が確かめられた行だけ参照に使う。Sa’chilは第1回のXMLに日本語原文が多かったため別の配布を選定。Lucienは本体用を指定済み（第1回はAE追加パッチのみ）。
 - 500〜999件でも、長文クエスト、頻出用語、取得済み大型MODとの関連、配布版一致による削減効果を考慮した。候補数は埋込フィールドの予備調査値。重複プラグインと未計測形式を含む確定分母は工程3で算定する。
+
+## 第3回（13件）
+
+WORKが導入版、翻訳負荷、既存資産の不足と照合可能性から選定した。全件で自動アクセスはHTTP 403のため、ブラウザで指定項目を取得し、元のファイル名のまま展開せず `D:\Wabbajack\Japanese\Sources` に保存する。
+
+| 順位 | MOD | 導入版 | 取得する配布項目 | 取得先 |
+|---:|---|---|---|---|
+| 1 | Beyond Skyrim – Bruma / Assets | 1.6.4 | Japanese translation AE update の Bruma 1.6.3 DSD JSON／SST（旧版照合用） | [Files](https://www.nexusmods.com/skyrimspecialedition/mods/106522?tab=files) |
+| 2 | There Is No Umbra – Chapter III | 1.12 | 日本語化 1.11 #8（2 MB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=9000&id=89089) |
+| 3 | Sa’chil | 1.0.3 | 日本語化 1.0.3 #2（346 KB、配布ID 10931） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=10931&id=106892) |
+| 4 | Heart of Ice | 1.6.0.1 | 日本語化 1.5.0.3 #5（153 KB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=13496&id=132350) |
+| 5 | Redcap | 1.4.20 | Redcap the Riekling – JP (xTranslator)（原文一致分） | [Files](https://www.nexusmods.com/skyrimspecialedition/mods/80858?tab=files) |
+| 6 | Apocalypse | 10.3.0 | 日本語化 10.2.3（59 KB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=14652&id=1090) |
+| 7 | Adamant | 5.9.2 | 日本語化 5.9.2（通常版） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=10336&id=30191) |
+| 8 | LotD – Creation Club Patch Hub | 6.0.14 | 日本語化 6.0.13＋DSD #20（原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=14557&id=31563) |
+| 9 | Song of the Green (Auri) | 2.2 | 日本語化 2.2.VIGILANT.3DNPC #34 | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=12235&id=11278) |
+| 10 | Betalille’s Hammerfell Quests Bundle | 1.0.5 | 日本語化 1.0.5 #4 | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=14387&id=89977) |
+| 11 | Bruma – Unofficial Fixes | 1.7.7 | 日本語化 1.7.3（79 KB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=12894&id=103156) |
+| 12 | The Curator’s Companion | 7.0.10 | 日本語化 7.0.9＋DSD（101 KB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=14567&id=38529) |
+| 13 | Gourmet | 1.2.0 | 日本語化 1.1.12（22 KB、原文一致分） | [取得リンク](https://skyrimspecialedition.2game.info/jp_download.php?file_id=12877&id=96876) |
+
+- Sa’chilは第2回に指定した #2 が未確認。受領した追加の `12792 (1).7z` は第1回の #6 と同じ内容だった。表の346 KBを指定する。
+- 版違いはWORKが原文・対象プラグイン・識別子・フィールドを照合する。未確認項目は取り込みを保留する。Lucien本体は翻訳済みESPの1.6.2を受領したが、導入版1.7.2の原文と直接照合できる素材がなく保留。今回の再ダウンロード対象からは外した。
+- GLENMORIL、VIGILANT、UNSLAAD、DAC0DAは導入済み日本語原版を優先して確認する。原版のあるMODに、別途ダウンロードする翻訳は指定していない。
