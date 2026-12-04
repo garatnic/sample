@@ -3,7 +3,7 @@
 | 工程 | 状態 |
 |---|---|
 | 1 翻訳環境・初期辞書 | 完了（第4回取り込み・最終検証済み） |
-| 2 1 MOD実証 | 進行中（Royal Elven Armor Set、XML作成・検証済み。xTranslator適用とゲーム内確認待ち） |
+| 2 1 MOD実証 | 進行中（Royal Elven Armor Set、XML検証・バッチ作成済み。BatchProcessor実行待ち） |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
 | 5 適用自動化 | 未着手 |
@@ -73,3 +73,9 @@
 - 元MODを読み取り、別の作業コピーを作成した。原本と作業コピーのハッシュ一致を確認し、適用時は作業コピーにXMLを取り込み、元MODより高優先度の一時上書きMODで検証する。復元は一時上書きMODを無効にする。
 - XMLはローカルの `XML/Step02/Royal_Elven_Armor_en-ja.xml`、作業コピーは `Work/Step02/MO2-override/Royal Elven Armor.esp`、状態は `Management/step02.json`。xTranslatorの画面操作に接続できず、XML適用とゲーム内表示は確認待ち。
 - 検証アイテムは Royal Elven Light Cuirass、ファイル内FormID 03000801、ローカルID 801。起動時のESL Mod Indexから実行時IDを組み、テスト用の新規ゲームで所持品表示を確認する。期待文字列は「王家のエルフの軽装鎧」。工程2は適用、表示、復元確認後に完了とする。
+
+## 工程2 xTranslatorのD:移行とバッチ準備
+
+- 今後は `D:\tool\_xTranslator\xTranslator.exe` を使用する。新配置からSkyrimSEモードのウィンドウ起動を確認した。画面操作の接続は `CODEX_CLI_PATH` の実行環境エラーで停止。
+- `Work/Step02/Apply_Royal_Elven_Armor.txt` を用意した。BatchProcessorで元MODのコピーをロードし、FormIDと原文の厳密一致でXMLを取り込み、コピーの子フォルダ `BatchExport` に保存する。入力と元MODのハッシュを再確認。
+- BatchProcessorの実行待ち。完了後は `Work/Step02/Check_and_Package.ps1` で訳文25件と対象外フィールドを検証し、MO2導入用ZIPを生成する。実行済み出力による検証、MO2の反映、ゲーム内確認と復元確認は未実施。
