@@ -5,7 +5,7 @@
 | C:\tool\_xTranslator | 既存ツール |
 | C:\Modlists\Tuxborn | Tuxborn |
 | D:\Wabbajack\Downloads | 共通原本（実在要確認） |
-| D:\Wabbajack\Japanese | 共通翻訳資産（予定） |
+| D:\Wabbajack\Japanese | 共通翻訳資産（実機確認済み） |
 
 Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.csv、translation_memory.jsonl）、XML（MOD識別子/版/対象ファイル別）、Work（一時ファイル）、Management（progress.json、ログ、集計、競合記録）、Tools（必要な補助PG）。
 工程1でSteam本体とTuxborn実行先を区別し、Skyrim/Tuxborn/xTranslator版、MO2プロファイル、MOD格納先、ゲーム言語、公式データ、空き容量、アクセス権を確認する。DドライブはUSB接続のため必要なら一時処理のみCを利用する。原本を移動・削除しない。確認日時と結果を追記する。公開資料には資格情報を記録しない。
@@ -34,3 +34,9 @@ Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.c
 - xTranslatorの `UserDictionaries\SkyrimSE` にある英日SST 9件は全件読み取り可能。TuxbornおよびSteamの標準Dataで日本語名の展開済み文字列ファイルは見つからず、SSTの公式データとの対応・出典ビルドは未検証。
 - 選択プロファイルの `plugins.txt` で `LegacyoftheDragonborn.esm` の有効状態を再確認。公開ページと投稿者コメントで6.10.1用の日本語化配布を確認したが、ダウンロードの取得に失敗したためアーカイブ内のXMLと利用条件は未確認。取得先は上記リンクの Version 6.10.1 の DOWNLOAD。保存予定先は `D:\Wabbajack\Japanese\Sources`。
 - 前回の調査記録を引き継いだ。前回の一時フォルダは今回の検索範囲で特定できず、再利用できる生成済み辞書・メモリも確認できなかった。今回の生成は辞書0件、翻訳メモリ0件。構文・競合・出典の検証は未着手。
+
+## アクセス復旧（2026-12-04 JST）
+
+- 前日は PowerShell で直接パスを指定してもアクセス拒否。手動で `Japanese` を作成した後の再試行でも、テストファイル作成が `System.UnauthorizedAccessException`（`0x80070005`）で失敗した。
+- 復旧を確認した手順は、ChatGPT デスクトップの Work セッションで `D:\Wabbajack` をローカル作業フォルダに指定し、そのセッションの作業ルート・書き込み許可範囲に同パスが含まれる状態で `D:\Wabbajack\Japanese` を直接テストすること。同フォルダで一時ファイルの作成、読み戻した内容の一致、削除を確認した。過去に許可範囲内でも拒否されたため、当時の直接原因や個々の設定変更の寄与は未特定。
+- `Japanese` 配下の `Sources`、`Dictionary`、`XML`、`Work`、`Management`、`Tools` を整備した。`D:\Wabbajack\Downloads` の直下を読み取り、ファイル4,924件を確認した（メタデータを含む）。D: の空きは約720 GiB（772,904,189,952バイト、確認時）。
