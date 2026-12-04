@@ -2,7 +2,7 @@
 工程1の実機調査を開始。結果は ENVIRONMENT.md に記録。
 | 工程 | 状態 |
 |---|---|
-| 1 翻訳環境・初期辞書 | 進行中（D:での読み書き拒否、公式素材の照合と大型MOD XML取得が未完了） |
+| 1 翻訳環境・初期辞書 | 進行中（保存先復旧、暫定辞書・翻訳メモリ生成済み。大型MOD XMLと残りの照合待ち） |
 | 2 1 MOD実証 | 未着手 |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
@@ -13,3 +13,11 @@
 次回は D: の読み書きを確認し、恒久保存先 D:\Wabbajack\Japanese を整備する。公式英日素材の版・レコード対応を照合し、Legacy of the Dragonborn 6.10.1 の日本語XMLと利用条件を確認する。初期辞書・翻訳メモリは生成・検証とも未完了。procedures/STEP_01.md に従い完了条件を確認する。未決・要検証：公式英日データ取得経路、公開大型MOD XMLの版と利用条件、ローカルアクセス、WORK利用枠と連続処理、xTranslatorの対応形式・自動化能力。外部APIは未承認。実機で確認した事実のみENVIRONMENT.mdに追記する。
 
 2026-12-03 JST 再確認。TuxbornとxTranslator、および既存英日SST 9件は読み取り可。D:は許可対象の直接パスでもアクセス拒否。Legacy of the Dragonborn 6.10.1の配布案内は再確認済み。辞書・翻訳メモリの今回生成は各0件。次回は恒久保存先の読み書き確認、公式英日素材の版・レコード照合、公開XMLの取得・利用条件確認を進めてから辞書とメモリを生成・検証する。
+
+## 2026-12-04 JST
+
+- `D:\Wabbajack\Japanese` の作成・読み取り・削除テストに成功。配下の6フォルダを整備。復旧時の手順と実測値は ENVIRONMENT.md を参照。
+- Tuxborn 1.6.1170.0 の Game Root にある `Skyrim - Interface.bsa` から本編、Update、DLC 3本の公式英日文字列を30ファイル確保。15組すべてで文字列ID集合が一致。`Update.esm` の `01003232`（MESG/FULL、文字列ID 349）は公式英日と既存SSTのサンプル1件が一致した。全レコード照合、SSTの出典ビルド、公式CC素材の照合は保留。
+- 既存の英日SST 9件を再利用し、`Dictionary/glossary.csv` 15,754行、`Dictionary/translation_memory.jsonl` 90,399行を暫定生成。辞書の別訳17グループを競合扱いにした。CSVの再読み込み、JSONの構文、用語の検索を確認。原本のハッシュと素材別件数は `Sources/source_register.json`、再開位置は `Management/step01.json` に保存。
+- Legacy of the Dragonborn 6.10.1 は配布リンクがHTTP 403。XML本体と利用条件は未確認。手動取得先は [配布ページ Version 6.10.1（#483）](https://skyrimspecialedition.2game.info/detail.php?id=11802#c11802_483)、未展開アーカイブの保存先は `D:\Wabbajack\Japanese\Sources`。Brumaの代替配布も確認したが、検索で確認できた Nexus 配布の 1.6.3 はSST/DSD JSONで、現時点では大規模MODのXML確保条件を満たさない。
+- 次回は受領したアーカイブの版・XML・利用条件を確認し、MOD用語と既訳文の追加・競合検証を行う。公式CC素材と残りのレコード対応も確認する。工程1は未完了。
