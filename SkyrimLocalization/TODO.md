@@ -2,7 +2,7 @@
 工程1の実機調査を開始。結果は ENVIRONMENT.md に記録。
 | 工程 | 状態 |
 |---|---|
-| 1 翻訳環境・初期辞書 | 進行中（保存先復旧、暫定辞書・翻訳メモリ生成済み。大型MOD XML取り込み・公式CC素材確保済み。予備調査実施・第3回受領分取り込み済み、第4回取得と最終照合待ち） |
+| 1 翻訳環境・初期辞書 | 完了（第4回取り込み・最終検証済み） |
 | 2 1 MOD実証 | 未着手 |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
@@ -58,3 +58,11 @@
 - Brumaの受領アーカイブ「Japanese translation AE update 1.3.7」に Bruma / Assets の対象データなし。Sa’chilは第1回と同一ハッシュで、#2 の受領を確認できなかった。両件は第4回に配布項目を明示した。
 - INIGOの2.4C対応XMLなど [第4回手動取得7件](STEP_01_MANUAL_DOWNLOADS.md#第4回7件) を選定。ローカルでの検証結果は `Sources/batch03-verification.json`、別訳は `Management/batch03-competing-translations.json`、次回の取得待ちは `Management/step01-manual-downloads-round4.json`。
 - 工程1継続。第4回受領後の照合、導入済み日本語原版と未計測形式の確認、公式FormID・フィールド対応の残件を進める。
+
+## 工程1完了（2026-12-04 JST）
+
+- 第4回の指定7件とArtificer別版1件を照合。既訳文36,296行と用語候補5,343行を追加し、累計384,066行・57,375行。Bruma本体・Assets・DLCパッチ15,112行、INIGO 8,702行、Sa’chil 6,839行、Carved BrinkはマーカーなしのSSTから1,907行を取り込んだ。Artificerは通常版を採用し別版の79件は上書きしなかった。
+- 正規公式英日文字列を確保し、SST由来90,399行のFormID・フィールド・文字列IDを導入済み本編・DLC・CCで照合。90,397行が一致。FishingとSurvival Modeの参照差異2行、Skyrimの日本語差異1行を特定した。3行は hold とし、工程2以降で再利用・適用対象から除く。
+- UTF-8、CSV／JSONL構文、必須項目、出典、完全重複を総点検。エラーなし。用語の競合1,818行は従来どおり候補扱いとし、無条件で適用しない。英文サンプルから関連する公式用語2種のみ抽出することを確認。保存先・MO2プロファイル・xTranslatorの実在を確認済み。
+- 大型MODの高効果候補は取得済みとして収集を終了。Lucien本体の旧版翻訳済みESPは原文未照合のまま候補から除外。日本語原版、MCM・PEX・UI、外部文字列の未計測分と上書き解決は、適用実証または工程3の別調査で扱う。
+- ローカルの集計は `Management/step01-final-verification.json`、公式差異は `Sources/official-record-verification.json`、第4回は `Sources/batch04-verification.json`。工程2は未着手。次の指示で小規模な有効MOD1件によるxTranslator適用・ゲーム内確認に進む。
