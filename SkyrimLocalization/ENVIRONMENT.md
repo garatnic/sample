@@ -47,3 +47,9 @@ Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.c
 - XML 17,561行のうち、導入済みESMとレコード識別子・フィールド・原文で一致し、日本語訳を持つ17,113行を翻訳メモリへ取り込み。名称候補1,926行を用語辞書へ追加し、別訳がある25行を競合扱い。原文と照合できない項目、同文、空欄など残り448行は取り込み対象外。辞書とメモリの総計は17,680行、107,512行。
 - TuxbornのMO2配下にある公式Creation Club 74本から英日文字列444ファイルを確保。222組中204組でID集合が一致。共通IDは8,899件、英語のみ0件、日本語のみ56件。片言語のみのIDは `Sources/official_cc_index.json` に記録。
 - 既存SST由来90,399行を公式ファイルのプラグイン名・文字列種別・文字列IDで照合し、90,398行で英日が一致、1行で日本語訳のみ不一致。照合件数は `Sources/source_register.json` に記録。全FormID・フィールド対応の検証と不一致1行の確認が残る。
+
+## 工程1 最終検証（2026-12-04 JST）
+
+- `D:\Wabbajack\Japanese` の資産格納先、TuxbornのMedium-Handheldプロファイル、`C:\tool\_xTranslator\xTranslator.exe` の存在を確認した。
+- 公式SST由来90,399行のうち、導入済みプラグインのFormID・フィールド・文字列IDが一致したものは90,397行。FishingとSurvival Modeの参照差異2行、Skyrimの公式日本語とSSTの差異1行を特定し、該当3行を hold とした。詳細はローカルの `Sources/official-record-verification.json`。
+- 翻訳メモリ384,066行、用語辞書57,375行を検査し、UTF-8・構文・出典・完全重複の異常なし。検証結果は `Management/step01-final-verification.json`。
