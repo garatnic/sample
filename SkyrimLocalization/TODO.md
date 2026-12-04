@@ -3,7 +3,7 @@
 | 工程 | 状態 |
 |---|---|
 | 1 翻訳環境・初期辞書 | 完了（第4回取り込み・最終検証済み） |
-| 2 1 MOD実証 | 進行中（Royal Elven Armor Set、XML検証・バッチ作成済み。BatchProcessor実行待ち） |
+| 2 1 MOD実証 | 進行中（xTranslator適用・25件照合済み。MO2導入、ゲーム内表示、復元待ち） |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
 | 5 適用自動化 | 未着手 |
@@ -79,3 +79,8 @@
 - 今後は `D:\tool\_xTranslator\xTranslator.exe` を使用する。新配置からSkyrimSEモードのウィンドウ起動を確認した。画面操作の接続は `CODEX_CLI_PATH` の実行環境エラーで停止。
 - `Work/Step02/Apply_Royal_Elven_Armor.txt` を用意した。BatchProcessorで元MODのコピーをロードし、FormIDと原文の厳密一致でXMLを取り込み、コピーの子フォルダ `BatchExport` に保存する。入力と元MODのハッシュを再確認。
 - BatchProcessorの実行待ち。完了後は `Work/Step02/Check_and_Package.ps1` で訳文25件と対象外フィールドを検証し、MO2導入用ZIPを生成する。実行済み出力による検証、MO2の反映、ゲーム内確認と復元確認は未実施。
+
+## 工程2 バッチ出力の検証
+
+- xTranslatorのバッチ出力で装備名25件がXMLと一致。対象外フィールド、レコード構造、元MODと作業元コピーのSHA-256を確認した。MO2用ZIP内のESPもバッチ出力と同一のSHA-256を確認。
+- `Work/Step02/Royal_Elven_Armor_JP_Test.zip` を作成。画面操作は `CODEX_CLI_PATH` エラーで停止。MO2の一時上書き、ゲーム内の装備名表示、無効化後の復元は確認待ち。ローカル再開位置は `Management/step02.json`。
