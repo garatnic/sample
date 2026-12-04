@@ -3,7 +3,7 @@
 | 工程 | 状態 |
 |---|---|
 | 1 翻訳環境・初期辞書 | 完了（第4回取り込み・最終検証済み） |
-| 2 1 MOD実証 | 未着手 |
+| 2 1 MOD実証 | 進行中（Royal Elven Armor Set、XML作成・検証済み。xTranslator適用とゲーム内確認待ち） |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
 | 5 適用自動化 | 未着手 |
@@ -66,3 +66,10 @@
 - UTF-8、CSV／JSONL構文、必須項目、出典、完全重複を総点検。エラーなし。用語の競合1,818行は従来どおり候補扱いとし、無条件で適用しない。英文サンプルから関連する公式用語2種のみ抽出することを確認。保存先・MO2プロファイル・xTranslatorの実在を確認済み。
 - 大型MODの高効果候補は取得済みとして収集を終了。Lucien本体の旧版翻訳済みESPは原文未照合のまま候補から除外。日本語原版、MCM・PEX・UI、外部文字列の未計測分と上書き解決は、適用実証または工程3の別調査で扱う。
 - ローカルの集計は `Management/step01-final-verification.json`、公式差異は `Sources/official-record-verification.json`、第4回は `Sources/batch04-verification.json`。工程2は未着手。次の指示で小規模な有効MOD1件によるxTranslator適用・ゲーム内確認に進む。
+
+## 工程2 1 MOD実証の準備（2026-12-04 JST）
+
+- Medium-Handheldで有効なRoyal Elven Armor Set 1.3を選定。ESLフラグ付き `Royal Elven Armor.esp` の装備名25行（防具21、武器4）を翻訳。用語辞書の公式装備名を参照し、xTranslator形式のXMLで原文・EditorID・フィールド・件数を検証した。
+- 元MODを読み取り、別の作業コピーを作成した。原本と作業コピーのハッシュ一致を確認し、適用時は作業コピーにXMLを取り込み、元MODより高優先度の一時上書きMODで検証する。復元は一時上書きMODを無効にする。
+- XMLはローカルの `XML/Step02/Royal_Elven_Armor_en-ja.xml`、作業コピーは `Work/Step02/MO2-override/Royal Elven Armor.esp`、状態は `Management/step02.json`。xTranslatorの画面操作に接続できず、XML適用とゲーム内表示は確認待ち。
+- 検証アイテムは Royal Elven Light Cuirass、ファイル内FormID 03000801、ローカルID 801。起動時のESL Mod Indexから実行時IDを組み、テスト用の新規ゲームで所持品表示を確認する。期待文字列は「王家のエルフの軽装鎧」。工程2は適用、表示、復元確認後に完了とする。
