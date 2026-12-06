@@ -1,16 +1,35 @@
-import { createEncounters } from './combat.js?v=90';
-import { createMerchants } from './merchants.js?v=90';
-import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=90';
-import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=90';
-import { field, guildDoors } from './world.js?v=90';
+import { createEncounters } from './combat.js?v=91';
+import { createMerchants } from './merchants.js?v=91';
+import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=91';
+import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=91';
+import { field, guildDoors } from './world.js?v=91';
 
-const revisedFloors = new Set([
-  'dungeon-010-b1', 'dungeon-010-b2', 'dungeon-011-b1', 'dungeon-011-b2',
+const placementChanges = new Map([
+  [23, new Set(['dungeon-010-b1', 'dungeon-010-b2', 'dungeon-011-b1', 'dungeon-011-b2'])],
+  [24, new Set([
+    'dungeon-001-b1', 'dungeon-001-b2',
+    'dungeon-002-b1', 'dungeon-002-b2',
+    'dungeon-003-b1',
+    'dungeon-005-b1', 'dungeon-005-b2',
+    'dungeon-007-b1', 'dungeon-007-b2',
+    'dungeon-008-b1', 'dungeon-008-b2',
+    'dungeon-009-b1',
+    'dungeon-016-b1', 'dungeon-016-b2',
+    'dungeon-017-b1', 'dungeon-017-b2',
+    'dungeon-018-b1',
+  ])],
 ]);
+
+function provisionalEncounters(area) {
+  return [1, 2, 3, ...(area.chest ? ['boss'] : [])].map(slot => ({
+    id: `${area.id}-${slot}`, generation: 0, defeatedDay: null, enemy: null,
+  }));
+}
 
 const steps = new Map([
   [16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants],
-  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons], [22, removeBlockSkill], [23, updateDungeonPlacements],
+  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons], [22, removeBlockSkill],
+  [23, updateDungeonPlacements], [24, updateDungeonPlacements],
 ]);
 
 function addDeliverySlots(data) {
@@ -117,9 +136,10 @@ function addFixedDungeons(data) {
     enemy !== null || generation !== 0 || remaining !== 0)) {
     throw new UnsupportedSaveVersion();
   }
-  data.areas = [savedField, ...areas.slice(1).map(area =>
-    captureArea(area, { encounters: createEncounters(revisedFloors.has(area.id)
-      ? area.spawns.filter((spawn, index) => index < 3 || spawn.boss) : area.spawns), lootDrops: [] }))];
+  data.areas = [savedField, ...areas.slice(1).map(area => ({
+    ...captureArea(area, { encounters: [], lootDrops: [] }),
+    encounters: provisionalEncounters(area),
+  }))];
 }
 
 function removeBlockSkill(data) {
@@ -134,12 +154,13 @@ function updateDungeonPlacements(data) {
   if (!Array.isArray(data.areas) || data.areas.length !== areas.length) {
     throw new SyntaxError('Invalid legacy areas');
   }
+  const revisedFloors = placementChanges.get(data.version);
   areas.forEach((area, index) => {
     if (!revisedFloors.has(area.id)) return;
     const room = data.areas[index];
-    const ids = [1, 2, 3, ...(area.chest ? ['boss'] : [])].map(slot => `${area.id}-${slot}`);
-    if (room?.id !== area.id || !Array.isArray(room.encounters) || room.encounters.length !== ids.length
-      || !ids.every((id, slot) => room.encounters[slot]?.id === id)) {
+    const oldEncounters = provisionalEncounters(area);
+    if (room?.id !== area.id || !Array.isArray(room.encounters) || room.encounters.length !== oldEncounters.length
+      || !oldEncounters.every(({ id }, slot) => room.encounters[slot]?.id === id)) {
       throw new SyntaxError('Invalid legacy dungeon encounters');
     }
     if (data.area === area.id || room.encounters.some(({ enemy, generation, defeatedDay }) =>

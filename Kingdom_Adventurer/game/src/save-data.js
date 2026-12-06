@@ -1,30 +1,30 @@
-import { flameFollowups } from './combat.js?v=90';
-import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=90';
-import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=90';
+import { flameFollowups } from './combat.js?v=91';
+import { dungeonFloors, dungeonWalkable, isDungeonWall } from './dungeons.js?v=91';
+import { cargoLimit, createMerchants, merchantPosts } from './merchants.js?v=91';
 import { tradeGoods } from './trade-settings.js?v=69';
 import { stockQuantity } from './trade-stock.js?v=69';
-import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=90';
-import { maxMp, oakfleshDuration, recoveryDelay } from './recovery.js?v=90';
-import { createMobWorld, indexSettlement } from './mob-world.js?v=90';
+import { deliveryReward, deliverySlot, guildBoardSize, playerActiveQuests, playerGuildLimit, questDuration } from './quests.js?v=91';
+import { maxMp, oakfleshDuration, recoveryDelay } from './recovery.js?v=91';
+import { createMobWorld, indexSettlement } from './mob-world.js?v=91';
 import { mobSettings } from './mob-settings.js?v=51';
-import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=90';
-import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=90';
-import { enemyTypes, mobTypes, settings } from './settings.js?v=90';
-import { canEquipItem, items } from './equipment.js?v=90';
-import { experienceToNextLevel, maxHealth } from './growth.js?v=90';
+import { initialSkill, maxSkill, skillDefinitions } from './skills.js?v=91';
+import { field, guildDoors, innDoors, movePlayer, shopDoors } from './world.js?v=91';
+import { enemyTypes, mobTypes, settings } from './settings.js?v=91';
+import { canEquipItem, items } from './equipment.js?v=91';
+import { experienceToNextLevel, maxHealth } from './growth.js?v=91';
 import { gameDay } from './clock.js?v=34';
-import { findSource, harvestSeconds } from './trees.js?v=90';
+import { findSource, harvestSeconds } from './trees.js?v=91';
 
-import { createNationSimulation } from './nation-simulation.js?v=90';
-import { captureNations, restoreNations } from './nation-save.js?v=90';
+import { createNationSimulation } from './nation-simulation.js?v=91';
+import { captureNations, restoreNations } from './nation-save.js?v=91';
 
-import { acceptsItem, createShopStock } from './shop.js?v=90';
+import { acceptsItem, createShopStock } from './shop.js?v=91';
 
 import { guardDuration, rendezvousDuration } from './escort-state.js?v=71';
-import { createAdventurers, weaponClasses } from './adventurers.js?v=90';
+import { createAdventurers, weaponClasses } from './adventurers.js?v=91';
 
 export const saveFormat = 'kingdom-adventurer';
-export const saveVersion = 24;
+export const saveVersion = 25;
 export class UnsupportedSaveVersion extends Error {}
 export const areas = [field, ...dungeonFloors];
 

@@ -1,12 +1,12 @@
-import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=90';
-import { animalTypes, mobTypes, settings } from './settings.js?v=90';
-import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=90';
-import { field } from './world.js?v=90';
-import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=90';
-import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=90';
-import { recordDefeat } from './quests.js?v=90';
-import { maxMp, spellMpCost } from './recovery.js?v=90';
-import { dropLoot } from './loot.js?v=90';
+import { clearDungeonLine, dungeonWalkable } from './dungeons.js?v=91';
+import { animalTypes, mobTypes, settings } from './settings.js?v=91';
+import { playerAttack, recordWeaponHit } from './weapon-skill.js?v=91';
+import { field } from './world.js?v=91';
+import { mobsIn, moveNearbyMobs, removeMob } from './mob-world.js?v=91';
+import { availableAmmo, attackInterval, defenseRating, items } from './equipment.js?v=91';
+import { recordDefeat } from './quests.js?v=91';
+import { maxMp, spellMpCost } from './recovery.js?v=91';
+import { dropLoot } from './loot.js?v=91';
 
 export function physicalDamage(attack, defense, damageMultiplier = 1) {
   const reductionBasisPoints = Math.min(8000, Math.max(0, defense) * 12);

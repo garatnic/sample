@@ -1,5 +1,5 @@
-import { completeDevSave } from './dev-save-migration.js?v=90';
-import { UnsupportedSaveVersion } from './save-data.js?v=90';
+import { completeDevSave } from './dev-save-migration.js?v=91';
+import { UnsupportedSaveVersion } from './save-data.js?v=91';
 import { readSave, writeSave, deleteSave } from './save-store.js?v=31';
 
 export function setupSaveMenu({ input, canSave, capture, decode, restore, notify }) {

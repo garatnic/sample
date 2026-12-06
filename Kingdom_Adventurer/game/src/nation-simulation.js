@@ -1,7 +1,7 @@
-import { harvestSeconds, harvestSource, sourceQuantity } from './trees.js?v=90';
+import { harvestSeconds, harvestSource, sourceQuantity } from './trees.js?v=91';
 import { exactGameMinutes, firstMinuteOfDay, gameDay } from './clock.js?v=34';
-import { nationLayouts } from './nation-layout.js?v=90';
-import { capacity, reserves, settleNationDay, storageRoom, updateNationDemand } from './nation-economy.js?v=90';
+import { nationLayouts } from './nation-layout.js?v=91';
+import { capacity, reserves, settleNationDay, storageRoom, updateNationDemand } from './nation-economy.js?v=91';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 import { tradeGoods, tradeSettings } from './trade-settings.js?v=69';

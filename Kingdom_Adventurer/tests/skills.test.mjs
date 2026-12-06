@@ -1,18 +1,18 @@
-import { useItem } from '../game/src/consumables.js?v=90';
-import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=90';
-import { dungeons } from '../game/src/dungeons.js?v=90';
-import { advanceRecovery, castOakflesh, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=90';
-import { createMobWorld } from '../game/src/mob-world.js?v=90';
+import { useItem } from '../game/src/consumables.js?v=91';
+import { difficultyLevels, mobTypes, settings } from '../game/src/settings.js?v=91';
+import { dungeons } from '../game/src/dungeons.js?v=91';
+import { advanceRecovery, castOakflesh, castRecovery, restoreAtInn } from '../game/src/recovery.js?v=91';
+import { createMobWorld } from '../game/src/mob-world.js?v=91';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=90';
-import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=90';
-import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=90';
-import { castFireball, castFirebolt, castFlames, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=90';
-import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=90';
-import { completeDevSave } from '../game/src/dev-save-migration.js?v=90';
-import { field, shopDoors, start } from '../game/src/world.js?v=90';
-import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=90';
+import { createSkills, gainSkillExperience, skillDefinitions } from '../game/src/skills.js?v=91';
+import { experienceToNextLevel, gainExperience } from '../game/src/growth.js?v=91';
+import { playerAttack, recordWeaponHit } from '../game/src/weapon-skill.js?v=91';
+import { castFireball, castFirebolt, castFlames, createEncounters, hitMob, markHuntedAnimal, physicalDamage, updateCombat } from '../game/src/combat.js?v=91';
+import { areas, makeSave, restoreSave, UnsupportedSaveVersion } from '../game/src/save-data.js?v=91';
+import { completeDevSave } from '../game/src/dev-save-migration.js?v=91';
+import { field, shopDoors, start } from '../game/src/world.js?v=91';
+import { armorDefense, attackInterval, defenseRating, equipItem, items, unequipSlot } from '../game/src/equipment.js?v=91';
 
 const id = 'one-handed';
 const twoHanded = 'two-handed';
@@ -82,7 +82,7 @@ test('SKILL-02: base weapon XP, matching damage calculation and level carryover'
 test('SKILL-03: normal combat grants XP once on a valid hit and keeps kill rewards', () => {
   const p = character();
   Object.assign(p, { x: 350, y: 450, weaponId: 'iron-dagger' });
-  const floor = dungeons[1].floors[0];
+  const floor = dungeons.find(dungeon => dungeon.id === 'dungeon-011').floors[0];
   const encounters = createEncounters(floor.spawns.slice(0, 1));
   const quest = { status: 'active', assignee: null, targets: { rat: 2 }, progress: {} };
   const state = { area: floor, player: p, encounters, lootDrops: [], guilds: new Map([['guild', { quests: [quest] }]]) };
@@ -128,7 +128,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
   const data = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
   const restored = restoreSave(data);
-  assert.equal(data.version, 24);
+  assert.equal(data.version, 25);
   assert.equal(restored.player.armor.get('head'), 'steel-helmet');
   assert.equal(restored.shopStock['weapon-shop'].get('steel-warhammer'), 1);
   assert.equal(restored.shopStock['weapon-shop'].get('leather-helmet'), 1);
@@ -154,16 +154,24 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
     actor.skills.push(['block', { value: 15, experience: 0 }]);
   }
   const original = structuredClone(legacy);
-  const previous = { ...structuredClone(legacy), version: 22, areas: structuredClone(data.areas) };
-  for (const room of previous.areas.filter(area => /^dungeon-01[01]-b[12]$/.test(area.id))) {
+  const previous = { ...structuredClone(data), version: 24 };
+  for (const room of previous.areas) {
+    if (/^dungeon-01[01]-b[12]$/.test(room.id)) continue;
     room.encounters = room.encounters.filter(({ id }, index) => index < 3 || id.endsWith('-boss'));
   }
   assert.deepEqual(completeDevSave(previous), data);
-  const visited = { ...structuredClone(previous), version: 23 };
-  for (const actor of [visited.player, ...visited.adventurers.individuals]) actor.skills.pop();
-  assert.deepEqual(completeDevSave(visited), data);
-  visited.areas.find(area => area.id === 'dungeon-011-b1').encounters[0].generation = 1;
+  const visited = structuredClone(previous);
+  visited.areas.find(area => area.id === 'dungeon-007-b2').encounters[0].generation = 1;
   assert.throws(() => completeDevSave(visited), UnsupportedSaveVersion);
+  assert.throws(() => completeDevSave({ ...previous, area: 'dungeon-007-b2' }), UnsupportedSaveVersion);
+  const format22 = { ...structuredClone(previous), version: 22 };
+  for (const room of format22.areas.filter(area => /^dungeon-01[01]-b[12]$/.test(area.id))) {
+    room.encounters = room.encounters.filter(({ id }, index) => index < 3 || id.endsWith('-boss'));
+  }
+  for (const actor of [format22.player, ...format22.adventurers.individuals]) {
+    actor.skills.push(['block', { value: 15, experience: 0 }]);
+  }
+  assert.deepEqual(completeDevSave(format22), data);
   assert.deepEqual(completeDevSave(legacy), data);
   assert.deepEqual(restoreSave(completeDevSave(legacy)).player.skills, player.skills);
   assert.deepEqual(legacy, original);
@@ -171,7 +179,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   legacy.areas[1].encounters[0].generation = 1;
   assert.throws(() => completeDevSave(legacy), UnsupportedSaveVersion);
   assert.throws(() => completeDevSave({ ...original, areas: [] }), SyntaxError);
-  for (const version of [15, 25]) {
+  for (const version of [15, 26]) {
     assert.throws(() => completeDevSave({ ...original, version }), UnsupportedSaveVersion);
   }
   const contract = structuredClone(data);
@@ -204,7 +212,7 @@ test('SKILL-04: current JSON preserves progress and rejects invalid or unsupport
   assert.deepEqual(restored.player.inventory, player.inventory);
   assert.deepEqual([restored.player.level, restored.player.experience, restored.player.hp,
     restored.player.mp, restored.player.weaponId, restored.gold], [4, 80, 115, player.mp, 'iron-sword', 42]);
-  for (const version of [...Array.from({ length: 23 }, (_, index) => index + 1), 25]) {
+  for (const version of [...Array.from({ length: 24 }, (_, index) => index + 1), 26]) {
     assert.throws(() => restoreSave({ ...data, version }), UnsupportedSaveVersion);
   }
   for (const key of ['version', 'exploredChunks', 'shopStock', 'nations', 'harvest', 'merchants']) {
@@ -273,7 +281,7 @@ test('SKILL-07: the iron hammer grants two-handed XP and raises character XP on 
   player.weaponId = 'iron-hammer';
   const skill = player.skills.get(twoHanded);
   skill.experience = skillDefinitions.get(twoHanded).requiredXp(skill.value) - 80;
-  const floor = dungeons[1].floors[0];
+  const floor = dungeons.find(dungeon => dungeon.id === 'dungeon-011').floors[0];
   const encounters = createEncounters(floor.spawns.slice(0, 1));
   Object.assign(player, { x: 350, y: 450 });
   const state = { area: floor, player, encounters, lootDrops: [], guilds: new Map() };
@@ -425,7 +433,7 @@ test('SKILL-10: area fire damage hits nearby hostiles once and spends MP once', 
   assert.equal(castFireball(state), false);
 });
 
-test('SKILL-11: timed armor refreshes, expires, and survives format-24 save restore', () => {
+test('SKILL-11: timed armor refreshes, expires, and survives format-25 save restore', () => {
   const player = character();
   const state = { player, area: field, gold: 42, guilds: new Map(), harvest: null,
     shopGold: Object.fromEntries(Object.keys(shopDoors).map(id => [id, 97])) };
@@ -447,7 +455,7 @@ test('SKILL-11: timed armor refreshes, expires, and survives format-24 save rest
   assert.equal(castOakflesh(player), true);
   advanceRecovery(player, 12.5);
   const save = JSON.parse(JSON.stringify(makeSave(state, areaStates, 0)));
-  assert.equal(save.version, 24);
+  assert.equal(save.version, 25);
   const restored = restoreSave(save).player;
   assert.equal(restored.oakfleshRemaining, 47.5);
   const lodging = structuredClone(restored);

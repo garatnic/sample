@@ -1,5 +1,5 @@
-import { dungeonData } from './dungeon-data.js?v=90';
-import { settings } from './settings.js?v=90';
+import { dungeonData } from './dungeon-data.js?v=91';
+import { settings } from './settings.js?v=91';
 
 const { tile } = settings;
 const portalDistance = 14;

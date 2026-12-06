@@ -1,7 +1,7 @@
-import { addAdventurer } from './adventurers.js?v=90';
-import { addMerchant } from './merchants.js?v=90';
-import { mobsIn, mobGroup } from './mob-world.js?v=90';
-import { removeResident, residentPosition } from './nation-simulation.js?v=90';
+import { addAdventurer } from './adventurers.js?v=91';
+import { addMerchant } from './merchants.js?v=91';
+import { mobsIn, mobGroup } from './mob-world.js?v=91';
+import { removeResident, residentPosition } from './nation-simulation.js?v=91';
 import { mobSettings } from './mob-settings.js?v=51';
 
 export function conversionChance(population, shortage) {

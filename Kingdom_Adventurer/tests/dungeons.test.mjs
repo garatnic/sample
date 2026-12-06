@@ -1,11 +1,12 @@
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { dungeonData } from '../game/src/dungeon-data.js?v=90';
-import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=90';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=90';
-import { createSkills } from '../game/src/skills.js?v=90';
-import { enemyTypes, settings } from '../game/src/settings.js?v=90';
-import { field, inTown, movePlayer } from '../game/src/world.js?v=90';
+import { dungeonData } from '../game/src/dungeon-data.js?v=91';
+import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=91';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=91';
+import { createSkills } from '../game/src/skills.js?v=91';
+import { enemyTypes, settings } from '../game/src/settings.js?v=91';
+import { field, inTown, movePlayer } from '../game/src/world.js?v=91';
 
 const { tile } = settings;
 const roomFor = area => ({ encounters: createEncounters(area.spawns) });
@@ -35,7 +36,20 @@ test('DUNGEON-01: all authored floors are reachable through the correct stairway
   assert.equal(new Set(dungeonFloors.map(area => area.id)).size, 40);
   assert.equal(new Set(dungeons.map(({ entrance }) => `${entrance.x},${entrance.y}`)).size, 20);
   assert.equal(new Set(dungeonData.map(data => JSON.stringify(data.appearance))).size, 20);
-  const expectedRegular = { 'dungeon-010': [12, 13], 'dungeon-011': [9, 10] };
+  const authoredFloors = new Set([
+    'dungeon-001-b1', 'dungeon-001-b2',
+    'dungeon-002-b1', 'dungeon-002-b2',
+    'dungeon-003-b1',
+    'dungeon-005-b1', 'dungeon-005-b2',
+    'dungeon-007-b1', 'dungeon-007-b2',
+    'dungeon-008-b1', 'dungeon-008-b2',
+    'dungeon-009-b1',
+    'dungeon-016-b1', 'dungeon-016-b2',
+    'dungeon-017-b1', 'dungeon-017-b2',
+    'dungeon-018-b1',
+    'dungeon-010-b1', 'dungeon-010-b2', 'dungeon-011-b1', 'dungeon-011-b2',
+  ]);
+  const mappedKinds = { 盗賊弓兵: 'bandit-archer', 大クモ: 'large-spider', 火術師見習い: 'novice-fire-mage' };
   for (const dungeon of dungeons) {
     const [upper, lower] = dungeon.floors;
     const u = roomFor(upper);
@@ -49,8 +63,18 @@ test('DUNGEON-01: all authored floors are reachable through the correct stairway
     for (const floor of dungeon.floors) {
       assert.equal(floor.tiles.length, 32);
       assert.ok(floor.tiles.every(row => /^[#.SDU+]{32}$/.test(row)));
-      const regular = expectedRegular[dungeon.id]?.[floor === upper ? 0 : 1] ?? 3;
-      assert.equal(floor.spawns.length, regular + Number(floor === lower));
+      const enemies = floor.spawns.filter(spawn => !spawn.boss);
+      assert.equal(floor.spawns.length - enemies.length, Number(floor === lower));
+      if (authoredFloors.has(floor.id)) {
+        const design = JSON.parse(readFileSync(new URL(
+          `../docs/specifications/dungeon-encounters/${dungeon.id}.json`, import.meta.url), 'utf8'));
+        const row = design.floors[floor === upper ? 0 : 1];
+        const placements = [...row.groups.flatMap(group => group.members), ...row.ungrouped];
+        assert.deepEqual(enemies.map(({ kind, x, y }) => [kind, x, y]), placements.map(({ runtimeKind, name, tile: [x, y] }) =>
+          [runtimeKind || mappedKinds[name], (x + 0.5) * tile, (y + 0.5) * tile]), floor.id);
+      } else {
+        assert.equal(enemies.length, 3, floor.id);
+      }
       assert.equal(new Set(floor.spawns.map(({ x, y }) => `${x},${y}`)).size, floor.spawns.length);
       for (const spawn of floor.spawns) assert.ok(enemyTypes[spawn.kind]);
       for (const portal of floor.portals.filter(portal => portal.kind)) {
@@ -87,7 +111,7 @@ test('DUNGEON-01: all authored floors are reachable through the correct stairway
 });
 
 test('DUNGEON-02: defeated regular enemies and bosses return the next day without resetting survivors', () => {
-  const area = dungeons[0].floors[1];
+  const area = dungeons.find(dungeon => dungeon.id === 'dungeon-007').floors[1];
   const room = roomFor(area);
   const state = {
     area, encounters: room.encounters, dungeonDay: 1, lootDrops: [], guilds: new Map(),

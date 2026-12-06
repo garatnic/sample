@@ -1,4 +1,4 @@
-import { nationLayouts } from './nation-layout.js?v=90';
+import { nationLayouts } from './nation-layout.js?v=91';
 import { nationSettings as config } from './nation-settings.js?v=53';
 
 import { tradeSettings } from './trade-settings.js?v=69';
