@@ -1,12 +1,16 @@
-import { createEncounters } from './combat.js?v=89';
-import { createMerchants } from './merchants.js?v=89';
-import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=89';
-import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=89';
-import { field, guildDoors } from './world.js?v=89';
+import { createEncounters } from './combat.js?v=90';
+import { createMerchants } from './merchants.js?v=90';
+import { createDeliveryQuest, deliverySlot, fillGuildBoard, questDuration } from './quests.js?v=90';
+import { areas, captureArea, saveFormat, saveVersion, UnsupportedSaveVersion } from './save-data.js?v=90';
+import { field, guildDoors } from './world.js?v=90';
+
+const revisedFloors = new Set([
+  'dungeon-010-b1', 'dungeon-010-b2', 'dungeon-011-b1', 'dungeon-011-b2',
+]);
 
 const steps = new Map([
   [16, addDeliverySlots], [17, addQuestOwnership], [18, addMerchants],
-  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons], [22, removeBlockSkill],
+  [19, expandGuildBoards], [20, addGuardSlots], [21, addFixedDungeons], [22, removeBlockSkill], [23, updateDungeonPlacements],
 ]);
 
 function addDeliverySlots(data) {
@@ -114,7 +118,8 @@ function addFixedDungeons(data) {
     throw new UnsupportedSaveVersion();
   }
   data.areas = [savedField, ...areas.slice(1).map(area =>
-    captureArea(area, { encounters: createEncounters(area.spawns), lootDrops: [] }))];
+    captureArea(area, { encounters: createEncounters(revisedFloors.has(area.id)
+      ? area.spawns.filter((spawn, index) => index < 3 || spawn.boss) : area.spawns), lootDrops: [] }))];
 }
 
 function removeBlockSkill(data) {
@@ -123,6 +128,26 @@ function removeBlockSkill(data) {
     if (!Array.isArray(actor?.skills)) throw new SyntaxError('Invalid legacy skills');
     actor.skills = actor.skills.filter(entry => entry?.[0] !== 'block');
   }
+}
+
+function updateDungeonPlacements(data) {
+  if (!Array.isArray(data.areas) || data.areas.length !== areas.length) {
+    throw new SyntaxError('Invalid legacy areas');
+  }
+  areas.forEach((area, index) => {
+    if (!revisedFloors.has(area.id)) return;
+    const room = data.areas[index];
+    const ids = [1, 2, 3, ...(area.chest ? ['boss'] : [])].map(slot => `${area.id}-${slot}`);
+    if (room?.id !== area.id || !Array.isArray(room.encounters) || room.encounters.length !== ids.length
+      || !ids.every((id, slot) => room.encounters[slot]?.id === id)) {
+      throw new SyntaxError('Invalid legacy dungeon encounters');
+    }
+    if (data.area === area.id || room.encounters.some(({ enemy, generation, defeatedDay }) =>
+      enemy !== null || generation !== 0 || defeatedDay !== null)) {
+      throw new UnsupportedSaveVersion();
+    }
+    room.encounters = captureArea(area, { encounters: createEncounters(area.spawns), lootDrops: [] }).encounters;
+  });
 }
 
 export function completeDevSave(data) {

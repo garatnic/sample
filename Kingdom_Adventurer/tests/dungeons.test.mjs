@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { dungeonData } from '../game/src/dungeon-data.js?v=73';
-import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=89';
-import { createEncounters, updateCombat } from '../game/src/combat.js?v=89';
-import { createSkills } from '../game/src/skills.js?v=89';
-import { enemyTypes, settings } from '../game/src/settings.js?v=89';
-import { field, inTown, movePlayer } from '../game/src/world.js?v=89';
+import { dungeonData } from '../game/src/dungeon-data.js?v=90';
+import { blockedDungeonTile, dungeonFloors, dungeons, portalAt, unlockReturnDoor } from '../game/src/dungeons.js?v=90';
+import { createEncounters, updateCombat } from '../game/src/combat.js?v=90';
+import { createSkills } from '../game/src/skills.js?v=90';
+import { enemyTypes, settings } from '../game/src/settings.js?v=90';
+import { field, inTown, movePlayer } from '../game/src/world.js?v=90';
 
 const { tile } = settings;
 const roomFor = area => ({ encounters: createEncounters(area.spawns) });
@@ -35,6 +35,7 @@ test('DUNGEON-01: all authored floors are reachable through the correct stairway
   assert.equal(new Set(dungeonFloors.map(area => area.id)).size, 40);
   assert.equal(new Set(dungeons.map(({ entrance }) => `${entrance.x},${entrance.y}`)).size, 20);
   assert.equal(new Set(dungeonData.map(data => JSON.stringify(data.appearance))).size, 20);
+  const expectedRegular = { 'dungeon-010': [12, 13], 'dungeon-011': [9, 10] };
   for (const dungeon of dungeons) {
     const [upper, lower] = dungeon.floors;
     const u = roomFor(upper);
@@ -48,7 +49,9 @@ test('DUNGEON-01: all authored floors are reachable through the correct stairway
     for (const floor of dungeon.floors) {
       assert.equal(floor.tiles.length, 32);
       assert.ok(floor.tiles.every(row => /^[#.SDU+]{32}$/.test(row)));
-      assert.equal(floor.spawns.length, floor === upper ? 3 : 4);
+      const regular = expectedRegular[dungeon.id]?.[floor === upper ? 0 : 1] ?? 3;
+      assert.equal(floor.spawns.length, regular + Number(floor === lower));
+      assert.equal(new Set(floor.spawns.map(({ x, y }) => `${x},${y}`)).size, floor.spawns.length);
       for (const spawn of floor.spawns) assert.ok(enemyTypes[spawn.kind]);
       for (const portal of floor.portals.filter(portal => portal.kind)) {
         const reverse = portalAt(portal.target, portal.arrival);

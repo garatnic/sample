@@ -1,11 +1,11 @@
-import { dungeons } from './dungeons.js?v=89';
-import { fieldTileTerrain, mobsIn } from './mob-world.js?v=89';
-import { animalTypes, settings } from './settings.js?v=89';
-import { buildings, field } from './world.js?v=89';
+import { dungeons } from './dungeons.js?v=90';
+import { fieldTileTerrain, mobsIn } from './mob-world.js?v=90';
+import { animalTypes, settings } from './settings.js?v=90';
+import { buildings, field } from './world.js?v=90';
 
-import { modeFor, residentPosition } from './nation-simulation.js?v=89';
+import { modeFor, residentPosition } from './nation-simulation.js?v=90';
 
-import { harvestSeconds, sourceQuantity } from './trees.js?v=89';
+import { harvestSeconds, sourceQuantity } from './trees.js?v=90';
 
 const fruitOffsets = [[-11, -24], [6, -27], [-4, -34], [10, -17], [-9, -15], [1, -21], [11, -32], [-15, -21]];
 

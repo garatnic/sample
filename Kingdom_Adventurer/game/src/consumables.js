@@ -1,7 +1,7 @@
-import { items } from './equipment.js?v=89';
-import { maxHealth } from './growth.js?v=89';
+import { items } from './equipment.js?v=90';
+import { maxHealth } from './growth.js?v=90';
 
-import { maxMp, restoreResources } from './recovery.js?v=89';
+import { maxMp, restoreResources } from './recovery.js?v=90';
 
 export function canUseItem(player, id) {
   const effect = items.get(id)?.effect;
