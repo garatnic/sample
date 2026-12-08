@@ -3,7 +3,7 @@
 | 工程 | 状態 |
 |---|---|
 | 1 翻訳環境・初期辞書 | 完了（第4回取り込み・最終検証済み） |
-| 2 1 MOD実証 | 進行中（xTranslator適用・25件照合済み。MO2導入、ゲーム内表示、復元待ち） |
+| 2 1 MOD実証 | 進行中（翻訳ESP適用を確認。日本語フォント共通MODの導入と表示・復元待ち） |
 | 3 棚卸し・進捗 | 未着手 |
 | 4 連続翻訳 | 未着手 |
 | 5 適用自動化 | 未着手 |
@@ -84,3 +84,10 @@
 
 - xTranslatorのバッチ出力で装備名25件がXMLと一致。対象外フィールド、レコード構造、元MODと作業元コピーのSHA-256を確認した。MO2用ZIP内のESPもバッチ出力と同一のSHA-256を確認。
 - `Work/Step02/Royal_Elven_Armor_JP_Test.zip` を作成。画面操作は `CODEX_CLI_PATH` エラーで停止。MO2の一時上書き、ゲーム内の装備名表示、無効化後の復元は確認待ち。ローカル再開位置は `Management/step02.json`。
+
+## 日本語フォント共通基盤（2026-12-08 JST）
+
+- Medium-Handheldの言語設定はENGLISH。現在の有効MODおよびOverwriteに競合するルーズフォント設定は見当たらず、調べた有効MODの直下のBSAにもフォント設定は見つからなかった。Game Rootの公式 Skyrim - Interface.bsa には英語用 fontconfig.txt と日本語用 fonts_ja.swf、fontconfig_ja.txt が収録されている。英語用設定は日本語SWFを読み込まない。
+- ユーザーは装備名が四角で表示されたと報告。導入済みESPのハッシュは検証済み出力と同一で、UTF-8の翻訳25件を照合済み。
+- 共通基盤は `D:\Wabbajack\Japanese\Shared\Tuxborn_Japanese_Font_Base.zip`。MO2に独立したMODとして導入し、ファイル競合がある場合は左ペインでこのMODを優先する。ZIPは英語用設定を元にした Interface/fontconfig.txt 1件のみ。公式の日本語SWFを参照し、Everywhereの3種とDialogueの割り当てを変更。ゲーム言語、既存のメニューSWF、書籍、記号、コントローラー割り当ては維持。無効化で元のフォント設定に戻る。
+- 現状はZIPの構成と設定差分を検証済み。MO2画面操作は CODEX_CLI_PATH エラーのため、導入・ゲーム内の日本語表示・復元は確認待ち。工程3以降でも同じ共通基盤を利用する。
