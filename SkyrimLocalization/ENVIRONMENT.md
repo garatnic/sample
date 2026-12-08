@@ -58,3 +58,10 @@ Japanese配下：Sources（公式素材・公開XML）、Dictionary（glossary.c
 
 - 今後は `D:\tool\_xTranslator\xTranslator.exe` を使用する。過去のC:の記録は当時の作業記録。
 - 新配置の実行ファイルと英日SST 9件を読み取り確認。新配置から起動し、SkyrimSEモードのウィンドウ（表示版 v1.7.4、Windowsファイル版 1.6.0.13）を取得した。UI操作経路は `Managed execution requires a usable CODEX_CLI_PATH` で接続できなかった。
+
+## 日本語フォント共通基盤（2026-12-08 JST）
+
+- Medium-Handheldの言語設定はENGLISH。現在の有効MODおよびOverwriteに競合するルーズフォント設定は見当たらず、調べた有効MODの直下のBSAにもフォント設定は見つからなかった。Game Rootの公式 Skyrim - Interface.bsa には英語用 fontconfig.txt と日本語用 fonts_ja.swf、fontconfig_ja.txt が収録されている。英語用設定は日本語SWFを読み込まない。
+- ユーザーは装備名が四角で表示されたと報告。導入済みESPのハッシュは検証済み出力と同一で、UTF-8の翻訳25件を照合済み。
+- 共通基盤は `D:\Wabbajack\Japanese\Shared\Tuxborn_Japanese_Font_Base.zip`。MO2に独立したMODとして導入し、ファイル競合がある場合は左ペインでこのMODを優先する。ZIPは英語用設定を元にした Interface/fontconfig.txt 1件のみ。公式の日本語SWFを参照し、Everywhereの3種とDialogueの割り当てを変更。ゲーム言語、既存のメニューSWF、書籍、記号、コントローラー割り当ては維持。無効化で元のフォント設定に戻る。
+- 現状はZIPの構成と設定差分を検証済み。MO2画面操作は CODEX_CLI_PATH エラーのため、導入・ゲーム内の日本語表示・復元は確認待ち。工程3以降でも同じ共通基盤を利用する。
