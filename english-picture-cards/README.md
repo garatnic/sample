@@ -1,11 +1,12 @@
 # えいご絵カード
 
-アメリカ英語専用。GitHub Pages等のHTTPサーバーで動作。file:// で直接開くとJSON取得が制限される場合があります。
+アメリカ英語専用。GitHub Pages等のHTTPサーバーで動作。
 
-## 単語の編集
+## データ編集
 
-- `data/categories.json`: ジャンルID・表示名・表示順。
-- `data/<id>.json`: ジャンルごとの単語リスト。各項目は `[絵文字または文字, 英単語, 日本語訳]` の3要素の配列。
-- 既存ジャンルは該当JSONのみ編集。新規ジャンルはJSONを追加し、categories.jsonに登録。
-- UTF-8、厳密なJSON形式（末尾カンマ不可）。綴り・意味・絵の対応を確認する。
-- 音声は端末のen-US音声のみ。
+- `data/categories.json`: ジャンルのID、表示名、順序。
+- `data/<id>.json`: 各項目は `[絵文字・複合絵文字・数字・@svg:assets/ファイル.svg, 英単語, 日本語訳]`。
+- 絵文字を優先し、適切なものがない場合は複合絵文字、次にSVG。SVGはassetsに保存。
+- 目標は各ジャンル54語。未完了: fruit, vegetables, body, weather, actions。
+- 色は実際の色見本SVG、数字は数字そのものを表示。
+- 音声は端末のen-US音声のみ。UTF-8の厳密なJSONを使用。

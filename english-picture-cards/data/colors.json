@@ -53,5 +53,220 @@
     "🩶",
     "gray",
     "はいいろ"
+  ],
+  [
+    "@svg:assets/color-navy.svg",
+    "navy",
+    "こんいろ"
+  ],
+  [
+    "@svg:assets/color-sky-blue.svg",
+    "sky blue",
+    "そらいろ"
+  ],
+  [
+    "@svg:assets/color-light-blue.svg",
+    "light blue",
+    "みずいろ"
+  ],
+  [
+    "@svg:assets/color-dark-blue.svg",
+    "dark blue",
+    "こいあお"
+  ],
+  [
+    "@svg:assets/color-cyan.svg",
+    "cyan",
+    "シアン"
+  ],
+  [
+    "@svg:assets/color-turquoise.svg",
+    "turquoise",
+    "ターコイズ"
+  ],
+  [
+    "@svg:assets/color-teal.svg",
+    "teal",
+    "あおみどり"
+  ],
+  [
+    "@svg:assets/color-mint-green.svg",
+    "mint green",
+    "ミントグリーン"
+  ],
+  [
+    "@svg:assets/color-lime-green.svg",
+    "lime green",
+    "ライムグリーン"
+  ],
+  [
+    "@svg:assets/color-olive-green.svg",
+    "olive green",
+    "オリーブグリーン"
+  ],
+  [
+    "@svg:assets/color-forest-green.svg",
+    "forest green",
+    "ふかみどり"
+  ],
+  [
+    "@svg:assets/color-light-green.svg",
+    "light green",
+    "うすみどり"
+  ],
+  [
+    "@svg:assets/color-dark-green.svg",
+    "dark green",
+    "こいみどり"
+  ],
+  [
+    "@svg:assets/color-yellow-green.svg",
+    "yellow-green",
+    "きみどり"
+  ],
+  [
+    "@svg:assets/color-gold.svg",
+    "gold",
+    "きんいろ"
+  ],
+  [
+    "@svg:assets/color-silver.svg",
+    "silver",
+    "ぎんいろ"
+  ],
+  [
+    "@svg:assets/color-beige.svg",
+    "beige",
+    "ベージュ"
+  ],
+  [
+    "@svg:assets/color-cream.svg",
+    "cream",
+    "クリームいろ"
+  ],
+  [
+    "@svg:assets/color-ivory.svg",
+    "ivory",
+    "アイボリー"
+  ],
+  [
+    "@svg:assets/color-tan.svg",
+    "tan",
+    "うすいちゃいろ"
+  ],
+  [
+    "@svg:assets/color-chocolate-brown.svg",
+    "chocolate brown",
+    "チョコレートいろ"
+  ],
+  [
+    "@svg:assets/color-dark-brown.svg",
+    "dark brown",
+    "こげちゃ"
+  ],
+  [
+    "@svg:assets/color-khaki.svg",
+    "khaki",
+    "カーキ"
+  ],
+  [
+    "@svg:assets/color-maroon.svg",
+    "maroon",
+    "マルーン"
+  ],
+  [
+    "@svg:assets/color-burgundy.svg",
+    "burgundy",
+    "ワインレッド"
+  ],
+  [
+    "@svg:assets/color-crimson.svg",
+    "crimson",
+    "しんく"
+  ],
+  [
+    "@svg:assets/color-scarlet.svg",
+    "scarlet",
+    "ひいろ"
+  ],
+  [
+    "@svg:assets/color-coral.svg",
+    "coral",
+    "コーラル"
+  ],
+  [
+    "@svg:assets/color-salmon.svg",
+    "salmon",
+    "サーモンピンク"
+  ],
+  [
+    "@svg:assets/color-peach.svg",
+    "peach",
+    "ももいろ"
+  ],
+  [
+    "@svg:assets/color-hot-pink.svg",
+    "hot pink",
+    "こいピンク"
+  ],
+  [
+    "@svg:assets/color-light-pink.svg",
+    "light pink",
+    "うすピンク"
+  ],
+  [
+    "@svg:assets/color-magenta.svg",
+    "magenta",
+    "マゼンタ"
+  ],
+  [
+    "@svg:assets/color-lavender.svg",
+    "lavender",
+    "ラベンダー"
+  ],
+  [
+    "@svg:assets/color-lilac.svg",
+    "lilac",
+    "ライラック"
+  ],
+  [
+    "@svg:assets/color-violet.svg",
+    "violet",
+    "すみれいろ"
+  ],
+  [
+    "@svg:assets/color-indigo.svg",
+    "indigo",
+    "あいいろ"
+  ],
+  [
+    "@svg:assets/color-plum.svg",
+    "plum",
+    "プラムいろ"
+  ],
+  [
+    "@svg:assets/color-mustard-yellow.svg",
+    "mustard yellow",
+    "からしいろ"
+  ],
+  [
+    "@svg:assets/color-lemon-yellow.svg",
+    "lemon yellow",
+    "レモンいろ"
+  ],
+  [
+    "@svg:assets/color-amber.svg",
+    "amber",
+    "こはくいろ"
+  ],
+  [
+    "@svg:assets/color-charcoal-gray.svg",
+    "charcoal gray",
+    "チャコールグレー"
+  ],
+  [
+    "@svg:assets/color-light-gray.svg",
+    "light gray",
+    "うすいはいいろ"
   ]
 ]

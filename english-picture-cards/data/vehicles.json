@@ -58,5 +58,215 @@
     "🏍️",
     "motorcycle",
     "オートバイ"
+  ],
+  [
+    "🚙",
+    "SUV",
+    "SUV"
+  ],
+  [
+    "🚐",
+    "minibus",
+    "マイクロバス"
+  ],
+  [
+    "🚎",
+    "trolleybus",
+    "トロリーバス"
+  ],
+  [
+    "🚓",
+    "police car",
+    "パトカー"
+  ],
+  [
+    "🏎️",
+    "race car",
+    "レーシングカー"
+  ],
+  [
+    "🚜",
+    "tractor",
+    "トラクター"
+  ],
+  [
+    "🛵",
+    "motor scooter",
+    "スクーター"
+  ],
+  [
+    "🛴",
+    "kick scooter",
+    "キックボード"
+  ],
+  [
+    "🛹",
+    "skateboard",
+    "スケートボード"
+  ],
+  [
+    "🛼",
+    "roller skate",
+    "ローラースケート"
+  ],
+  [
+    "🦽",
+    "manual wheelchair",
+    "手動車いす"
+  ],
+  [
+    "🦼",
+    "power wheelchair",
+    "電動車いす"
+  ],
+  [
+    "🚂",
+    "steam locomotive",
+    "じょうききかんしゃ"
+  ],
+  [
+    "🚄",
+    "high-speed train",
+    "こうそくてつどう"
+  ],
+  [
+    "🚇",
+    "subway",
+    "ちかてつ"
+  ],
+  [
+    "🚊",
+    "tram",
+    "ろめんでんしゃ"
+  ],
+  [
+    "🚝",
+    "monorail",
+    "モノレール"
+  ],
+  [
+    "🚟",
+    "suspension railway",
+    "懸垂式鉄道"
+  ],
+  [
+    "🚞",
+    "mountain railway",
+    "とざんてつどう"
+  ],
+  [
+    "🚠",
+    "mountain cable car",
+    "ロープウェイ"
+  ],
+  [
+    "🚡",
+    "aerial tramway",
+    "空中ケーブルカー"
+  ],
+  [
+    "🚃",
+    "railroad car",
+    "てつどうしゃりょう"
+  ],
+  [
+    "🛶",
+    "canoe",
+    "カヌー"
+  ],
+  [
+    "⛵",
+    "sailboat",
+    "ヨット"
+  ],
+  [
+    "🚤",
+    "speedboat",
+    "スピードボート"
+  ],
+  [
+    "🛥️",
+    "motorboat",
+    "モーターボート"
+  ],
+  [
+    "⛴️",
+    "ferry",
+    "フェリー"
+  ],
+  [
+    "🛳️",
+    "passenger ship",
+    "きゃくせん"
+  ],
+  [
+    "🚀",
+    "rocket",
+    "ロケット"
+  ],
+  [
+    "🛸",
+    "flying saucer",
+    "空飛ぶ円盤"
+  ],
+  [
+    "🛩️",
+    "small airplane",
+    "こがたひこうき"
+  ],
+  [
+    "🛰️",
+    "satellite",
+    "じんこうえいせい"
+  ],
+  [
+    "🛺",
+    "auto rickshaw",
+    "オートリキシャ"
+  ],
+  [
+    "🚛",
+    "semi truck",
+    "セミトレーラー"
+  ],
+  [
+    "🛻",
+    "pickup truck",
+    "ピックアップトラック"
+  ],
+  [
+    "🛷",
+    "sled",
+    "そり"
+  ],
+  [
+    "🚲⚡",
+    "electric bicycle",
+    "電動じてんしゃ"
+  ],
+  [
+    "🚚📦",
+    "delivery truck",
+    "配達トラック"
+  ],
+  [
+    "🚗⚡",
+    "electric car",
+    "電気じどうしゃ"
+  ],
+  [
+    "🚚❄️",
+    "refrigerated truck",
+    "冷蔵トラック"
+  ],
+  [
+    "🚲🏔️",
+    "mountain bike",
+    "マウンテンバイク"
+  ],
+  [
+    "🚁🚑",
+    "medical helicopter",
+    "ドクターヘリ"
   ]
 ]
