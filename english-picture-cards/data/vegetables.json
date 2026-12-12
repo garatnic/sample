@@ -38,5 +38,235 @@
     "🍆",
     "eggplant",
     "なす"
+  ],
+  [
+    "🫑",
+    "bell pepper",
+    "ピーマン"
+  ],
+  [
+    "🌶️",
+    "hot pepper",
+    "とうがらし"
+  ],
+  [
+    "🥬",
+    "leafy greens",
+    "はものやさい"
+  ],
+  [
+    "🧄",
+    "garlic",
+    "にんにく"
+  ],
+  [
+    "🫛",
+    "peas in a pod",
+    "さやえんどう"
+  ],
+  [
+    "🫚",
+    "ginger",
+    "しょうが"
+  ],
+  [
+    "🍠",
+    "sweet potato",
+    "さつまいも"
+  ],
+  [
+    "🫘",
+    "beans",
+    "まめ"
+  ],
+  [
+    "🍄‍🟫",
+    "brown mushroom",
+    "ちゃいろのきのこ"
+  ],
+  [
+    "@svg:assets/veg-cabbage.svg",
+    "cabbage",
+    "キャベツ"
+  ],
+  [
+    "@svg:assets/veg-lettuce.svg",
+    "lettuce",
+    "レタス"
+  ],
+  [
+    "@svg:assets/veg-spinach.svg",
+    "spinach",
+    "ほうれんそう"
+  ],
+  [
+    "@svg:assets/veg-kale.svg",
+    "kale",
+    "ケール"
+  ],
+  [
+    "@svg:assets/veg-swiss-chard.svg",
+    "Swiss chard",
+    "スイスチャード"
+  ],
+  [
+    "@svg:assets/veg-bok-choy.svg",
+    "bok choy",
+    "チンゲンサイ"
+  ],
+  [
+    "@svg:assets/veg-napa-cabbage.svg",
+    "napa cabbage",
+    "はくさい"
+  ],
+  [
+    "@svg:assets/veg-celery.svg",
+    "celery",
+    "セロリ"
+  ],
+  [
+    "@svg:assets/veg-asparagus.svg",
+    "asparagus",
+    "アスパラガス"
+  ],
+  [
+    "@svg:assets/veg-leek.svg",
+    "leek",
+    "リーキ"
+  ],
+  [
+    "@svg:assets/veg-green-onion.svg",
+    "green onion",
+    "ねぎ"
+  ],
+  [
+    "@svg:assets/veg-chives.svg",
+    "chives",
+    "チャイブ"
+  ],
+  [
+    "@svg:assets/veg-radish.svg",
+    "radish",
+    "ラディッシュ"
+  ],
+  [
+    "@svg:assets/veg-daikon.svg",
+    "daikon",
+    "だいこん"
+  ],
+  [
+    "@svg:assets/veg-turnip.svg",
+    "turnip",
+    "かぶ"
+  ],
+  [
+    "@svg:assets/veg-beet.svg",
+    "beet",
+    "ビーツ"
+  ],
+  [
+    "@svg:assets/veg-rutabaga.svg",
+    "rutabaga",
+    "ルタバガ"
+  ],
+  [
+    "@svg:assets/veg-parsnip.svg",
+    "parsnip",
+    "パースニップ"
+  ],
+  [
+    "@svg:assets/veg-burdock-root.svg",
+    "burdock root",
+    "ごぼう"
+  ],
+  [
+    "@svg:assets/veg-lotus-root.svg",
+    "lotus root",
+    "れんこん"
+  ],
+  [
+    "@svg:assets/veg-taro.svg",
+    "taro",
+    "さといも"
+  ],
+  [
+    "@svg:assets/veg-yam.svg",
+    "yam",
+    "ヤムいも"
+  ],
+  [
+    "@svg:assets/veg-cassava.svg",
+    "cassava",
+    "キャッサバ"
+  ],
+  [
+    "@svg:assets/veg-zucchini.svg",
+    "zucchini",
+    "ズッキーニ"
+  ],
+  [
+    "@svg:assets/veg-pumpkin.svg",
+    "pumpkin",
+    "かぼちゃ"
+  ],
+  [
+    "@svg:assets/veg-butternut-squash.svg",
+    "butternut squash",
+    "バターナッツかぼちゃ"
+  ],
+  [
+    "@svg:assets/veg-acorn-squash.svg",
+    "acorn squash",
+    "どんぐりかぼちゃ"
+  ],
+  [
+    "@svg:assets/veg-bitter-melon.svg",
+    "bitter melon",
+    "ゴーヤ"
+  ],
+  [
+    "@svg:assets/veg-okra.svg",
+    "okra",
+    "オクラ"
+  ],
+  [
+    "@svg:assets/veg-green-beans.svg",
+    "green beans",
+    "いんげん"
+  ],
+  [
+    "@svg:assets/veg-snow-peas.svg",
+    "snow peas",
+    "さやえんどう（絹さや）"
+  ],
+  [
+    "@svg:assets/veg-edamame.svg",
+    "edamame",
+    "えだまめ"
+  ],
+  [
+    "@svg:assets/veg-fava-beans.svg",
+    "fava beans",
+    "そらまめ"
+  ],
+  [
+    "@svg:assets/veg-brussels-sprouts.svg",
+    "Brussels sprouts",
+    "めキャベツ"
+  ],
+  [
+    "@svg:assets/veg-cauliflower.svg",
+    "cauliflower",
+    "カリフラワー"
+  ],
+  [
+    "@svg:assets/veg-artichoke.svg",
+    "artichoke",
+    "アーティチョーク"
+  ],
+  [
+    "@svg:assets/veg-fennel.svg",
+    "fennel",
+    "フェンネル"
   ]
 ]
