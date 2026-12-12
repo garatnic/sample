@@ -1,18 +1,30 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>えいご絵カード</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f0f8fc;color:#18354a;font-family:system-ui,sans-serif}main{max-width:850px;margin:auto;padding:20px}h1{margin:8px 0;font-size:clamp(25px,5vw,38px)}p{line-height:1.5}button,select{font:inherit;color:inherit;cursor:pointer}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}nav button{border:1px solid #b7d5df;border-radius:24px;background:white;padding:9px 15px}nav button[aria-pressed=true]{background:#176d93;color:white}.settings{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:15px 0}select{padding:7px;border:1px solid #abc;border-radius:8px;background:white}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:12px}.card{border:2px solid #d3e6eb;background:white;border-radius:18px;padding:16px 5px;min-height:145px;display:flex;flex-direction:column;align-items:center;gap:5px;box-shadow:0 3px 0 #d3e6eb}.card:active,.card.playing{background:#d9f5ed;border-color:#238b70}.pic{font-size:clamp(40px,9vw,65px);line-height:1.2}.en{font-weight:750;font-size:clamp(14px,3vw,20px);overflow-wrap:anywhere}.ja{font-size:13px;color:#526879}.status{min-height:48px;color:#23566d}button:focus-visible{outline:3px solid #e38b22;outline-offset:2px}small{color:#526879}
-</style></head><body><main><h1>えいご絵カード</h1><p>絵をタップして、アメリカ英語を聞いてみよう！</p><nav id="tabs" aria-label="ジャンル"></nav><div class="settings"><label>はやさ <select id="rate"><option value=".65">ゆっくり</option><option value="1" selected>ふつう</option></select></label><label><input id="translation" type="checkbox" checked> 日本語を表示</label></div><section id="cards" class="cards" aria-label="英単語"></section><p id="status" class="status" role="status">絵をタップしてね。</p><small>アメリカ英語 (en-US) の端末読み上げ音声を使用します。</small></main><script>
-const groups={
-'くだもの':[['🍎','apple','りんご'],['🍌','banana','バナナ'],['🍊','orange','オレンジ'],['🍇','grapes','ぶどう'],['🍓','strawberry','いちご'],['🍉','watermelon','すいか'],['🍍','pineapple','パイナップル'],['🍑','peach','もも']],
-'どうぶつ':[['🐶','dog','いぬ'],['🐱','cat','ねこ'],['🐘','elephant','ぞう'],['🦁','lion','ライオン'],['🐰','rabbit','うさぎ'],['🐻','bear','くま'],['🐵','monkey','さる'],['🐼','panda','パンダ']],
-'のりもの':[['🚗','car','くるま'],['🚌','bus','バス'],['🚆','train','でんしゃ'],['✈️','airplane','ひこうき'],['🚲','bicycle','じてんしゃ'],['🚢','ship','ふね'],['🚒','fire truck','しょうぼうしゃ'],['🚁','helicopter','ヘリコプター']],
-'たべもの':[['🍞','bread','パン'],['🍚','rice','ごはん'],['🥚','egg','たまご'],['🧀','cheese','チーズ'],['🍕','pizza','ピザ'],['🥛','milk','ぎゅうにゅう'],['🍔','hamburger','ハンバーガー'],['🍦','ice cream','アイスクリーム']],
-'いろ':[['🔴','red','あか'],['🔵','blue','あお'],['🟡','yellow','きいろ'],['🟢','green','みどり'],['🟣','purple','むらさき'],['🟠','orange','だいだいいろ'],['⚫','black','くろ'],['⚪','white','しろ']],
-'みのまわり':[['📕','book','ほん'],['✏️','pencil','えんぴつ'],['✂️','scissors','はさみ'],['🎒','backpack','リュック'],['👟','shoes','くつ'],['🧢','cap','ぼうし'],['☂️','umbrella','かさ'],['🪑','chair','いす']]
-};
-const $=id=>document.getElementById(id);let group=Object.keys(groups)[0],token=0,active=null;
+</style></head><body><main><h1>えいご絵カード</h1><p>絵をタップして、アメリカ英語を聞いてみよう！ <span id="total"></span></p><nav id="tabs" aria-label="ジャンル"></nav><div class="settings"><label>はやさ <select id="rate"><option value=".65">ゆっくり</option><option value="1" selected>ふつう</option></select></label><label><input id="translation" type="checkbox" checked> 日本語を表示</label></div><section id="cards" class="cards" aria-label="英単語"></section><p id="status" class="status" role="status">絵をタップしてね。</p><small>アメリカ英語 (en-US) の端末読み上げ音声を使用します。</small></main><script>
+const groups=Object.create(null);
+const $=id=>document.getElementById(id);let group='',token=0,active=null;
 function stop(){token++;if(window.speechSynthesis)window.speechSynthesis.cancel();if(active)active.classList.remove('playing');active=null}
 function speak(word,button){stop();const id=token;const synth=window.speechSynthesis;if(!synth||!window.SpeechSynthesisUtterance){$('status').textContent='このブラウザは音声読み上げに対応していません。';return}const voice=synth.getVoices().find(v=>v.lang.replace('_','-').toLowerCase()==='en-us');if(!voice){$('status').textContent='アメリカ英語の音声が見つかりません。端末の読み上げ設定を確認し、少し待って再度タップしてください。';return}const u=new SpeechSynthesisUtterance(word);u.lang='en-US';u.voice=voice;u.rate=Number($('rate').value);active=button;button.classList.add('playing');$('status').textContent='♪ '+word;u.onend=()=>{if(id!==token)return;button.classList.remove('playing');active=null;$('status').textContent='もう一度タップして聞けるよ。'};u.onerror=()=>{if(id!==token)return;button.classList.remove('playing');active=null;$('status').textContent='音声を再生できませんでした。端末の設定を確認してください。'};try{synth.speak(u)}catch(e){u.onerror()}}
 function render(){ $('tabs').replaceChildren();for(const name of Object.keys(groups)){const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',String(name===group));b.onclick=()=>{stop();group=name;render();$('status').textContent='絵をタップしてね。'};$('tabs').append(b)}$('cards').replaceChildren();for(const [pic,en,ja] of groups[group]){const b=document.createElement('button');b.className='card';b.setAttribute('aria-label',en+' の発音を聞く');for(const [cls,value] of [['pic',pic],['en',en],['ja',ja]]){const s=document.createElement('span');s.className=cls;s.textContent=value;if(cls==='pic')s.setAttribute('aria-hidden','true');if(cls==='en')s.lang='en';if(cls==='ja')s.hidden=!$('translation').checked;b.append(s)}b.onclick=()=>speak(en,b);$('cards').append(b)}}
-$('translation').onchange=()=>document.querySelectorAll('.ja').forEach(e=>e.hidden=!$('translation').checked);if(window.speechSynthesis)window.speechSynthesis.getVoices();render();
+$('translation').onchange=()=>document.querySelectorAll('.ja').forEach(e=>e.hidden=!$('translation').checked);if(window.speechSynthesis)window.speechSynthesis.getVoices();
+async function loadData(){
+ $('status').textContent='単語を読み込み中…';
+ const read=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path+' HTTP '+r.status);return r.json()};
+ try{
+ const categories=await read('data/categories.json');
+ if(!Array.isArray(categories)||!categories.length)throw Error('categories');
+ const loaded=await Promise.allSettled(categories.map(async c=>{
+ if(!/^[a-z0-9-]+$/.test(c.id)||typeof c.label!=='string')throw Error('category');
+ const words=await read('data/'+c.id+'.json');
+ if(!Array.isArray(words)||!words.length||!words.every(w=>Array.isArray(w)&&w.length===3&&w.every(s=>typeof s==='string'&&s.trim())))throw Error(c.id);
+ return [c.label,words];
+ }));
+ for(const result of loaded)if(result.status==='fulfilled')groups[result.value[0]]=result.value[1];
+ group=Object.keys(groups)[0];if(!group)throw Error('no words');
+ $('total').textContent='（'+Object.values(groups).reduce((n,w)=>n+w.length,0)+'語）';
+ render();$('status').textContent=loaded.some(r=>r.status==='rejected')?'一部のジャンルを読み込めませんでした。':'絵をタップしてね。';
+ }catch(e){$('status').textContent='単語データを読み込めませんでした。ページを再読み込みしてください。';console.error(e)}
+}
+loadData();
 </script></body></html>

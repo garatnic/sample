@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fruit",
+    "label": "くだもの"
+  },
+  {
+    "id": "animals",
+    "label": "どうぶつ"
+  },
+  {
+    "id": "vehicles",
+    "label": "のりもの"
+  },
+  {
+    "id": "food",
+    "label": "たべもの"
+  },
+  {
+    "id": "colors",
+    "label": "いろ"
+  },
+  {
+    "id": "daily",
+    "label": "みのまわり"
+  },
+  {
+    "id": "vegetables",
+    "label": "やさい"
+  },
+  {
+    "id": "body",
+    "label": "からだ"
+  },
+  {
+    "id": "weather",
+    "label": "てんき"
+  },
+  {
+    "id": "numbers",
+    "label": "すうじ"
+  },
+  {
+    "id": "nature",
+    "label": "しぜん"
+  },
+  {
+    "id": "actions",
+    "label": "うごき"
+  }
+]
