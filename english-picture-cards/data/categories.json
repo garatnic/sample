@@ -178,5 +178,55 @@
     "id": "shapes",
     "label": "形",
     "section": "色・形・数"
+  },
+  {
+    "id": "rooms",
+    "label": "家・部屋",
+    "section": "暮らし"
+  },
+  {
+    "id": "road",
+    "label": "道路・交通",
+    "section": "乗り物・交通"
+  },
+  {
+    "id": "seasons",
+    "label": "季節・行事",
+    "section": "季節・行事"
+  },
+  {
+    "id": "time",
+    "label": "時間・曜日",
+    "section": "色・形・数"
+  },
+  {
+    "id": "fantasy",
+    "label": "空想の生き物",
+    "section": "生き物"
+  },
+  {
+    "id": "sports-gear",
+    "label": "スポーツ用品",
+    "section": "動き・気持ち"
+  },
+  {
+    "id": "position",
+    "label": "位置・方向",
+    "section": "色・形・数"
+  },
+  {
+    "id": "opposites",
+    "label": "大きさ・比較",
+    "section": "色・形・数"
+  },
+  {
+    "id": "kitchen-tools",
+    "label": "調理器具",
+    "section": "暮らし"
+  },
+  {
+    "id": "school-supplies",
+    "label": "学校用品",
+    "section": "暮らし"
   }
 ]

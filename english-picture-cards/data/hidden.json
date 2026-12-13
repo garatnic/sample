@@ -1,0 +1,100 @@
+{
+  "fruit": [
+    "nectarine",
+    "pomegranate",
+    "guava",
+    "dragon fruit",
+    "passion fruit",
+    "rambutan",
+    "longan",
+    "mangosteen",
+    "durian",
+    "jackfruit",
+    "star fruit",
+    "blackberry",
+    "cranberry",
+    "red currant",
+    "black currant",
+    "gooseberry",
+    "mulberry",
+    "elderberry",
+    "date",
+    "tamarind",
+    "pomelo",
+    "tangerine",
+    "quince"
+  ],
+  "vegetables": [
+    "Swiss chard",
+    "kale",
+    "leek",
+    "chives",
+    "beet",
+    "rutabaga",
+    "parsnip",
+    "yam",
+    "cassava",
+    "butternut squash",
+    "acorn squash",
+    "Brussels sprouts",
+    "artichoke",
+    "fennel"
+  ],
+  "vehicles": [
+    "trolleybus",
+    "suspension railway",
+    "aerial tramway",
+    "auto rickshaw",
+    "semi truck",
+    "refrigerated truck"
+  ],
+  "food": [
+    "stuffed flatbread",
+    "falafel"
+  ],
+  "weather": [
+    "sleet",
+    "freezing rain",
+    "snowdrift",
+    "gale",
+    "cyclone",
+    "sandstorm"
+  ],
+  "colors": [
+    "cyan",
+    "teal",
+    "maroon",
+    "burgundy",
+    "crimson",
+    "scarlet",
+    "salmon",
+    "lilac",
+    "indigo",
+    "plum",
+    "amber",
+    "charcoal gray",
+    "khaki",
+    "tan",
+    "chocolate brown",
+    "forest green",
+    "olive green",
+    "yellow-green",
+    "magenta",
+    "coral"
+  ],
+  "plants": [
+    "shamrock",
+    "hyacinth",
+    "hibiscus"
+  ],
+  "space": [
+    "ringed planet"
+  ],
+  "animals": [
+    "chipmunk"
+  ],
+  "sports": [
+    "play water polo",
+    "fence"
+  ]
+}

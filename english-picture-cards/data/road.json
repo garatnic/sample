@@ -1,0 +1,52 @@
+[
+  [
+    "🚦",
+    "traffic light",
+    "しんごう"
+  ],
+  [
+    "🛑",
+    "stop sign",
+    "とまれのひょうしき"
+  ],
+  [
+    "🛣️",
+    "road",
+    "どうろ"
+  ],
+  [
+    "🌉",
+    "bridge",
+    "はし"
+  ],
+  [
+    "🛤️",
+    "railroad tracks",
+    "せんろ"
+  ],
+  [
+    "🚏",
+    "bus stop",
+    "バスてい"
+  ],
+  [
+    "@svg:assets/everyday-crosswalk.svg",
+    "crosswalk",
+    "おうだんほどう"
+  ],
+  [
+    "@svg:assets/everyday-tunnel.svg",
+    "tunnel",
+    "トンネル"
+  ],
+  [
+    "🅿️",
+    "parking lot",
+    "ちゅうしゃじょう"
+  ],
+  [
+    "@svg:assets/everyday-sidewalk.svg",
+    "sidewalk",
+    "ほどう"
+  ]
+]

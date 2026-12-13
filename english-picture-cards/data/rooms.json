@@ -1,0 +1,52 @@
+[
+  [
+    "🍳",
+    "kitchen",
+    "キッチン"
+  ],
+  [
+    "🛁",
+    "bathroom",
+    "おふろば"
+  ],
+  [
+    "🛏️",
+    "bedroom",
+    "しんしつ"
+  ],
+  [
+    "🛋️",
+    "living room",
+    "リビング"
+  ],
+  [
+    "🍽️",
+    "dining room",
+    "しょくじをするへや"
+  ],
+  [
+    "🚗",
+    "garage",
+    "しゃこ"
+  ],
+  [
+    "🌷",
+    "garden",
+    "にわ"
+  ],
+  [
+    "@svg:assets/everyday-roof.svg",
+    "roof",
+    "やね"
+  ],
+  [
+    "@svg:assets/everyday-stairs.svg",
+    "stairs",
+    "かいだん"
+  ],
+  [
+    "@svg:assets/everyday-floor.svg",
+    "floor",
+    "ゆか"
+  ]
+]

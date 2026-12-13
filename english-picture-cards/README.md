@@ -1,8 +1,8 @@
 # えいご絵カード
 
-アメリカ英語専用。GitHub PagesなどのHTTPサーバーで動作。
+アメリカ英語専用。全46小分類、全878カード。通常は800カードを表示。
 
-- 全36小分類、9大分類、778カード。
-- data/categories.json に id, label, section を登録。各 data/<id>.json は [絵文字・複合絵文字・数字・@svg:assets/ファイル.svg, 英単語, 日本語訳] の配列。
-- 絵文字優先、次に複合絵文字、次にSVG。語数上限なし。既存カードは保持し、日常語優先で追加。
-- 音声は端末のen-USのみ。実機確認は別途。
+- data/categories.json: id, label, section。
+- data/<id>.json: [絵文字・複合絵文字・数字・@svg:assets/ファイル.svg, 英単語, 日本語訳] の配列。
+- data/hidden.json: ジャンルIDごとの非表示英単語。削除せず「珍しい単語も表示」で復元可能。
+- 身近な単語を優先。絵文字、複合絵文字、SVGの順に採用。実機確認は別途。

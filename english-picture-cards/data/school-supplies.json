@@ -1,0 +1,52 @@
+[
+  [
+    "@svg:assets/everyday-eraser.svg",
+    "eraser",
+    "けしゴム"
+  ],
+  [
+    "@svg:assets/everyday-glue.svg",
+    "glue",
+    "のり"
+  ],
+  [
+    "@svg:assets/everyday-pencil-case.svg",
+    "pencil case",
+    "ふでばこ"
+  ],
+  [
+    "@svg:assets/everyday-school-desk.svg",
+    "school desk",
+    "がっこうのつくえ"
+  ],
+  [
+    "@svg:assets/everyday-blackboard.svg",
+    "blackboard",
+    "こくばん"
+  ],
+  [
+    "@svg:assets/everyday-chalk.svg",
+    "chalk",
+    "チョーク"
+  ],
+  [
+    "🖌️",
+    "paintbrush",
+    "えふで"
+  ],
+  [
+    "@svg:assets/everyday-school-bag.svg",
+    "school bag",
+    "ランドセル"
+  ],
+  [
+    "@svg:assets/everyday-calculator.svg",
+    "calculator",
+    "でんたく"
+  ],
+  [
+    "@svg:assets/everyday-tape.svg",
+    "tape",
+    "テープ"
+  ]
+]

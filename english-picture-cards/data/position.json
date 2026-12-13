@@ -1,0 +1,57 @@
+[
+  [
+    "@svg:assets/everyday-in.svg",
+    "in",
+    "なかに"
+  ],
+  [
+    "@svg:assets/everyday-on.svg",
+    "on",
+    "うえにのって"
+  ],
+  [
+    "@svg:assets/everyday-under.svg",
+    "under",
+    "したに"
+  ],
+  [
+    "@svg:assets/everyday-next-to.svg",
+    "next to",
+    "となりに"
+  ],
+  [
+    "@svg:assets/everyday-between.svg",
+    "between",
+    "あいだに"
+  ],
+  [
+    "@svg:assets/everyday-behind.svg",
+    "behind",
+    "うしろに"
+  ],
+  [
+    "@svg:assets/everyday-in-front-of.svg",
+    "in front of",
+    "まえに"
+  ],
+  [
+    "⬅️",
+    "left",
+    "ひだり"
+  ],
+  [
+    "➡️",
+    "right",
+    "みぎ"
+  ],
+  [
+    "⬆️",
+    "up",
+    "うえ"
+  ],
+  [
+    "⬇️",
+    "down",
+    "した"
+  ]
+]
