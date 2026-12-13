@@ -50,26 +50,6 @@
     "あし"
   ],
   [
-    "🦴",
-    "bone",
-    "ほね"
-  ],
-  [
-    "🧠",
-    "brain",
-    "のう"
-  ],
-  [
-    "🫀",
-    "heart",
-    "しんぞう"
-  ],
-  [
-    "🫁",
-    "lungs",
-    "はい"
-  ],
-  [
     "@svg:assets/body-head.svg",
     "head",
     "あたま"
@@ -238,35 +218,5 @@
     "@svg:assets/body-toe.svg",
     "toe",
     "あしのゆび"
-  ],
-  [
-    "@svg:assets/body-stomach.svg",
-    "stomach",
-    "い"
-  ],
-  [
-    "@svg:assets/body-liver.svg",
-    "liver",
-    "かんぞう"
-  ],
-  [
-    "@svg:assets/body-kidney.svg",
-    "kidney",
-    "じんぞう"
-  ],
-  [
-    "@svg:assets/body-intestines.svg",
-    "intestines",
-    "ちょう"
-  ],
-  [
-    "@svg:assets/body-spine.svg",
-    "spine",
-    "せぼね"
-  ],
-  [
-    "@svg:assets/body-ribs.svg",
-    "ribs",
-    "あばらぼね"
   ]
 ]

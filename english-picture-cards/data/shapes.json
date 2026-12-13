@@ -1,0 +1,22 @@
+[
+  [
+    "@svg:assets/basic-circle.svg",
+    "circle",
+    "まる"
+  ],
+  [
+    "@svg:assets/basic-square.svg",
+    "square",
+    "しかく"
+  ],
+  [
+    "@svg:assets/basic-triangle.svg",
+    "triangle",
+    "さんかく"
+  ],
+  [
+    "@svg:assets/basic-rectangle.svg",
+    "rectangle",
+    "ちょうほうけい"
+  ]
+]

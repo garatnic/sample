@@ -1,54 +1,182 @@
 [
   {
     "id": "fruit",
-    "label": "くだもの"
-  },
-  {
-    "id": "animals",
-    "label": "どうぶつ"
-  },
-  {
-    "id": "vehicles",
-    "label": "のりもの"
-  },
-  {
-    "id": "food",
-    "label": "たべもの"
-  },
-  {
-    "id": "colors",
-    "label": "いろ"
-  },
-  {
-    "id": "daily",
-    "label": "みのまわり"
+    "label": "くだもの",
+    "section": "食べ物"
   },
   {
     "id": "vegetables",
-    "label": "やさい"
+    "label": "やさい",
+    "section": "食べ物"
+  },
+  {
+    "id": "drinks",
+    "label": "飲み物",
+    "section": "食べ物"
+  },
+  {
+    "id": "sweets",
+    "label": "お菓子",
+    "section": "食べ物"
+  },
+  {
+    "id": "ingredients",
+    "label": "食材",
+    "section": "食べ物"
+  },
+  {
+    "id": "food",
+    "label": "料理・食事",
+    "section": "食べ物"
+  },
+  {
+    "id": "birds",
+    "label": "鳥",
+    "section": "生き物"
+  },
+  {
+    "id": "aquatic",
+    "label": "水の生き物",
+    "section": "生き物"
+  },
+  {
+    "id": "insects",
+    "label": "昆虫",
+    "section": "生き物"
+  },
+  {
+    "id": "animals",
+    "label": "陸の動物",
+    "section": "生き物"
+  },
+  {
+    "id": "vehicles",
+    "label": "のりもの",
+    "section": "乗り物・交通"
+  },
+  {
+    "id": "stationery",
+    "label": "文房具",
+    "section": "暮らし"
+  },
+  {
+    "id": "furniture",
+    "label": "家具",
+    "section": "暮らし"
+  },
+  {
+    "id": "electronics",
+    "label": "家電・電子機器",
+    "section": "暮らし"
+  },
+  {
+    "id": "tableware",
+    "label": "食器",
+    "section": "暮らし"
+  },
+  {
+    "id": "clothes",
+    "label": "服・アクセサリー",
+    "section": "暮らし"
+  },
+  {
+    "id": "daily",
+    "label": "生活用品",
+    "section": "暮らし"
+  },
+  {
+    "id": "organs",
+    "label": "体の内側",
+    "section": "人・体"
   },
   {
     "id": "body",
-    "label": "からだ"
+    "label": "体の外側",
+    "section": "人・体"
   },
   {
-    "id": "weather",
-    "label": "てんき"
+    "id": "plants",
+    "label": "植物",
+    "section": "自然"
   },
   {
-    "id": "numbers",
-    "label": "すうじ"
+    "id": "space",
+    "label": "宇宙",
+    "section": "自然"
   },
   {
     "id": "nature",
-    "label": "しぜん"
+    "label": "地形・自然",
+    "section": "自然"
+  },
+  {
+    "id": "weather",
+    "label": "てんき",
+    "section": "自然"
+  },
+  {
+    "id": "sports",
+    "label": "スポーツ",
+    "section": "動き・気持ち"
+  },
+  {
+    "id": "feelings",
+    "label": "表情・気持ち",
+    "section": "動き・気持ち"
   },
   {
     "id": "actions",
-    "label": "うごき"
+    "label": "日常動作",
+    "section": "動き・気持ち"
+  },
+  {
+    "id": "colors",
+    "label": "いろ",
+    "section": "色・形・数"
+  },
+  {
+    "id": "numbers",
+    "label": "すうじ",
+    "section": "色・形・数"
   },
   {
     "id": "christmas",
-    "label": "クリスマス"
+    "label": "クリスマス",
+    "section": "季節・行事"
+  },
+  {
+    "id": "places",
+    "label": "建物・場所",
+    "section": "暮らし"
+  },
+  {
+    "id": "people",
+    "label": "家族・人",
+    "section": "人・体"
+  },
+  {
+    "id": "jobs",
+    "label": "職業",
+    "section": "人・体"
+  },
+  {
+    "id": "toys",
+    "label": "おもちゃ・遊び",
+    "section": "暮らし"
+  },
+  {
+    "id": "music",
+    "label": "楽器・音楽",
+    "section": "暮らし"
+  },
+  {
+    "id": "tools",
+    "label": "工具・道具",
+    "section": "暮らし"
+  },
+  {
+    "id": "shapes",
+    "label": "形",
+    "section": "色・形・数"
   }
 ]
