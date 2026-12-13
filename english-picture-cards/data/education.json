@@ -1,0 +1,77 @@
+[
+  [
+    "@svg:assets/community-classroom.svg",
+    "classroom",
+    "教室"
+  ],
+  [
+    "@svg:assets/community-gym.svg",
+    "gym",
+    "体育館"
+  ],
+  [
+    "@svg:assets/community-schoolyard.svg",
+    "schoolyard",
+    "校庭"
+  ],
+  [
+    "@svg:assets/community-school-nurse-s-office.svg",
+    "school nurse's office",
+    "保健室"
+  ],
+  [
+    "@svg:assets/community-principal-s-office.svg",
+    "principal's office",
+    "校長室"
+  ],
+  [
+    "@svg:assets/community-school-cafeteria.svg",
+    "school cafeteria",
+    "学校の食堂"
+  ],
+  [
+    "@svg:assets/community-kindergarten.svg",
+    "kindergarten",
+    "幼稚園"
+  ],
+  [
+    "@svg:assets/community-elementary-school.svg",
+    "elementary school",
+    "小学校"
+  ],
+  [
+    "@svg:assets/community-middle-school.svg",
+    "middle school",
+    "中学校"
+  ],
+  [
+    "@svg:assets/community-high-school.svg",
+    "high school",
+    "高校"
+  ],
+  [
+    "@svg:assets/community-university.svg",
+    "university",
+    "大学"
+  ],
+  [
+    "🧑‍🎓",
+    "student",
+    "生徒"
+  ],
+  [
+    "🧑‍🎓🧑‍🎓",
+    "classmate",
+    "クラスメート"
+  ],
+  [
+    "@svg:assets/community-principal.svg",
+    "principal",
+    "校長先生"
+  ],
+  [
+    "🚌🎒",
+    "school bus",
+    "スクールバス"
+  ]
+]

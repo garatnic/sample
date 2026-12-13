@@ -1,0 +1,157 @@
+[
+  [
+    "🏪",
+    "convenience store",
+    "コンビニ"
+  ],
+  [
+    "@svg:assets/community-supermarket.svg",
+    "supermarket",
+    "スーパーマーケット"
+  ],
+  [
+    "@svg:assets/community-bakery.svg",
+    "bakery",
+    "パン屋"
+  ],
+  [
+    "@svg:assets/community-bookstore.svg",
+    "bookstore",
+    "本屋"
+  ],
+  [
+    "@svg:assets/community-toy-store.svg",
+    "toy store",
+    "おもちゃ屋"
+  ],
+  [
+    "@svg:assets/community-flower-shop.svg",
+    "flower shop",
+    "花屋"
+  ],
+  [
+    "@svg:assets/community-clothing-store.svg",
+    "clothing store",
+    "服屋"
+  ],
+  [
+    "@svg:assets/community-shoe-store.svg",
+    "shoe store",
+    "靴屋"
+  ],
+  [
+    "@svg:assets/community-grocery-store.svg",
+    "grocery store",
+    "食料品店"
+  ],
+  [
+    "@svg:assets/community-drugstore.svg",
+    "drugstore",
+    "ドラッグストア"
+  ],
+  [
+    "@svg:assets/community-candy-store.svg",
+    "candy store",
+    "お菓子屋"
+  ],
+  [
+    "@svg:assets/community-pet-store.svg",
+    "pet store",
+    "ペットショップ"
+  ],
+  [
+    "@svg:assets/community-restaurant.svg",
+    "restaurant",
+    "レストラン"
+  ],
+  [
+    "@svg:assets/community-coffee-shop.svg",
+    "coffee shop",
+    "コーヒーショップ"
+  ],
+  [
+    "@svg:assets/community-fast-food-restaurant.svg",
+    "fast food restaurant",
+    "ファストフード店"
+  ],
+  [
+    "@svg:assets/community-ramen-shop.svg",
+    "ramen shop",
+    "ラーメン屋"
+  ],
+  [
+    "@svg:assets/community-sushi-restaurant.svg",
+    "sushi restaurant",
+    "寿司屋"
+  ],
+  [
+    "💈",
+    "barber shop",
+    "床屋"
+  ],
+  [
+    "@svg:assets/community-hair-salon.svg",
+    "hair salon",
+    "美容室"
+  ],
+  [
+    "🏬",
+    "department store",
+    "デパート"
+  ],
+  [
+    "@svg:assets/community-shopping-mall.svg",
+    "shopping mall",
+    "ショッピングモール"
+  ],
+  [
+    "@svg:assets/community-hardware-store.svg",
+    "hardware store",
+    "金物・工具店"
+  ],
+  [
+    "@svg:assets/community-furniture-store.svg",
+    "furniture store",
+    "家具屋"
+  ],
+  [
+    "@svg:assets/community-electronics-store.svg",
+    "electronics store",
+    "家電量販店"
+  ],
+  [
+    "@svg:assets/community-ice-cream-shop.svg",
+    "ice cream shop",
+    "アイスクリーム屋"
+  ],
+  [
+    "@svg:assets/community-fish-market.svg",
+    "fish market",
+    "魚市場"
+  ],
+  [
+    "@svg:assets/community-butcher-shop.svg",
+    "butcher shop",
+    "肉屋"
+  ],
+  [
+    "@svg:assets/community-fruit-stand.svg",
+    "fruit stand",
+    "果物屋"
+  ],
+  [
+    "@svg:assets/community-pizza-shop.svg",
+    "pizza shop",
+    "ピザ屋"
+  ],
+  [
+    "@svg:assets/community-stationery-store.svg",
+    "stationery store",
+    "文房具店"
+  ],
+  [
+    "@svg:assets/community-bicycle-shop.svg",
+    "bicycle shop",
+    "自転車屋"
+  ]
+]

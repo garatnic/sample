@@ -58,5 +58,155 @@
     "🧑‍🔬",
     "scientist",
     "かがくしゃ"
+  ],
+  [
+    "@svg:assets/community-nurse.svg",
+    "nurse",
+    "看護師"
+  ],
+  [
+    "@svg:assets/community-dentist.svg",
+    "dentist",
+    "歯医者"
+  ],
+  [
+    "@svg:assets/community-veterinarian.svg",
+    "veterinarian",
+    "獣医"
+  ],
+  [
+    "@svg:assets/community-bus-driver.svg",
+    "bus driver",
+    "バス運転手"
+  ],
+  [
+    "@svg:assets/community-taxi-driver.svg",
+    "taxi driver",
+    "タクシー運転手"
+  ],
+  [
+    "@svg:assets/community-baker.svg",
+    "baker",
+    "パン職人"
+  ],
+  [
+    "@svg:assets/community-carpenter.svg",
+    "carpenter",
+    "大工"
+  ],
+  [
+    "👷",
+    "construction worker",
+    "建設作業員"
+  ],
+  [
+    "@svg:assets/community-photographer.svg",
+    "photographer",
+    "写真家"
+  ],
+  [
+    "💇",
+    "hairdresser",
+    "美容師"
+  ],
+  [
+    "@svg:assets/community-fisherman.svg",
+    "fisherman",
+    "漁師"
+  ],
+  [
+    "@svg:assets/community-delivery-driver.svg",
+    "delivery driver",
+    "配達員"
+  ],
+  [
+    "@svg:assets/community-cashier.svg",
+    "cashier",
+    "レジ係"
+  ],
+  [
+    "@svg:assets/community-factory-worker.svg",
+    "factory worker",
+    "工場作業員"
+  ],
+  [
+    "@svg:assets/community-welder.svg",
+    "welder",
+    "溶接工"
+  ],
+  [
+    "@svg:assets/community-store-clerk.svg",
+    "store clerk",
+    "店員"
+  ],
+  [
+    "@svg:assets/community-game-developer.svg",
+    "game developer",
+    "ゲーム開発者"
+  ],
+  [
+    "@svg:assets/community-programmer.svg",
+    "programmer",
+    "プログラマー"
+  ],
+  [
+    "@svg:assets/community-mail-carrier.svg",
+    "mail carrier",
+    "郵便配達員"
+  ],
+  [
+    "@svg:assets/community-train-driver.svg",
+    "train driver",
+    "電車の運転士"
+  ],
+  [
+    "@svg:assets/community-truck-driver.svg",
+    "truck driver",
+    "トラック運転手"
+  ],
+  [
+    "@svg:assets/community-librarian.svg",
+    "librarian",
+    "司書"
+  ],
+  [
+    "@svg:assets/community-florist.svg",
+    "florist",
+    "花屋の店員"
+  ],
+  [
+    "@svg:assets/community-pharmacist.svg",
+    "pharmacist",
+    "薬剤師"
+  ],
+  [
+    "@svg:assets/community-lifeguard.svg",
+    "lifeguard",
+    "ライフガード"
+  ],
+  [
+    "@svg:assets/community-musician.svg",
+    "musician",
+    "音楽家"
+  ],
+  [
+    "💃",
+    "dancer",
+    "ダンサー"
+  ],
+  [
+    "@svg:assets/community-athlete.svg",
+    "athlete",
+    "スポーツ選手"
+  ],
+  [
+    "@svg:assets/community-cleaner.svg",
+    "cleaner",
+    "清掃員"
+  ],
+  [
+    "🧑‍💼",
+    "office worker",
+    "会社員"
   ]
 ]

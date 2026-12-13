@@ -1,0 +1,52 @@
+[
+  [
+    "🏭",
+    "factory",
+    "工場"
+  ],
+  [
+    "🏢",
+    "office",
+    "事務所"
+  ],
+  [
+    "@svg:assets/community-warehouse.svg",
+    "warehouse",
+    "倉庫"
+  ],
+  [
+    "@svg:assets/community-farm.svg",
+    "farm",
+    "農場"
+  ],
+  [
+    "🏗️",
+    "construction site",
+    "工事現場"
+  ],
+  [
+    "@svg:assets/community-workshop.svg",
+    "workshop",
+    "作業場"
+  ],
+  [
+    "@svg:assets/community-laboratory.svg",
+    "laboratory",
+    "研究室"
+  ],
+  [
+    "@svg:assets/community-garage-workshop.svg",
+    "garage workshop",
+    "整備工場"
+  ],
+  [
+    "@svg:assets/community-studio.svg",
+    "studio",
+    "スタジオ"
+  ],
+  [
+    "@svg:assets/community-fishing-port.svg",
+    "fishing port",
+    "漁港"
+  ]
+]

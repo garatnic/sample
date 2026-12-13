@@ -228,5 +228,25 @@
     "id": "school-supplies",
     "label": "学校用品",
     "section": "暮らし"
+  },
+  {
+    "id": "stores",
+    "label": "お店の種類",
+    "section": "暮らし"
+  },
+  {
+    "id": "public-facilities",
+    "label": "公共施設",
+    "section": "暮らし"
+  },
+  {
+    "id": "workplaces",
+    "label": "働く場所",
+    "section": "暮らし"
+  },
+  {
+    "id": "education",
+    "label": "学校・教育",
+    "section": "暮らし"
   }
 ]

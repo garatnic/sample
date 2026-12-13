@@ -1,0 +1,77 @@
+[
+  [
+    "@svg:assets/community-library.svg",
+    "library",
+    "図書館"
+  ],
+  [
+    "@svg:assets/community-zoo.svg",
+    "zoo",
+    "動物園"
+  ],
+  [
+    "@svg:assets/community-aquarium.svg",
+    "aquarium",
+    "水族館"
+  ],
+  [
+    "@svg:assets/community-city-hall.svg",
+    "city hall",
+    "市役所"
+  ],
+  [
+    "🏞️",
+    "park",
+    "公園"
+  ],
+  [
+    "@svg:assets/community-police-station.svg",
+    "police station",
+    "警察署"
+  ],
+  [
+    "@svg:assets/community-fire-station.svg",
+    "fire station",
+    "消防署"
+  ],
+  [
+    "🚉",
+    "train station",
+    "駅"
+  ],
+  [
+    "@svg:assets/community-airport.svg",
+    "airport",
+    "空港"
+  ],
+  [
+    "🏛️",
+    "museum",
+    "博物館"
+  ],
+  [
+    "@svg:assets/community-movie-theater.svg",
+    "movie theater",
+    "映画館"
+  ],
+  [
+    "@svg:assets/community-swimming-pool.svg",
+    "swimming pool",
+    "プール"
+  ],
+  [
+    "@svg:assets/community-playground.svg",
+    "playground",
+    "遊び場"
+  ],
+  [
+    "@svg:assets/community-community-center.svg",
+    "community center",
+    "公民館"
+  ],
+  [
+    "🚻",
+    "public restroom",
+    "公衆トイレ"
+  ]
+]
